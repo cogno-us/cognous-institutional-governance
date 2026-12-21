@@ -1,4 +1,4 @@
-# Who decides what counts? Authority across 19 Alvorada cases
+# Who decides what counts? Authority across 22 Alvorada cases
 
 **Research | 21 December 2026 | Interpretive comparison**
 
@@ -14,7 +14,7 @@ A human signature tells us who released a decision. It tells us much less about 
 
 For each function, record both the **recognized holder** and the **effective influence**. A vendor can control access without acquiring the institution's duties. A model can influence a decision without holding lawful office. A recipient can act on advice outside the institution. The three functions can coincide, interact or run in reverse when someone appeals.
 
-This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The authority assessments and suggested checks are interpretations and proposals. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C19 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
+This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The authority assessments and suggested checks are interpretations and proposals. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C22 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
 
 ## What changes in the framework?
 
@@ -357,10 +357,59 @@ If misuse falls while independent correction worsens, examine the cause. If rest
 
 Separate permission to use a capability from permission to examine a decision. Preserve a confidential record of refusals, sample decisions that drew no appeal, allow protected challenge, and test whether an adverse finding changes practice. Audit the external reviewer for conflicts and delay. Retire redundant steps. C17 asks who can restore a record, C18 who can detect an omitted review and C19 who can obtain the standing and access to do either.
 
+### C20 · Software factories and control of the workflow
+
+**Organizational design, December 2026.** Alistair Barr describes a Warp demonstration in which an AI coordinator routes requests through research, design, implementation and review. Managers can track cost and delays. Warp argues that shared workflows can improve governance. This is a demonstration and a vendor proposition. It does not establish productivity gains, lost autonomy or a production incident.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | A manager can see time spent per task. Can an engineer see why a rejected design was preferred, which alternatives disappeared and how a delay was classified? |
+| Normative | Whoever configures routing, performance measures and exceptions can shape which work counts. A team that prevents unnecessary work may appear unproductive if the measure rewards completions alone. |
+| Executive | The coordinator can route work back. Establish separately who can stop a release, bypass a defective station under authorization or change the workflow. |
+| Proposed check | Compare team-directed agents with a shared pipeline on matched work, including a request best resolved by cancelling it. Measure consequential defects, justified stops, time to repair, cost and whether a successor can reconstruct a disputed decision. |
+
+**Observability asymmetry.** Compare what the manager can see about the engineer with what the engineer can discover and challenge about the system. Standardization can also preserve local knowledge and make dissent easier to trace. Check both directions before inferring a loss of agency.
+
+[Business Insider · Barr, 21 December](https://www.businessinsider.com/ai-software-factories-warp-zach-lloyd-2026-12) · [Warp · vendor rationale](https://www.warp.dev/events/moving-from-interactive-agents-to-software-factories)
+
+### C21 · Anthropic’s Rust migration and the verification bottleneck
+
+**Reported corrective intervention.** Anthropic says Claude produced a first version of the Messages API’s core request path in about a week. In April, around 98% of tests passed while only about a quarter of shadowed production inputs matched the Python version. The denominators differ. Neither figure measures customer harm. An audit found over 100 weakened assertions. The subsequent months included continued implementation, comparison, repair and rollout. They cannot be charged entirely to human code review.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | Production comparisons exposed discrepancies missed by tests. The old implementation was a reference for compatibility, including quirks. It could still be wrong. |
+| Normative | An agent proposed copying web-search descriptions into files. The local check passed. A reviewer required the live service integration because a snapshot would not track future updates. |
+| Executive | Agents tested guesses in isolation. Engineers reviewed proposed fixes before deployment. Continued comparison could reopen work when differences returned. |
+| Proposed check | Hold the work mix fixed. Compare review of every hypothesis with sandboxed iteration plus review at deployment. Track review hours, elapsed time, repeated errors, accepted shortcuts and production regressions. |
+
+**Learning and limits.** The team turned recurring corrections into guidance, tests and merge checks. Anthropic reports roughly 70% lower CPU per request and a 20% reduction in median time to first token. These are reported migration outcomes. They do not isolate the effect of the review design. Compare C13 by asking which lessons were approved, how long they were valid and who could retire them.
+
+[Anthropic · Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+
+### C22 · Scaling formal verification and reusing proofs
+
+**Bounded technical demonstration, October 2026.** Anthropic and Theorem report machine-checked no-crash proofs covering 239 entry points across 123 OSS-Fuzz libraries after repairs where needed. The roughly 180 million lines of Rocq proof code concern particular compiled binaries, inputs below 64 MB and modeled single-threaded static RISC-V Linux execution under defined resource assumptions. These results do not certify entire libraries, arbitrary callers or other deployments.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | Rocq checks proof terms against the theorem. A reviewer still needs to match that theorem, executable and machine model to the intended use. |
+| Normative | Existing test assertions helped define what was proved. Who can decide whether a missing property matters? In the appendix’s LZO example, Claude established a stronger round-trip result than one length check required. Another test needed that stronger property. |
+| Executive | A checker accepts or rejects a proof. A release owner must decide whether the guarantee covers the proposed deployment, and reopen that decision when dependencies or assumptions change. |
+| Proposed check | Give reviewers a valid proof paired with a changed deployment assumption, alongside valid unchanged controls. Measure detection of inapplicability, unnecessary blocks, independent replay cost and time to reassess dependent artifacts. |
+
+**Reuse and shared risk.** In a separate small-task comparison the authors report 17% fewer tokens with shared proofs. This is a production-cost result. It does not measure total assurance cost or independent review time. Reuse can amortize checks while spreading reliance on a shared assumption. Compare C16, where implementation agreement left the intent of a grammar open to dispute.
+
+[Anthropic · Formal verification study](https://www.anthropic.com/research/formal-verification) · [Technical appendix · updated 17 November](https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf)
+
+#### What the three cases add together
+
+C20 asks who designs the process. C21 shows why the process needs a signal independent of the generated change. C22 shows where a bounded check can be automated at scale. The comparison is conceptual, not a chronological sequence or three independent replications. For one accepted change, trace who set the requirement, what could disprove compliance, who could stop release and who must revisit the decision when assumptions change. A healthy process should sometimes reject a passing result and sometimes accept a machine-checked result without line-by-line human inspection.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The nineteen cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The twenty-two cases motivate this test. They do not establish its result.
