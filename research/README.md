@@ -12,6 +12,10 @@ Alvorada is effective or grants institutional authority.
 
 ## Alvorada running analysis
 
+Start with the [research synthesis](ALVORADA_RESEARCH_SYNTHESIS.md) for the
+development of the framework, the incident sample that challenges a simple
+growth claim, and a proposed test separating verification from incentives.
+
 Read the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md)
 for the current concepts, cross-case comparisons, open tests and book implications.
 The [case register](ALVORADA_AUTHORITY_CASES.md) holds the evidence for individual
