@@ -10,6 +10,14 @@ philosophy, economics, business studies and film analysis have one reading path;
 [detailed findings](FINDINGS.md) connect them to practice. None proves that
 Alvorada is effective or grants institutional authority.
 
+## Alvorada running analysis
+
+Read the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md)
+for the current concepts, cross-case comparisons, open tests and book implications.
+The [case register](ALVORADA_AUTHORITY_CASES.md) holds the evidence for individual
+cases. The [update practice](ALVORADA_RUNNING_ANALYSIS.md#how-to-continue-this-record)
+explains which events qualify and how to record changes of interpretation.
+
 ## Start with the findings
 
 Read [the plain-language synthesis](FINDINGS.md), then select the deeper evidence
