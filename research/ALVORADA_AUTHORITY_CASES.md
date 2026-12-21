@@ -1,4 +1,4 @@
-# Who decides what counts? Authority across 22 Alvorada cases
+# Who decides what counts? Authority across 23 Alvorada cases
 
 **Research | 21 December 2026 | Interpretive comparison**
 
@@ -14,7 +14,7 @@ A human signature tells us who released a decision. It tells us much less about 
 
 For each function, record both the **recognized holder** and the **effective influence**. A vendor can control access without acquiring the institution's duties. A model can influence a decision without holding lawful office. A recipient can act on advice outside the institution. The three functions can coincide, interact or run in reverse when someone appeals.
 
-This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The authority assessments and suggested checks are interpretations and proposals. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C22 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
+This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The authority assessments and suggested checks are interpretations and proposals. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C23 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
 
 ## What changes in the framework?
 
@@ -406,10 +406,34 @@ Separate permission to use a capability from permission to examine a decision. P
 
 C20 asks who designs the process. C21 shows why the process needs a signal independent of the generated change. C22 shows where a bounded check can be automated at scale. The comparison is conceptual, not a chronological sequence or three independent replications. For one accepted change, trace who set the requirement, what could disprove compliance, who could stop release and who must revisit the decision when assumptions change. A healthy process should sometimes reject a passing result and sometimes accept a machine-checked result without line-by-line human inspection.
 
+### C23 · Tumbler Ridge and the limits of account closure
+
+**Institutional incident | British Columbia, Canada | Record reviewed 21 December 2026.** The February 10, 2026 shooting took eight victims’ lives. This case examines the platform’s handling of warning signals. The documented failure to connect continuing use to a banned account is distinct from the disputed adequacy of the original referral decision. Neither establishes that a different decision would have prevented the deaths.
+
+**Decision timeline and evidence**
+
+- **June 2025 — provider account.** OpenAI says automated detection led to human review, an account ban and a decision against referring the matter to police under the threshold then applied. The Wall Street Journal reports that investigators had advocated referral, citing people familiar with the decision. The reporting on internal disagreement is separate from the company’s acknowledgment.
+- **After the ban — retrospective reporting.** The Journal reviewed more than 28,000 messages across two accounts. It describes repeated violent scenarios, inconsistent responses and overlap with later events. The complete retrospective record cannot be attributed to the June reviewers. A user raising a detail and a model originating or endorsing it are different claims.
+- **After the shooting — provider account.** OpenAI says it identified the second account after the perpetrator’s name became public and shared it with law enforcement. Its February 26 letter says the same first account would have been referred under revised criteria. This is a change in the decision rule. Its effectiveness in practice remains untested here.
+- **Litigation.** Families and the province challenged OpenAI’s conduct. December reporting describes a venue dispute. No finding of liability, knowledge of the specific future attack or preventability is inferred from the filings.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | Reconstruct what was recorded, available, actually reviewed and disputed at each decision point. Distinguish earlier evidence from information linked only later. |
+| Normative | A usage violation, a need for specialist reassessment and lawful disclosure outside the platform each require a separate justification. Preserve the reasons for dissent and for declining escalation. |
+| Executive | The platform could end access on one account. External responders had different powers. Determine who retained responsibility for any unresolved concern and what lawful follow-up was possible. |
+| Proposed check | Blind reviewers to outcomes. Replay time-ordered, de-identified records alongside matched nonviolent outcomes. Compare old and revised policies on timely, justified actions, unwarranted disclosures, review congestion and unresolved handoffs. |
+
+**Procedural and substantive closure.** A ban records a completed action. It answers whether access through that account ended. A separate assessment asks what risk the action addressed, what uncertainty remains, and whether further action is warranted and lawful. Record an accountable owner, a review or expiry condition and any necessary confirmation of receipt. Where further action is unjustified, document that decision and close proportionately. Residual uncertainty alone cannot justify indefinite surveillance.
+
+**Loop Intelligence.** Retain speed, fidelity, independence and bindingness. Evaluate the adequacy of the chosen action against the original concern and the evidence of closure separately. A binding act can have narrow reach. An appropriate decision under uncertainty can still precede a terrible outcome. Do not score adequacy from the outcome alone.
+
+[OpenAI · February 26 letter, pp. 1–3](https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf) · [Wall Street Journal · December 8 record review](https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f) · [British Columbia · litigation announcement](https://news.gov.bc.ca/releases/2026AG0067-001105) · [Canadian Press · December 18 venue reporting](https://cfjctoday.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/)
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The twenty-two cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The twenty-three cases motivate this test. They do not establish its result.
