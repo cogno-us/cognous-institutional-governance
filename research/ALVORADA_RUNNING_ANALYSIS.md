@@ -8,6 +8,12 @@ Start here to extend the analysis. The [case register](ALVORADA_AUTHORITY_CASES.
 
 [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Cases](#cross-case-comparisons) · [Open tests](#what-would-change-the-analysis) · [Book](#next-revision-of-optimal-governance) · [Update practice](#how-to-continue-this-record)
 
+## Earlier findings and competing explanations
+
+The [research synthesis](ALVORADA_RESEARCH_SYNTHESIS.md) restores the November work on trust, incentives, selective coupling, judgment debt and the limits of incident counts. It also connects those findings to the December authority analysis.
+
+The [incident sample](ALVORADA_RESEARCH_SYNTHESIS.md#what-the-incident-analysis-found) did not show a steady rise in support for the Paradox. Distinguish a failed safeguard from evidence that demand grew faster than protection. Before prescribing more review, ask whether the constraint is missing information, the expense of checking, pressure to disregard a valid finding, lost competence, shared dependencies or lack of authority. The [proposed comparison](ALVORADA_RESEARCH_SYNTHESIS.md#the-most-informative-next-test) separates the first three.
+
 ## Composition as a baseline
 
 **Decision, 21 December 2026.** Fold longitudinal governability into compositional analysis. Time is one way that individually acceptable acts combine. Multiple agents, shared resources, linked institutions and successive generations can produce the same problem. Do not add a separate dimension for each setting.
@@ -132,5 +138,7 @@ These are proposed comparisons. No scores, causal effects or independent replica
 
 - **21 December 2026 · Initial consolidation.** The register preserves earlier comparisons. New admission policy limits future numbering to actual institutional failures. General attitudes, education studies, trading experiments and legislative announcements remain contextual material.
 - **21 December 2026 · C23.** Earlier discussion considered a separate longitudinal lens. Adopt composition across time, agents, components and institutions as a baseline instead. Keep adequacy and closure as questions about the response. Reconsider only if distinguishing time as a separate dimension improves diagnosis beyond composition and deadlines.
+
+- **21 December 2026 · Critique B retrospective.** Restored the November sensitivity analysis and adverse sample result. The broad framework can organize incidents, but counting compatible cases cannot establish a deteriorating Gradient. For *Optimal Governance*, pair the claim with a matched exposure measure and test whether inexpensive, accurate checks still fail under pressure. If verification alone resolves the problem, narrow the incentive explanation.
 
 For the next entry, record the date, triggering evidence, affected concepts, previous view, revised interpretation, remaining uncertainty, proposed test and book implications. The Git history retains earlier versions.
