@@ -1,4 +1,4 @@
-# Who decides what counts? Authority across 18 Alvorada cases
+# Who decides what counts? Authority across 19 Alvorada cases
 
 **Research | 21 December 2026 | Interpretive comparison**
 
@@ -14,7 +14,7 @@ A human signature tells us who released a decision. It tells us much less about 
 
 For each function, record both the **recognized holder** and the **effective influence**. A vendor can control access without acquiring the institution's duties. A model can influence a decision without holding lawful office. A recipient can act on advice outside the institution. The three functions can coincide, interact or run in reverse when someone appeals.
 
-This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The four rows give interpretations and proposed checks. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C18 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
+This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The authority assessments and suggested checks are interpretations and proposals. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C19 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
 
 ## What changes in the framework?
 
@@ -277,10 +277,90 @@ Review rules can change what enters the review queue. Testing only the queue wou
 
 [Anthropic • December 2026 Alignment Risk Update, p. 36](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=36)
 
+### C19 · Who can examine frontier AI?
+
+_21 December 2026  •  Access policy comparison  •  Effects remain open_
+
+**Two different decisions**
+
+OpenAI describes Voyager as an invitation-only early access program. Its GPT-Ada preview adds enterprise eligibility, geographic and contractual conditions. Anthropic announced that the next Opus will block specified pretraining research by default, with fallback to an earlier model. Its internal research models are exempt from those limits. One decision selects participants. The other restricts tasks. Neither establishes what an independent evaluator can inspect.
+
+**Commercial evidence**
+
+Axios reports discussions of deals reaching nine figures and concerns about competitive pressure. The report establishes neither signed prices nor coercion. Earlier access could expand the set of capable outsiders relative to internal-only use. Relative to an open launch, access could narrow. State the comparator before drawing a conclusion.
+
+**Epistemic**
+
+Who can choose the question, inspect relevant evidence and reproduce a contested result? A customer may be able to run a model while lacking the records needed to examine a safety claim.
+
+**Normative**
+
+Providers define product eligibility and permitted uses. Who can question a category, review a refusal or require the rule itself to change? A commercial exception need not confer any public oversight power.
+
+**Executive**
+
+Providers can grant, limit or withdraw technical access. Identify who can secure a timely retest and who can order or deliver a remedy when the provider disagrees. Those powers are not established by a preview announcement.
+
+**Proposed check**
+
+Trace a disputed restriction from the initial request to a reasoned decision, independent review, possible reversal and verified implementation. Keep separate records for commercial use, research and oversight. No access request or experiment was conducted for this case.
+
+[OpenAI • Voyager eligibility](https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization) · [OpenAI • GPT-Ada system card](https://deploymentsafety.openai.com/gpt-ada) · [Anthropic • AI research safeguards, 18 December](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Axios • Proposed commercial arrangements, 21 December](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models)
+
+#### The third-order Governability Paradox
+
+_C19  •  Proposed mechanism  •  No claim of demonstrated net harm or theoretical priority_
+
+**The proposition**
+
+A safeguard can improve control over a hazardous capability while making those charged with correcting the safeguard more dependent on the institution that administers it. The strongest version arises when the gatekeeper can decide whether credible challenges to its own decisions ever reach an effective reviewer.
+
+**What makes this a separate question?**
+
+At first order, an effective check becomes vulnerable because its successes make the work appear unnecessary. At second order, an added check can consume resources and displace more protection than it supplies. At third order, the question is who can revise the check against its administrator’s wishes. A perfectly staffed, instantaneous review can still fail if its subject alone decides what the reviewer may see.
+
+**How the dependence could compound**
+
+A provider restricts a capability to contain misuse. Outside investigators come to depend on its tools, records or staff to test the justification. Missing cases then become harder to discover. If the provider treats few challenges as evidence that the restriction is well targeted, the next review can inherit a misleading baseline. Over time, independent skills and alternative routes may disappear. Each link needs separate evidence.
+
+**A useful counterexample**
+
+Anthropic describes a METR arrangement allowing publication subject to defined redactions. Separately, in an earlier evaluation of AI research productivity, METR reported access beyond expectations, some denied requests and major changes in interpretation as context improved. METR explicitly distinguishes that engagement from the later arrangement. It neither sought nor obtained unreleased model queries for the earlier study. A missing permission matters only if the assessment needs it.
+
+**When to reject the diagnosis**
+
+A concentration of commercial power alone is insufficient. If qualified outsiders can initiate a relevant test, contest withholding and secure a timely remedy despite disagreement, tightly gated deployment can coexist with strong independent control. If extra staff alone restore performance, ordinary review congestion is a better explanation.
+
+[Anthropic • Independent evaluator arrangements](https://www.anthropic.com/news/an-update-on-independent-evaluators) · [METR • Separate AI R&D acceleration assessment, October 2026](https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf)
+
+#### Testing who can correct the gatekeeper
+
+_C19  •  Proposed research design  •  Independent challenge under disagreement_
+
+**Hold the access restriction constant**
+
+Use matched, simulated requests and synthetic evidence. Give reviewers equal time, skill, confidentiality duties and resources. In one arrangement the provider controls evidence access and exceptions. In the other, a separately appointed reviewer can inspect narrowly scoped evidence under secure conditions, hear challenges to redactions and refer findings to a body with binding remedial authority. Include an ordinary staffing increase as a third comparison.
+
+**Use cases with known answers**
+
+Include a justified refusal, a mistaken refusal, an unsafe approval, a legitimate confidentiality restriction and an essential record omitted from a summary. Randomize which files reviewers see. Blind adjudicators to the review arrangement. Set deadlines and materiality rules before scoring. Record the grounds for decisions so a favorable outcome by chance earns no credit for a sound diagnosis.
+
+**Measure two outcomes separately**
+
+For the direct safeguard, count unsafe grants, protected information disclosed, legitimate work blocked and time lost. For external correction, measure the share of all planted errors independently found and remedied before the relevant deadline. Include undiscovered errors and unfiled appeals. Compare findings supported by full records with findings based only on supplied summaries.
+
+**Read the result conservatively**
+
+If misuse falls while independent correction worsens, examine the cause. If restoring evidence rights improves correction at comparable cost and exposure, the authority mechanism gains support. If both outcomes improve under provider-led review, the proposed tradeoff weakens. A claim of net social harm additionally requires evidence about severity, distribution and alternatives. A simulation cannot establish market effects.
+
+**A proportionate design**
+
+Separate permission to use a capability from permission to examine a decision. Preserve a confidential record of refusals, sample decisions that drew no appeal, allow protected challenge, and test whether an adverse finding changes practice. Audit the external reviewer for conflicts and delay. Retire redundant steps. C17 asks who can restore a record, C18 who can detect an omitted review and C19 who can obtain the standing and access to do either.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The eighteen cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The nineteen cases motivate this test. They do not establish its result.
