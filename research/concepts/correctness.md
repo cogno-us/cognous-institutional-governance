@@ -13,8 +13,6 @@ Verification asks whether work satisfies a statement. Validation asks whether th
 
 ## Practical check
 
-Change an assumption while keeping the formal check green. Ask an independent reviewer which guarantee remains and whether the authorized purpose still holds. C16 and C22 illustrate scope limits.
+Change an assumption while keeping the formal check green. Ask an independent reviewer which guarantee remains and whether the authorized purpose still holds. For example, a proof that a program never crashes can still leave incorrect payments undetected.
 
 [Proof reuse and abstraction](proof.md) · [Authority and custody](authority.md) · [Concept index](README.md)
-
-*Source map* — §9.4, D38.

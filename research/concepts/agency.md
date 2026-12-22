@@ -16,5 +16,3 @@ Choice can have intrinsic value even when delegation improves performance. A hel
 Ask whether an affected person can understand, refuse, revise or recover from the choice. Distinguish voluntary reliance from a situation where no viable alternative remains.
 
 [Manufactured consent](consent.md) · [Dependence and subordination](dependence.md) · [Concept index](README.md)
-
-*Source map* — §5.7, §5.8, D9.

@@ -13,5 +13,3 @@ Capabilities, methods of inquiry and mechanisms of correction can improve at dif
 Retain a frozen assessment alongside a revisable one. Have outsiders challenge both measures and examine performance on unfamiliar outcomes. Record who authorized each change.
 
 [Improving inquiry](inquiry.md) · [Least Cognitive Privilege](privilege.md) · [Concept index](README.md)
-
-*Source map* — §15.1, §15.2, D27, D28.

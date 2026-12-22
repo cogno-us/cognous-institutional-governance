@@ -13,5 +13,3 @@ A right needs an identifiable duty holder and a way for an independent party to 
 Start from one affected person. Trace access, notice, challenge, response deadline, binding remedy and the route for challenging the reviewer. Record who bears the cost of a mistaken intervention.
 
 [Legitimacy and dissent](legitimacy.md) · [Adequacy and closure](closure.md) · [Concept index](README.md)
-
-*Source map* — §19.9, D50.

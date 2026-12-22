@@ -11,8 +11,6 @@ Follow one warning through evidence, rules and action. Check speed, fidelity, in
 
 ## Practical check
 
-Reconstruct the earliest reliable signal and the last effective intervention. Use the authority matrix in the [running analysis](../ALVORADA_RUNNING_ANALYSIS.md#loop-intelligence-and-closure) selectively. Evaluate regeneration across episodes and closure at the endpoint.
+Reconstruct the earliest reliable signal and the last effective intervention. Ask who could revise a factual premise, retire an obsolete rule or halt an action. Evaluate regeneration across episodes and closure at the endpoint.
 
 [Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Concept index](README.md)
-
-*Source map* — §7.1, §7.3, D51.

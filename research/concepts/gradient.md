@@ -1,6 +1,8 @@
 # Governability Gradient
 
-For positive, comparable capacity C and demand D, coverage is C/D. Its gradient over an interval is Δln(C/D), divided by elapsed time for a rate. The consolidation uses K for capacity. An improving ratio can still be inadequate.
+The Governability Gradient measures how fast effective corrective capacity changes relative to demand. When both are positive and comparable, divide capacity by demand at each date. The gradient over the interval is ln(final ratio / initial ratio), where ln denotes the natural logarithm. Divide by elapsed time to express it as a rate.
+
+If a team can review 60 of 100 decisions in one period and 90 of 200 in the next, capacity rises by half while coverage falls from 60% to 45%. A positive gradient can also coexist with inadequate coverage.
 
 | View | Demand side | Capacity side |
 | --- | --- | --- |
@@ -16,5 +18,3 @@ For positive, comparable capacity C and demand D, coverage is C/D. Its gradient 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
 [Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Concept index](README.md)
-
-*Source map* — §6.1, §6.3, §6.9, D2.

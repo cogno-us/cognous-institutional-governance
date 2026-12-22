@@ -2,20 +2,18 @@
 
 Repeated successful delegation can reduce the cost of further adoption while increasing the cost of withdrawal. Entrenchment may also reflect genuine superiority of the service.
 
-| Mechanism | What deteriorates | Case material |
-| --- | --- | --- |
-| Cognitive | Independent reasoning | Bastani mathematics experiment |
-| Developmental | Reproduction of expertise | AI-assisted coding study |
-| Operational | Ability to do the work unaided | Aviation automation, medical screening |
-| Economic | Affordability of replacement | Cloud concentration and switching barriers |
-| Institutional | Internal expertise and discretion | HMRC’s Aspire contract |
-| Epistemic | Independent evaluation of evidence | Robodebt, Post Office Horizon |
-| Constitutional | Practical power to change decisions | Automated examination grading, England 2020 |
+| Mechanism | What becomes harder | Example to test |
+|---|---|---|
+| Cognitive | Reasoning independently | A student cannot solve a new problem after assistance ends. |
+| Developmental | Training successors | Junior staff lose opportunities to diagnose errors. |
+| Operational | Doing the work unaided | A service lacks enough trained operators during an outage. |
+| Economic | Affording replacement | The cost of moving data exceeds the transition budget. |
+| Institutional | Exercising discretion | Only the supplier knows how to change the workflow. |
+| Epistemic | Evaluating evidence | Reviewers can see a score but cannot inspect the underlying evidence. |
+| Constitutional | Revising a mandate | The accountable body can change its policy but cannot make the system follow it. |
 
 ## Practical check
 
 Compare matched deployments of different ages, controlling for scale. Measure switching time and independent performance. Stable exit costs and preserved expertise weaken the ratchet hypothesis.
 
 [Dependence and subordination](dependence.md) · [Recovery margin](recovery.md) · [Concept index](README.md)
-
-*Source map* — §8.1, §8.7, D29.

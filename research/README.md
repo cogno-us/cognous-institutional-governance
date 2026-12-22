@@ -17,15 +17,9 @@ Start with the [research synthesis](ALVORADA_RESEARCH_SYNTHESIS.md) for the
 development of the framework, the incident sample that challenges a simple
 growth claim, and a proposed test separating verification from incentives.
 
-Read the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md)
-for the current concepts, cross-case comparisons, open tests and book implications.
-The [case register](ALVORADA_AUTHORITY_CASES.md) holds the evidence for individual
-cases. The [update practice](ALVORADA_RUNNING_ANALYSIS.md#how-to-continue-this-record)
-explains which events qualify and how to record changes of interpretation.
+The [running analysis](ALVORADA_RUNNING_ANALYSIS.md) examines institutional failures, alternative explanations and proposed tests. The [case register](ALVORADA_AUTHORITY_CASES.md) provides individual accounts and evidence limits.
 
-The [C24–C27 comparison](ALVORADA_RUNNING_ANALYSIS.md#what-the-four-cases-change)
-covers conflicting evidence, cumulative effects, judicial verification and
-professional assurance. See the [next-edition notes for Optimal Governance](ALVORADA_RUNNING_ANALYSIS.md#v4-revision-notes-from-c24c27).
+The [four tests of effective review](ALVORADA_RUNNING_ANALYSIS.md#four-tests-of-effective-review) address conflicting evidence, cumulative effects, judicial verification and professional assurance. The [practical implications](ALVORADA_RUNNING_ANALYSIS.md#practical-implications) explain how to assess controls under pressure and after turnover.
 
 ## Start with the findings
 

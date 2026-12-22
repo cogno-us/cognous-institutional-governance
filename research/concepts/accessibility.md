@@ -18,5 +18,3 @@ The person relying on a result may need to understand its scope, exceptions and 
 Compare raw artifacts with compact guarantees, assumptions and independent replay. Ask successors to recognize a novel failure, including cases where a concise explanation omits a decisive exception.
 
 [Proof reuse and abstraction](proof.md) · [Abstraction capital and debt](abstraction.md) · [Concept index](README.md)
-
-*Source map* — §10.3, §10.4, §10.5, D45.

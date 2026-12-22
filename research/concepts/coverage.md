@@ -16,5 +16,3 @@ Separate the fraction of consequential actions actually protected from the ratio
 Sample the complete transaction population. Estimate timely effective protection by risk class. Report unknown traffic and overlapping controls separately.
 
 [Governability Gradient](gradient.md) · [Selection and hidden errors](selection.md) · [Concept index](README.md)
-
-*Source map* — §6.1, §6.2.

@@ -7,5 +7,3 @@ Cheap decisions can multiply activity faster than verification capacity grows. D
 Include no action, deferral and further inquiry among admissible choices. Compare realized benefit after verification, downstream costs and unnecessary intervention. Check whether rewarding abstention encourages obstruction.
 
 [Economics of correction](incentives.md) · [Verification bottleneck](verification.md) · [Concept index](README.md)
-
-*Source map* — §9.9, §9.10, D49.

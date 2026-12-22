@@ -18,5 +18,3 @@ Organizations may consume a pool of skilled reviewers, reliable evidence or publ
 Identify who bears training and verification costs and who captures the benefit. Compare joint funding with isolated provision, including barriers to new entrants.
 
 [Regeneration of competence](regeneration.md) · [Distribution of corrective capacity](distribution.md) · [Concept index](README.md)
-
-*Source map* — §14.3, §11.9.

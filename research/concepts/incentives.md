@@ -13,5 +13,3 @@ A control can cost little to run and a great deal to obey. Separate operating co
 Vary effectiveness, running cost and pressure to override independently in eight simulated conditions. If cheap, accurate checks restore protection under pressure, narrow the incentive explanation.
 
 [Governability Paradox](paradox.md) · [Incentives to disclose](disclosure.md) · [Concept index](README.md)
-
-*Source map* — §14.1, §14.2, §21.1.

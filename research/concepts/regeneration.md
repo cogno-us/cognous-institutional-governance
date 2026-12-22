@@ -14,5 +14,3 @@ Track productive, evaluative, corrective and teaching skills over time. In each 
 Remove the original expert in an exercise. Can a successor identify a novel exception, correct it and teach another person? Score this across cohorts, outside the four dimensions of a single loop.
 
 [Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Concept index](README.md)
-
-*Source map* — §11.3, §11.6, D28, D48.

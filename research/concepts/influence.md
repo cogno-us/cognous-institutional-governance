@@ -20,5 +20,3 @@ An assistant can shape the metric, comparison group or burden of proof without s
 Ask reviewers to state objectives before recommendations appear. Randomize defensible suggestions, then measure changes in reasons and material outcomes. Track what information went missing along the way.
 
 [Agenda-setting power](agenda.md) · [Manufactured consent](consent.md) · [Concept index](README.md)
-
-*Source map* — §12.3, §12.5, §12.6.

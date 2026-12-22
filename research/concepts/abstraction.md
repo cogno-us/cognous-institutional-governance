@@ -15,5 +15,3 @@ A useful abstraction compresses previous work and enables new combinations. Debt
 Retire an upstream claim. Measure the time to find affected decisions, reconstruct reasons and repair them without the original author. Depth alone cannot establish debt.
 
 [Cognitive accessibility](accessibility.md) · [The Index](the-index.md) · [Concept index](README.md)
-
-*Source map* — §10.1, §10.2, D3.

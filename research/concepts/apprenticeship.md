@@ -13,5 +13,3 @@ Routine production can train the people who later supervise exceptions. Automati
 Compare novice and experienced cohorts under unaided, unrestricted and guided conditions. Test delayed transfer to unfamiliar cases, separating failure to acquire a skill from erosion of an existing one.
 
 [Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Concept index](README.md)
-
-*Source map* — §11.1, §11.2, D48.

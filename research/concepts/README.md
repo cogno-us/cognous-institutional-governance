@@ -1,8 +1,8 @@
 # Alvorada concept index
 
-Start with the question you need to answer. Each page gives a working interpretation, a practical check and links to related concepts. These are research notes. The tests are proposed and grant no authority.
+These 88 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
-[Case evidence](../ALVORADA_AUTHORITY_CASES.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md) · [Research synthesis](../ALVORADA_RESEARCH_SYNTHESIS.md) · [Revision notes](../ALVORADA_RUNNING_ANALYSIS.md#next-revision-of-optimal-governance)
+Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
 ## What can go wrong with control?
 
@@ -69,7 +69,3 @@ Start with the question you need to answer. Each page gives a working interpreta
 [Optimal governance](optimal.md) · [Governance by construction](placement.md) · [Performance and renewal](instruments.md) · [Stress testing](stress.md)
 
 [Rights and remedies](rights.md) · [Competing explanations](falsification.md)
-
-## Source key
-
-Numbered sections refer to *AI critique consolidated findings and frameworks* (21 December 2026). D numbers identify exchanges in *AI Critique D* in export order. These are provenance pointers, not independent verification. The pages stand on their own. C01–C27 refer only to the Alvorada register. The notebook records [how the sources were reconciled](../ALVORADA_RUNNING_ANALYSIS.md#concept-review).

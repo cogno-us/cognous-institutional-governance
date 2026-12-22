@@ -15,8 +15,6 @@ Two permitted commitments of 60 can exceed a shared limit of 100. The same probl
 
 ## Practical check
 
-Compare simultaneous reservations with later reconciliation. For C25 distinguish accepting the next item from being able to stop at an intended limit. Use the least intrusive evidence that resolves the risk.
+Compare simultaneous reservations with later reconciliation. For a personalized video feed, distinguish accepting the next item from being able to stop at an intended limit. Use the least intrusive evidence that resolves the risk.
 
 [Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Concept index](README.md)
-
-*Source map* — §13.1, D52, D53.

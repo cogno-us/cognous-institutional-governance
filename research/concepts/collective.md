@@ -16,5 +16,3 @@ Treat AI as a potential participant in collective performance while separating i
 Measure performance on unfamiliar work, who can use it and who can revise the objective. Compare assisted results with delayed transfer. Avoid retrospective numerical rankings of entire civilizations.
 
 [Collective self-understanding](understanding.md) · [Human agency](agency.md) · [Concept index](README.md)
-
-*Source map* — §16.1, §16.3, D8, D10.

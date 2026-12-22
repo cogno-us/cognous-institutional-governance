@@ -15,5 +15,3 @@ The signer may retain formal authority after someone else settles the decisive p
 Give reviewers a credible rival premise and a genuine but inapplicable rule. Compare ordinary approval with independent retrieval under equal time budgets. Reasoned agreement is a valid outcome.
 
 [Authority and custody](authority.md) · [Agenda-setting power](agenda.md) · [Concept index](README.md)
-
-*Source map* — §5.3, §5.4, D36.

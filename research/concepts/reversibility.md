@@ -19,5 +19,3 @@ A technical stop may be available after the practical option to use it has vanis
 Practice a bounded withdrawal under disruption. Identify the first constraint that would prevent a safe transition, including who has authority to order it.
 
 [Intervention margin](timing.md) · [Recovery margin](recovery.md) · [Concept index](README.md)
-
-*Source map* — §8.3, D29.

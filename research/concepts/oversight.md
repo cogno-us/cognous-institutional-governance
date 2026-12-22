@@ -7,5 +7,3 @@ The institution protecting others may acquire the power to restrict evidence abo
 Compare access to records and binding remedies before and after centralization. Include difficult disputes against the administrator and ordinary resource constraints.
 
 [Access and oversight](access.md) · [Relational governability](relational.md) · [Concept index](README.md)
-
-*Source map* — §4.4, D42.

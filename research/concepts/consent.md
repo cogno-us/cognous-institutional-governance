@@ -17,5 +17,3 @@ Distinguish valid authorization from the integrity of the decision that produced
 Disclose the objective, restore omitted alternatives and offer an unpressured exit. Examine reasons and freedom to refuse. A changed choice alone cannot establish manipulation.
 
 [Influence before approval](influence.md) · [Human agency](agency.md) · [Concept index](README.md)
-
-*Source map* — §12.2, §12.4, §12.8, D9.

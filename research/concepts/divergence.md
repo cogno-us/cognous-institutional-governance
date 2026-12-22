@@ -18,5 +18,3 @@ Replace a single supposed threshold of technological transformation with separab
 Compare matched series on a defined task. Track understanding relative to complexity separately from performance relative to understanding. Without comparable units, report the separate trajectories.
 
 [Collective intelligence](collective.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
-
-*Source map* — §6.8, D11.

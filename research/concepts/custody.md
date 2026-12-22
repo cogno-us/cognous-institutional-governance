@@ -14,5 +14,3 @@ A reviewer must be able to dispute an observation without silently replacing the
 Reconstruct a disputed finding after staff turnover using only authorized records. Check access, permitted retention and deletion. Preserve disagreement without creating indefinite personal surveillance.
 
 [Authority and custody](authority.md) · [Withdrawal latency](withdrawal.md) · [Concept index](README.md)
-
-*Source map* — §5.2, D39, D40.

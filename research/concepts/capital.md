@@ -15,5 +15,3 @@ A tested abstraction can reduce the cost of future reasoning and enable question
 Give a new team a reusable argument with its assumptions. Measure transfer to a second problem and rejection of an inapplicable third use.
 
 [Proof reuse and abstraction](proof.md) · [Abstraction capital and debt](abstraction.md) · [Concept index](README.md)
-
-*Source map* — §10.2, D3, D45.

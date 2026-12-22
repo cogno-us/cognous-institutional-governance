@@ -7,5 +7,3 @@ Measure the safe throughput available independently under the specific failure b
 Exercise the backup during a simulated common outage and verify service quality over the required duration. Report bottlenecks by essential function.
 
 [Recovery margin](recovery.md) · [Correlated judgment failure](correlation.md) · [Concept index](README.md)
-
-*Source map* — §8.8, D29.

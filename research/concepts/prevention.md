@@ -7,5 +7,3 @@ Effective prevention removes visible reminders of why a safeguard exists. The me
 Show matched teams evidence of intercepted failures while holding control costs fixed. Compare funding, renewal and later exposure.
 
 [Governability Paradox](paradox.md) · [Economics of correction](incentives.md) · [Concept index](README.md)
-
-*Source map* — §4.1, §4.4.

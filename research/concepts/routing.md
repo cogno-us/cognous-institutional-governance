@@ -1,6 +1,6 @@
 # Asymmetric evidence propagation
 
-Evidence can disappear after capture, miss the review queue or reach only some decision-makers. C17, C18 and C24 distinguish these mechanisms. A low-quality conflicting result may deserve less weight.
+Evidence can disappear after capture, miss the review queue or reach only some decision-makers. For example, an investigator might receive a positive facial search result while a second search that found no match stays in another department. A low-quality conflicting result may deserve less weight.
 
 | Diagnostic step | The institution can say |
 | --- | --- |
@@ -15,8 +15,6 @@ Evidence can disappear after capture, miss the review queue or reach only some d
 
 ## Practical check
 
-Compare delivery and acknowledgment times for equally relevant supporting and conflicting findings. If the warrant reviewer received and reconciled both, investigate weighting instead of routing. C24 remains disputed.
+Compare delivery and acknowledgment times for equally relevant supporting and conflicting findings. If both results reached the reviewer before a warrant request, examine how the reviewer weighed them.
 
 [Selection and hidden errors](selection.md) · [Epistemic independence](independence.md) · [Concept index](README.md)
-
-*Source map* — §7.4, §7.8, D39.

@@ -11,8 +11,6 @@ Trace who supplies the accepted facts, who sets the rule and who can act. Custod
 
 ## Practical check
 
-For C17 preserve the original finding alongside any objection. Give a separate reviewer the ability to restore it. Distinguish the formal grant, practical influence and legitimacy of each role.
+If a tester disputes a failed check, preserve the original finding alongside any objection. Give a separate reviewer the ability to restore it. Distinguish the formal grant, practical influence and legitimacy of each role.
 
 [Authority substitution](substitution.md) · [Asymmetric evidence propagation](routing.md) · [Concept index](README.md)
-
-*Source map* — §5.2, D36, D39.

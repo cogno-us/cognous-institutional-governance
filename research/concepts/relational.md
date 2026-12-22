@@ -4,8 +4,6 @@ Specify the actor, decision and remedy. Better internal visibility may coexist w
 
 ## Practical check
 
-Trace a disputed decision from both sides. If inspection and correction improve for both, the predicted divergence is absent. C19 separates use of a model from the right to examine it.
+Trace a disputed decision from both sides. If inspection and correction improve for both, the predicted divergence is absent. For example, a researcher may be able to use a model yet lack permission to inspect a disputed decision.
 
 [Access and oversight](access.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
-
-*Source map* — §5.5, §5.6, D41.

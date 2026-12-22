@@ -7,5 +7,3 @@ A growing backlog can reflect better detection, faster defect creation or slower
 Sample independently from the underlying decisions, including ones never flagged. Record creation, discovery and verified repair separately. Compare staff reports against independent sampling.
 
 [Asymmetric evidence propagation](routing.md) · [Incentives to disclose](disclosure.md) · [Concept index](README.md)
-
-*Source map* — §7.7, D34.

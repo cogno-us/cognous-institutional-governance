@@ -4,8 +4,6 @@ In a serial workflow, sustainable throughput cannot exceed the smallest comparab
 
 ## Practical check
 
-Hold acceptance standards fixed and trace actual queues. C21 describes elapsed migration time, which cannot be counted as continuous manual verification. If checks scale cheaply the constraint may move elsewhere.
+Hold acceptance standards fixed and trace actual queues. For a software migration, separate time spent checking code from time spent waiting, redesigning or deploying it. If checks scale cheaply the constraint may move elsewhere.
 
 [Verification migration](migration.md) · [Levels of correctness](correctness.md) · [Concept index](README.md)
-
-*Source map* — §9.1, §9.2, D44.

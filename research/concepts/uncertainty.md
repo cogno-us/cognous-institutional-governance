@@ -17,5 +17,3 @@ Uncertainty about a measured rate, a changing process and an unknown interaction
 Name the uncertainty that would change the decision. Compare information gathering with limiting exposure, staging release or retaining a reversible alternative.
 
 [Intervention margin](timing.md) · [Reflexivity and forecasting](reflexivity.md) · [Concept index](README.md)
-
-*Source map* — §13.3, D24.

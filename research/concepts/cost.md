@@ -16,5 +16,3 @@ A purchase decision can conceal the future price of exercising a choice. Budget 
 Price a credible migration and compare it with continued service under changed terms. Avoid double counting transition effort as both an annual cost and a full one-time loss.
 
 [Capability Ratchet](ratchet.md) · [Economics of correction](incentives.md) · [Concept index](README.md)
-
-*Source map* — §8.6, D30.

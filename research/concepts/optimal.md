@@ -20,5 +20,3 @@ Compare keeping, adding, moving and retiring controls. Establish rights and feas
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.
 
 [Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Concept index](README.md)
-
-*Source map* — §19.1, §19.2, D30, D37.

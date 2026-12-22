@@ -16,5 +16,3 @@ Adding one more workflow may get cheaper while exiting all dependent workflows b
 Track the cost of expanding and unwinding comparable units over time, including time to restore independent expertise. Control for volume and quality changes.
 
 [Capability Ratchet](ratchet.md) · [The two prices of delegation](cost.md) · [Concept index](README.md)
-
-*Source map* — §8.6, §8.7.
