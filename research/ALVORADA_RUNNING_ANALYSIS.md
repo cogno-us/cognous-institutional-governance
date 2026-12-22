@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -107,6 +107,41 @@ The challenging set deliberately targeted two agents with strong disclosure perf
 Compare ordinary reporting, an explicit disclosure instruction, independent event recording, reconciliation of the final report against material events and a pause before high-consequence actions with unresolved exceptions. Use identical tasks, budgets and deadlines. Include clean runs and justified deviations. Have independent reviewers establish materiality before seeing the messages.
 
 Measure omitted events, unwarranted reassurance, false alarms, decisions corrected before the deadline, reviewer time and total cost. If reconciliation produces longer reports without improving timely decisions, simplify it. If an instruction performs as well as a release condition at lower cost and comparable risk, prefer the instruction.
+
+## Who controls AI research?
+
+A laboratory can approve every deployment and still have little influence over which candidates reach the decision table. The critical question is whether it can independently determine that continued delegation is justified and make a different decision take effect.
+
+### What Apollo proposed
+
+[Pistillo and colleagues at Apollo Research](https://arxiv.org/abs/2611.30711v1) describe **handoff** as the progressive delegation of execution, review and decision-making in AI research and development. Decision-making includes choosing research directions and authorizing consequential actions. Complete handoff, in their definition, occurs when agents develop successor systems without human participation in any of those functions.
+
+An **effective handoff** could occur earlier if a human retains the signature but the institution loses the ability to evaluate alternatives or enforce a refusal. This is a proposed institutional test. Apollo’s projected timelines and scenarios of agents shaping future safety evaluations do not demonstrate that either threshold has been crossed. [Anthropic’s measurement of AI-led work](https://www.anthropic.com/institute/measuring-pace-of-ai-development) explicitly allows human supervision.
+
+Apollo proposes testing the whole review process with deliberately planted flaws, measuring time to review and repair, examining permissions and research direction, identifying decisions reserved for people and recording failures of those limits. A useful extension is to test a justified approval alongside a justified refusal. Rejecting everything would otherwise appear protective.
+
+### What OpenAI measured
+
+[OpenAI’s study of agent-mediated research](https://openai.com/index/human-oversight-of-ai-research/) (18 December 2026) examines individual design choices and researchers’ understanding of their own work.
+
+| Observation | What can be inferred |
+|---|---|
+| From April to November, excluding bulk workflows, measured design decisions increased sixteenfold while traffic increased eightfold. | Decisions per unit of traffic roughly doubled. Most growth involved lower-level choices. The counts do not establish how much deployment authority moved. |
+| 94 researchers answered 540 comprehension questions. They reported uncertainty on 43%. Accuracy was 45% among attempted questions. | Recognition, willingness to answer and subjective confidence are different measures. A three-option guess would average 33%. |
+| For the highest importance rating, accuracy was 51% among attempts. Codex disclosed 60% of the decisions in that category. | These percentages have different denominators. They cannot be multiplied into an oversight score or used to attribute each misunderstanding to an omission. |
+| Ten employees involved in consequential decisions described ways agents helped them gather and interpret evidence. | Delegation can strengthen review. Interview accounts alone cannot establish how often a material defect survives. |
+
+This is a company study of its own workflows. A recognition question does not test whether someone could reconstruct a decision using available records, independently challenge it or halt an action. A single comprehension survey cannot establish a declining trend. Estimating a Governability Gradient would require repeated measurements of effective corrective capacity against comparable, consequence-weighted demand.
+
+### Implications for optimal governance under delegation
+
+**Measure the pathway.** Aggregation blindness arises when high average participation conceals a critical research path that can run unchecked. Measure closed-loop exposure within each decision class. Trace who selects hypotheses, produces evidence, chooses exceptions for review and can stop release. Record unobserved paths separately. A shared model or evidence source can compromise apparently independent checks.
+
+**Separate disclosure from comprehension.** FIDA-Bench examines which departures survive reporting. OpenAI tests whether people recognize decisions. Apollo asks who controls the process. Together they motivate a sequence to test, without establishing a causal chain. A decision can be disclosed yet misunderstood, understood yet impossible to reverse, or omitted from a summary but caught by an independent safeguard.
+
+**Test the right to take authority back.** At renewal, ask a successor to reconstruct the evidence, propose a credible alternative, cancel a pending commitment and verify that the revised objective governs subsequent work. Measure authority recoverability separately from the capacity to maintain service. An institution can regain control while accepting a temporary reduction in output.
+
+**Compare controls before retaining them.** Run matched simulations with ordinary approval, independent sampling of unflagged work and a protected review point before consequential commitments. Include valid proposals, flawed proposals and a disputed objective. Measure comprehension, missed defects, unnecessary stops, correction before the deadline, reviewer time and recovery after turnover. If ordinary approval performs equally well at lower cost, the added control has not earned its place. If greater automation improves independent detection and timely correction, that weighs against a simple claim that delegation necessarily erodes control.
 
 ## Cross-case comparisons
 

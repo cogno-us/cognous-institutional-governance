@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 92 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 98 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -27,6 +27,12 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Disclosure authority](disclosure-authority.md) · [Disclosure fidelity](disclosure-fidelity.md)
 
 [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md)
+
+## Who still controls the research process?
+
+[Handoff](handoff.md) · [Effective handoff](effective-handoff.md) · [Aggregation blindness](aggregation-blindness.md)
+
+[Closed-loop exposure](closed-loop-exposure.md) · [Decision comprehension](decision-comprehension.md) · [Authority recoverability](authority-recoverability.md)
 
 ## What does delegation change?
 
