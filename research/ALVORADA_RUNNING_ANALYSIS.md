@@ -1,6 +1,6 @@
 # Alvorada running analysis
 
-**Research notebook · 21 December 2026 · Baseline C01–C23**
+**Research notebook · 21 December 2026 · Baseline C01–C27**
 
 Start here to extend the analysis. The [case register](ALVORADA_AUTHORITY_CASES.md#case-register) holds incident records, competing accounts and source links. This page holds the reasoning across cases, changes of interpretation, unresolved questions and implications for *Optimal Governance*. These are research proposals. They confer no institutional authority and report no new experiments.
 
@@ -96,6 +96,28 @@ Treat authority allocation as a design variable. Establish nonnegotiable rights 
 | C17 altered test log, C18 monitor review | A reviewer can lose evidence after capture or never see a relevant item. | Preserve disputes beside originals and independently sample work outside the queue. |
 | C20 software factories, C21 migration | Centralized workflows may transfer discretion or preserve hard-won lessons. | Compare agency and quality under matched resources, including justified cancellation. |
 | C23 Tumbler Ridge | Closing an account and resolving the underlying concern have different endpoints. | Reconstruct contemporaneous evidence and disagreements. Review privacy costs, false escalation and missed handoffs. Preventability remains unresolved. |
+| C24 Dillon with C03, C17 and C18 | A challenge may exist and still fail to reach the person who can stop an action. | Compare the routing of favorable and unfavorable results, controlling for relevance, timing and search quality. |
+| C25 TikTok with C23 | A sequence can compromise agency even when individual items pass review. | Compare intended and actual stopping points, including voluntary choices to continue. |
+| C26 Turin with C09 | A court can inherit defective authority or introduce it. | Reconstruct sources independently and trace any material error through appeal and remedy. |
+| C27 Western Australia with C02 and C08 | The credibility of the seller can outlast the evidence supporting its assurance. | Separate the accuracy of inputs, robustness of conclusions, fulfillment of the engagement and consequences for the supplier. |
+
+### What the four cases change
+
+**Asymmetric evidence propagation.** C17 asks whether an original survived. C18 asks what entered the review queue. C24 adds a third question. Once two results exist, do both reach the same accountable reviewer before the deadline? Compare receipt, time to arrival and effect on the decision. A no-match can carry little weight for legitimate technical reasons. Look for unequal handling of comparably relevant evidence before inferring bias. Record dissent alongside the decision and make clear who can resolve it.
+
+**Independence depends on sources and control.** Draw the path from each reviewer to their evidence. Which single error could make all reviewers agree? In [Coalition’s account of a US$190,000 claim](https://amp.insurancejournal.com/news/national/2026/12/01/894052.htm), the apparent executive and the supposed legal adviser belonged to one deception. For C26 the equivalent risk would be several legal reviewers relying on one erroneous digest. That dependence has not been established in Turin. Test whether an independent source changes justified decisions, including cases where the first recommendation is correct.
+
+**Agency over a sequence.** C25 extends the composition principle to the ability to disengage. A person may accept each next item and still repeatedly exceed an expressed limit. Separate the objective used to select items from the way the interface handles stopping. A decline in usage alone cannot show that choice improved. Keep time within composition unless a distinct measure improves prediction.
+
+**Professional assurance can lag behind changes in production.** C27 suggests testing whether clients continue to rely on a reputation earned under earlier verification practices. Compare the scope promised, verification actually performed, errors reaching clients and how suppliers respond to challenge. A single defective report cannot establish a trend. Independent reproduction could vindicate the central recommendation while exposing a preventable lapse in sourcing.
+
+### Comparisons outside the numbered register
+
+- **Obligations through succession.** C05 asks whether service can continue after supplier failure. The [Character.AI bankruptcy agreement announced by Minnesota](https://ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp) raises the converse question. What must a successor refrain from carrying forward? Trace restrictions on minors’ records, adult consent, deletion deadlines and access to redress across the sale. Verify performance after transfer. Announced terms alone cannot establish compliance.
+- **Unequal capacity to correct.** [Parkland Health](https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/) described monitoring that detected a change after an update, a pause, correction and restart. Philanthropy helped fund the capability. Compare hospitals using the same release under similar workloads but with different monitoring resources. Count detection time, authority to suspend, recovery and missed events. A shared independent service might narrow disparities while creating a common dependency.
+- **What gets measured.** [Australia’s eSafety reporting series](https://www.esafety.gov.au/industry/basic-online-safety-expectations/responses-child-sexual-exploitation-and-abuse-material-and-activity/findings-july-2024-to-june-2026-periodic/periodic-notice-report-4-a-snapshot-of-esafetys-findings) distinguishes detecting known material from detecting newly created material. Track each against its own exposure and measurement changes. Improved detection can increase recorded incidents. The series alone supplies no population-wide Gradient.
+- **Who can challenge the monitor?** The [December 16 state attorneys general filing](https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent) seeks company-funded, court-approved oversight. Compare access, removal rights, appeal, competing expertise and enforceable remedies. Requested powers are not a court order.
+- **Insurance and shared error.** [Lloyd’s cloud outage study](https://www.lloyds.com/insights/risk-reports/cloud-down) models the accumulation of losses across customers of a common supplier. Test the related hypothesis that a shared mistaken judgment could propagate while services remain available. Insurers could reward preventive capacity through terms, or increase correlated exposure by requiring the same control everywhere. Compare losses within firms and across the portfolio, including concentration among approved providers. Separate market pricing, coverage limits and selection effects from actual control quality. Premium growth alone cannot measure governability.
 
 ## What would change the analysis
 
@@ -126,10 +148,23 @@ These are proposed comparisons. No scores, causal effects or independent replica
 | Succession, regulation and oversight | Test whether successors can challenge a system and whether independent institutions can challenge its governors. Preserve agency as an end as well as a corrective resource. |
 | Epilogue and research appendices | Ask whether a society getting better at optimization can still recognize a mistaken objective. Include rival explanations and explicit conditions for abandoning each proposed construct. |
 
+### V4 revision notes from C24–C27
+
+These are proposals for the next edition. The current manuscript remains unchanged.
+
+| V4 location | Proposed addition | Evidence boundary |
+|---|---|---|
+| Chapters 5–7, Loops, Selection and Deference | Use C24 to follow two conflicting searches through a warrant request. Add arrival, acknowledgment and reasoned disposition to the evidence trail. | Distinguish the alleged omissions from the weight of the witness identification. |
+| Chapters 8 and 10, Reversibility and Objectives | Use C25 to ask whether a person retains the practical ability to stop pursuing a system’s objective. | Attribute the finding to the Commission and retain the platform’s objection. |
+| Chapters 2, 7 and 9, Verification, Deference and Dependence | Pair C09 with C26 and the insurer’s example. Ask which independently retrieved original could overturn the conclusion. | Do not infer that the judge relinquished judgment or that all courts share a model. |
+| Chapters 2, 12 and 14, Verification, Incentives and Placement | Put C27 beside V4’s separate 2025 federal Deloitte example. Show how to recheck a recommendation even after sanctioning a supplier. | Keep the engagements, amounts and remedies separate. Verify any repayment before publication. |
+| Chapters 4, 13 and 15, Gradient, Feasibility and Robustness | Contrast Parkland with a less resourced deployment. Stress an insurer’s portfolio against a common error as well as an outage. | Present the second hospital and correlated model loss as scenarios until measured. |
+| Chapters 16–18, Succession, Regulation and Oversight | Add an exercise in transferring duties, retiring permissions, verifying deletion and challenging an independent monitor. | Distinguish negotiated protections, proposed oversight and demonstrated compliance. |
+
 ## How to continue this record
 
 1. Read this page, the [register](ALVORADA_AUTHORITY_CASES.md) and the [evidence limits](LIMITATIONS_AND_EVALUATION.md) at the current branch head. Check pending changes before assigning an ID.
-2. **Admission decision, 21 December 2026.** Reserve new numbered entries for identifiable institutional failures with a sourceable decision or omission, mechanism and evidence boundary. Preserve historical IDs for earlier policy comparisons and constructive examples. General reporting, studies and proposals belong in background notes. C23 is Tumbler Ridge. The next unused ID at this revision is C24.
+2. **Admission decision, 21 December 2026.** Reserve new numbered entries for identifiable institutional failures with a sourceable decision or omission, mechanism and evidence boundary. Preserve historical IDs for earlier policy comparisons and constructive examples. General reporting, studies and proposals belong in background notes. C24–C27 cover Dillon, TikTok, Turin and Western Australia. The next unused ID at this revision is C28.
 3. Keep factual chronology and primary links in one register entry. Label documented actions, attributed claims, hypotheses and proposals separately. Distinguish related reports from independent corroboration. Never infer a causal finding from a complaint or later policy change.
 4. For a material interpretation change, update the relevant section and append a dated entry below. Preserve the prior view and why it changed. Cross-link the case IDs and give a disconfirming observation. Keep unexecuted designs separate from [test results](../testing/README.md).
 5. Keep this public record free of private records and unnecessary personal details. Use a reviewed pull request and check headings, relative links, IDs and scope before merging.
@@ -140,5 +175,7 @@ These are proposed comparisons. No scores, causal effects or independent replica
 - **21 December 2026 · C23.** Earlier discussion considered a separate longitudinal lens. Adopt composition across time, agents, components and institutions as a baseline instead. Keep adequacy and closure as questions about the response. Reconsider only if distinguishing time as a separate dimension improves diagnosis beyond composition and deadlines.
 
 - **21 December 2026 · Critique B retrospective.** Restored the November sensitivity analysis and adverse sample result. The broad framework can organize incidents, but counting compatible cases cannot establish a deteriorating Gradient. For *Optimal Governance*, pair the claim with a matched exposure measure and test whether inexpensive, accurate checks still fail under pressure. If verification alone resolves the problem, narrow the incentive explanation.
+
+- **21 December 2026 · C24–C27.** Earlier comparisons asked whether evidence survived and review was independent. Add tests of how conflicting results travel, whether reviewers share a source, whether users can disengage and whether a supplier’s conclusions survive reanalysis. Retain these as applications of existing concepts. Drop additional checks that add delay without changing material outcomes. See the [V4 revision notes](#v4-revision-notes-from-c24c27).
 
 For the next entry, record the date, triggering evidence, affected concepts, previous view, revised interpretation, remaining uncertainty, proposed test and book implications. The Git history retains earlier versions.
