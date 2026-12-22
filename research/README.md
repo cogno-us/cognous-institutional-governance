@@ -22,6 +22,10 @@ The [case register](ALVORADA_AUTHORITY_CASES.md) holds the evidence for individu
 cases. The [update practice](ALVORADA_RUNNING_ANALYSIS.md#how-to-continue-this-record)
 explains which events qualify and how to record changes of interpretation.
 
+The [C24–C27 comparison](ALVORADA_RUNNING_ANALYSIS.md#what-the-four-cases-change)
+covers conflicting evidence, cumulative effects, judicial verification and
+professional assurance. See the [next-edition notes for Optimal Governance](ALVORADA_RUNNING_ANALYSIS.md#v4-revision-notes-from-c24c27).
+
 ## Start with the findings
 
 Read [the plain-language synthesis](FINDINGS.md), then select the deeper evidence
@@ -37,7 +41,7 @@ historical argument, empirical research, design interpretation and untested clai
 | What can we learn from political leadership? | [Five leadership studies](leadership/README.md) |
 | What do philosophy, economics and social science add? | [Cross-disciplinary studies](cross-disciplinary/README.md) and [deeper synthesis](cross-disciplinary/DEEP_SYNTHESIS.md) |
 | What helps people make better decisions? | [Business and econometrics](decision-making/README.md) |
-| Who decides the facts, rules and actions? | [Authority across 23 Alvorada cases](ALVORADA_AUTHORITY_CASES.md) · [Third-order paradox](ALVORADA_AUTHORITY_CASES.md#the-third-order-governability-paradox) · [Software production and verification](ALVORADA_AUTHORITY_CASES.md#what-the-three-cases-add-together) |
+| Who decides the facts, rules and actions? | [Authority across 27 Alvorada cases](ALVORADA_AUTHORITY_CASES.md) · [Third-order paradox](ALVORADA_AUTHORITY_CASES.md#the-third-order-governability-paradox) · [Software production and verification](ALVORADA_AUTHORITY_CASES.md#what-the-three-cases-add-together) |
 | When is a warning resolved? | [Tumbler Ridge and the limits of account closure](ALVORADA_AUTHORITY_CASES.md#c23--tumbler-ridge-and-the-limits-of-account-closure) |
 | How can AI assist governance responsibly? | [Primary research and limits](AI_ASSISTED_GOVERNANCE_SOURCES.md) |
 | What does enterprise implementation add? | [Enterprise and OECD practitioner review](ENTERPRISE_GOVERNANCE_REVIEW.md): operating ownership, lifecycle, suppliers and assurance |
