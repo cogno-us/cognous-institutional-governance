@@ -6,7 +6,7 @@ Start here to extend the analysis. The [case register](ALVORADA_AUTHORITY_CASES.
 
 **Current conclusion.** Check the combined effect at the scale where the consequence occurs. An institution can complete every required step and still leave the original risk unresolved. Ask who can discover that gap, who can act on it, and who can still do so after the original staff or supplier leaves.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Cases](#cross-case-comparisons) · [Open tests](#what-would-change-the-analysis) · [Book](#next-revision-of-optimal-governance) · [Update practice](#how-to-continue-this-record)
+[Concept index](concepts/README.md) · [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Cases](#cross-case-comparisons) · [Open tests](#what-would-change-the-analysis) · [Book](#next-revision-of-optimal-governance) · [Update practice](#how-to-continue-this-record)
 
 ## Earlier findings and competing explanations
 
@@ -43,27 +43,23 @@ These comparisons suggest where to look. They do not imply that every component 
 
 ### Three orders of governance
 
-| Working proposition | Mechanism | Discriminating question |
-|---|---|---|
-| First-order Governability Paradox | Successful prevention hides the value of maintaining a protective capability. | When the check disappears, who can find what used to be caught? |
-| Second-order Governability Paradox | An added control can displace more protection than it provides. | What harm did it prevent and what other work waited? Count delay, false intervention and lost learning. |
-| Third-order Governability Paradox | Concentrating control of a risk can make the controlling institution harder to correct independently. | Can an outsider obtain relevant evidence and secure a remedy over the administrator’s objection? |
+The [three orders](concepts/orders.md) ask separate questions about [preservation](concepts/prevention.md), [displacement](concepts/displacement.md) and [independent oversight](concepts/oversight.md).
 
 A costly process alone does not demonstrate the second proposition. Market concentration alone does not demonstrate the third. Compare more staffing with genuinely independent rights of inspection and redress at comparable cost. Keep commercial, research, evaluation and corrective access distinct. See [C19 and the proposed comparison](ALVORADA_AUTHORITY_CASES.md#the-third-order-governability-paradox).
 
 ### Authority and agency
 
-**Authority substitution** is the hypothesis that a formal decision-maker can retain the signature while another actor supplies the decisive facts or rules. Map the recognized holder and practical influence separately for epistemic authority (accepted evidence), normative authority (rules and objectives) and executive authority (action and remedy). Track custody across all three. Who can preserve, amend, exclude or reconstruct the record? Keep custody as a cross-cutting question pending evidence for a fourth category.
+**[Authority substitution](concepts/substitution.md)** is the hypothesis that a formal decision-maker can retain the signature while another actor supplies the decisive facts or rules. Map the recognized holder and practical influence separately for epistemic authority (accepted evidence), normative authority (rules and objectives) and executive authority (action and remedy). Track custody across all three. Who can preserve, amend, exclude or reconstruct the record? Keep custody as a cross-cutting question pending evidence for a fourth category.
 
 Distinguish concentration from fragmentation. One actor can control the standard, evidence and release. Alternatively, one institution sees a warning while another has power to respond. An accountable handoff requires a lawful basis, a recipient, a deadline and evidence of receipt where appropriate. Receipt alone cannot establish risk reduction.
 
-**Relational governability** asks which actor can challenge which decision. **Observability asymmetry** asks who sees whom and who can act on that knowledge. An employer can see every delay while an engineer cannot inspect the scoring rule. Distinguish organizational, informational and computational independence. Separate reviewers can share a model, a filtered dataset or a mistaken premise.
+**[Relational governability](concepts/relational.md)** asks which actor can challenge which decision. **Observability asymmetry** asks who sees whom and who can act on that knowledge. An employer can see every delay while an engineer cannot inspect the scoring rule. Distinguish organizational, informational and computational independence. Separate reviewers can share a model, a filtered dataset or a mistaken premise.
 
 Agency has practical and intrinsic value. A person can reasonably prefer meaningful choice even when delegation improves measured output. Examine authority, competence, information, opportunity, effective remedy and succession. Preserve the ability to delegate voluntarily. Assess legitimacy through representation, reason-giving, distribution of burdens and effective contest, alongside public acceptance. Public sentiment alone cannot establish a legitimacy trend.
 
 ### Loop Intelligence and closure
 
-Follow one warning through speed, fidelity, independence and bindingness. Apply each question to evidence, rules and action. The resulting twelve questions are a diagnostic menu. Use only those capable of changing the decision.
+Use [Loop Intelligence](concepts/loops.md) to follow one warning through speed, fidelity, independence and bindingness. Apply each question to evidence, rules and action. The resulting twelve questions are a diagnostic menu. Use only those capable of changing the decision.
 
 | Authority | Speed | Fidelity | Independence | Bindingness |
 |---|---|---|---|---|
@@ -75,7 +71,7 @@ Keep **adequacy** (fit to the original risk), **proportionality** (benefit again
 
 ### Change over time and optimal governance
 
-For comparable, positive exposure D and effective corrective capacity C, coverage is C/D. The Governability Gradient is the change in log coverage between dates. A positive gradient can coexist with inadequate coverage. If an input is zero, unknown or incommensurable, report the underlying values or a qualitative finding. Do not infer a trend from one incident.
+For comparable, positive exposure D and effective corrective capacity C, coverage is C/D. The [Governability Gradient](concepts/gradient.md) is the change in log coverage between dates. A positive gradient can coexist with inadequate coverage. If an input is zero, unknown or incommensurable, report the underlying values or a qualitative finding. Do not infer a trend from one incident.
 
 Separate internal and external correction, and disaggregate by authority where feasible. **Governability divergence** describes improvement for one actor alongside deterioration for another. Demonstrating that the governance design caused divergence requires a comparison. Never add overlapping losses across the views.
 
@@ -103,7 +99,7 @@ Treat authority allocation as a design variable. Establish nonnegotiable rights 
 
 ### What the four cases change
 
-**Asymmetric evidence propagation.** C17 asks whether an original survived. C18 asks what entered the review queue. C24 adds a third question. Once two results exist, do both reach the same accountable reviewer before the deadline? Compare receipt, time to arrival and effect on the decision. A no-match can carry little weight for legitimate technical reasons. Look for unequal handling of comparably relevant evidence before inferring bias. Record dissent alongside the decision and make clear who can resolve it.
+**[Asymmetric evidence propagation](concepts/routing.md).** C17 asks whether an original survived. C18 asks what entered the review queue. C24 adds a third question. Once two results exist, do both reach the same accountable reviewer before the deadline? Compare receipt, time to arrival and effect on the decision. A no-match can carry little weight for legitimate technical reasons. Look for unequal handling of comparably relevant evidence before inferring bias. Record dissent alongside the decision and make clear who can resolve it.
 
 **Independence depends on sources and control.** Draw the path from each reviewer to their evidence. Which single error could make all reviewers agree? In [Coalition’s account of a US$190,000 claim](https://amp.insurancejournal.com/news/national/2026/12/01/894052.htm), the apparent executive and the supposed legal adviser belonged to one deception. For C26 the equivalent risk would be several legal reviewers relying on one erroneous digest. That dependence has not been established in Turin. Test whether an independent source changes justified decisions, including cases where the first recommendation is correct.
 
@@ -161,6 +157,21 @@ These are proposals for the next edition. The current manuscript remains unchang
 | Chapters 4, 13 and 15, Gradient, Feasibility and Robustness | Contrast Parkland with a less resourced deployment. Stress an insurer’s portfolio against a common error as well as an outage. | Present the second hospital and correlated model loss as scenarios until measured. |
 | Chapters 16–18, Succession, Regulation and Oversight | Add an exercise in transferring duties, retiring permissions, verifying deletion and challenging an independent monitor. | Distinguish negotiated protections, proposed oversight and demonstrated compliance. |
 
+## Concept review
+
+The [concept index](concepts/README.md) owns definitions and diagnostic checks. Keep incident chronology in the register, changes of interpretation here and numerical evidence limits in the synthesis. Section references on the pages refer to the consolidation, not to book chapters.
+
+| Critique D exchanges | Reconciliation with the consolidation |
+|---|---|
+| D1–D12 | D8 and D10 are absent from the source map. Preserve the [functional analogy](concepts/continuity.md) separately from [measurement](concepts/collective.md). Distinguish performance of the whole from what individuals can access and revise. D12 summarizes these questions. |
+| D13–D26 | Early lookup attempts supplied no historical series. D20–D22 offer exploratory comparisons. D23–D25 narrow the [reflexivity claim](concepts/reflexivity.md). The conversation does not establish a cross-domain law. Interface and playback requests add no research claims. |
+| D27–D37 | Separate [improvement of oversight](concepts/recursion.md) from capability growth. D35 records the Meredith update. Editorial instructions provide history rather than independent evidence. |
+| D38–D46 | D45–D46 fill a source-map gap. [Reusable proofs](concepts/proof.md) can reduce checking costs and concentrate assumptions. Keep C20–C22 as the records of the underlying comparisons. |
+| D47–D50 | Preserve [legitimacy](concepts/legitimacy.md), [regeneration](concepts/regeneration.md), [restraint](concepts/rebound.md) and [verifiable rights](concepts/rights.md). D48’s proposed C24 was superseded by D49’s admission rule. C24 is Dillon. |
+| D51–D54 | D52 clarifies the distinction between an account action and resolution. D53 incorporates time into [composition](concepts/composition.md). D54 establishes the repository as the continuing record. C23 retains the evidence limits. |
+
+For the next edition, pair proof replay with an expired assumption, and ask whether improved collective output also expands participants’ ability to challenge the next objective. These are proposed exercises. The manuscript is unchanged.
+
 ## How to continue this record
 
 1. Read this page, the [register](ALVORADA_AUTHORITY_CASES.md) and the [evidence limits](LIMITATIONS_AND_EVALUATION.md) at the current branch head. Check pending changes before assigning an ID.
@@ -177,5 +188,7 @@ These are proposals for the next edition. The current manuscript remains unchang
 - **21 December 2026 · Critique B retrospective.** Restored the November sensitivity analysis and adverse sample result. The broad framework can organize incidents, but counting compatible cases cannot establish a deteriorating Gradient. For *Optimal Governance*, pair the claim with a matched exposure measure and test whether inexpensive, accurate checks still fail under pressure. If verification alone resolves the problem, narrow the incentive explanation.
 
 - **21 December 2026 · C24–C27.** Earlier comparisons asked whether evidence survived and review was independent. Add tests of how conflicting results travel, whether reviewers share a source, whether users can disengage and whether a supplier’s conclusions survive reanalysis. Retain these as applications of existing concepts. Drop additional checks that add delay without changing material outcomes. See the [V4 revision notes](#v4-revision-notes-from-c24c27).
+
+- **21 December 2026 · Concept review.** Mapped the consolidation against the 54 exchanges in D. Keep adequacy visible alongside bindingness, custody across three authorities and regeneration across episodes. A further dimension would need to improve decisions on held-out cases. The [concept review](#concept-review) identifies additions and superseded proposals.
 
 For the next entry, record the date, triggering evidence, affected concepts, previous view, revised interpretation, remaining uncertainty, proposed test and book implications. The Git history retains earlier versions.

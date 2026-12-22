@@ -6,7 +6,7 @@ An institution can improve today's decisions while weakening its ability to reco
 
 This is the central question connecting the November work on justified reliance to the December work on authority and correction. **Which capabilities must an institution retain, who must be able to exercise them, and how would anyone know if they had deteriorated?**
 
-[Running analysis](ALVORADA_RUNNING_ANALYSIS.md) · [Case evidence](ALVORADA_AUTHORITY_CASES.md) · [Evaluation limits](LIMITATIONS_AND_EVALUATION.md) · [Testing status](../testing/README.md)
+[Concept index](concepts/README.md) · [Running analysis](ALVORADA_RUNNING_ANALYSIS.md) · [Case evidence](ALVORADA_AUTHORITY_CASES.md) · [Evaluation limits](LIMITATIONS_AND_EVALUATION.md) · [Testing status](../testing/README.md)
 
 ## How the argument developed
 
@@ -16,6 +16,8 @@ This is the central question connecting the November work on justified reliance 
 4. **Authority and understanding.** Critiques C and D asked who controls the premises, the objective, the action and the remedy. The Index raises the same question across generations. Can successors reconstruct why an answer was accepted, recognize when its assumptions expire and revise the objective itself? The December register extends the question to the combined effects of actions across time and institutions.
 
 ## What each framework can establish
+
+Use the [conditions for meaningful control](concepts/control.md) to describe an institution, the [Gradient](concepts/gradient.md) to compare periods and [Loop Intelligence](concepts/loops.md) to examine one correction.
 
 | Tool | Question | Evidence needed |
 |---|---|---|

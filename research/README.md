@@ -12,6 +12,7 @@ Alvorada is effective or grants institutional authority.
 
 ## Alvorada running analysis
 
+Use the [concept index](concepts/README.md) for individual definitions, proposed checks and related ideas.
 Start with the [research synthesis](ALVORADA_RESEARCH_SYNTHESIS.md) for the
 development of the framework, the incident sample that challenges a simple
 growth claim, and a proposed test separating verification from incentives.
