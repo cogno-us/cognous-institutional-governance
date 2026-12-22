@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 23 Alvorada cases
+# Who decides what counts? Authority across 27 Alvorada cases
 
 **Research | 21 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C27.
 
 ## How to read the cases
 
@@ -16,7 +16,7 @@ For the evolving framework, see the [running analysis and decision history](ALVO
 
 For each function, record both the **recognized holder** and the **effective influence**. A vendor can control access without acquiring the institution's duties. A model can influence a decision without holding lawful office. A recipient can act on advice outside the institution. The three functions can coincide, interact or run in reverse when someone appeals.
 
-This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The authority assessments and suggested checks are interpretations and proposals. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C23 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
+This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The authority assessments and suggested checks are interpretations and proposals. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C27 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
 
 ## What changes in the framework?
 
@@ -432,10 +432,66 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 [OpenAI · February 26 letter, pp. 1–3](https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf) · [Wall Street Journal · December 8 record review](https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f) · [British Columbia · litigation announcement](https://news.gov.bc.ca/releases/2026AG0067-001105) · [Canadian Press · December 18 venue reporting](https://cfjctoday.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/)
 
+### C24 · Robert Dillon and conflicting facial recognition evidence
+
+**Florida · Arrest in August 2024 · Litigation and December 2026 reporting.** Robert Dillon was arrested after police used a facial search in an attempted child abduction investigation. His proposed second amended complaint alleges that one officer forwarded a 93% similarity result whereas later searches that returned no match did not reach the investigating department. Police counsel pointed to a restaurant manager’s identification as grounds for arrest. The evidence-routing allegations and the legal sufficiency of the warrant are disputed questions. The filing is a party’s account.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | Similarity is not the probability of identity. A failed search cannot establish absence either. Preserve image quality, search conditions, conflicting returns and the sequence of witness exposure to candidate images. |
+| Normative | Who decides when a lead warrants escalation, which material conflicts must accompany it and who resolves those conflicts? |
+| Executive | Trace what the investigating officer, prosecutor and issuing judge actually received before the warrant. Identify who could pause the request or correct the record. |
+
+**Discriminating check.** Reconstruct the dated record at each handoff. Compare delivery and acknowledgment of supporting and conflicting evidence of similar relevance. Evidence that reviewers received, considered and reasonably reconciled both sets of results would weaken the routing explanation. C03 concerns the treatment of a match. C24 asks whether disagreement traveled as far as the match.
+
+[ACLU case docket](https://www.aclu.org/cases/dillon-v-city-of-jacksonville-beach) · [Motion and proposed amendment](https://assets.aclu.org/live/uploads/2026/06/66.-Motion-and-Proposed-Second-Amended-Complaint.pdf) · [Gizmodo, December 2](https://gizmodo.com/a-93-ai-facial-recognition-match-helped-get-him-arrested-police-didnt-share-the-whole-picture-2000848161) · [Wall Street Journal, December 17](https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34)
+
+### C25 · TikTok and cumulative effects of feed design
+
+**European Union · Regulatory decision, December 17, 2026.** The European Commission fined TikTok €1.91 billion under the Digital Services Act. It found deficiencies in the assessment and mitigation of risks from personalized feeds, autoplay, short videos and infinite scrolling, including ineffective time controls. The Commission required design changes. TikTok disputed the decision and announced plans to challenge it in court. The finding concerns the combined service design. It does not isolate the recommender’s contribution or establish harm to each user.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | Compare actual use with the user’s intended stopping point. Engagement alone cannot distinguish enjoyment from difficulty leaving. |
+| Normative | Who sets the objective when retention conflicts with a user’s expressed limit? Which safeguards apply regardless of engagement gains? |
+| Executive | Can a user reliably stop a session? Can independent oversight require the provider to change defaults and verify the effect? |
+
+**Discriminating check.** Compare safer designs with distinct stopping cues and autoplay settings. Measure voluntary exits, unwanted overruns, user satisfaction and displacement into other sessions. Minimize data collection. If a change shortens sessions without improving users’ ability to act on their intentions, its agency benefit remains unproven. As in C23, assess the underlying concern after the intervention.
+
+[Commission decision announcement](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854) · [Reuters on TikTok’s response](https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157)
+
+### C26 · Turin appellate judgments and judicial verification
+
+**Italy · Disciplinary decision reported December 14–15, 2026.** Italy’s judicial disciplinary body censured appellate judge Annalisa Palomba in proceedings concerning ChatGPT assistance with 27 judgments drafted in 2024. Reporting describes nonexistent references discovered on further review. The panel rejected a separate charge that the work lacked the judge’s own evaluation. The count of judgments in the proceedings is not a count of incorrect outcomes.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | Check each material citation against the underlying opinion and verify that it supports the proposition attributed to it. |
+| Normative | Separate the rules governing permissible drafting assistance from the duty to exercise judicial judgment. |
+| Executive | Identify who can withhold a defective draft, notify affected parties and initiate review of a material error after issuance. A disciplinary sanction leaves the status of individual judgments to separate inquiry. |
+
+**Discriminating check.** C09 involved a party’s filing. Here the court itself produced the contested text. Compare reviewers who independently retrieve decisions with reviewers using a common summary. Measure missed errors, materiality and delay. Shared model dependence across courts is a hypothesis. The record does not establish it.
+
+[Domani, including the rejected charge](https://www.editorialedomani.it/giustizia/il-csm-condanna-la-giudice-che-ha-scritto-27-sentenze-usando-lintelligenza-artificiale-gysnvfpl) · [Financial Times](https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275)
+
+### C27 · Western Australia and assurance over a university merger report
+
+**Australia · Procurement action reported November 25–26, 2026.** Western Australia suspended Deloitte for up to three months from specified financial advisory, audit and ICT procurement arrangements following AI-related errors in a university merger report. The government sought a refund of A$166,000. Deloitte described the errors as minor. Both the firm and a state spokesperson said the findings were unaffected. The refund request does not establish repayment. This engagement is separate from the 2025 Australian federal consultancy report.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | Identify the defective sources, trace their use in assumptions and calculations, and independently reproduce the material findings. |
+| Normative | Specify the assurance purchased, the evidence required for acceptance and who can judge whether a defect is material. |
+| Executive | Procurement sanctions affect the supplier. The commissioning authority must separately decide which findings remain usable and revisit decisions that relied on defective material. |
+
+**Discriminating check.** Rebuild the analysis using corrected inputs and compare the recommended option, uncertainty range and distribution of costs. Stable results would weaken a claim of substantive distortion. They would leave the quality-control lapse to explain. The incident alone cannot establish intentional cost cutting or a decline in professional competence.
+
+[ABC News, suspension, scope and competing accounts](https://www.abc.net.au/news/2026-11-25/deloitte-suspended-from-wa-govt-contracts-after-ai-uni-merger-/107427546)
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The twenty-three cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The twenty-seven cases motivate this test. They do not establish its result.
