@@ -54,6 +54,8 @@ The important possibility is that assistance improves technical work while shapi
 
 The [register](ALVORADA_AUTHORITY_CASES.md) illustrates where to look. C15 asks whether an apparent policy was actually authorized. C16, C21 and C22 ask whether the checked property captures the obligation. C17 concerns evidence altered after capture. C18 concerns work omitted from review. C19 asks who has standing to investigate. In C23, closing an account and resolving a concern are separate endpoints. Later information cannot be assumed available to the original reviewers. Preventability remains unresolved.
 
+The [December comparisons](ALVORADA_RUNNING_ANALYSIS.md#what-the-four-cases-change) add four practical questions. Did a conflicting search reach the person authorizing intervention (C24)? Could the user stop when intended (C25)? Did the adjudicator independently verify cited authority (C26)? Can the client reproduce the recommendation after correcting the report (C27)? Each asks what a reviewer could actually change. The register distinguishes litigation allegations, regulatory action, disciplinary findings and supplier sanctions.
+
 ## Designing for correction under pressure
 
 | Design question | Practical response | Failure to watch for |
@@ -83,4 +85,4 @@ For *Optimal Governance*, put the adverse incident finding beside the theory and
 
 This synthesis reconstructs the AI Critique discussions through 21 December 2026. The incident table comes from Critique B’s “AI Incident Database: Full-Snapshot Analysis” and its subsequent denominator and sensitivity discussions. The study result comes from the closing research-judgment review in that thread. The original workbook, coding ledger and study data were not independently reanalyzed for this entry. Recheck the underlying sources and reproduce the coding before using these numbers as publication evidence.
 
-The 80 narratives and the 23 curated Alvorada entries serve different purposes and may overlap. Do not pool them. The register includes historical policy comparisons and technical demonstrations. The proposed evaluations above have no new execution results. No case IDs, institutional powers or operational requirements change.
+The 80 narratives and the 27 curated Alvorada entries serve different purposes and may overlap. Do not pool them. The register includes historical policy comparisons and technical demonstrations. The proposed evaluations above have no new execution results. The register now extends through C27. Existing IDs, institutional powers and operational requirements are unchanged.
