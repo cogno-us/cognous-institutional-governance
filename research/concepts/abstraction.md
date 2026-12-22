@@ -10,8 +10,14 @@ A useful abstraction compresses previous work and enables new combinations. Debt
 | Operational | The ability to reproduce or replace the process | Nobody can run it by hand |
 | Institutional | The people and authority needed to challenge it | A contract blocks inspection |
 
+## Governable abstraction
+
+An abstraction remains governable when people can use it with less specialized knowledge while someone with authority can still inspect, challenge and change the underlying decisions in time. Users and maintainers can play different roles. Affected people need a working route between them.
+
+For example, an applicant need not understand generated code to challenge a rejection. An authorized reviewer must be able to trace the outcome to a rule, identify an implementation default and correct the record before the appeal expires. Test that path from the applicant’s starting point.
+
 ## Practical check
 
 Retire an upstream claim. Measure the time to find affected decisions, reconstruct reasons and repair them without the original author. Depth alone cannot establish debt.
 
-[Cognitive accessibility](accessibility.md) · [The Index](the-index.md) · [Concept index](README.md)
+[Cognitive accessibility](accessibility.md) · [The Index](the-index.md) · [Specification discretion](specification-discretion.md) · [Concept index](README.md)

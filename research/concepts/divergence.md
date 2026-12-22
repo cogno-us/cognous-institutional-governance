@@ -13,8 +13,14 @@ Replace a single supposed threshold of technological transformation with separab
 | Dependency and reversibility | Reliance | Tested alternatives |
 | Innovation and adaptation | Rate of change | Rate of institutional learning |
 
+## Rate crossings
+
+A gap can widen without either side overtaking the other. A crossing occurs when their order reverses. For example, a team that can validate 30 changes a week can keep up when submissions rise from 10 to 20. At 40, ten changes a week accumulate unless work is withdrawn or capacity expands.
+
+Compare sustained arrivals with available review capacity for changes of similar difficulty. Include parallel reviewers. A faster individual builder can finish before a reviewer and still leave the review team with spare capacity.
+
 ## Practical check
 
 Compare matched series on a defined task. Track understanding relative to complexity separately from performance relative to understanding. Without comparable units, report the separate trajectories.
 
-[Collective intelligence](collective.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
+[Collective intelligence](collective.md) · [Governability Gradient](gradient.md) · [Software singularity](software-singularity.md) · [Concept index](README.md)

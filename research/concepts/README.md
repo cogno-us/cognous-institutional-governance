@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 98 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 102 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -16,7 +16,7 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 
 ## How can correction be measured?
 
-[Coverage](coverage.md) · [Governability Gradient](gradient.md) · [Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md)
+[Coverage](coverage.md) · [Governability Gradient](gradient.md) · [Demand and capacity drivers](drivers.md) · [Diverging capabilities and rate crossings](divergence.md)
 
 [Fidelity](fidelity.md) · [Bindingness](bindingness.md) · [Loop Intelligence](loops.md) · [Adequacy and closure](closure.md)
 
@@ -34,6 +34,10 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 
 [Closed-loop exposure](closed-loop-exposure.md) · [Decision comprehension](decision-comprehension.md) · [Authority recoverability](authority-recoverability.md)
 
+## What changes when software becomes faster to build than to plan?
+
+[Software singularity](software-singularity.md) · [Specification discretion](specification-discretion.md) · [Planning horizon divergence](planning-horizon-divergence.md) · [Infrastructure recursion](infrastructure-recursion.md)
+
 ## What does delegation change?
 
 [Capability Ratchet](ratchet.md) · [Dependence and subordination](dependence.md) · [Reversibility](reversibility.md) · [Asymmetric reversibility](asymmetry.md)
@@ -48,11 +52,11 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 
 [Proof reuse and abstraction](proof.md) · [Epistemic independence](independence.md) · [Stability and opacity](stability.md) · [Abstraction capital](capital.md)
 
-[Abstraction capital and debt](abstraction.md) · [Cognitive accessibility](accessibility.md) · [Agenda-setting power](agenda.md) · [The Index](the-index.md)
+[Abstraction capital, debt and governable abstraction](abstraction.md) · [Cognitive accessibility](accessibility.md) · [Agenda-setting power](agenda.md) · [The Index](the-index.md)
 
 ## Who can still learn and choose?
 
-[Apprenticeship paradox](apprenticeship.md) · [Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Automation debts](debt.md)
+[Apprenticeship paradox](apprenticeship.md) · [Regeneration of competence](regeneration.md) · [Functions of friction and functional displacement](friction.md) · [Automation debts](debt.md)
 
 [Manufactured consent](consent.md) · [Influence before approval](influence.md) · [Personality and reliance](personality.md)
 
@@ -60,7 +64,7 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 
 [Compositional governability](composition.md) · [Selective coupling](coupling.md) · [Forms of unpredictability](uncertainty.md) · [Governance oscillation](oscillation.md)
 
-[Correlated judgment failure](correlation.md) · [Insurance and prevention](insurance.md) · [Cognitive rebound and restraint](rebound.md)
+[Correlated judgment failure](correlation.md) · [Insurance and prevention](insurance.md) · [Cognitive rebound, governance demand and restraint](rebound.md)
 
 ## Who pays for and controls correction?
 
