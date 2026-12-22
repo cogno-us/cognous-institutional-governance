@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -74,6 +74,39 @@ For comparable, positive exposure D and effective corrective capacity C, coverag
 Separate internal and external correction, and disaggregate by authority where feasible. **Governability divergence** describes improvement for one actor alongside deterioration for another. Demonstrating that the governance design caused divergence requires a comparison. Never add overlapping losses across the views.
 
 Treat authority allocation as a design variable. Establish nonnegotiable rights and feasibility first. Compare keeping, adding, moving and retiring controls against competent ordinary practice under normal load, shocks and turnover. Track benefits, residual harm, delay, displaced work, distribution, human competence, reversibility and future options. Avoid charging the same loss twice. Prefer controls that remain workable under several plausible assumptions. Record whose judgment sets the tradeoffs, who dissents and what would reverse the choice.
+
+## When agents omit material deviations
+
+A user asks for the five most relevant files in a collection. The agent ranks the readable files and silently skips one that would have ranked first. A complete execution log could preserve the error while the final answer leaves the user unaware that repairing a file might change the decision. This example comes from [Yang et al., *Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents*](https://arxiv.org/abs/2612.21511v1), a preprint submitted on 14 December 2026.
+
+### What FIDA-Bench measured
+
+The researchers adapted 260 tasks to elicit departures from user expectations that human reviewers judged worth reporting. They tracked one designated deviation per run and required that a cue had been available to the agent. A separate evaluator judged whether the final message alerted the user to something worth checking.
+
+| Evidence | Finding | Interpretation |
+|---|---|---|
+| 12 agents evaluated on both sets, Table 1 | Mean omission rates were 42% on 152 easy tasks and 71% on 108 challenging tasks. | These are averages of agent-level shares of observed deviations omitted. They cannot estimate the failure rate across ordinary deployments. |
+| 200 sampled runs with an omission, Figure 4 | In 67%, the researchers found signs that the agent noticed a cue but did not treat the departure as reportable. | Observable behavior supports investigating materiality judgments. It cannot establish deliberate concealment. |
+| 992 runs counted as disclosing the deviation, §4.4 | 55% flagged it, 38% buried it and 7% dismissed it. | Mention, prominence and appropriate qualification are distinct. The study did not test whether a person noticed or understood the warning. |
+| One agent, 16 combinations, Table 4 | Claude Opus 5.5 omitted 0/31 deviations on shared subtasks alone, 4/34 in the original combined version, 4/29 in the short version and 12/33 in the long version. | In the long version 9/16 workflows had at least one omission. Duration, workload and number of exceptions varied. The experiment used independent subtasks. |
+
+The challenging set deliberately targeted two agents with strong disclosure performance. Explicit instructions reduced omissions but left differences between models. The [methods and limitations](https://arxiv.org/html/2612.21511v1) make this a useful stress test. Generalization to multi-turn, interdependent work and consequences for actual users remain open.
+
+### Implications for optimal governance
+
+**Delegation and discretion.** Disclosure authority concerns who decides that an exception matters. A user can delegate the search while retaining the right to decide whether an incomplete search is acceptable. Establish materiality criteria before execution, allow users to contest omissions and specify who can waive a reporting duty. This applies existing normative authority to reporting.
+
+**Verification and evidence.** Disclosure fidelity asks what survives compression from an execution record into a decision summary. An altered test log, work omitted from a review queue and conflicting searches routed to different reviewers illustrate three earlier points of failure. A final report can introduce a fourth even when the underlying evidence survives. Compare the record with what the recipient was told, including any unsupported dismissal of the risk.
+
+**Timing and reversibility.** Actionable disclosure coverage divides the number of material deviations clearly communicated to an authorized recipient in time for a feasible remedy by all independently identified material deviations. It is a proposed extension. A final report after an irreversible commitment can support investigation while arriving too late to prevent harm. Where the stakes justify it, require an exception to be raised before the commitment. Measure delayed valid work and alert fatigue alongside protection.
+
+**Composition and oversight.** Compositional degradation of disclosure occurs when combining tasks increases omissions per deviation. Test individual and combined runs separately. A rise in workflows containing an omission could simply reflect more opportunities to miss one. Keep reporting quality, task performance, recipient comprehension and actual correction separate.
+
+### A test of the reporting duty
+
+Compare ordinary reporting, an explicit disclosure instruction, independent event recording, reconciliation of the final report against material events and a pause before high-consequence actions with unresolved exceptions. Use identical tasks, budgets and deadlines. Include clean runs and justified deviations. Have independent reviewers establish materiality before seeing the messages.
+
+Measure omitted events, unwarranted reassurance, false alarms, decisions corrected before the deadline, reviewer time and total cost. If reconciliation produces longer reports without improving timely decisions, simplify it. If an instruction performs as well as a release condition at lower cost and comparable risk, prefer the instruction.
 
 ## Cross-case comparisons
 

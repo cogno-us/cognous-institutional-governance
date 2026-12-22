@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 88 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 92 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -21,6 +21,12 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Fidelity](fidelity.md) · [Bindingness](bindingness.md) · [Loop Intelligence](loops.md) · [Adequacy and closure](closure.md)
 
 [Asymmetric evidence propagation](routing.md) · [Withdrawal latency](withdrawal.md) · [Selection and hidden errors](selection.md) · [Intervention margin](timing.md)
+
+## What must an agent disclose?
+
+[Disclosure authority](disclosure-authority.md) · [Disclosure fidelity](disclosure-fidelity.md)
+
+[Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md)
 
 ## What does delegation change?
 
