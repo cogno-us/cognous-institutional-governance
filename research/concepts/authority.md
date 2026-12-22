@@ -1,0 +1,16 @@
+# Authority and custody
+
+Trace who supplies the accepted facts, who sets the rule and who can act. Custody cuts across the three. A party that can erase or filter evidence can change the outcome without holding decision rights.
+
+| Function | Question | What is lost when it migrates |
+| --- | --- | --- |
+| Epistemic | What is true? | Control over evidence, interpretation and accepted facts |
+| Normative | What ought to be done? | Control over objectives, rules, standards and obligations |
+| Executive | What actually happens? | Control over action, intervention and reversal |
+| Custodial (cross-cutting) | What record survives? | Control over whether evidence of failure is kept |
+
+## Practical check
+
+If a tester disputes a failed check, preserve the original finding alongside any objection. Give a separate reviewer the ability to restore it. Distinguish the formal grant, practical influence and legitimacy of each role.
+
+[Authority substitution](substitution.md) · [Asymmetric evidence propagation](routing.md) · [Concept index](README.md)

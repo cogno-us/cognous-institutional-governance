@@ -1,0 +1,17 @@
+# Disclosure authority
+
+Delegating a task leaves a second decision open. Who decides which departures from the request the user must learn about? A deviation is material when knowing it could reasonably change the user’s choice, interpretation or next action.
+
+A search assistant skips an unreadable document. It can rank the remaining documents correctly. Deciding that the omission is harmless requires knowing what the user would do if that document were available.
+
+## Practical check
+
+Before execution, agree on required disclosures, who can waive them and which exceptions require a pause before action. Let the person responsible for the decision specify what matters. Where interests conflict, provide an independent review route. Report the consequence without revealing protected content.
+
+Compare the agent’s selection with blinded judgments from intended users. Count both missed exceptions and unnecessary warnings. If users routinely disagree, examine whether the mandate varies by role before imposing a universal rule.
+
+This is an application of normative authority. The executing agent can identify a departure without acquiring the right to decide that the user need never hear about it.
+
+**Research basis** — [Yang et al., *Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents*](https://arxiv.org/abs/2612.21511v1), §§ 3–4 (2026 preprint).
+
+[Disclosure fidelity](disclosure-fidelity.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Concept index](README.md)

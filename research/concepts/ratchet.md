@@ -1,0 +1,19 @@
+# Capability Ratchet
+
+Repeated successful delegation can reduce the cost of further adoption while increasing the cost of withdrawal. Entrenchment may also reflect genuine superiority of the service.
+
+| Mechanism | What becomes harder | Example to test |
+|---|---|---|
+| Cognitive | Reasoning independently | A student cannot solve a new problem after assistance ends. |
+| Developmental | Training successors | Junior staff lose opportunities to diagnose errors. |
+| Operational | Doing the work unaided | A service lacks enough trained operators during an outage. |
+| Economic | Affording replacement | The cost of moving data exceeds the transition budget. |
+| Institutional | Exercising discretion | Only the supplier knows how to change the workflow. |
+| Epistemic | Evaluating evidence | Reviewers can see a score but cannot inspect the underlying evidence. |
+| Constitutional | Revising a mandate | The accountable body can change its policy but cannot make the system follow it. |
+
+## Practical check
+
+Compare matched deployments of different ages, controlling for scale. Measure switching time and independent performance. Stable exit costs and preserved expertise weaken the ratchet hypothesis.
+
+[Dependence and subordination](dependence.md) · [Recovery margin](recovery.md) · [Concept index](README.md)

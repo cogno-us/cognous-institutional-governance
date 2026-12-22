@@ -1,0 +1,96 @@
+# How institutions retain the ability to correct AI-assisted decisions
+
+**Alvorada research synthesis · 21 December 2026**
+
+An institution can improve today's decisions while weakening its ability to recognize tomorrow's mistakes. Consider a team that automates the first draft of every contract. Senior lawyers may catch more errors per hour. Junior lawyers may lose the practice of deciding which terms matter. Both effects are possible. To tell whether the change worked, measure the quality of signed contracts today and ask a successor to identify an unfamiliar risk months later.
+
+**Which capabilities must an institution retain, who must be able to exercise them, and how would anyone know if they had deteriorated?**
+
+[Concept index](concepts/README.md) · [Running analysis](ALVORADA_RUNNING_ANALYSIS.md) · [Case evidence](ALVORADA_AUTHORITY_CASES.md) · [Evaluation limits](LIMITATIONS_AND_EVALUATION.md) · [Testing status](../testing/README.md)
+
+## Four conditions for responsible delegation
+
+1. **Justified reliance.** An institution should state what evidence supports a recommendation, where uncertainty remains and who may accept the residual risk. The [S43 principles](concepts/s43.md) require truthful communication, protection against exploitation and a meaningful opportunity to question or decline advice.
+2. **Preserved competence.** Managers can see the cost of a safeguard more easily than the losses it prevents. Removing it can also eliminate the practice through which junior staff learn to recognize exceptions. The resulting shortfall in future independent judgment is called *judgment debt*. Guided practice could offset it.
+3. **Control across the workflow.** Faster drafting can overwhelm review. Two teams may rely on the same mistaken premise. A new restriction may move work into a less visible channel. Each problem calls for a different intervention.
+4. **Authority to correct.** Identify who can challenge the facts, revise the rule, stop the action and repair its effects. Preserve enough evidence for a successor to reconstruct the decision, recognize when its assumptions no longer hold and reopen the objective itself.
+
+## What each framework can establish
+
+Meaningful control requires legitimate authority, knowledge, practical capacity and sufficient independence to challenge a decision. The frameworks below examine different ways those conditions can change.
+
+| Tool | Question | Evidence needed |
+|---|---|---|
+| Governability Paradox | Does prevention conceal its own value, does added control displace better protection, or does concentrated control weaken independent correction? | For each proposed mechanism, trace a change in incentives or authority to a change in protection. Compare alternative causes. |
+| Governability Gradient | Is effective corrective capacity keeping pace with consequential exposure? | Compare the change in log capacity-to-exposure ratios using comparable positive quantities. Report levels too. Improving coverage can still be inadequate. |
+| Loop Intelligence | Can a warning result in timely correction? | Check how quickly a warning arrived, what information survived, who could verify it independently and whether the finding could change the outcome. Check whether the response addressed the original risk. |
+| Authority mapping | Who determines accepted facts, applicable rules and authorized action? | Compare formal grants with practical influence. Identify who controls the record and who can compel a remedy. |
+| Optimal Governance | Which controls should be kept, moved, added or retired? | Protect rights first. Compare outcomes, displaced work, competence and reversibility against competent ordinary practice. |
+| Implementation | Can a workflow enforce a specified condition before an action takes effect? | Exercise the boundary, exceptions and recovery. An implementation test cannot establish the legitimacy of the rule or the benefit of the full institution. |
+
+A framework earns its place by organizing inquiry. A causal theory must risk a failed prediction. A measure needs validation. A management practice needs comparative outcomes. Success at one level leaves the others open.
+
+## What the incident analysis found
+
+An exploratory analysis used a 23 November 2026 snapshot of the [AI Incident Database](https://incidentdatabase.ai/). The reported inventory contained 1,832 incidents and 8,191 reports. Multiple reports can describe one event. The sample comprised 20 narratives from each of four occurrence periods, selected with random seed `20261126`.
+
+The coding distinguished evidence that demand outgrew protection from evidence that a safeguard failed without a demonstrated change in demand. The counts below are provisional. Independent reproduction requires the original snapshot and case-level coding ledger.
+
+| Occurrence period | Demand outgrew protection | Component failure only | No specific support | Unclear or disputed |
+|---|---:|---:|---:|---:|
+| Through 2022 | 1 | 7 | 12 | 0 |
+| 2023–2024 | 2 | 8 | 10 | 0 |
+| 2025 | 0 | 1 | 17 | 2 |
+| 2026 to snapshot | 0 | 6 | 12 | 2 |
+| **Total** | **3** | **22** | **51** | **4** |
+
+Only **3 of 80** narratives were coded as directly describing demand exceeding protection. Even these do not by themselves establish why protection fell behind. The broader share including component failures went from 40% to 50%, then 5% and 30%. **The sample does not show a steady increase.** Equal allocation across periods, incomplete recent coverage, varying documentation and single-pass interpretation limit inference. The 51 records without specific support do not establish that governance was adequate.
+
+For business applications, token volume, spending and adoption surveys are poor measures of delegated authority. Public counts also depend on an organization recognizing, recording and disclosing an event. A survey about whether firms measure oversight or retries cannot supply a missing reporting rate. One incident can affect one transaction or thousands. Varying reporting and reach assumptions shows when a conclusion would reverse. It cannot identify the actual trend.
+
+**A better denominator.** Within one workflow, count consequential decisions by authority level, including work routed outside the usual queue. Sample independently from source transactions. Track affected parties, severity, time to recovery, near misses and successful challenges separately. Compare like periods before and after delegation. Record changes in detection and reporting. A rise in detected errors after better sampling may be good news.
+
+## What a final signature misses
+
+In [Who’s Aligned to Whom? How AI Agents Shape Experts’ Research Judgment Calls](https://assets.claude.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf), Amaç Herdağdelen, Hailey Joren and Alex Tamkin studied how analysts chose between defensible alternatives, such as measuring crop yield per hectare or per dollar spent. The researchers randomly assigned an AI agent a preference and instructed it to advocate that choice. Across four intermediate analytical decisions, analysts chose the option the agent favored 86% of the time. The experiment shows that advocacy can influence expert choices under those conditions. It cannot tell us how often ordinary enterprise users defer to AI or whether any particular analyst had good reasons to agree.
+
+The important possibility is that assistance improves technical work while shaping which question gets answered. For consequential decisions, elicit an independent statement of the objective before displaying the recommendation. Compare it with ordinary review. Score the quality of reasons, responsiveness to contrary evidence and final outcomes. Changing one's mind for a good reason is a success.
+
+The [Alvorada case register](ALVORADA_AUTHORITY_CASES.md) illustrates how the point of intervention changes with the problem.
+
+| Decision | What a reviewer needs to establish |
+|---|---|
+| Police seek a warrant after a facial search (C24, Dillon) | Did conflicting search results reach the person authorizing intervention? The alleged omissions remain disputed. |
+| A platform recommends another video (C25, TikTok) | Can users stop when they intend to, given the cumulative effect of the feed design? The European Commission found safeguards inadequate. TikTok disputed the decision. |
+| A court issues an AI-assisted judgment (C26, Turin) | Did the court verify the authorities it cited? The disciplinary finding did not establish that the judge surrendered independent judgment. |
+| A government commissions a merger analysis (C27, Western Australia) | Can the client reproduce the recommendation using corrected evidence? A procurement sanction alone cannot answer that question. |
+| A platform closes an account following a warning (C23, Tumbler Ridge) | What did reviewers know at the time, and what evidence showed the concern had been addressed? Whether another intervention could have prevented the harm remains unresolved. |
+
+## Designing for correction under pressure
+
+| Design question | Practical response | Failure to watch for |
+|---|---|---|
+| What does the removed work accomplish? | Separate wasteful repetition, protective checks, generative debate and developmental practice. Replace any valuable function before removing the step. | Higher throughput masks weaker inquiry or training. |
+| Where should systems depend on one another? | Map triggers, shared evidence, infrastructure, delegated powers and deadlines. Coordinate shared limits and preserve an independent recovery path. | Two reviewers inherit the same error, or isolated teams exceed a joint limit. |
+| Where did the work go? | Check for removal of controls, circumvention and migration to less governed teams or suppliers. | A cleaner queue conceals worsening organization-wide coverage. |
+| How should a response change over time? | Record the reason for intervention, separate escalation and relaxation criteria, and set review dates for emergency powers. | Delayed feedback produces repeated overcorrection or permanent emergency authority. |
+| Who may change what? | Distinguish acting within a rule, amending the rule and reallocating the power to make rules. Preserve reasons, alternatives, authorization and retirement conditions. | A local workaround silently becomes institutional policy. |
+
+These design proposals draw on Herbert Simon’s work on separating complex systems into manageable parts, John Sterman’s analysis of delayed feedback, Jihad Dagher’s work on regulatory cycles and Marijn Janssen and Haiko van der Voort’s research on adaptive governance. Their effectiveness in AI workflows requires comparative testing.
+
+## The most informative next test
+
+A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.
+
+In a simulated workflow, independently vary **verification effectiveness**, **cost of running the check** and **pressure to weaken protection** at two levels each. This gives eight conditions. Include valid transactions, hold authority constant and record checks invoked, warnings respected, overrides, valid work delayed and unresolved harm. Separate operating expense from the cost of compliance and opportunities forgone. Count overlapping losses once.
+
+- If better evidence consistently restores performance across incentive conditions, the information explanation gains support.
+- If reliable, inexpensive warnings are disregarded under pressure, investigate incentives and enforceability. This alone would not prove that successful prevention caused the pressure. Test that mechanism separately by varying visibility of prevented losses.
+- If experienced teams perform well but successors fail on novel exceptions, compare guided practice with ordinary assistance and delayed unaided performance.
+- If local decisions remain sound while shared limits fail, test coordination at the point of commitment. If a valid objection cannot change the outcome, examine authority and redress.
+
+## Evidence limits and practical implications
+
+The 80 sampled narratives and 27 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons and technical demonstrations. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
+
+For the contract team, the practical decision is whether to keep, change or retire a review step. Track errors in signed contracts, the time required to correct them and the ability of junior lawyers to recognize unfamiliar risks without assistance. If a simpler workflow preserves all three outcomes at lower cost, that is evidence for retiring the redundant step. If quality holds only while the original senior lawyers remain available, the institution has a succession problem.

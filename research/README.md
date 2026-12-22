@@ -10,6 +10,17 @@ philosophy, economics, business studies and film analysis have one reading path;
 [detailed findings](FINDINGS.md) connect them to practice. None proves that
 Alvorada is effective or grants institutional authority.
 
+## Alvorada running analysis
+
+Use the [concept index](concepts/README.md) for individual definitions, proposed checks and related ideas.
+Start with the [research synthesis](ALVORADA_RESEARCH_SYNTHESIS.md) for the
+development of the framework, the incident sample that challenges a simple
+growth claim, and a proposed test separating verification from incentives.
+
+The [running analysis](ALVORADA_RUNNING_ANALYSIS.md) examines institutional failures, alternative explanations and proposed tests. The [case register](ALVORADA_AUTHORITY_CASES.md) provides individual accounts and evidence limits.
+
+The [four tests of effective review](ALVORADA_RUNNING_ANALYSIS.md#four-tests-of-effective-review) address conflicting evidence, cumulative effects, judicial verification and professional assurance. The [practical implications](ALVORADA_RUNNING_ANALYSIS.md#practical-implications) explain how to assess controls under pressure and after turnover.
+
 ## Start with the findings
 
 Read [the plain-language synthesis](FINDINGS.md), then select the deeper evidence
@@ -25,6 +36,8 @@ historical argument, empirical research, design interpretation and untested clai
 | What can we learn from political leadership? | [Five leadership studies](leadership/README.md) |
 | What do philosophy, economics and social science add? | [Cross-disciplinary studies](cross-disciplinary/README.md) and [deeper synthesis](cross-disciplinary/DEEP_SYNTHESIS.md) |
 | What helps people make better decisions? | [Business and econometrics](decision-making/README.md) |
+| Who decides the facts, rules and actions? | [Authority across 27 Alvorada cases](ALVORADA_AUTHORITY_CASES.md) · [Third-order paradox](ALVORADA_AUTHORITY_CASES.md#the-third-order-governability-paradox) · [Software production and verification](ALVORADA_AUTHORITY_CASES.md#what-the-three-cases-add-together) |
+| When is a warning resolved? | [Tumbler Ridge and the limits of account closure](ALVORADA_AUTHORITY_CASES.md#c23--tumbler-ridge-and-the-limits-of-account-closure) |
 | How can AI assist governance responsibly? | [Primary research and limits](AI_ASSISTED_GOVERNANCE_SOURCES.md) |
 | What does enterprise implementation add? | [Enterprise and OECD practitioner review](ENTERPRISE_GOVERNANCE_REVIEW.md): operating ownership, lifecycle, suppliers and assurance |
 | Does comparable work exist? | [Comparative assessment](COMPARATIVE_WORKS.md) |

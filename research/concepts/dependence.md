@@ -1,0 +1,18 @@
+# Dependence and subordination
+
+Augmentation and dependence vary independently. Access can increase capability and leave users vulnerable to another party’s terms. Dependence becomes a governance concern when substitution, challenge or redress becomes infeasible.
+
+| Form | What a team might observe |
+| --- | --- |
+| Operational | We cannot do the work without it |
+| Epistemic | We cannot tell whether it is correct |
+| Cognitive | We can no longer reconstruct its reasoning |
+| Economic | We cannot afford the change |
+| Institutional | We cannot organize an alternative |
+| Constitutional | We cannot revise the objectives it serves |
+
+## Practical check
+
+Remove the supplier while retaining the capability through a substitute. Then test withdrawal of the capability itself. Different outcomes separate supplier lock-in from deeper dependence.
+
+[Human agency](agency.md) · [Recovery margin](recovery.md) · [Concept index](README.md)
