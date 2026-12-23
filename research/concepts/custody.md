@@ -9,8 +9,10 @@ A reviewer must be able to dispute an observation without silently replacing the
 | Executive | What actually happens? | Control over action, intervention and reversal |
 | Custodial (cross-cutting) | What record survives? | Control over whether evidence of failure is kept |
 
+When a result changes hands, preserve the source, material transformation, applicable use restriction, expiry and responsible decision maker. Keep uncertain ancestry visible. A record of where an idea originated cannot by itself settle which uses are authorized.
+
 ## Practical check
 
 Reconstruct a disputed finding after staff turnover using only authorized records. Check access, permitted retention and deletion. Preserve disagreement without creating indefinite personal surveillance.
 
-[Authority and custody](authority.md) · [Withdrawal latency](withdrawal.md) · [Concept index](README.md)
+[Authority and custody](authority.md) · [Withdrawal latency](withdrawal.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Concept index](README.md)

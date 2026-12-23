@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 105 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 109 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -17,6 +17,8 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 ## How can correction be measured?
 
 [Coverage](coverage.md) · [Governability Gradient](gradient.md) · [Demand and capacity drivers](drivers.md) · [Diverging capabilities and rate crossings](divergence.md)
+
+[Intervention effectiveness gap](intervention-effectiveness-gap.md)
 
 [Fidelity](fidelity.md) · [Bindingness](bindingness.md) · [Loop Intelligence](loops.md) · [Adequacy and closure](closure.md)
 
@@ -66,6 +68,8 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 
 [Compositional governability](composition.md) · [Selective coupling](coupling.md) · [Forms of unpredictability](uncertainty.md) · [Governance oscillation](oscillation.md)
 
+[Control displacement](control-displacement.md) · [Derivative knowledge governability](derivative-knowledge-governability.md)
+
 [Correlated judgment failure](correlation.md) · [Insurance and prevention](insurance.md) · [Cognitive rebound, governance demand and restraint](rebound.md)
 
 ## Who pays for and controls correction?
@@ -77,6 +81,8 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 ## Can a system improve its own judgment?
 
 [Recursive improvement](recursion.md) · [Least Cognitive Privilege](privilege.md) · [Catastrophe and dependence](risk.md) · [Pacing and governability](pacing.md)
+
+[Capability overhang](capability-overhang.md)
 
 [Continuity of intelligence](continuity.md) · [Bounded operator stance](bounded.md) · [Collective intelligence](collective.md) · [Collective self-understanding](understanding.md)
 

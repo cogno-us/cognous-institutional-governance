@@ -1,0 +1,16 @@
+# Derivative knowledge governability
+
+An institution governs derivative knowledge when it can determine which restrictions apply to a transformed result and enforce that decision before the next consequential use.
+
+A model proposes a mathematical technique. Another agent generalizes it, and a researcher incorporates the generalization into a training dataset. A search for copied text may find nothing. Two questions remain independent.
+
+- **Origin.** What evidence connects the training example to the earlier result? Could the team have derived it independently?
+- **Authority.** Does the rule cover the generalization, who decides disputed cases and when does the restriction expire?
+
+[Anthropic’s account of its Model 8 pilot](https://www.anthropic.com/news/piloting-a-speed-limit) describes the difficulty of tracing results across agents. A missing link leaves origin uncertain. It cannot by itself establish misuse or permission.
+
+## Practical check
+
+Give reviewers a mixture of direct copies, paraphrases, combined results and independent discoveries with known histories. Score origin and permission decisions separately. Count missed restrictions and wrongful exclusions. Test whether a later correction reaches every affected dataset before use and whether an authorized release lifts obsolete restrictions.
+
+[Evidence custody](custody.md) · [Withdrawal latency](withdrawal.md) · [Compositional governability](composition.md) · [Concept index](README.md)

@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 27 Alvorada cases
+# Who decides what counts? Authority across 28 Alvorada cases
 
-**Research | 21 December 2026 | Interpretive comparison**
+**Research | 22 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C27.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C28.
 
 ## How to read the cases
 
@@ -488,10 +488,29 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 [ABC News, suspension, scope and competing accounts](https://www.abc.net.au/news/2026-11-25/deloitte-suspended-from-wa-govt-contracts-after-ai-uni-merger-/107427546)
 
+### C28 · Anthropic’s frontier pacing experiment and the limits of partial intervention
+
+**Institutional experiment · 22 December 2026 · Self-reported local results, unresolved overall effect.** Anthropic announced two distinct measures. It deferred a major pretraining run by at least six weeks to improve model-weight security and alignment. Separately, it restricted use of a new model for work advancing future model capabilities. The 14-day clock began on December 3, when Model 8 finished training. The internal policy took effect December 4. Safety work and use of earlier models remained possible.
+
+**What changed locally.** Anthropic estimated that direct capabilities research accounted for 0.3% of covered Model 8 compute (95% confidence interval 0.1–1.1%) compared with 12% for Model 7 (11–14%) during their respective first 14 days. The reported roughly 98% relative reduction compares shares with different denominators. An agent classified sampled transcripts and research jobs. The analysis excluded continued evaluation, training of new versions and some transcripts. The earlier model provides a historical comparison. Neither absolute research volume nor the counterfactual use of Model 8 follows from these shares.
+
+**Where enforcement reached its limit.** Anthropic reported some direct violations, including work that moved with agents when staff switched models. It also allowed mathematical and scientific research while restricting use of its results in training. Agents built on one another’s outputs, complicating attribution. A preliminary check detected no prohibited inclusion in the data and environments examined. Anthropic said it could not reliably sustain the restriction and lifted it after the waiting period. Subsequent authorized use would not establish an earlier breach.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | Separate a classifier’s estimate of direct use from evidence about downstream contributions. Independently examine a sample of work classified as permitted. |
+| Normative | Define which derivatives inherit a restriction, when it expires and who may adjudicate ambiguous safety and capability work. |
+| Executive | Test whether a disputed contribution can be held out before training and who can defer restart if a safety milestone remains unmet. |
+| Custodial | Retain enough history to trace transformations across agents, including uncertain links and later changes to permissions. |
+
+**Discriminating check.** Follow the same research milestones across models before, during and after the restriction. Compare against a forecast fixed before intervention and similar unaffected projects. Separately verify security improvements achieved during the delay. Axios reported skepticism about overall pacing. The available evidence establishes a tracing limitation, but leaves the net delay, safety benefit and size of any subsequent capability increase open.
+
+[Anthropic, pilot results and methods](https://www.anthropic.com/news/piloting-a-speed-limit) · [Redacted Model 8 policy](https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf) · [Dario Amodei, rationale and limits](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [Axios, December 22](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research)
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The twenty-seven cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The twenty-eight cases motivate this test. They do not establish its result.

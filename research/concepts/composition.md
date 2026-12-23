@@ -13,8 +13,10 @@ Two permitted commitments of 60 can exceed a shared limit of 100. The same probl
 | Social | A rational individual choice | Collectively destructive outcome |
 | Intergenerational | A productive automation decision | Lost competence |
 
+A rule can apply to the combined result even when every contribution was permitted. A laboratory might permit scientific inquiry but temporarily exclude its outputs from training. Check the assembled dataset at the point of use, including contributions that passed through other teams.
+
 ## Practical check
 
 Compare simultaneous reservations with later reconciliation. For a personalized video feed, distinguish accepting the next item from being able to stop at an intended limit. Use the least intrusive evidence that resolves the risk.
 
-[Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Concept index](README.md)
+[Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Concept index](README.md)
