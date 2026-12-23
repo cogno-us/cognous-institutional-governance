@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Research pauses](#what-does-a-research-pause-change) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -174,6 +174,29 @@ Track five changes over the same review periods. Preserve the units and report m
 At each expansion, compare ordinary review with independent sampling and a maintained fallback. Test them separately and together at comparable cost. Ask whether an independent reviewer detects a shared mistake before commitment and whether an authorized successor can suspend the affected process while preserving minimum service.
 
 If replacement tests arrive in time, independent reviewers catch at least as many consequential errors and withdrawal remains feasible, faster development is compatible with sustained governability. If either challenge or withdrawal fails, identify the lost function before adding controls. A better benchmark cannot restore a retired service channel.
+
+## What does a research pause change?
+
+[Anthropic’s Model 8 pilot](https://www.anthropic.com/news/piloting-a-speed-limit) exposes a difference between controlling who may use a tool and controlling what happens to the knowledge it produces. The laboratory reported much lower direct use for capabilities research during a 14-day restriction. It also reported difficulty tracing permitted scientific work through other agents into derivative results. Its initial check found no prohibited inclusion. The laboratory lifted the restriction on later use after the waiting period.
+
+The separate [pretraining deferral](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) aimed to buy at least six weeks for security and alignment work. Smaller research efforts continued. [Axios reported skepticism](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) about how much development time the company would ultimately lose. Both accounts could be consistent with a useful safety intervention. A team could reach the next capability milestone on schedule and still have fixed a weakness before the model existed. A late milestone could equally leave the weakness intact.
+
+### Four questions for a partial intervention
+
+1. **Which outcome changed?** The [intervention effectiveness gap](concepts/intervention-effectiveness-gap.md) separates implementation, compliance, local effect, systemic effect and ultimate risk. Anthropic’s comparison of 0.3% with 12% measures the share of covered compute used directly for targeted work on different models. Establishing a change in total research requires absolute activity and outputs across models. The earlier METR estimate of acceleration predates the pilot and cannot supply its counterfactual.
+2. **Where did the work go?** [Control displacement](concepts/control-displacement.md) can occur in good faith. Anthropic describes a team switching to another model after clarification. Trace whether a substitute delivered comparable results in time to affect the next run. A switch establishes a route for continuing work. Its effect on the schedule requires separate measurement.
+3. **What travelled with the result?** [Derivative knowledge governability](concepts/derivative-knowledge-governability.md) requires both evidence of origin and a rule for subsequent use. Independent reviewers should test known derivatives and unrelated discoveries. Sampling only work already flagged by an automated monitor cannot reveal omissions shared by the monitor and the originating process.
+4. **What becomes available at restart?** [Capability overhang](concepts/capability-overhang.md) may concentrate several improvements in one release. Compare combined and staged evaluations under the same resource budget. Discount untested ideas and measure interactions. A larger increase after restart could also reflect extra compute or changes already planned before the delay.
+
+### Implications for optimal governance during a pause
+
+**Before the pause**, name the risk, baseline, deadline and authority to extend, narrow or end the intervention. Specify evidence of readiness, such as independent confirmation that a previously identified security weakness has been corrected. Set a minimum acceptable level of protection in advance.
+
+**During the pause**, record realized corrective demand separately from potential demand at restart. For example, review staff may clear today’s queue while three teams prepare changes requiring a joint evaluation. Forecast the checks due under staged and combined adoption, the staff available and the time left to intervene. Do not infer a better Governability Gradient merely because fewer changes arrived for review.
+
+**At restart**, compare ordinary practice, a time limit alone, and a delay with readiness criteria and staged adoption. Test whether a reviewer can withhold a disputed input or defer the next step before commitment. Measure unresolved defects, false exclusions, missed benefits, time to correction and the cost of delaying a safer replacement. Where a decision cannot be reversed safely, compare alternatives in a rehearsal.
+
+A narrow restriction earns its place if it achieves the specified protection at lower cost while preserving independent challenge. Evidence of timely correction, manageable review demand and no meaningful substitution would weaken the case for a broader pause. If restrictions only redirect work while leaving the target risk unchanged, reconsider where the control applies.
 
 ## Cross-case comparisons
 

@@ -1,0 +1,19 @@
+# Intervention effectiveness gap
+
+A control can succeed at one level while its intended benefit remains uncertain or fails at another. Specify the objective and comparison before interpreting the result.
+
+| Level | Question for a research restriction |
+| --- | --- |
+| Implementation | Did the rule reach every intended team and tool? |
+| Compliance | How often did covered activity breach the rule? |
+| Local effectiveness | How much targeted work did the restricted channel perform compared with its expected use? |
+| Systemic effectiveness | Did the time to a defined research milestone change across all channels? |
+| Ultimate effectiveness | Did the intervention reduce the specified risk or improve the ability to contain it? |
+
+A delayed milestone could give reviewers time to fix a defect. An unchanged milestone could also accompany a genuine safety gain if the restriction redirected effort toward that defect. Evaluate each objective on its own evidence.
+
+## Practical check
+
+For each level record the population, denominator, baseline, observation period and uncertainty. Distinguish a measured shortfall from a missing measurement. Recheck after the restriction ends to catch deferred work. Specify what evidence would justify retaining, revising or retiring the control.
+
+[Control displacement](control-displacement.md) · [Pacing and governability](pacing.md) · [Optimal governance](optimal.md) · [Concept index](README.md)

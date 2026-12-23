@@ -15,8 +15,10 @@ If a team can review 60 of 100 decisions in one period and 90 of 200 in the next
 
 For evaluation renewal, count consequential decisions needing a current test and the subset covered by a discriminating, independently checked test before commitment. Keep the decision mix comparable. [METR’s account of benchmark saturation](https://metr.org/blog/2026-11-20-q4-2026-capability-update/) motivates this measure. Its capability scores do not supply either count. If a test loses sensitivity, mark affected coverage as uncertain until a replacement is validated.
 
+During a pause, report realized demand and potential demand at restart separately. For example, six pending changes may need six individual checks plus a combined test. Estimate how many checks would fall due in the same window under staged and simultaneous adoption. Label these as scenarios. Keep speculative demand out of the observed gradient and avoid counting the same checks again once they occur.
+
 ## Practical check
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Concept index](README.md)
