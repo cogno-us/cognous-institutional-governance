@@ -1,0 +1,13 @@
+# Governance measurement recursion
+
+Governance measurement becomes recursive when an institution relies on the system under review, or on a capability it shares, to judge whether the controls over that system work.
+
+Suppose an assistant screens complaints and a second instance chooses which complaints auditors inspect to estimate the screening error rate. Both may miss the same unfamiliar wording. Every audited decision could be correct while the audit excludes the very errors it was designed to find.
+
+Automation can also help auditors find failures that manual sampling misses. The key question is whether an error in the governed process can suppress evidence of its own occurrence.
+
+## Practical check
+
+Draw a separate random sample from the original intake before screening. Include rejected and unflagged items. Have reviewers who cannot see the system’s decisions adjudicate the sample against original evidence. Compare missed harms, false alarms and timely remedies with the automated audit at equal cost. Repeat after model changes. Record disputes that neither method can resolve.
+
+[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Concept index](README.md)

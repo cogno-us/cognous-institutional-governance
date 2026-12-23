@@ -1,0 +1,13 @@
+# Endogenous loss of intervention capacity
+
+An institution can lose the practical ability to suspend or change a system through choices made as deployment succeeds. Its formal authority may stay intact.
+
+A benefits agency automates routine renewals. As processing costs fall, it retires its manual intake channel and reassigns experienced staff. Later, an official can still suspend automation immediately, but the agency cannot deliver priority payments before the next deadline. The agency’s own earlier decisions narrowed the options available during the incident.
+
+Rising exit costs are an early warning. Loss of capacity occurs when a previously feasible intervention can no longer meet a specified obligation. An external budget cut or an increase in demand could produce a similar result.
+
+## Practical check
+
+Before expansion, define minimum service, the maximum tolerable interruption and who can order a pause. Repeat a withdrawal exercise after each expansion at matched volume and case complexity. Compare with a unit that retained an alternative channel. Trace which resource disappeared and test whether restoring it makes the intervention feasible again.
+
+[Asymmetric reversibility](asymmetry.md) · [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Concept index](README.md)

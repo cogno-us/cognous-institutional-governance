@@ -13,8 +13,10 @@ If a team can review 60 of 100 decisions in one period and 90 of 200 in the next
 | Internal | Capability deployed inside the institution | The institution’s own control |
 | External | The institution’s reach and consequence | Outsiders’ power to evaluate and correct |
 
+For evaluation renewal, count consequential decisions needing a current test and the subset covered by a discriminating, independently checked test before commitment. Keep the decision mix comparable. [METR’s account of benchmark saturation](https://metr.org/blog/2026-11-20-q4-2026-capability-update/) motivates this measure. Its capability scores do not supply either count. If a test loses sensitivity, mark affected coverage as uncertain until a replacement is validated.
+
 ## Practical check
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Concept index](README.md)

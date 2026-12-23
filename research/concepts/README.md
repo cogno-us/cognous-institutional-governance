@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 102 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 105 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -44,6 +44,8 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 
 [Fallback capacity](fallback.md) · [Fallback authority](mandate.md) · [Reversal record](record.md) · [Recovery margin](recovery.md)
 
+[Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md)
+
 [Delegation ladder](delegation.md) · [The two prices of delegation](cost.md) · [Continuity of obligations](succession.md) · [Evidence custody](custody.md)
 
 ## What makes knowledge trustworthy?
@@ -77,6 +79,8 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Recursive improvement](recursion.md) · [Least Cognitive Privilege](privilege.md) · [Catastrophe and dependence](risk.md) · [Pacing and governability](pacing.md)
 
 [Continuity of intelligence](continuity.md) · [Bounded operator stance](bounded.md) · [Collective intelligence](collective.md) · [Collective self-understanding](understanding.md)
+
+[Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Governance measurement recursion](governance-measurement-recursion.md)
 
 [Improving inquiry](inquiry.md) · [Reflexivity and forecasting](reflexivity.md) · [P(Enlightenment)](enlightenment.md)
 
