@@ -13,4 +13,4 @@ Follow one warning through evidence, rules and action. Check speed, fidelity, in
 
 Reconstruct the earliest reliable signal and the last effective intervention. Ask who could revise a factual premise, retire an obsolete rule or halt an action. Evaluate regeneration across episodes and closure at the endpoint.
 
-[Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Concept index](README.md)
+[Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Concept index](README.md)

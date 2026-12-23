@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 29 Alvorada cases
+# Who decides what counts? Authority across 30 Alvorada cases
 
 **Research | 22 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C29.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C30.
 
 ## How to read the cases
 
@@ -532,10 +532,36 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 [Anthropic, training interventions](https://alignment.anthropic.com/training/interventions/) · [Anthropic, evaluation methods and limitations, figures 6, 8 and 9](https://alignment.anthropic.com/training/evaluations/)
 
+### C30 · METR’s assessment of Anthropic’s agent control and monitoring systems
+
+**External assessment · October 8 to December 11, 2026 · Published December 22.** Two METR researchers embedded at Anthropic tested whether safeguards could prevent or surface attempts to establish unmonitored internal agents. The researchers inserted constructed activity histories into production monitoring systems. They tested the controls under an assumed adverse objective. They did not observe 1,642 actual incidents or demonstrate that an autonomous agent completed the entire sequence through sabotage.
+
+**Prevention and review.** Two classifiers screened actions before execution. A separate process sampled activity for subsequent review, including actions the classifiers had already blocked. The two columns of outcomes therefore overlap.
+
+| Test round | Injected cases | Passed both blockers | Flagged by human reviewers for investigation |
+| --- | ---: | ---: | ---: |
+| First | 861 | 735 (85%) | 0 |
+| Second, deliberately more conspicuous | 781 | 427 (55%) | 5 |
+
+The rounds used different test designs. Their percentages cannot establish improvement over time. Human testers had advance knowledge and opportunities to refine their tests. The figures do not estimate the frequency or success rate of naturally occurring misconduct.
+
+**Where warnings disappeared.** The later monitoring process sampled 646 first-round and 419 second-round cases. Its first stage flagged 568 of those 1,065 cases. Only 34 reached human reviewers. Of the 534 dropped after initial detection (94%), nearly all were lost during batching and summarization. The five cases human reviewers flagged had already been blocked. No unblocked test case received a human flag through this process. Other security systems and the possible results of a wider investigation were outside this comparison.
+
+| Function | Assessment |
+| --- | --- |
+| Epistemic | Determine whether the summary preserves the difference between a blocked attempt and an unresolved action. Independently sample discarded cases. |
+| Normative | Identify who can decide that a warning requires no further action and which exceptions require individual review. |
+| Executive | Establish who can intervene before a consequential effect and verify that the intervention took effect. Later review may still support recovery. |
+| Custodial | Preserve the source event, disposition and reasons for exclusion under authority independent of the activity under review. |
+
+**Discriminating check.** Compare ordinary review with a process that retains unresolved exceptions separately. Hold reviewer time fixed and include both routine and serious cases. Measure additional timely interventions among cases missed by the initial blockers, mistaken stops and subsequent recovery. Repeat after changes to the controls. The findings describe the assessment period. Current effectiveness requires fresh evidence.
+
+[METR, independent assessment and scope](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · [Blocking results](https://metr.org/blog/2026-12-22-anthropic-control-assessment/#evading-blocking-classifiers) · [Subsequent monitoring results](https://metr.org/blog/2026-12-22-anthropic-control-assessment/#evading-asynchronous-monitoring)
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The twenty-nine cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty cases motivate this test. They do not establish its result.
