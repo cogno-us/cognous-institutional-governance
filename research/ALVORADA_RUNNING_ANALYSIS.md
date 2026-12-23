@@ -1,10 +1,10 @@
 # Alvorada running analysis
 
-**Institutional control of AI-assisted decisions · 21 December 2026**
+**Institutional control of AI-assisted decisions · 22 December 2026**
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -142,6 +142,38 @@ This is a company study of its own workflows. A recognition question does not te
 **Test the right to take authority back.** At renewal, ask a successor to reconstruct the evidence, propose a credible alternative, cancel a pending commitment and verify that the revised objective governs subsequent work. Measure authority recoverability separately from the capacity to maintain service. An institution can regain control while accepting a temporary reduction in output.
 
 **Compare controls before retaining them.** Run matched simulations with ordinary approval, independent sampling of unflagged work and a protected review point before consequential commitments. Include valid proposals, flawed proposals and a disputed objective. Measure comprehension, missed defects, unnecessary stops, correction before the deadline, reviewer time and recovery after turnover. If ordinary approval performs equally well at lower cost, the added control has not earned its place. If greater automation improves independent detection and timely correction, that weighs against a simple claim that delegation necessarily erodes control.
+
+## Can evaluation keep pace with AI research?
+
+Two METR studies examine different populations and answer different questions. One estimates how quickly capability scores changed at Anthropic. The other examines how well tests distinguish performance across public models. Neither measures an institution’s ability to reverse a decision.
+
+**Observed acceleration.** In its [5 November 2026 assessment](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/), METR estimated that Anthropic’s internal capability index (AECI) improved 1.9 times as fast after October 2025 as in the preceding period (95% confidence interval 1.5–2.8). Alternative analytical choices produced estimates from 1.1 to 2.9. These describe sensitivity to method separately from statistical uncertainty. Sparse observations and adaptation to the benchmark could affect the result.
+
+**Causal attribution.** METR ruled out faster growth in training compute as the explanation. It judged that AI assistance might account for about 80% of the acceleration as of October 2026, with substantial uncertainty. That judgment concerns the additional rate of progress at one lab. It cannot tell us what fraction of research was autonomous. Anthropic allowed extensive inspection but redacted much of the most informative evidence before publication, limiting independent reassessment.
+
+**Renewing the comparison.** In its [20 November update](https://metr.org/blog/2026-11-20-q4-2026-capability-update/), METR reported that public models had saturated TH1.1 within a year. The suite included tasks taking people up to 30 hours. For the new TH2 suite, researchers established score and time targets on 34 of 36 tasks. Three used successful human baselines and 31 relied on estimates. Participants could use Sonnet 5 for implementation. A verified solution can therefore coexist with considerable uncertainty about how long a comparable specialist would need.
+
+### What would establish a loss of control?
+
+A ceiling on one test is evidence that the test needs renewal. [Evaluation frontier exhaustion](concepts/evaluation-frontier-exhaustion.md) becomes plausible if adequate replacements arrive too late for consequential decisions. [Governance measurement recursion](concepts/governance-measurement-recursion.md) becomes consequential if a shared error can hide failures from the audit. [Endogenous loss of intervention capacity](concepts/endogenous-loss-of-intervention-capacity.md) requires evidence that adoption displaced a previously workable intervention. These mechanisms can occur separately.
+
+The two studies supply no matched series of corrective demand and capacity. A declining Governability Gradient remains an open hypothesis. In particular, benchmark saturation alone cannot establish that an oversight institution restricted outsiders’ power to challenge it.
+
+### Implications for optimal governance as capabilities accelerate
+
+Track five changes over the same review periods. Preserve the units and report missing observations separately.
+
+| Process | Proposed observation |
+| --- | --- |
+| Capability production | Newly feasible tasks per quarter at a fixed quality threshold |
+| Epistemic assimilation | Share of new findings independent reviewers can explain and apply to an unfamiliar case within a fixed time |
+| Evaluation renewal | Days between loss of test sensitivity and validation of a replacement, including unresolved gaps |
+| Institutional adaptation | Time from detection of a material failure to verified correction, including cases still open |
+| Dependency accumulation | Change in the share of essential workflows failing a timed withdrawal exercise at matched load |
+
+At each expansion, compare ordinary review with independent sampling and a maintained fallback. Test them separately and together at comparable cost. Ask whether an independent reviewer detects a shared mistake before commitment and whether an authorized successor can suspend the affected process while preserving minimum service.
+
+If replacement tests arrive in time, independent reviewers catch at least as many consequential errors and withdrawal remains feasible, faster development is compatible with sustained governability. If either challenge or withdrawal fails, identify the lost function before adding controls. A better benchmark cannot restore a retired service channel.
 
 ## Cross-case comparisons
 

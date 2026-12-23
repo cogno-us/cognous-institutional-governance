@@ -12,8 +12,10 @@ Independence is relative to the suspected error. Two people can rely on one mist
 | Economic | Can it survive reaching an adverse conclusion? |
 | Corrective | Can its finding change the outcome? |
 
+Access can differ between the evaluator and the public. [METR reported](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) that Anthropic gave it extensive access but withheld from publication much of the evidence METR considered most informative. Distinguish what evaluators could inspect, what they could conclude publicly and what another qualified party could reproduce. Confidential review can preserve a route for challenge when public disclosure is limited.
+
 ## Practical check
 
 Map reviewers to sources, methods, incentives and powers. Ask which single error could make all agree. Compare a second summary with independent retrieval from original decisions.
 
-[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Concept index](README.md)
+[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Concept index](README.md)
