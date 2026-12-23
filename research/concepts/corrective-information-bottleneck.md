@@ -1,0 +1,11 @@
+# Corrective information bottleneck
+
+A corrective information bottleneck arises when material warnings arrive faster than an institution can distinguish the cases that require different responses. An individual warning may be accurate and easy to verify while the volume makes timely interpretation impossible.
+
+For example, a benefits office processes every appeal by the end of the week. It still misses urgent cases if reviewers cannot distinguish interruptions to essential payments before the next payment date. An empty queue can conceal this failure.
+
+## Practical check
+
+Use comparable batches with known urgent cases. Hold the deadlines and reviewer hours fixed while varying the number of routine alerts. Measure correct decisions before the deadline, unnecessary escalation and time spent reconstructing context. Repeat with more review capacity. If decisions remain poor at low volume, examine the evidence and decision rules before attributing the loss to overload.
+
+[Verification bottleneck](verification.md) · [Selection and hidden errors](selection.md) · [Governance signal attrition](governance-signal-attrition.md) · [Concept index](README.md)

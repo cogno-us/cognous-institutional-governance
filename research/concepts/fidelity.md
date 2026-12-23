@@ -13,4 +13,4 @@ Fidelity asks what survives transmission. A faithful record may still be false. 
 
 Compare original observations with summaries at each handoff. Record lost uncertainty, qualifications, contrary evidence and changes to the recommended action.
 
-[Asymmetric evidence propagation](routing.md) · [Evidence custody](custody.md) · [Concept index](README.md)
+[Asymmetric evidence propagation](routing.md) · [Evidence custody](custody.md) · [Governance compression loss](governance-compression-loss.md) · [Concept index](README.md)

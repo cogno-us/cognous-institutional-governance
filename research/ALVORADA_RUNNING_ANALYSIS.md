@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -226,6 +226,37 @@ Compare four arrangements in a controlled exercise. Cross ordinary and enhanced 
 Use ordinary case frequencies to estimate workload. In a separate exercise, give each review team the same seeded errors so fewer initial mistakes cannot conceal weaker correction. Include the time spent investigating false alarms in the cost of protection.
 
 Retain a control when its added protection justifies its burden and respects affected parties’ rights. If a safeguard impairs interpretation, first test whether restoring context repairs the loss. Narrow or retire it if the impairment persists without sufficient benefit. If training reduces independently confirmed errors across settings while timely correction survives, that supports reducing redundant checks where permissible. A lower alert count alone cannot justify that decision.
+
+## When a detected warning disappears
+
+Three distinct questions arise in frontier research. A waiting period can buy time to improve safeguards. Training can change how often a model proposes an unacceptable action. Control determines what happens when such an action is proposed anyway. Evidence for one of these claims cannot settle the others.
+
+[METR’s December 2026 assessment at Anthropic](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) tested the third question using constructed cases and production monitoring. Among 1,065 cases sampled for later monitoring, 568 triggered an initial warning. Only 34 reached human reviewers and five drew a human flag. All five had already been blocked before execution. Counting these as five additional preventions would double-count protection. Investigating blocked attempts can still uncover related problems.
+
+### Follow the warning through the decision
+
+[Governance signal attrition](concepts/governance-signal-attrition.md) measures where a warning ceases to receive attention. The 94% loss between initial flagging and presentation is a stage-specific result. It cannot tell us how many harms occurred or whether all 534 exclusions were mistakes. The key question for a second line of protection is how often it catches consequential events the first line missed while intervention is still possible.
+
+Two explanations call for different remedies. A [corrective information bottleneck](concepts/corrective-information-bottleneck.md) predicts that decisions deteriorate as routine alerts compete for scarce attention. [Governance compression loss](concepts/governance-compression-loss.md) predicts that even an unhurried reviewer may miss an exception when a summary removes the deciding fact. METR examined twelve dropped examples in detail. Its observations about grouping justify testing this mechanism, but cannot establish its prevalence across all exclusions.
+
+[Control-plane independence](concepts/control-plane-independence.md) asks a further question. Even if the warning survives, can someone outside the activity under review obtain trustworthy evidence, exercise authority and confirm the result? A reviewer who sees the problem after an irreversible commitment can document it, but the institution must account separately for prevention, containment and remedy.
+
+### Implications for optimal governance across the corrective loop
+
+Compare ordinary review, a summary preserving unresolved exceptions, and independent sampling of excluded events. Test each at normal and elevated workloads with equal reviewer hours. Use independently adjudicated cases and known deadlines. Include valid activity so a system cannot score well simply by stopping everything.
+
+| Stage | Evidence to retain |
+| --- | --- |
+| Observation and detection | Eligible events, records captured, events sampled and material warnings detected |
+| Preservation and transmission | Warnings retained with the deciding facts intact and delivered to an authorized reviewer |
+| Comprehension and authority | Correct interpretation, available powers and the decision actually taken |
+| Timely intervention | Consequential events missed by prevention but stopped before effect, plus legitimate actions wrongly stopped |
+| Closure | Verified recovery, remedies delivered and remaining exposure after the deadline |
+| Renewal | Performance on fixed challenges and newly representative cases after changes in capability, staffing or rules |
+
+Count unique events across overlapping controls. Report each stage against its eligible population and the final result against all independently established events requiring action. If independent sampling discovers a miss too late, count a learning opportunity and assess recovery separately. Prefer the least burdensome arrangement that preserves rights and timely protection. If fuller summaries increase review delay enough to worsen outcomes, greater detail has failed the test.
+
+METR described wider blocking coverage than in its February pilot but less confidence that agents lacked the ability to overcome controls. This motivates a test of [relative containment degradation](concepts/gradient.md#relative-containment-degradation). A measured decline requires comparable challenges, deadlines and evidence about current exposure. Neither the February comparison nor the two differently designed test rounds establish the sign of the Governability Gradient.
 
 ## Cross-case comparisons
 
