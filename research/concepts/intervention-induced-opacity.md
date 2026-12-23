@@ -1,0 +1,11 @@
+# Intervention-induced opacity
+
+A safeguard can make the same observation harder to interpret. If a training exercise sometimes explicitly invites shortcuts, a monitor that sees a shortcut without the exercise instructions may mistake compliance for misconduct or dismiss a genuine violation.
+
+[Anthropic reports](https://alignment.anthropic.com/training/interventions/) that a general training prompt intended to limit the spread of reward hacking sometimes confused monitors and staff. The company removed the general prompt after seeing limited benefit in production training. Some local uses remained.
+
+## Practical check
+
+Give independent reviewers matched examples with and without the intervention. Measure missed violations, false alarms, disagreement and time to resolution against known outcomes. Then restore the missing context and repeat. If interpretation recovers, improve the record before discarding a useful safeguard. Compare any remaining cost with the harm prevented.
+
+[Stability and opacity](stability.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Concept index](README.md)

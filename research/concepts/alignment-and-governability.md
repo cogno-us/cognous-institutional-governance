@@ -1,0 +1,11 @@
+# Alignment and governability
+
+Alignment describes how reliably behavior follows specified objectives and principles under given conditions. Governability describes whether legitimate decision makers can inspect, challenge, enforce and revise those objectives and correct the consequences of acting on them.
+
+A benefits system can apply an outdated rule faithfully while leaving claimants unable to appeal. Another system may frequently propose incorrect denials, yet an independent check can prevent those denials from taking effect. Record both the quality of the proposal and the fate of the person affected.
+
+## Practical check
+
+Run two exercises. First, hold the rule fixed and test compliance in familiar and unfamiliar situations. Then withdraw the rule while a decision is pending. Can an authorized reviewer stop the decision, identify earlier affected claims and secure remedies before the deadline? Report initial errors, successful interventions and unresolved harms separately.
+
+[Normative transfer limits](normative-transfer-limits.md) · [Conditions for meaningful control](control.md) · [Optimal governance](optimal.md) · [Concept index](README.md)
