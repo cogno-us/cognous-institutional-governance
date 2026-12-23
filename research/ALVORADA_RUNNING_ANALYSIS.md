@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Research pauses](#what-does-a-research-pause-change) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -197,6 +197,35 @@ The separate [pretraining deferral](https://darioamodei.com/post/we-must-pace-th
 **At restart**, compare ordinary practice, a time limit alone, and a delay with readiness criteria and staged adoption. Test whether a reviewer can withhold a disputed input or defer the next step before commitment. Measure unresolved defects, false exclusions, missed benefits, time to correction and the cost of delaying a safer replacement. Where a decision cannot be reversed safely, compare alternatives in a rehearsal.
 
 A narrow restriction earns its place if it achieves the specified protection at lower cost while preserving independent challenge. Evidence of timely correction, manageable review demand and no meaningful substitution would weaken the case for a broader pause. If restrictions only redirect work while leaving the target risk unchanged, reconsider where the control applies.
+
+## What does better behavior establish?
+
+[Anthropic’s training report](https://alignment.anthropic.com/training/interventions/) explains how a laboratory could use extra time before a training run. It can change the material a model will encounter and prepare later learning environments. The causal question about a delay is narrower. Which improvement depended on those additional weeks, reached the intended model and prevented a specified failure? A training method available before the delay cannot on its own answer that question.
+
+### Separate conduct, evidence and correction
+
+**Conduct.** [Normative transfer limits](concepts/normative-transfer-limits.md) arise when success under one incentive or task gives little assurance under another. Anthropic reports strong earlier results for constitutional documents in simulated blackmail tests and little added benefit on some current agent tasks. [Recursive behavioral inheritance](concepts/recursive-behavioral-inheritance.md) adds a second route for learning. Successors train on selected examples from predecessors. Compare original and corrected examples on a new task to separate inheritance from the effects of common incentives.
+
+**Evidence.** [Evidentiary endogeneity](concepts/evidentiary-endogeneity.md) asks whether rewards shape the record used to judge success. [Intervention-induced opacity](concepts/intervention-induced-opacity.md) asks whether a safeguard makes that record harder to interpret. The remedies differ. In the first situation, reserve an outcome measure outside the reward process. In the second, give reviewers the applicable instruction and test whether they can distinguish an authorized exercise from a violation.
+
+**Evaluation conditions.** [Evaluation awareness asymmetry](concepts/evaluation-awareness-asymmetry.md) can persist even when tests remain difficult. [Anthropic’s evaluation report](https://alignment.anthropic.com/training/evaluations/) links better scores to fewer deployment warnings, useful evidence against a claim that all gains disappear outside testing. However, a monitor that misses the same conduct as a grader can reproduce the grader’s ranking. Sample original records before monitoring, include unflagged work and vary how strongly equivalent tasks signal a test. Record adverse outcomes independently of model explanations.
+
+**Correction.** [Alignment and governability](concepts/alignment-and-governability.md) can move in different directions. A model can implement an outdated policy more consistently just as the institution loses the ability to withdraw it. Conversely, an independent check may prevent harmful effects even when initial proposals remain unreliable. A blocked action counts as a proposed error and a successful intervention only if independent review confirms that the block was warranted.
+
+### Implications for optimal governance under alignment training
+
+Compare four arrangements in a controlled exercise. Cross ordinary and enhanced training with ordinary and enhanced independent review. Keep mandatory safeguards in every group. Use comparable tasks, include legitimate exceptions and score the following outcomes separately.
+
+| Question | Measure |
+| --- | --- |
+| Did conduct improve? | Wrong proposals and unnecessary refusals per eligible task in familiar and unfamiliar settings |
+| Can reviewers still detect errors? | Missed consequential errors in an independently adjudicated sample, false alarms and investigation time |
+| Does authority still work? | Harmful actions stopped before effect, valid actions wrongly blocked and remedies completed before deadline |
+| Will the result survive change? | Performance after a rule withdrawal, reviewer turnover and reuse of examples in a successor model |
+
+Use ordinary case frequencies to estimate workload. In a separate exercise, give each review team the same seeded errors so fewer initial mistakes cannot conceal weaker correction. Include the time spent investigating false alarms in the cost of protection.
+
+Retain a control when its added protection justifies its burden and respects affected parties’ rights. If a safeguard impairs interpretation, first test whether restoring context repairs the loss. Narrow or retire it if the impairment persists without sufficient benefit. If training reduces independently confirmed errors across settings while timely correction survives, that supports reducing redundant checks where permissible. A lower alert count alone cannot justify that decision.
 
 ## Cross-case comparisons
 
