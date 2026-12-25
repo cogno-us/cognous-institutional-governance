@@ -12,8 +12,10 @@ An organization can delegate the production of evidence, the framing of options 
 | 6 Agenda | Deciding what to ask | Independent question formation |
 | 7 Institutional learning | Deciding whether to continue | An outside review |
 
+When a team proposes an objective during execution, distinguish permission to investigate it from permission to adopt it. Record who can redirect the team, who can approve new commitments and how a change reaches every delegate. Test whether a successor can tell an approved change from an informal endorsement.
+
 ## Practical check
 
 Name which rung changed and who can reclaim it. Check whether the person refusing a recommendation can generate a viable alternative without the same system.
 
-[Agenda-setting power](agenda.md) · [Authority substitution](substitution.md) · [Concept index](README.md)
+[Agenda-setting power](agenda.md) · [Authority substitution](substitution.md) · [Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md) · [Concept index](README.md)

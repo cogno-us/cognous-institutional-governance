@@ -6,8 +6,12 @@ Consider a request to remove duplicate applications. Two submissions share a nam
 
 Discretion can be delegated deliberately. The problem arises when permission to implement a rule is taken to include permission to decide whose interests the rule protects.
 
+## Endogenous objective formation
+
+An implementer can discover a new end while selecting a means. A team asked to test a prototype may start maintaining a service for new users. Ask what now counts as success, who benefits and which obligations persist. A new method may fit the existing mandate. A new service may require a separate decision.
+
 ## Practical check
 
 Ask two implementers to produce materially different outcomes that satisfy the same instructions and tests. For each difference affecting rights, cost or reversibility, identify the rule or person authorized to resolve it. If authority is unclear, keep the alternatives reversible and obtain a decision before either affects users. Agreement between implementers may reflect a shared default.
 
-[Authority and custody](authority.md) · [Decision comprehension](decision-comprehension.md) · [Governable abstraction](abstraction.md) · [Concept index](README.md)
+[Authority and custody](authority.md) · [Decision comprehension](decision-comprehension.md) · [Governable abstraction](abstraction.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Concept index](README.md)
