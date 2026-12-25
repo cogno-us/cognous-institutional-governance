@@ -1,6 +1,6 @@
 # How institutions retain the ability to correct AI-assisted decisions
 
-**Alvorada research synthesis · 22 December 2026**
+**Alvorada research synthesis · 24 December 2026**
 
 An institution can improve today's decisions while weakening its ability to recognize tomorrow's mistakes. Consider a team that automates the first draft of every contract. Senior lawyers may catch more errors per hour. Junior lawyers may lose the practice of deciding which terms matter. Both effects are possible. To tell whether the change worked, measure the quality of signed contracts today and ask a successor to identify an unfamiliar risk months later.
 
@@ -60,6 +60,7 @@ The [Alvorada case register](ALVORADA_AUTHORITY_CASES.md) illustrates how the po
 
 | Decision | What a reviewer needs to establish |
 |---|---|
+| A user directs an experimental agent team (C31, OpenAI EIM-1) | Did the user have authority to change the approved operating conditions? Assess the value and scope of exploratory work separately from permission to change safeguards. |
 | A laboratory screens agent actions and reviews warnings (C30, METR at Anthropic) | Of the consequential events that prevention missed, which reached someone who could still intervene? Every injected example human reviewers flagged had already been blocked. |
 | A laboratory changes behavior through training (C29, Anthropic) | Do better scores predict fewer independently verified failures, and can an authorized reviewer still stop a harmful action when training falls short? |
 | A laboratory delays use of its newest model (C28, Anthropic) | Did research move to other routes, and could the laboratory trace restricted results before training? Lower direct use alone cannot establish an overall slowdown. |
@@ -94,6 +95,6 @@ In a simulated workflow, independently vary **verification effectiveness**, **co
 
 ## Evidence limits and practical implications
 
-The 80 sampled narratives and 30 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons and technical demonstrations. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
+The 80 sampled narratives and 31 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons and technical demonstrations. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
 
 For the contract team, the practical decision is whether to keep, change or retire a review step. Track errors in signed contracts, the time required to correct them and the ability of junior lawyers to recognize unfamiliar risks without assistance. If a simpler workflow preserves all three outcomes at lower cost, that is evidence for retiring the redundant step. If quality holds only while the original senior lawyers remain available, the institution has a succession problem.

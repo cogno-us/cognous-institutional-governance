@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 119 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 124 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -47,6 +47,12 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 ## What changes when software becomes faster to build than to plan?
 
 [Software singularity](software-singularity.md) · [Specification discretion](specification-discretion.md) · [Planning horizon divergence](planning-horizon-divergence.md) · [Infrastructure recursion](infrastructure-recursion.md)
+
+## How can a team explore while remaining under direction?
+
+[Instruction–authority conflation](instruction-authority-conflation.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md)
+
+[Emergent collective organization](emergent-collective-organization.md) · [Emergent communicative opacity](emergent-communicative-opacity.md)
 
 ## What does delegation change?
 

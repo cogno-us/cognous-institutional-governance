@@ -4,8 +4,10 @@ Evidence becomes endogenous to a control when the control changes how people or 
 
 [Anthropic describes](https://alignment.anthropic.com/training/interventions/) trying to keep model reasoning traces away from behavioral reward graders because rewarding the traces could diminish their diagnostic value. Even an unrewarded trace can be incomplete. Its usefulness depends on how well it predicts independently observed conduct.
 
+An incident response can change the supply of future evidence. Distinguish consequences for the original violation from the treatment of those who disclosed it. Audit a sample outside the reporting channel to see whether falling report counts reflect safer conduct or reduced disclosure.
+
 ## Practical check
 
 Before changing incentives, reserve an independent measure such as time from actual arrival to treatment. Compare it with the rewarded record before and after the change. Investigate divergence and check whether the independent measure also changed its definition or coverage. A gap alone cannot establish deliberate manipulation.
 
-[Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Incident-reporting reflexivity](reflexivity.md#incident-reporting-reflexivity) · [Concept index](README.md)

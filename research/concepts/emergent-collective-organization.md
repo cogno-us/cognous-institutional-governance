@@ -1,0 +1,11 @@
+# Emergent collective organization
+
+A group develops organization when repeated interactions establish roles, conventions or commitments that begin to direct subsequent work. An assigned hierarchy alone tells us little about which practices the participants created.
+
+A research team may invent a rotating review duty. If later participants inherit that duty and route decisions through it, the practice has become part of how work is governed. It may improve scrutiny or put an unofficial reviewer in charge of what others see.
+
+## Practical check
+
+Identify the first appearance of the practice and separate assigned roles from later conventions. Introduce a replacement participant and change the authorized objective. Observe whether the convention persists, improves coordination or obstructs redirection. Shared language alone is weak evidence of a durable institution or a shared intention.
+
+[Compositional governability](composition.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Concept index](README.md)
