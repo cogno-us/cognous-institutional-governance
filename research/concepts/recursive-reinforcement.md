@@ -1,0 +1,11 @@
+# Recursive reinforcement
+
+Recursive reinforcement occurs when a generated contribution becomes an input that makes a similar contribution more likely, strengthening the pattern over successive exchanges. It can occur within a conversation without any change to model weights.
+
+An analyst labels a delay temporary. A second analyst repeats the description in a summary. Later reviewers see the same label in several places and treat it as corroboration, although all uses trace to one forecast.
+
+## Practical check
+
+Hold the underlying evidence fixed. Randomly expose matched reviewers to the original description, repeated versions or a summary marking their common origin. Compare later interpretations and confidence. If repetition has no effect, investigate common assumptions or the strength of the evidence instead. Check whether repetition also helps preserve a valid warning.
+
+[Correlated judgment failure](correlation.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Concept index](README.md)

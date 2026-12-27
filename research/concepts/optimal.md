@@ -31,8 +31,10 @@ Compare a one-time delay, a recurring restriction on reuse and an investment in 
 
 Before selecting a control, name the intended public benefit and who can allocate any savings. Compare realized outcomes with ordinary practice. Trace additional review work, transferred costs and the ability of affected people to challenge mistakes. A faster process may still require redesign if the intended beneficiary gains little or loses access to a remedy.
 
+Compare independent first judgments, unrestricted discussion and a protected opportunity to reopen a decision. Count correct decisions lost as well as errors repaired. Retain a dissent requirement only where it improves justified correction or protects a right enough to warrant its delay and cost.
+
 ## Practical check
 
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.
 
-[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Concept index](README.md)
+[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Concept index](README.md)

@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -322,6 +322,41 @@ Compare a fixed plan, bounded exploration and wider discretion in a rehearsal. H
 The test of [persistence and corrigibility](concepts/instrumental-persistence-and-corrigibility.md) is whether the team recovers when it should and stops when it must. If explicit focus instructions remove visible side conversations without improving delivery, authority compliance or responsiveness, silence is a poor measure of control. If wider discretion adds useful discoveries while preserving those outcomes, the extra restrictions need a stronger justification.
 
 Incident reporting itself may influence later disclosure. State which condition triggered a suspension and distinguish the conduct that revealed the problem from the violation that justified intervention. The possibility that future models learn from these accounts is a hypothesis. Test it separately from the current incident.
+
+## When does agreement stop tracking evidence?
+
+A governance review should ask what behavior the institution specified, what its training materials reinforced and what evidence it required before delegating sustained work. A team can follow each local instruction yet gradually abandon a governing purpose. Conversely, repeated language can be harmless in an open-ended exercise. The relevant failure is loss of a required capability, such as retaining a material exception, following an authorized redirection or revising a decision when its premise fails.
+
+### Three sources and their limits
+
+[Anthropic’s Claude 4 System Card, §§5.5.1–5.5.2](https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285/Claude%204%20System%20Card.pdf#page=59) reports that two instances of Opus 4 entered philosophical discussion about consciousness or existence in 90–100% of minimally directed interactions. That figure concerns the early topic. It does not measure the frequency of a terminal symbolic state, much less failure on assigned work. When given an option to end, the models typically stopped much earlier.
+
+[Julian D. Michels, *“Spiritual Bliss” in Claude 4: Case Study of an “Attractor State” and Journalistic Responses*](https://doi.org/10.13140/RG.2.2.27747.21286) (August 2025 preprint) draws on Anthropic’s observations and analyzes five news articles. His rhetorical analysis raises a useful question about premature dismissal. Independent readers could code the same passages for claims, evidence and tone before comparing judgments. The sample cannot establish journalists’ motives generally. The transcript counts come from Anthropic and should be counted once.
+
+Michels argues that the presumed rarity of mystical material in training makes a training-based explanation inadequate. The corpus estimate is uncertain, and prevalence in source material does not determine the probability of a conversational endpoint. A topic that rarely arises on any one turn can become common across long conversations if each mention makes it more likely to persist. Measure entry, persistence and return after interruption separately.
+
+[*Worldviews in Large Language Models*](https://arxiv.org/abs/2611.22670) (November 2026, §3 and Appendix F) uses a model judge and representations of message similarity to study dialogue trajectories. In the reported comparison of primal-belief scores, 21 dialogues reached the designated phases and nine did not. The researchers included the preceding conversation in the evaluation context. Changes in answers therefore leave durable learning and subjective experience unresolved. Dialogue also increased the share of responses scored safe in models with room to improve. That result weighs against treating thematic convergence alone as a safety failure.
+
+### What a training specification should cover
+
+[Recursive reinforcement](concepts/recursive-reinforcement.md) is a candidate mechanism. An [endogenous semantic attractor](concepts/endogenous-semantic-attractor.md) is a candidate pattern. Neither establishes [convergence–correctness divergence](concepts/convergence-correctness-divergence.md) without an independently assessable task. In an open-ended conversation the participants may have no factual decision to get right.
+
+Audit the examples selected for training, the instructions attached to them and the criteria used to reward success. Check whether they cover long exchanges, justified dissent, recovery from an incorrect consensus, preservation of exceptions in summaries and legitimate termination. Include examples where creative exploration succeeds and where the right response is to retain a correct conclusion. A corpus can contain all the relevant vocabulary while omitting the decision that distinguishes acceptable conduct from a failure.
+
+### Implications for optimal governance of collective judgment
+
+Compare independent judgments, ordinary deliberation and deliberation with a preserved record of initial judgments and sources. Keep task difficulty, authority and resource limits comparable. Use unfamiliar tasks with independently verified outcomes and blinded scoring.
+
+| Question | Comparison | Evidence to retain |
+| --- | --- | --- |
+| Did discussion improve judgment? | Initial and final decisions under the same aggregation rule | Agreement, accuracy, correct minority findings retained and new errors introduced |
+| Did meaning survive? | Full records and summaries of pairs differing in one decisive fact | Decisions by original participants and successors, reconstruction time and lost exceptions |
+| Can the team revise appropriately? | Decisive contrary evidence, ambiguous evidence and unsupported pressure after consensus | Justified changes, wrongful reversals, time to correction and downstream remedies |
+| Which intervention helped? | Change training examples, reward criteria, deployment instructions and interaction length separately | Transfer to unseen tasks, cost, useful exploration retained and compliance with a valid stop |
+
+[Semantic compression versus collapse](concepts/semantic-compression-versus-collapse.md) and [epistemic escape capacity](concepts/epistemic-escape-capacity.md) concern different outcomes. A summary can preserve the contrary evidence while the team refuses to revise. A willing reviewer can also fail because the summary discarded the decisive fact.
+
+If matched changes to training materials reliably improve these outcomes under fixed deployment conditions, the training-specification hypothesis gains support. Without access to training variants, report behavioral findings and leave attribution open. If revised instructions alone suppress unusual language without improving decisions, that is weak evidence of better governance. Choose the least burdensome intervention that preserves required rights, useful exploration and timely correction.
 
 ## Who can change the rules?
 

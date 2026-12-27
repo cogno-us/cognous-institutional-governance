@@ -86,6 +86,8 @@ These design proposals draw on Herbert Simon’s work on separating complex syst
 
 [Neil Lawrence’s discussion of discovery and education](https://www.youtube.com/watch?v=mDoponmpoS4&t=708s) adds a test of institutional purpose. Can a successor explain a new finding, identify its limits and use it to challenge a decision? Track who receives the benefit of faster work and who bears the cost of correcting an error. More findings, broader understanding and better services can develop at different rates.
 
+In a multi-agent review, record independent judgments before discussion. Check whether agreement rises while accuracy falls, whether summaries retain decisive exceptions and whether justified corrections reach the final decision. Audit training examples and rewards for these duties. An unusual conversational pattern alone cannot identify a training defect.
+
 ## The most informative next test
 
 A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.

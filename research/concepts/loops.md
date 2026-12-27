@@ -13,8 +13,10 @@ Follow one warning through evidence, rules and action. Check speed, fidelity, in
 
 The activity under review can help produce better oversight. For example, research tools may help redesign the tests applied to later tools. Trace whether those changes uncover unfamiliar errors in time for effective intervention. Include the work of independently validating each new test in the cost of correction.
 
+Test the loop after agreement forms. Change a decisive fact and trace whether the revision reaches the operative decision. Repeat with an immaterial objection. A loop can transmit a correction faithfully yet lack a reliable way to decide when one is warranted.
+
 ## Practical check
 
 Reconstruct the earliest reliable signal and the last effective intervention. Ask who could revise a factual premise, retire an obsolete rule or halt an action. Evaluate regeneration across episodes and closure at the endpoint.
 
-[Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Concept index](README.md)
+[Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Concept index](README.md)

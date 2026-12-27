@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 138 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 143 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -89,6 +89,12 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Apprenticeship paradox](apprenticeship.md) · [Regeneration of competence](regeneration.md) · [Functions of friction and functional displacement](friction.md) · [Automation debts](debt.md)
 
 [Manufactured consent](consent.md) · [Influence before approval](influence.md) · [Personality and reliance](personality.md)
+
+## When does agreement stop tracking evidence?
+
+[Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md)
+
+[Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Epistemic escape capacity](epistemic-escape-capacity.md)
 
 ## How do local choices combine?
 
