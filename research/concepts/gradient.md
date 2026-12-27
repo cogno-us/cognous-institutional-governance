@@ -23,8 +23,22 @@ Containment can improve against a fixed challenge while covering a smaller share
 
 Keep a fixed comparison set and a changing set representative of current exposure. Report performance on each, with separate results by severity. [METR’s comparison of two assessments at Anthropic](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) motivates this distinction. Wider classifier coverage and less confidence in containment warrant retesting. The assessments lack the matched measurements needed to calculate a gradient.
 
+## Whose capacity changes?
+
+Track five perspectives separately. They overlap and cannot be added into one score.
+
+| Perspective | Example of a matched comparison |
+| --- | --- |
+| Technical | Consequential faults corrected before effect among faults requiring correction |
+| Organizational | Delegated operations stopped on time among those subject to valid cancellation |
+| Epistemic | Material claims independently checked before reliance among claims requiring review |
+| Democratic | Affected groups able to put alternatives to a decision before commitment among groups entitled to do so |
+| Constitutional | Eligible challenges to the allocation of authority receiving an enforceable disposition within the review period |
+
+These are possible coverage indicators. Estimate a rate only across comparable periods with defensible denominators. When constitutional changes are rare, reconstruct the decision history and report missing routes directly. A gain in technical control cannot compensate for the loss of a protected right.
+
 ## Practical check
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Concept index](README.md)

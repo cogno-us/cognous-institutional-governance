@@ -1,0 +1,18 @@
+# Constitutive participation
+
+People participate in forming an institution when they can shape its objectives, rules or distribution of authority while alternatives remain open. The same person may hold several different powers.
+
+| Form | What a worker can do about a scheduling system |
+| --- | --- |
+| Informational | Learn how shifts are assigned |
+| Consultative | Comment on a proposed roster |
+| Corrective | Challenge an unsafe assignment |
+| Constitutive | Help set the staffing objective, minimum rest rule or authority to revise it |
+
+[Onur Bakiner, *Governing AI: A Primer*](https://doi.org/10.1017/9781009738347) (2026, pp. 159–163) argues for involving workers and affected communities in technology design. The distinctions above help test what that involvement permits.
+
+## Practical check
+
+Trace a proposal from a group bearing the costs. Could it introduce an alternative before procurement, obtain the evidence needed to defend it and require a reasoned disposition? Identify who could amend the rule, how dissent was preserved and who could reopen the choice. A rejected proposal can receive fair consideration. Attendance alone shows little about influence.
+
+[Agenda-setting power](agenda.md) · [Legitimacy and dissent](legitimacy.md) · [Optimal governance](optimal.md) · [Concept index](README.md)

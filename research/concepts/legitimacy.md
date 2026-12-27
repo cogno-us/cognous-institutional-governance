@@ -2,8 +2,10 @@
 
 Public acceptance, lawful authority and effective contest are different observations. Resistance can reveal burdens that an aggregate productivity measure misses. Disagreement alone cannot establish illegitimacy.
 
+Ask when affected people could first influence the decision. A fair appeal may repair an outcome while leaving the original objective outside public challenge. Document who represented nonusers, who could propose an alternative and what happened to objections before the design was fixed.
+
 ## Practical check
 
 Trace representation, reasons, burdens and routes to remedy. Check whether an affected minority can obtain review even when the majority approves.
 
-[Rights and remedies](rights.md) · [Access and oversight](access.md) · [Concept index](README.md)
+[Rights and remedies](rights.md) · [Access and oversight](access.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)

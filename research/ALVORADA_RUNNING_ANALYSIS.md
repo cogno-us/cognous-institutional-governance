@@ -1,10 +1,10 @@
 # Alvorada running analysis
 
-**Institutional control of AI-assisted decisions · 24 December 2026**
+**Institutional control of AI-assisted decisions · 27 December 2026**
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Democratic authority](#who-can-change-the-rules) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -287,6 +287,40 @@ Compare a fixed plan, bounded exploration and wider discretion in a rehearsal. H
 The test of [persistence and corrigibility](concepts/instrumental-persistence-and-corrigibility.md) is whether the team recovers when it should and stops when it must. If explicit focus instructions remove visible side conversations without improving delivery, authority compliance or responsiveness, silence is a poor measure of control. If wider discretion adds useful discoveries while preserving those outcomes, the extra restrictions need a stronger justification.
 
 Incident reporting itself may influence later disclosure. State which condition triggered a suspension and distinguish the conduct that revealed the problem from the violation that justified intervention. The possibility that future models learn from these accounts is a hypothesis. Test it separately from the current incident.
+
+## Who can change the rules?
+
+[Onur Bakiner, *Governing AI: A Primer*](https://doi.org/10.1017/9781009738347) (Cambridge University Press, 2026) compares technical safeguards, corporate self-regulation and legal regulation. His methods combine quantitative and qualitative analysis of scholarship, media coverage and institutional records (pp. 5–6). The examples illuminate differences in authority. They do not estimate how often one governance model outperforms another.
+
+### Correcting an outcome and changing its cause
+
+Bakiner reports that Meta’s Oversight Board overturned 81 of the 100 single-issue decisions it resolved from January 2021 through April 2025. He distinguishes Meta’s commitment to comply with individual content rulings from its discretion over policy recommendations. He also describes recommendations that Meta declined to follow (pp. 103–106). The selected appeals provide neither a platform-wide error rate nor evidence that the underlying rules improved.
+
+[Structural correction](concepts/structural-correction.md) therefore requires a separate inquiry. Did the individual receive a remedy? Did the organization change the mechanism generating similar decisions? Could those affected challenge the objective that mechanism serves? Each answer needs its own evidence and may involve a different authority.
+
+Bakiner also describes Meta’s dissolution of two internal teams and argues for operational and financial autonomy for oversight bodies (pp. 106, 166). [Corrective institution survivability](concepts/corrective-institution-survivability.md) extends that argument over time. Trace the fate of staff, records, pending cases and enforcement powers after a contested ruling or reorganization. A successor may preserve the function. The sequence of events alone cannot identify the motive for restructuring.
+
+### Participation before commitments become difficult to reverse
+
+Bakiner argues that workers and communities affected by AI should help shape its design and direction, including people outside the producing firm (pp. 159–163, 166–168). This is a normative position. Whether a particular arrangement improves decisions, redistributes power or introduces delay requires separate evaluation.
+
+[Constitutive participation](concepts/constitutive-participation.md) asks whether affected parties can put an alternative objective on the agenda while it remains feasible. [Asymmetric governability](concepts/asymmetric-governability.md) asks whether a gain in institutional direction coincides with a loss of practical challenge in the opposite direction. Consider a scheduling system that fills shifts faster while eliminating the only opportunity to raise unsafe assignments before work begins. The same change could improve both outcomes if it creates an effective urgent review route.
+
+### Implications for optimal governance and democratic authority
+
+Determine who may set the objective before optimizing for it. Establish minimum rights to information, challenge and remedy. Keep technical reliability, organizational control, independent understanding, democratic influence and constitutional revision visible separately. Report changes for the institution and each materially affected group. Where comparable measures are unavailable, preserve the evidence gap instead of assigning a score.
+
+Compare three designs in a rehearsal of a proposed workplace scheduling change. Retain the same protections in every design.
+
+| Design | What changes | What to observe |
+| --- | --- | --- |
+| Ordinary review | Existing management proposal and appeal process | Staffing quality, errors, timely remedies and recurrence |
+| Early consultation | Workers can comment before procurement | Which objections receive reasons and which operating decisions change |
+| Shared rule formation | Representatives can propose objectives and require a decision on alternatives before commitment | Which options enter consideration, whose burdens change and whether dissent can reopen a rule |
+
+Hold staffing needs and safety constraints constant. Count participant time, delays, rework, missed objections and the distribution of undesirable shifts. Include temporary workers and those who cannot attend. Test a disputed finding again after budget renewal or leadership turnover.
+
+If early participation changes no feasible choice, examine whether representatives lacked authority, already agreed with the proposal or faced participation costs. If a less burdensome process preserves the same rights, influence and outcomes, prefer it. Where participation is itself a protected right, productivity gains cannot justify its removal.
 
 ## Cross-case comparisons
 
