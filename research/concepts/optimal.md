@@ -19,8 +19,12 @@ Compare keeping, adding, moving and retiring controls. Establish rights and feas
 
 Authorize reversible inquiry within a stated purpose, time and resource budget. Specify what may be delegated and retained. Require a new decision before changing beneficiaries, crossing an access boundary or making an external commitment beyond that grant. Compare the value of discoveries with displaced work and the cost of delay. Preserve a way to stop the entire activity, including tasks already delegated.
 
+## Who can revise the objective?
+
+Identify rights that every feasible arrangement must preserve. Compare how each option distributes the power to propose objectives, challenge evidence, stop an action and reopen the governing rule. Record the time and cost imposed on participants, including absent groups. A fast decision that forecloses a required challenge falls outside the acceptable set. Among the remaining options, test whether earlier participation reduces later rework or improves outcomes enough to justify the burden.
+
 ## Practical check
 
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.
 
-[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Concept index](README.md)
+[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Concept index](README.md)

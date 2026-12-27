@@ -10,8 +10,10 @@ The Index is a proposed knowledge system that should preserve how a claim was re
 | 4 | Inquiry | Why the question was asked and what else was considered |
 | 5 | Trajectory | How inquiries changed later inquiry |
 
+Selection and retrieval shape whose proposals become visible. Give affected contributors a way to challenge omission, preserve a conflicting interpretation and obtain review outside the original editorial decision. Test whether a minority account remains discoverable after a taxonomy change and whether a correction reaches summaries derived from it.
+
 ## Practical check
 
 Give a successor a disputed forecast. Compare document search with a record of claims, assumptions, audiences, actions, outcomes and corrections. Measure changed judgment and effort. Test the ability to challenge the indexer too.
 
-[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Concept index](README.md)
+[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)

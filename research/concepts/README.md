@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 124 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 128 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -13,6 +13,12 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Authority substitution](substitution.md) · [Relational governability](relational.md) · [S43](s43.md) · [Agency Preservation Invariant](preservation.md)
 
 [Human agency](agency.md) · [Control-plane independence](control-plane-independence.md)
+
+## Who can shape the rules and keep correction possible?
+
+[Asymmetric governability](asymmetric-governability.md) · [Constitutive participation](constitutive-participation.md)
+
+[Corrective institution survivability](corrective-institution-survivability.md) · [Structural correction](structural-correction.md)
 
 ## How can correction be measured?
 

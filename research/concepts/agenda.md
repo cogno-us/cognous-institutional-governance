@@ -9,8 +9,10 @@ Power can move upstream of approval. A system may choose which problems enter co
 | 3 | Formulating problems | Shapes what it notices |
 | 4 | Forming objectives | Shapes what it wants |
 
+Locate the last point at which an alternative could enter the decision at reasonable cost. Compare the options available to sponsors and affected groups at that date. A consultation after the contract is signed may still change implementation while leaving the objective beyond reach.
+
 ## Practical check
 
 Compare unconstrained proposals with a preselected menu. Invite an independent group to frame the task first. Record valuable omitted alternatives and whether an outsider can reopen the objective.
 
-[Improving inquiry](inquiry.md) · [Influence before approval](influence.md) · [Concept index](README.md)
+[Improving inquiry](inquiry.md) · [Influence before approval](influence.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)

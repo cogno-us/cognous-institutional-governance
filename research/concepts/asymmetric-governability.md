@@ -1,0 +1,11 @@
+# Asymmetric governability
+
+Governability changes asymmetrically when one party becomes better able to direct another while the second loses practical power to challenge or change the first party’s decisions. A longstanding difference in authority alone does not demonstrate this change.
+
+A scheduling system lets a hospital reassign staff in minutes. If the same change removes a route for nurses to contest unsafe staffing before a shift starts, managerial control rises while timely challenge declines. Both could improve if the system also makes urgent objections easier to resolve.
+
+## Practical check
+
+Compare matched shifts before and after deployment. Count required staffing changes completed on time and independently identified safety concerns that staff could obtain a ruling on before the shift. Include people unable to file an objection. Check staffing levels and workload before attributing either change to the system. Report the two directions separately.
+
+[Relational governability](relational.md) · [Governability Gradient](gradient.md) · [Asymmetric reversibility](asymmetry.md) · [Concept index](README.md)

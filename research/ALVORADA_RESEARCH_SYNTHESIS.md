@@ -1,6 +1,6 @@
 # How institutions retain the ability to correct AI-assisted decisions
 
-**Alvorada research synthesis · 24 December 2026**
+**Alvorada research synthesis · 27 December 2026**
 
 An institution can improve today's decisions while weakening its ability to recognize tomorrow's mistakes. Consider a team that automates the first draft of every contract. Senior lawyers may catch more errors per hour. Junior lawyers may lose the practice of deciding which terms matter. Both effects are possible. To tell whether the change worked, measure the quality of signed contracts today and ask a successor to identify an unfamiliar risk months later.
 
@@ -71,6 +71,8 @@ The [Alvorada case register](ALVORADA_AUTHORITY_CASES.md) illustrates how the po
 | A platform closes an account following a warning (C23, Tumbler Ridge) | What did reviewers know at the time, and what evidence showed the concern had been addressed? Whether another intervention could have prevented the harm remains unresolved. |
 
 ## Designing for correction under pressure
+
+Who can change the objective before it becomes costly to revise? [Onur Bakiner, *Governing AI: A Primer*](https://doi.org/10.1017/9781009738347) (2026, pp. 103–106, 159–166) distinguishes the reach of individual rulings from influence over policy and argues for participation in technology design. Follow a disputed decision in both directions. Check whether the institution can enforce its rule and whether affected people can change that rule, obtain a remedy and retain an independent forum after a contested finding.
 
 | Design question | Practical response | Failure to watch for |
 |---|---|---|
