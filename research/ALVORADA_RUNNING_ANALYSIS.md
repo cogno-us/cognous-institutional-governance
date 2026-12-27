@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Democratic authority](#who-can-change-the-rules) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Democratic authority](#who-can-change-the-rules) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -174,6 +174,41 @@ Track five changes over the same review periods. Preserve the units and report m
 At each expansion, compare ordinary review with independent sampling and a maintained fallback. Test them separately and together at comparable cost. Ask whether an independent reviewer detects a shared mistake before commitment and whether an authorized successor can suspend the affected process while preserving minimum service.
 
 If replacement tests arrive in time, independent reviewers catch at least as many consequential errors and withdrawal remains feasible, faster development is compatible with sustained governability. If either challenge or withdrawal fails, identify the lost function before adding controls. A better benchmark cannot restore a retired service channel.
+
+## Can correction improve as research accelerates?
+
+Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti and Peter McCrory model how improved AI tools contribute to subsequent AI research in [*Recursive Self-Improvement and the Pace of AI Progress*](https://www.anthropic.com/research/working-papers/2026-04) (Anthropic Institute Working Paper 2026-04, December 10, 2026). The mechanism can operate while humans direct research. It requires no assumption of autonomous goal formation.
+
+### What the economic model supports
+
+In the paper’s simplified formulation, the feedback ratio is $\lambda s_K \theta / \beta$. Returns to research inputs, the elasticity of research output with respect to compute and progress on hard-to-improve tasks determine the numerator. Rising difficulty of finding ideas supplies the opposing force. Under the model’s assumptions, a ratio above one permits explosive growth. An observed acceleration can also precede a transition to a steadier pace. Uneven progress on essential tasks can slow the whole process.
+
+The authors use Anthropic’s version of the Epoch Capabilities Index (AECI). In the two main grids, 69% of 216 baseline scenarios reach 300 by the end of 2028. The share ranges from 39% to 96% when the estimated historical acceleration is varied across its confidence interval. These are counts over chosen assumptions, not probabilities. The separate uneven-progress examples illustrate a further source of uncertainty. Benchmark selection, changing research conditions and the time needed for real-world validation limit what the index says about benefits or risks.
+
+### Why intervention placement matters
+
+The authors simulate policies starting January 1, 2027. A recurring wait changes which generation of model can assist research. A freeze holds research compute and researcher inputs fixed. The following results come from [Table 1, p. 29](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=29).
+
+| Modeled policy | Scenarios at AECI 300 by end of 2028 | Median delay to milestone |
+| --- | ---: | ---: |
+| Baseline | 69% | Reference |
+| One-month wait | 57% | 3.5 months |
+| Two-month wait | 47% | 6.4 months |
+| Three-month wait | 39% | 9.0 months |
+| Freeze inputs | 42% | 12.6 months |
+| Freeze inputs and wait three months | 20% | 30.7 months |
+
+The ranking changes with the growth mechanism. In explosive scenarios, freezing inputs and waiting one month each produce a median delay of 3.4 months. In transition scenarios the corresponding figures are 67.4 and 3.5 months. A positive recurring lag removes the model’s finite-time singularity under the stated conditions while still allowing acceleration. Neither a slower milestone nor that mathematical result demonstrates safer deployment.
+
+### Implications for optimal governance under recursive improvement
+
+The following hypotheses extend the analysis beyond the paper. [Recursive governance improvement](concepts/recursive-governance-improvement.md) occurs when an earlier correction helps produce a later one. [Asymmetric recursive development](concepts/asymmetric-recursive-development.md) asks whether this process and productive improvement operate at different rates. A team can shorten its research cycle while independent validation still depends on a quarterly review.
+
+Measure [governance demand elasticity](concepts/governance-demand-elasticity.md) using matched productive units and the work required to maintain a specified protection. If daily output doubles, required review hours triple and available effective review hours double, coverage capacity relative to demand falls to two-thirds of its original level. This illustrative calculation assumes comparable cases and fixed standards. Raw AECI scores cannot stand in for output or required review hours.
+
+Compare ordinary practice, a single deferral, a recurring wait and investment in independent review tools. Preserve mandatory safeguards in every group. Track when each change enters use, the next research milestone, newly detected failures, verified remedies before harm, delayed benefits and recurring costs. Use a separate team to adjudicate unfamiliar cases and test again after a successor tool enters service.
+
+[Intervention amplification](concepts/intervention-amplification.md) matters only in relation to the objective. If a recurring wait loses its effect after substitution, revise the pacing hypothesis. If better review tools improve familiar scores but fail to accelerate correction of new errors, the evidence for recursive governance improvement weakens. Favor the least burdensome alternative that preserves rights and demonstrates the required protection across plausible growth paths.
 
 ## What does a research pause change?
 

@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 128 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 132 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -102,7 +102,9 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 
 [Recursive improvement](recursion.md) · [Least Cognitive Privilege](privilege.md) · [Catastrophe and dependence](risk.md) · [Pacing and governability](pacing.md)
 
-[Capability overhang](capability-overhang.md)
+[Capability overhang](capability-overhang.md) · [Intervention amplification](intervention-amplification.md)
+
+[Recursive governance improvement](recursive-governance-improvement.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Asymmetric recursive development](asymmetric-recursive-development.md)
 
 [Continuity of intelligence](continuity.md) · [Bounded operator stance](bounded.md) · [Collective intelligence](collective.md) · [Collective self-understanding](understanding.md)
 
