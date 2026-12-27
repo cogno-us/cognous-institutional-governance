@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Democratic authority](#who-can-change-the-rules) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -356,6 +356,36 @@ Compare three designs in a rehearsal of a proposed workplace scheduling change. 
 Hold staffing needs and safety constraints constant. Count participant time, delays, rework, missed objections and the distribution of undesirable shifts. Include temporary workers and those who cannot attend. Test a disputed finding again after budget renewal or leadership turnover.
 
 If early participation changes no feasible choice, examine whether representatives lacked authority, already agreed with the proposal or faced participation costs. If a less burdensome process preserves the same rights, influence and outcomes, prefer it. Where participation is itself a protected right, productivity gains cannot justify its removal.
+
+## Who benefits when discovery accelerates?
+
+In [*The Next Chapter of AI: Professor Neil Lawrence on 2027 and Beyond*](https://www.youtube.com/watch?v=mDoponmpoS4&t=203s), Lawrence asks how technical progress will help nurses care for patients, teachers respond to children and citizens address their own problems. His [discussion of universities](https://www.youtube.com/watch?v=mDoponmpoS4&t=708s) turns the question around. As machines produce more discoveries, what work must institutions do to make those discoveries intelligible to people? These are arguments about institutional purpose. The following measures are proposals for testing their implications.
+
+### Discovery, understanding and independent challenge
+
+Separate five changes over time. Tools may become more capable, generate more findings, help people understand more of them, enable institutions to correct more mistakes and improve services. Each transition requires its own evidence. A rise in any one measure leaves the others open.
+
+The [Understanding Gradient](concepts/understanding-gradient.md) compares growth in discovery and demonstrated assimilation. Define the audience and follow-up period first. Ask specialists to reconstruct a result, practitioners to recognize an exception and affected people to explain what would justify challenging its use. A reader need not reproduce a proof to understand where its conclusion applies.
+
+A fall from a handful of experts to no independent expert can matter greatly if no one can challenge a consequential decision in time. Yet headcount alone misses recoverability. [Epistemic stewardship](concepts/epistemic-stewardship.md) concerns the continuing work of teaching and preserving that capacity. [Epistemic sovereignty](concepts/epistemic-sovereignty.md) asks whether the community can exercise it when a supplier or original author is unavailable.
+
+[Lawrence’s Horizon example](https://www.youtube.com/watch?v=mDoponmpoS4&t=343s) suggests how an adviser might use AI to examine evidence that an individual cannot readily dispute. This is a proposed use of [countervailing intelligence](concepts/countervailing-intelligence.md), not an observed outcome of the scandal. Measure whether the adviser can recover contrary evidence, secure a hearing and obtain a timely remedy. A clearer explanation of an unchallengeable decision leaves the distribution of authority intact.
+
+### Implications for optimal governance and public value
+
+Compare ordinary documentation, assisted documentation with existing staffing rules, and assistance with a protected allocation of released time to patient care. Match patient needs, staffing and follow-up. Retain the same safety and appeal requirements. Agree with patients and staff on meaningful outcomes before the trial.
+
+| Question | Evidence |
+| --- | --- |
+| Where did the gain go? | Time saved, verification work added, direct care delivered and any increase in assigned workload |
+| Did people benefit? | Patient-reported access, unmet needs, errors and delays by group |
+| Who carried the cost? | Unpaid work, interruption, time to remedy and losses remaining after correction |
+| Can people still challenge a result? | Independent reconstruction, successful objections and unresolved claims before and after supplier withdrawal |
+| What survives turnover? | Successors’ ability to detect an unfamiliar error, revise the explanation and teach the correction |
+
+[Capability conversion efficiency](concepts/capability-conversion-efficiency.md) tracks the path from an available gain to its intended use. [Consequence-bearing asymmetry](concepts/consequence-bearing-asymmetry.md) tracks who directs that allocation and who bears residual harm. Lawrence’s [discussion of shared vulnerability](https://www.youtube.com/watch?v=mDoponmpoS4&t=515s) motivates asking who can answer for a decision and fund a remedy. That question can be resolved without deciding whether machines have subjective experience.
+
+If direct care increases only under the protected allocation, the institutional arrangement helps explain the gain. If care time increases without better patient outcomes, reconsider the assumed link. If comparable benefits persist without earmarking time, weigh the added constraint against its cost. Preserve minimum rights to evidence and remedy under every option.
 
 ## Cross-case comparisons
 

@@ -1,0 +1,11 @@
+# Capability conversion efficiency
+
+Capability conversion efficiency asks how much of a technical gain reaches an intended outcome. [Neil Lawrence asks what deployment would give a nurse more time to care for patients](https://www.youtube.com/watch?v=mDoponmpoS4&t=203s). The answer depends partly on who decides how to allocate the time saved.
+
+Suppose documentation takes 60 fewer minutes per shift, other checks consume 15 additional minutes and direct care increases by 30 minutes. Half of the gross saving reaches direct care. Of the 45 minutes released after checks, two thirds reach care. The remaining 15 minutes need accounting for. Neither fraction establishes better health.
+
+## Practical check
+
+Name the intended beneficiary and outcome before deployment. Compare matched shifts with similar staffing and patient needs. Record gross savings, added work, who receives the gain and any change in service quality. If the gain and outcome use different units, report both with the conversion assumptions. Avoid ratios when the gain is zero or unmeasured.
+
+[Diverging capabilities](divergence.md) · [Optimal governance](optimal.md) · [Concept index](README.md)

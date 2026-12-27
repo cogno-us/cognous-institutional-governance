@@ -4,8 +4,10 @@ Governance improves recursively when a correction strengthens the institution’
 
 A review team discovers that summaries routinely omit exceptions. It preserves links to source records. Later investigators use those links to identify a different error in how cases are grouped and revise the grouping rule. The first change helped produce the second.
 
+An explanation can improve future correction if it teaches successors how to discover a different failure. Compare teams given an answer alone with teams also given its derivation and limits. Withdraw the original assistant and test both groups on a new error. Separate gains in retained judgment from gains available only while the tool remains present.
+
 ## Practical check
 
 Trace two successive corrections. Give matched teams the same unfamiliar cases with and without the first improvement in a rehearsal. Hold staffing, deadlines and rights constant. Measure time to a verified remedy, wrongful interventions and detection of errors absent from the original examples. Retain an independent outcome check. Faster processing of familiar cases alone provides weak evidence of feedback.
 
-[Recursive improvement](recursion.md) · [Loop Intelligence](loops.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Concept index](README.md)
+[Recursive improvement](recursion.md) · [Loop Intelligence](loops.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Concept index](README.md)
