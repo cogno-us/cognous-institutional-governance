@@ -1,6 +1,6 @@
 # Who decides what counts? Authority across 31 Alvorada cases
 
-**Research | 24 December 2026 | Interpretive comparison**
+**Research | 27 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
@@ -506,6 +506,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 **Discriminating check.** Follow the same research milestones across models before, during and after the restriction. Compare against a forecast fixed before intervention and similar unaffected projects. Separately verify security improvements achieved during the delay. Axios reported skepticism about overall pacing. The available evidence establishes a tracing limitation, but leaves the net delay, safety benefit and size of any subsequent capability increase open.
 
 **What can improve before pretraining?** [Anthropic’s training description](https://alignment.anthropic.com/training/interventions/) identifies concrete work that can begin before the next model exists. Teams can revise filters for pretraining data, prepare examples for later fine-tuning and repair the training environments and rewards that shape behavior. The latter two changes act later in the pipeline. To credit the six-week deferral, identify which improvements would have missed the original schedule, verify their adoption and compare outcomes with a credible baseline. The description establishes feasible preparation. It leaves the additional benefit of the delay and its adequacy relative to capability growth unresolved.
+
+**Why a narrow rule could still matter.** [Jones and colleagues, section 6 and Table 1](https://www.anthropic.com/research/working-papers/2026-04) model a recurring wait before each new model can enter AI research. Researchers can keep working with earlier models, yet the lost time can accumulate across generations. Continued research alone therefore cannot establish that a restriction was ineffective. A one-time pretraining deferral, a 14-day pilot for one model and a recurring rule across successive models have different effects to test. The simulations supply no measured delay or safety benefit for Anthropic’s pilot. Track repeated adoption dates, substitution, catch-up and independently verified improvements before drawing that conclusion.
 
 [Anthropic, pilot results and methods](https://www.anthropic.com/news/piloting-a-speed-limit) · [Redacted Model 8 policy](https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf) · [Dario Amodei, rationale and limits](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [Axios, December 22](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research)
 

@@ -12,8 +12,10 @@ Capabilities, methods of inquiry and mechanisms of correction can improve at dif
 
 A waiting period can interrupt the newest model’s contribution while earlier models continue improving the next generation. Trace the time from discovery to adoption across generations. Separate advances held for later use from those already incorporated, and check whether the delay changed the date of the next relevant milestone.
 
+A rise in research output can reflect investment, automation or both. [Jones and colleagues](https://www.anthropic.com/research/working-papers/2026-04) model how better tools feed back into research as discoveries become harder. Apply the same causal question to governance. Which improvement made a later correction possible, and how much would have occurred with the same resources and the old tools?
+
 ## Practical check
 
 Retain a frozen assessment alongside a revisable one. Have outsiders challenge both measures and examine performance on unfamiliar outcomes. Record who authorized each change.
 
-[Infrastructure recursion](infrastructure-recursion.md) · [Improving inquiry](inquiry.md) · [Least Cognitive Privilege](privilege.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Capability overhang](capability-overhang.md) · [Concept index](README.md)
+[Infrastructure recursion](infrastructure-recursion.md) · [Improving inquiry](inquiry.md) · [Least Cognitive Privilege](privilege.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Capability overhang](capability-overhang.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Concept index](README.md)

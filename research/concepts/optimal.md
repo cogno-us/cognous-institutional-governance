@@ -23,8 +23,12 @@ Authorize reversible inquiry within a stated purpose, time and resource budget. 
 
 Identify rights that every feasible arrangement must preserve. Compare how each option distributes the power to propose objectives, challenge evidence, stop an action and reopen the governing rule. Record the time and cost imposed on participants, including absent groups. A fast decision that forecloses a required challenge falls outside the acceptable set. Among the remaining options, test whether earlier participation reduces later rework or improves outcomes enough to justify the burden.
 
+## Where to intervene in a recurring process
+
+Compare a one-time delay, a recurring restriction on reuse and an investment in the ability to make future corrections. Give each a named protective objective. Count displaced benefits, repeated compliance costs and the independent verification needed to sustain a gain. Reconsider the intervention if it delays production but leaves the relevant exposure unchanged.
+
 ## Practical check
 
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.
 
-[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Concept index](README.md)
+[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Concept index](README.md)

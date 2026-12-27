@@ -1,0 +1,11 @@
+# Asymmetric recursive development
+
+Production and correction can each improve the processes that generate their next improvement. The loops develop asymmetrically when those effects differ in strength, delay or durability. Either side can lead.
+
+For example, a new software tool helps developers improve the next version within days. Better incident records help reviewers redesign safeguards, but only after a quarterly investigation. Both teams may improve while exposure grows between revisions. A reusable independent check could reverse that relationship.
+
+## Practical check
+
+For each loop, identify a change that enabled a later improvement and measure the time until that improvement was used. Compare several cycles at matched levels of risk. Check staffing, funding and workload changes as rival explanations. If the two rates differ but no feedback path can be traced, report divergent trends and leave the mechanism open.
+
+[Recursive governance improvement](recursive-governance-improvement.md) · [Diverging capabilities](divergence.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)

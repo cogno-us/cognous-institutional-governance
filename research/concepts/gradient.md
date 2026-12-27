@@ -37,8 +37,18 @@ Track five perspectives separately. They overlap and cannot be added into one sc
 
 These are possible coverage indicators. Estimate a rate only across comparable periods with defensible denominators. When constitutional changes are rare, reconstruct the decision history and report missing routes directly. A gain in technical control cannot compensate for the loss of a protected right.
 
+## How productive growth changes demand
+
+Suppose required corrective work follows $D=kC^{\alpha}$ over a specified interval, with stable positive $k$ and constant elasticity $\alpha$. Let $G$ be effective corrective capacity in units comparable to $D$, and let $g_X$ denote the growth rate of $X$ measured as the change in its natural logarithm per unit time. The gradient per unit time is then
+
+$
+\Gamma = g_G - \alpha g_C.
+$
+
+This conditional identity depends on the assumed demand relationship. If exposure per unit changes through $k$, subtract its growth rate as well. If the elasticity varies, return to directly measured demand or estimate a local relationship. Avoid inferring the sign of the gradient from a capability score alone.
+
 ## Practical check
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Concept index](README.md)

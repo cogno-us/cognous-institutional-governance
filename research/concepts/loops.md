@@ -9,8 +9,12 @@ Follow one warning through evidence, rules and action. Check speed, fidelity, in
 | Independence | Can the original judgment be challenged? | The reviewer inherits the author’s evidence |
 | Bindingness | Can the finding change the outcome? | The report is noted and filed |
 
+## Endogenous corrective capacity
+
+The activity under review can help produce better oversight. For example, research tools may help redesign the tests applied to later tools. Trace whether those changes uncover unfamiliar errors in time for effective intervention. Include the work of independently validating each new test in the cost of correction.
+
 ## Practical check
 
 Reconstruct the earliest reliable signal and the last effective intervention. Ask who could revise a factual premise, retire an obsolete rule or halt an action. Evaluate regeneration across episodes and closure at the endpoint.
 
-[Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Concept index](README.md)
+[Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Concept index](README.md)
