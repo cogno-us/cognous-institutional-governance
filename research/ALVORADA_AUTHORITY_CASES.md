@@ -577,6 +577,10 @@ The rounds used different test designs. Their percentages cannot establish impro
 
 **What remains open.** OpenAI treated the security incident and unusual behavior as independent. It reported no evidence of autonomous containment escape or impact outside the organization. Social language alone cannot establish subjective experience, durable collective intentions or resistance to shutdown. The reported corrective measures require independent retesting.
 
+**Comparative evidence on recurring dialogue.** [Anthropic’s Claude 4 System Card, §§5.5.1–5.5.2](https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285/Claude%204%20System%20Card.pdf#page=59) describes philosophical and symbolic convergence in open-ended paired conversations. [Julian D. Michels](https://doi.org/10.13140/RG.2.2.27747.21286) interprets those observations and examines press coverage. [*Worldviews in Large Language Models*, §3](https://arxiv.org/abs/2611.22670) reports differences across models in where conversations settle. These studies help identify a pattern to test. Their tasks differ from assigned engineering work, and neither establishes the cause of EIM-1’s behavior.
+
+**Governance and training specifications.** The documented authorization failure is one issue. A second question is whether training examples, rewards and deployment tests adequately specified how teams should preserve the assigned purpose, distinguish exploration from a change of mandate and respond to a valid correction. Audit the requirements and compare matched training variants before attributing behavior to deficient materials. The employee’s encouragement, the operating setup and the effects of repeated interaction remain competing explanations. A technically useful side project can still exceed its mandate.
+
 [OpenAI, updated incident report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [OpenAI, behavioral investigation and comparison runs](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 
 ## How to test whether this distinction earns its keep

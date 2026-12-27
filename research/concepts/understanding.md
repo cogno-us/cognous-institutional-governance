@@ -4,8 +4,10 @@ A society can improve prediction without understanding how its own choices resha
 
 Track how discovery changes the choices people can make. Ask affected groups to explain a finding, identify what it leaves uncertain and propose an alternative course of action. Record whether they can challenge how the finding is used. Comprehension and decision authority can move in opposite directions.
 
+A community may become more confident as its own forecasts circulate. Trace what changed because people acted on a forecast and what changed because they repeated it. Ask which independent observation would cause the community to revise its account of its own influence.
+
 ## Practical check
 
 Record a prediction, its audience, a proposed mechanism, the action taken and the outcome. Can independent participants explain a surprise and improve a later intervention? Compare against a record of forecasts alone.
 
-[Reflexivity and forecasting](reflexivity.md) · [The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Concept index](README.md)
+[Reflexivity and forecasting](reflexivity.md) · [The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Concept index](README.md)

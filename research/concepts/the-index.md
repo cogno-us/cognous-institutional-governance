@@ -16,8 +16,10 @@ Selection and retrieval shape whose proposals become visible. Give affected cont
 
 Make human findings usable by machines and machine-generated results understandable to people. Preserve the evidence and competing explanations alongside a worked example and a case where the result fails. Ask a new reader to locate the decisive assumption, explain it without the originating service and apply it to an unfamiliar decision. Measure successful retrieval and successful transfer separately.
 
+Preserve links from each restatement to the originating observation. Show distinct evidence sources alongside citation counts and retain the strongest unresolved counterexample. Test whether a reader can recover it after repeated summarization and identify every dependent conclusion when a premise changes.
+
 ## Practical check
 
 Give a successor a disputed forecast. Compare document search with a record of claims, assumptions, audiences, actions, outcomes and corrections. Measure changed judgment and effort. Test the ability to challenge the indexer too.
 
-[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Concept index](README.md)
+[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Concept index](README.md)

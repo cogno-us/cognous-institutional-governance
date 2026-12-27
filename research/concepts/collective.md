@@ -13,8 +13,10 @@ Treat AI as a potential participant in collective performance while separating i
 
 A team can solve a problem collectively even when no member can reproduce every step. Test whether its members can assemble an explanation, locate a disputed assumption and revise the result together. Then remove the original coordinator. A fall in performance reveals how much of the apparent collective capacity depended on a single person.
 
+Compare a deliberating group with the same decision rule applied to initial independent judgments. Record which correct minority findings survive, which errors are repaired and which new errors the discussion introduces. Consensus can improve coordination even when factual accuracy falls.
+
 ## Practical check
 
 Measure performance on unfamiliar work, who can use it and who can revise the objective. Compare assisted results with delayed transfer. Avoid retrospective numerical rankings of entire civilizations.
 
-[Collective self-understanding](understanding.md) · [Human agency](agency.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Concept index](README.md)
+[Collective self-understanding](understanding.md) · [Human agency](agency.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Concept index](README.md)
