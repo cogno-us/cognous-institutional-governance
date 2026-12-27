@@ -27,8 +27,12 @@ Identify rights that every feasible arrangement must preserve. Compare how each 
 
 Compare a one-time delay, a recurring restriction on reuse and an investment in the ability to make future corrections. Give each a named protective objective. Count displaced benefits, repeated compliance costs and the independent verification needed to sustain a gain. Reconsider the intervention if it delays production but leaves the relevant exposure unchanged.
 
+## Who receives the gain?
+
+Before selecting a control, name the intended public benefit and who can allocate any savings. Compare realized outcomes with ordinary practice. Trace additional review work, transferred costs and the ability of affected people to challenge mistakes. A faster process may still require redesign if the intended beneficiary gains little or loses access to a remedy.
+
 ## Practical check
 
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.
 
-[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Concept index](README.md)
+[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Concept index](README.md)

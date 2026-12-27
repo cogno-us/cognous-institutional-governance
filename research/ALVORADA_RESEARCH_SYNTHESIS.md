@@ -84,6 +84,8 @@ Who can change the objective before it becomes costly to revise? [Onur Bakiner, 
 
 These design proposals draw on Herbert Simon’s work on separating complex systems into manageable parts, John Sterman’s analysis of delayed feedback, Jihad Dagher’s work on regulatory cycles and Marijn Janssen and Haiko van der Voort’s research on adaptive governance. Their effectiveness in AI workflows requires comparative testing.
 
+[Neil Lawrence’s discussion of discovery and education](https://www.youtube.com/watch?v=mDoponmpoS4&t=708s) adds a test of institutional purpose. Can a successor explain a new finding, identify its limits and use it to challenge a decision? Track who receives the benefit of faster work and who bears the cost of correcting an error. More findings, broader understanding and better services can develop at different rates.
+
 ## The most informative next test
 
 A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.

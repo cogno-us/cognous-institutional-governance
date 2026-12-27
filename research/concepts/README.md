@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 132 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 138 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -69,6 +69,12 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md)
 
 [Delegation ladder](delegation.md) · [The two prices of delegation](cost.md) · [Continuity of obligations](succession.md) · [Evidence custody](custody.md)
+
+## Who can understand and use new capabilities?
+
+[Understanding Gradient](understanding-gradient.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md)
+
+[Countervailing intelligence](countervailing-intelligence.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md)
 
 ## What makes knowledge trustworthy?
 

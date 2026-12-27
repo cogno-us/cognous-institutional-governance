@@ -12,8 +12,12 @@ The Index is a proposed knowledge system that should preserve how a claim was re
 
 Selection and retrieval shape whose proposals become visible. Give affected contributors a way to challenge omission, preserve a conflicting interpretation and obtain review outside the original editorial decision. Test whether a minority account remains discoverable after a taxonomy change and whether a correction reaches summaries derived from it.
 
+## Two directions of transfer
+
+Make human findings usable by machines and machine-generated results understandable to people. Preserve the evidence and competing explanations alongside a worked example and a case where the result fails. Ask a new reader to locate the decisive assumption, explain it without the originating service and apply it to an unfamiliar decision. Measure successful retrieval and successful transfer separately.
+
 ## Practical check
 
 Give a successor a disputed forecast. Compare document search with a record of claims, assumptions, audiences, actions, outcomes and corrections. Measure changed judgment and effort. Test the ability to challenge the indexer too.
 
-[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
+[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Concept index](README.md)
