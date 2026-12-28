@@ -51,8 +51,10 @@ This conditional identity depends on the assumed demand relationship. If exposur
 
 Compare the share of findings people can explain with the share of consequential errors they can correct in time. Use distinct denominators. A community may understand more evidence yet lose its right to reopen decisions. An automatic safeguard may prevent more errors while fewer people can explain why it works. Report both trends before attributing one to the other.
 
+The gradient describes movement. The ceiling identifies a workload boundary. A team can improve from 60 to 90 timely reviews per day and still miss obligations at a load of 100. Estimate capacity under the same severity mix and deadlines before comparing periods.
+
 ## Practical check
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability ceiling](governability-ceiling.md) · [Concept index](README.md)

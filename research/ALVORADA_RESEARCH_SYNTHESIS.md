@@ -88,6 +88,10 @@ These design proposals draw on Herbert Simon’s work on separating complex syst
 
 In a multi-agent review, record independent judgments before discussion. Check whether agreement rises while accuracy falls, whether summaries retain decisive exceptions and whether justified corrections reach the final decision. Audit training examples and rewards for these duties. An unusual conversational pattern alone cannot identify a training defect.
 
+### When faster coordination increases the cost of error
+
+[Imas, Koh and Legg (2026)](https://arxiv.org/abs/2611.05417) show how better coordination can raise the economically efficient size of a team. Consider a contract team that can now insert an approved clause into thousands of drafts at once. If counsel withdraws approval, can the team locate every copy, prevent further signatures and remedy agreements already signed? The [governability ceiling](concepts/governability-ceiling.md) depends on the answers at each workload. A shared register of affected agreements earns its cost as [productive capital](concepts/governance-as-productive-capital.md) if it lets the team complete more valid work within the same obligations at a lower cost per outcome. Include the time counterparties spend seeking correction.
+
 ## The most informative next test
 
 A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.

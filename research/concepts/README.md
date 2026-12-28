@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 143 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 149 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -95,6 +95,14 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md)
 
 [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Epistemic escape capacity](epistemic-escape-capacity.md)
+
+## What limits the scale of organized work?
+
+[Organizational scaling laws](organizational-scaling-laws.md) · [Supercooperative intelligence](supercooperative-intelligence.md)
+
+[Governability ceiling](governability-ceiling.md) · [Coordination–governability divergence](coordination-governability-divergence.md)
+
+[Scarcity rent erosion](scarcity-rent-erosion.md) · [Governance as productive capital](governance-as-productive-capital.md)
 
 ## How do local choices combine?
 

@@ -4,8 +4,10 @@ An outage stops service. A common mistaken assumption can leave every service av
 
 Distinguish errors shared before discussion from errors acquired during it. Compare independent first answers with later choices and retain the source of each revision. A rising concentration of errors after interaction warrants testing whether the exchange itself spread the mistake.
 
+A shared update can improve every member’s speed and introduce the same error into every decision. Count distinct affected decisions before containment and trace them to their common source. Treat repeated confirmations derived from that source as dependent.
+
 ## Practical check
 
 Inject one false premise into a synthetic shared source. Compare error clusters with independently sourced reviews and check whether recovery depends on the same provider.
 
-[Insurance and prevention](insurance.md) · [Epistemic independence](independence.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Concept index](README.md)
+[Insurance and prevention](insurance.md) · [Epistemic independence](independence.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Concept index](README.md)

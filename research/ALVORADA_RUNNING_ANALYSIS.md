@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -421,6 +421,37 @@ Compare ordinary documentation, assisted documentation with existing staffing ru
 [Capability conversion efficiency](concepts/capability-conversion-efficiency.md) tracks the path from an available gain to its intended use. [Consequence-bearing asymmetry](concepts/consequence-bearing-asymmetry.md) tracks who directs that allocation and who bears residual harm. Lawrence’s [discussion of shared vulnerability](https://www.youtube.com/watch?v=mDoponmpoS4&t=515s) motivates asking who can answer for a decision and fund a remedy. That question can be resolved without deciding whether machines have subjective experience.
 
 If direct care increases only under the protected allocation, the institutional arrangement helps explain the gain. If care time increases without better patient outcomes, reconsider the assumed link. If comparable benefits persist without earmarking time, weigh the added constraint against its cost. Preserve minimum rights to evidence and remedy under every option.
+
+## What limits the scale of organized intelligence?
+
+A claims office can distribute a new eligibility rule to every branch in minutes. If an appeal overturns the rule, can the office identify every affected claim, stop pending denials and reopen completed ones before benefits lapse? Faster distribution raises the value of a correct rule and the cost of a mistaken one.
+
+### What the economic model establishes
+
+[Alex Imas, Andrew Koh and Shane Legg, *Organizing Intelligence* (Google DeepMind, 2026)](https://arxiv.org/pdf/2611.05417) distinguish competence at a given team size from the way productivity changes with membership. Their [organizational scaling laws](concepts/organizational-scaling-laws.md) explain why complementary human specialists may outperform copies of an individually stronger generalist. Better task performance can change who works together and even shrink firms. Stronger coordination can move the most productive team size upward.
+
+Two economic mechanisms matter separately.
+
+- **Replication changes bargaining power.** In the worked example, all fourteen humans remain employed when AI matches average human capabilities. Specialist pay falls from 4.15 to 2.90 in model units as output expands and prices fall. [Scarcity rent erosion](concepts/scarcity-rent-erosion.md) can precede job losses. These values depend on the assumed supply of compute and market demand. The wage comparison in Figure 6(a) holds coordination fixed.
+- **Coordination changes the returns to size.** Under [supercooperative intelligence](concepts/supercooperative-intelligence.md), productivity per member continues to rise as the organization expands. In a sufficiently large market the model permits production to concentrate in one firm. Smaller markets can still sustain mixed teams. Gradual replacement within firms and sudden displacement through competing firms therefore call for different evidence. Track hiring and reassignment alongside firm entry, exit and market shares.
+
+The paper models possible equilibria. It supplies no date for crossing the threshold. Capacity limits, contracts, regulation and competition can constrain concentration. In a separate benchmark study, [*Towards a Science of Scaling Agent Systems*](https://arxiv.org/abs/2512.08296) reports relative changes ranging from an 80.8% gain on decomposable financial reasoning to a 70% loss on sequential planning. These results show how strongly the task and architecture matter. They cannot establish increasing returns across entire firms.
+
+### What a larger team can propagate
+
+The economic model leaves a separate institutional question open. Who can challenge the objective, withhold permission and correct the consequences? The shared communication incident discussed on pages 9–10 illustrates how a group can organize around an erroneous premise. The ability to mobilize establishes neither faithful execution of the assigned purpose nor sustained gains in output per member.
+
+Case 31 supplies a different mechanism. A monitor could explain a change by referring to the user's instruction while leaving that user's authority unresolved. If a coordinator distributes such a change, every executor can inherit the same unauthorized exception. Shared training examples, a common summary and a single approval service offer distinct routes to correlated failure. Vary them separately before attributing the error to training.
+
+[Coordination–governability divergence](concepts/coordination-governability-divergence.md) occurs when productive scale expands faster than the capacity to meet correction obligations. The [governability ceiling](concepts/governability-ceiling.md) marks the workload limit under specified conditions. The Governability Gradient tracks whether correction capacity is gaining or losing ground relative to demand over time. A falling ratio can warn of trouble while spare capacity remains. An improving ratio can still leave remedies overdue.
+
+### Implications for optimal governance at scale
+
+Treat [governance as productive capital](concepts/governance-as-productive-capital.md) as a hypothesis about the additional work that effective controls make feasible. When both limits use the same workload and lower loads also pass, responsible scale is bounded by the smaller of productive capacity and corrective capacity. Other constraints can bind earlier. An organization can exceed that bound by leaving harm unresolved.
+
+Compare ordinary practice, faster coordination alone and faster coordination with independent review and enforceable withdrawal. Vary team size and task interdependence. Hold total resources fixed for the investment decision and repeat with constant resources per worker to estimate returns to scale. Include a valid instruction, a common factual error and a midstream revocation. Verify downstream effects independently.
+
+Set nonnegotiable rights and remedy deadlines first. Record valid authorized outcomes per dollar, unique people affected before containment, time to the last effective stop, unresolved claims and appeal burdens by group. If the simpler arrangement meets the same obligations at lower cost and comparable throughput, the added control has no demonstrated productivity advantage. If correction keeps pace under stress, the evidence weakens the divergence hypothesis. Preserve accountability for remedies even when the firm that caused the harm exits the market.
 
 ## Cross-case comparisons
 

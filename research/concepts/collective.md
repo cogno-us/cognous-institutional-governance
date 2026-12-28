@@ -15,8 +15,10 @@ A team can solve a problem collectively even when no member can reproduce every 
 
 Compare a deliberating group with the same decision rule applied to initial independent judgments. Record which correct minority findings survive, which errors are repaired and which new errors the discussion introduces. Consensus can improve coordination even when factual accuracy falls.
 
+A team of complementary specialists can outperform copies of a more capable generalist. Compare the two at equal cost, then expand each team separately. This distinguishes the benefit of a particular skill mix from the ability to sustain gains as membership grows.
+
 ## Practical check
 
 Measure performance on unfamiliar work, who can use it and who can revise the objective. Compare assisted results with delayed transfer. Avoid retrospective numerical rankings of entire civilizations.
 
-[Collective self-understanding](understanding.md) · [Human agency](agency.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Concept index](README.md)
+[Collective self-understanding](understanding.md) · [Human agency](agency.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Concept index](README.md)
