@@ -19,8 +19,10 @@ A rule can apply to the combined result even when every contribution was permitt
 
 Individually permitted contributions can gradually redirect a team’s time toward a new purpose. Trace the share of work devoted to each objective over time and identify when an authorized revision occurred. Check whether the team returns to the original priority after a clear request. A detour that ends on schedule and improves the result weakens a claim of displacement.
 
+At higher throughput, more actions may complete between a warning and a binding stop. Replay the same sequence at different speeds. Include pending actions, retries and earlier commitments when measuring total exposure before correction.
+
 ## Practical check
 
 Compare simultaneous reservations with later reconciliation. For a personalized video feed, distinguish accepting the next item from being able to stop at an intended limit. Use the least intrusive evidence that resolves the risk.
 
-[Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Emergent collective organization](emergent-collective-organization.md) · [Concept index](README.md)
+[Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Emergent collective organization](emergent-collective-organization.md) · [Governability ceiling](governability-ceiling.md) · [Concept index](README.md)

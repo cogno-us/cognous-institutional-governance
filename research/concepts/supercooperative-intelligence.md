@@ -1,0 +1,13 @@
+# Supercooperative intelligence
+
+Imas, Koh and Legg call coordination supercooperative when larger teams can keep increasing output per member even after the initial gains from dividing work have run out. Their illustrative model permits this when the benefit of building on others’ work outpaces the cost of coordinating it.
+
+A shared discovery that saves every other team a week can produce such a gain over a limited range. That observation alone cannot establish that the gain persists indefinitely. The term describes production and carries no assurance about the legitimacy of the objective.
+
+## Practical check
+
+Double team size across several workload levels. Count unique usable results after reconciliation. Check whether gains survive duplication, communication costs and a shared false premise. A plateau limits the range over which the claim holds.
+
+Economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
+
+[Organizational scaling laws](organizational-scaling-laws.md) · [Emergent collective organization](emergent-collective-organization.md) · [Concept index](README.md)

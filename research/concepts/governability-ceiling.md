@@ -1,0 +1,13 @@
+# Governability ceiling
+
+For a specified activity, the governability ceiling is the largest sustained workload at which an institution can still establish the applicable rule, observe consequential actions, enforce authority limits and deliver remedies in time. It depends on the consequences, workload mix and correction deadlines.
+
+A payment office might process twice as many claims while its ability to stop erroneous transfers before settlement stays fixed. The ceiling concerns the volume it can safely undertake. The office can continue operating above it.
+
+## Practical check
+
+Set remedy deadlines, rights and acceptable error limits before testing. Increase load in steps, including bursts and staff absence. Report the highest passing and first failing levels for each affected group. If every level passes, report a lower bound. If performance varies irregularly, report the tested ranges separately.
+
+Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
+
+[Governability Gradient](gradient.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Concept index](README.md)

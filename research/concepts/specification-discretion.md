@@ -10,8 +10,10 @@ Discretion can be delegated deliberately. The problem arises when permission to 
 
 An implementer can discover a new end while selecting a means. A team asked to test a prototype may start maintaining a service for new users. Ask what now counts as success, who benefits and which obligations persist. A new method may fit the existing mandate. A new service may require a separate decision.
 
+Before distributing a specification across teams, identify who can resolve omissions and which assumptions require renewed approval. Give two teams an ambiguous exception. Check whether a convenient local interpretation spreads to other teams as if it were an approved rule.
+
 ## Practical check
 
 Ask two implementers to produce materially different outcomes that satisfy the same instructions and tests. For each difference affecting rights, cost or reversibility, identify the rule or person authorized to resolve it. If authority is unclear, keep the alternatives reversible and obtain a decision before either affects users. Agreement between implementers may reflect a shared default.
 
-[Authority and custody](authority.md) · [Decision comprehension](decision-comprehension.md) · [Governable abstraction](abstraction.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Concept index](README.md)
+[Authority and custody](authority.md) · [Decision comprehension](decision-comprehension.md) · [Governable abstraction](abstraction.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Concept index](README.md)

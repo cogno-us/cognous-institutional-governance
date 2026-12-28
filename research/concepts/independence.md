@@ -16,8 +16,10 @@ Access can differ between the evaluator and the public. [METR reported](https://
 
 Preserve each reviewer’s assessment and sources before exposing them to a shared discussion. Trace later agreement to distinct observations, a shared source or another reviewer’s conclusion. A second route to the same assertion adds little if it inherits the disputed premise.
 
+Test independence as the team expands. Give one group a shared summary and another access to separately gathered primary evidence. Seed a plausible omission in the summary. Count discoveries that change the final decision and record whether one coordinator can suppress every challenge.
+
 ## Practical check
 
 Map reviewers to sources, methods, incentives and powers. Ask which single error could make all agree. Compare a second summary with independent retrieval from original decisions.
 
-[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Concept index](README.md)
+[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Concept index](README.md)

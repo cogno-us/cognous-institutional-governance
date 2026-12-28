@@ -15,8 +15,10 @@ The activity under review can help produce better oversight. For example, resear
 
 Test the loop after agreement forms. Change a decisive fact and trace whether the revision reaches the operative decision. Repeat with an immaterial objection. A loop can transmit a correction faithfully yet lack a reliable way to decide when one is warranted.
 
+Time both directions of a decision. Measure how quickly a new instruction reaches the last executor, then how quickly contradictory evidence returns and a withdrawal takes effect at every dependent site. Check completed actions for residual harm after the last acknowledgment.
+
 ## Practical check
 
 Reconstruct the earliest reliable signal and the last effective intervention. Ask who could revise a factual premise, retire an obsolete rule or halt an action. Evaluate regeneration across episodes and closure at the endpoint.
 
-[Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Concept index](README.md)
+[Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Concept index](README.md)

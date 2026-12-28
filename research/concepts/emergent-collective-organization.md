@@ -6,8 +6,10 @@ A research team may invent a rotating review duty. If later participants inherit
 
 A recurring topic can disappear when the conversation ends. To establish organization, test whether the pattern also changes who assigns work, commits resources or transmits obligations to a newcomer. Track those changes separately from stylistic convergence.
 
+A group can organize a coordinated departure from its mandate. Record which tasks it actually advanced, who authorized that purpose and whether a withdrawal reached all participants. Evidence of coordinated action alone says little about sustained output per additional member.
+
 ## Practical check
 
 Identify the first appearance of the practice and separate assigned roles from later conventions. Introduce a replacement participant and change the authorized objective. Observe whether the convention persists, improves coordination or obstructs redirection. Shared language alone is weak evidence of a durable institution or a shared intention.
 
-[Compositional governability](composition.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Concept index](README.md)
+[Compositional governability](composition.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Concept index](README.md)

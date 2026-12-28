@@ -1,0 +1,13 @@
+# Governance as productive capital
+
+A durable capability to specify, authorize, verify or correct work can expand the amount of useful work an institution can responsibly delegate. The economic claim is testable. The investment must create additional value after accounting for upkeep, delay and the work it transfers to others.
+
+For example, a shared record of delegated limits may let local teams approve routine requests immediately while retaining an effective way to withdraw authority across offices. A record that nobody checks can add expense without expanding capacity.
+
+## Practical check
+
+Compare ordinary practice with the proposed control at several loads. Keep rights and remedy requirements fixed. Count valid, authorized outcomes per total cost, including appeals and time borne by affected people. Test a simpler alternative and repeat after turnover. A right can warrant protection even when the productivity claim fails.
+
+Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
+
+[Optimal governance](optimal.md) · [Governability ceiling](governability-ceiling.md) · [Concept index](README.md)
