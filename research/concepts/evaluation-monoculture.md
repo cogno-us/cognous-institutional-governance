@@ -1,0 +1,11 @@
+# Evaluation Monoculture
+
+Evaluation becomes a monoculture when nominally separate reviews inherit the same material blind spot from their tests, data or assumptions. Common reporting formats can coexist with diverse methods.
+
+## Practical check
+
+Compare a standard suite with independently authored local challenges. Trace shared sources and record consequential failures found only by the second approach.
+
+[Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
+
+[Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Concept index](README.md)

@@ -22,8 +22,10 @@ Keep the original local account linked to the standardized entry. Let reviewers 
 
 Treat public evidence maintenance as a recurring obligation. Budget for provenance, minority interpretations, corrections and independent access. Separate reusable findings from confidential source records.
 
+Represent an evaluation as a versioned claim with system configuration, evaluator access, validity limits, dissent and withdrawal status. Link each consequential reuse to an owner who can reassess it.
+
 ## Practical check
 
 Give a successor a disputed forecast. Compare document search with a record of claims, assumptions, audiences, actions, outcomes and corrections. Measure changed judgment and effort. Test the ability to challenge the indexer too.
 
-[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Contextual information loss](contextual-information-loss.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Concept index](README.md)
+[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Contextual information loss](contextual-information-loss.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Concept index](README.md)

@@ -13,8 +13,10 @@ When a coordinator assigns the same mandate to many executors, establish whether
 
 For each delegated action retain the principal, permitted purpose, limits, onward delegation rights and policy in force. A valid service identity can coexist with an expired mandate.
 
+Record separately who holds the operational control, who can issue a binding instruction and who reviews a dispute. Verify an alternative route if the operator refuses or is unavailable.
+
 ## Practical check
 
 If a tester disputes a failed check, preserve the original finding alongside any objection. Give a separate reviewer the ability to restore it. Distinguish the formal grant, practical influence and legitimacy of each role.
 
-[Authority substitution](substitution.md) · [Asymmetric evidence propagation](routing.md) · [Governability ceiling](governability-ceiling.md) · [Authority Attribution](authority-attribution.md) · [Concept index](README.md)
+[Authority substitution](substitution.md) · [Asymmetric evidence propagation](routing.md) · [Governability ceiling](governability-ceiling.md) · [Authority Attribution](authority-attribution.md) · [Intervention Compellability](intervention-compellability.md) · [Concept index](README.md)
