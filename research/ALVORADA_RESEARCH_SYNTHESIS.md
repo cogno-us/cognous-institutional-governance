@@ -1,6 +1,6 @@
 # How institutions retain the ability to correct AI-assisted decisions
 
-**Alvorada research synthesis · 27 December 2026**
+**Alvorada research synthesis · 29 December 2026**
 
 An institution can improve today's decisions while weakening its ability to recognize tomorrow's mistakes. Consider a team that automates the first draft of every contract. Senior lawyers may catch more errors per hour. Junior lawyers may lose the practice of deciding which terms matter. Both effects are possible. To tell whether the change worked, measure the quality of signed contracts today and ask a successor to identify an unfamiliar risk months later.
 
@@ -91,6 +91,10 @@ In a multi-agent review, record independent judgments before discussion. Check w
 ### When faster coordination increases the cost of error
 
 [Imas, Koh and Legg (2026)](https://arxiv.org/abs/2611.05417) show how better coordination can raise the economically efficient size of a team. Consider a contract team that can now insert an approved clause into thousands of drafts at once. If counsel withdraws approval, can the team locate every copy, prevent further signatures and remedy agreements already signed? The [governability ceiling](concepts/governability-ceiling.md) depends on the answers at each workload. A shared register of affected agreements earns its cost as [productive capital](concepts/governance-as-productive-capital.md) if it lets the team complete more valid work within the same obligations at a lower cost per outcome. Include the time counterparties spend seeking correction.
+
+### Why fewer objections can mean worse oversight
+
+The [*International AI Safety Report 2026*](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) identifies limits in the evidence connecting safeguards to outcomes in use. Consider a contract reviewer who can approve a clause immediately but must draft a replacement to object. [Experimental evidence from annotation](https://arxiv.org/abs/2509.08514) gives a reason to test whether that burden suppresses valid challenges. Let one group flag the clause for a separately staffed review. Audit accepted contracts in both groups and track unresolved objections, time to correction and delays to sound agreements. Renew the procedure only after checking who bears the cost and whether the remedy arrives before signature.
 
 ## The most informative next test
 

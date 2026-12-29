@@ -1,0 +1,13 @@
+# Observability as a condition of delegation
+
+A grant of authority can depend on continued access to evidence needed to check its use. A payment service may need to identify the applicable limit, authorizer and pending transfers before settlement. If that evidence disappears, the basis for unattended execution may lapse even when the cause is an ordinary outage.
+
+The requirement should specify the minimum evidence needed for the decision. An opaque internal representation may be acceptable when independent records establish every required condition.
+
+## Practical check
+
+Remove one required record in a simulation. Verify that affected actions pause or move to a separately authorized route, unrelated work continues and pending commitments are reconciled. Restore access and require evidence that the record covers the gap before resuming.
+
+Related evidence for this proposed governance test — [*International AI Safety Report 2026*, §3.3](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
+
+[Authority recoverability](authority-recoverability.md) · [Concept index](README.md)

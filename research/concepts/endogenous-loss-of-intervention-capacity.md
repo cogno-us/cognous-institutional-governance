@@ -6,8 +6,10 @@ A benefits agency automates routine renewals. As processing costs fall, it retir
 
 Rising exit costs are an early warning. Loss of capacity occurs when a previously feasible intervention can no longer meet a specified obligation. An external budget cut or an increase in demand could produce a similar result.
 
+A trial can change the cost of ending it. Before each renewal, check whether records remain exportable, alternatives remain staffed and affected people can still challenge earlier decisions. Include the loss of those options in the cost of waiting for better evidence.
+
 ## Practical check
 
 Before expansion, define minimum service, the maximum tolerable interruption and who can order a pause. Repeat a withdrawal exercise after each expansion at matched volume and case complexity. Compare with a unit that retained an alternative channel. Trace which resource disappeared and test whether restoring it makes the intervention feasible again.
 
-[Asymmetric reversibility](asymmetry.md) · [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Concept index](README.md)
+[Asymmetric reversibility](asymmetry.md) · [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Evidence dilemma](evidence-dilemma.md) · [Concept index](README.md)

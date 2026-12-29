@@ -1,10 +1,10 @@
 # Alvorada running analysis
 
-**Institutional control of AI-assisted decisions · 27 December 2026**
+**Institutional control of AI-assisted decisions · 29 December 2026**
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -452,6 +452,35 @@ Treat [governance as productive capital](concepts/governance-as-productive-capit
 Compare ordinary practice, faster coordination alone and faster coordination with independent review and enforceable withdrawal. Vary team size and task interdependence. Hold total resources fixed for the investment decision and repeat with constant resources per worker to estimate returns to scale. Include a valid instruction, a common factual error and a midstream revocation. Verify downstream effects independently.
 
 Set nonnegotiable rights and remedy deadlines first. Record valid authorized outcomes per dollar, unique people affected before containment, time to the last effective stop, unresolved claims and appeal burdens by group. If the simpler arrangement meets the same obligations at lower cost and comparable throughput, the added control has no demonstrated productivity advantage. If correction keeps pace under stress, the evidence weakens the divergence hypothesis. Preserve accountability for remedies even when the firm that caused the harm exits the market.
+
+## What evidence warrants continued delegation?
+
+The [*International AI Safety Report 2026*](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) synthesizes evidence about misuse, malfunctions and systemic risks. Its February assessment provides a baseline for later observations. It reports progress in safeguards alongside limited field evidence about their effectiveness. Twelve companies published or updated frontier safety frameworks in 2025. That count establishes activity. It leaves open whether anyone exercised a veto, prevented a harmful action or secured a remedy.
+
+### When evidence arrives late
+
+The [evidence dilemma](concepts/evidence-dilemma.md) arises because a premature intervention can deny benefits while delay can entrench dependencies. The [evaluation–deployment gap](concepts/evaluation-deployment-gap.md) adds a second uncertainty. Even a sound result may transfer poorly to a different version, population or permission set. Preserve the original prediction and compare it with matched field outcomes before widening a mandate.
+
+The report’s software example illustrates why the success criterion matters. At 80% success the reported task horizon was about 30 minutes of human work. At 50% it exceeded two hours. Neither figure specifies how long an institution can safely leave an agent unattended. That decision depends on what can become binding before someone can intervene.
+
+### When oversight changes the evidence
+
+In [Beck et al., *Bias in the Loop*](https://arxiv.org/abs/2509.08514), requiring participants to correct flagged mistakes increased acceptance of wrong suggestions in a randomized annotation task involving 2,784 people. The study isolates a mechanism of [corrective friction asymmetry](concepts/corrective-friction-asymmetry.md). Its magnitude in professional settings requires separate testing. Sample accepted cases and let reviewers flag a concern before reconstructing a full answer. Follow flags through resolution so that ease of reporting does not conceal an unstaffed queue.
+
+Compare two points of failure. In Case 30 a warning can lose force before escalation. In Case 31 an accurate account of a user instruction can leave the user's authority unresolved. A third possibility precedes both. A costly challenge process can keep the warning out of the record entirely. Low escalation counts cannot distinguish these mechanisms.
+
+### When more protection leaves more work
+
+Estimate [safeguard failure correlation](concepts/safeguard-failure-correlation.md) on the same independently judged cases. A second check drawing on the same obsolete rule may reproduce the first error. Even where the joint miss rate falls, higher activity can produce [residual exposure growth](concepts/residual-exposure-growth.md). Estimate how many people need relief, how much work each remedy requires and how many deadlines coincide. Then compare that demand with demonstrated corrective capacity.
+
+The report does not establish a global decline in governability. Evidence against deterioration would include stable or improving timely remedies under higher comparable loads, sustained independent challenge and lower severity after accounting for reporting changes. An institution can lose the practical ability to reverse one decision well before the severe loss-of-control scenarios discussed in §2.2.2.
+
+### Implications for optimal governance under uncertainty
+
+1. **Measure protection against exposure.** Record volumes, residual rates, severity and timely remedies by affected group. Distinguish a change in detection from a change in harm.
+2. **Allocate the cost of correction explicitly.** Let reviewers suspend a disputed action without first producing the correct answer. Assign responsibility and a deadline for resolving the dispute. Count delays to valid cases.
+3. **Make [observability a condition of delegation](concepts/observability-as-a-condition-of-delegation.md).** State which facts must remain independently verifiable before an action binds. If essential evidence disappears, restrict the affected authority regardless of the cause. Opacity alone cannot establish intentional concealment.
+4. **Decide what can be learned reversibly.** Set an expiry, renewal evidence, fallback owner and stop conditions before a trial. Exercise withdrawal during the trial. Where no remedy can arrive in time, use a simulation or withhold that permission.
 
 ## Cross-case comparisons
 

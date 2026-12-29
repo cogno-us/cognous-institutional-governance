@@ -37,8 +37,12 @@ Compare independent first judgments, unrestricted discussion and a protected opp
 
 A control can increase the volume of work that meets a fixed obligation. Compare investment in coordination, independent verification and enforceable withdrawal at the same budget. Exclude options that deny required remedies. Among the feasible options, compare the cost per valid, authorized outcome and identify who absorbs delays.
 
+## What can safely be learned while work proceeds?
+
+Compare delay with a reversible trial and wider authorization. Identify harms that would become irreversible before evidence arrives. Reserve resources for independent review and remedy, specify the observations required to continue and set renewal criteria in advance. Where objections are costly, audit accepted decisions before treating silence as evidence of success.
+
 ## Practical check
 
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.
 
-[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Concept index](README.md)
+[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Evidence dilemma](evidence-dilemma.md) · [Concept index](README.md)
