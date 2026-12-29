@@ -1,0 +1,11 @@
+# Minimum Viable Governance Capacity
+
+A given delegation requires certain people, evidence, resources and lawful powers to be available together before the last useful moment for correction. A benefits office may have trained reviewers but no one authorized to restore a payment before rent falls due.
+
+## Practical check
+
+Specify the activity, exposed groups and deadline. Demonstrate each indispensable function under ordinary load and disruption. Identify a narrower permitted service when a prerequisite fails.
+
+[Policy context — Bridgetown Call to Action on AI Safety for Humanity, 23 November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
+
+[Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Concept index](README.md)

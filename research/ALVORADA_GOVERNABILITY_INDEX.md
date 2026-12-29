@@ -154,6 +154,28 @@ Preserve each finding separately. A missing public record cannot establish opera
 
 [Policy context — Paris Call, November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
 
+## Optional module for institutional capacity and sovereignty
+
+Specify the service, decision, group, language, provider and remedy deadline. Compare local provision, shared support and a constrained fallback under normal load, concurrent emergencies and supplier exit. Record availability, authorized use and durability separately. National indicators supply context only.
+
+| Layer | Indicator | Evidence or measure |
+|---|---|---|
+| Admissibility | Minimum capacity sufficiency | For each group, demonstrate every indispensable function by deadline. Mark each satisfied, absent or unverified. Keep critical failures visible. |
+| Admissibility | Procurement control completeness | Required decision rights both secured and successfully exercised before acceptance divided by all required rights. Retest on renewal. |
+| Admissibility | Control–responsibility alignment | Duties backed by adequate practical powers and evidence divided by duties assessed. Identify unassigned controls and fund any necessary independent compensation route. |
+| Operational effectiveness | Independent evaluation capacity | Material claims independently examined in time divided by all requiring review, including refused requests. |
+| Operational effectiveness | Local assurance coverage | Population and language combinations supported by relevant local outcome evidence divided by all consequential combinations. Report gaps and affected population separately. |
+| Operational effectiveness | Effective participation | Material proposals receiving substantive consideration and a documented response divided by submissions. Trace amendment and challenge rights and sample excluded voices. |
+| Dynamic sustainability | Shared capacity availability | Timely fulfillment of required pooled requests during concurrent demand divided by requests due, by member. |
+| Dynamic sustainability | Dependence redistribution | Compare common dependencies, veto rights and tested replacement times before and after transition. |
+| Dynamic sustainability | Independent continuity | Essential functions maintained within tolerance during withdrawal divided by required functions. Include unresolved claims. |
+| Dynamic sustainability | Regenerative capacity | Independently qualified successors compared with replacement needs for each critical role. Include instructors and reviewers. |
+| Evidence confidence | Assurance portability validation | Transferred claims checked against destination conditions divided by all transferred claims relied upon. Separate confirmed, qualified and rejected transfers. |
+
+Use matched disputes across groups and test a local error and a false alarm. Include people who never reached formal intake. Report unknown denominators as unavailable. Track each minimum over time alongside changes in demand and staffing. Never average away a missing mandatory protection.
+
+[Policy context — Bridgetown Call, November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
+
 ## Reporting and validation
 
 Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.

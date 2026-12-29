@@ -4,10 +4,12 @@ Institutions can share a source of mistaken judgment while their infrastructure 
 
 Inventory evaluation suppliers alongside model suppliers. Separate laboratories may share benchmark items, labels and scoring assumptions even when their funding and personnel differ.
 
+A regional facility may reduce dependence on a commercial provider while concentrating judgment in a single benchmark. Trace shared methods and preserve a route to challenge the reference standard.
+
 ## Practical check
 
 Trace shared data, assumptions, benchmarks and reviewers across providers. Compare error overlap on a changed population against an independently constructed reference.
 
 [Related practice — Financial Stability Board, October 2026, PDF page 67](https://www.fsb.org/uploads/P151026-1.pdf#page=67)
 
-[Correlated judgment failure](correlation.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Concept index](README.md)
+[Correlated judgment failure](correlation.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Dependence Redistribution](dependence-redistribution.md) · [Concept index](README.md)

@@ -8,8 +8,10 @@ Compare independent follow-up with complaint records by affected group. People b
 
 Include the applicant’s time, repeated submissions and interim loss while awaiting correction. A short internal review can coexist with a long interruption in benefits after the review ends.
 
+Across borders, identify who can prevent an error, secure evidence and restore the affected party. Compare these powers with contractual duties and the place where the loss is ultimately borne.
+
 ## Practical check
 
 Trace who selected the objective, who could stop the decision, who captured the gain and who paid before and after remedy. Include nonusers and losses that cannot be repaired. Test whether representatives of exposed groups can obtain timely review and whether someone has both authority and resources to make good on a remedy. A difference in exposure alone does not prove unfairness.
 
-[Distribution of corrective capacity](distribution.md) · [Constitutive participation](constitutive-participation.md) · [Incident visibility bias](incident-visibility-bias.md) · [Oversight–remedy divergence](oversight-remedy-divergence.md) · [Concept index](README.md)
+[Distribution of corrective capacity](distribution.md) · [Constitutive participation](constitutive-participation.md) · [Incident visibility bias](incident-visibility-bias.md) · [Oversight–remedy divergence](oversight-remedy-divergence.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md) · [Concept index](README.md)
