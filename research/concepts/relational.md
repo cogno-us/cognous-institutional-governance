@@ -4,8 +4,10 @@ Specify the actor, decision and remedy. Better internal visibility may coexist w
 
 For every claim of improved control, identify who directs whom, whose purpose the arrangement serves and who bears the consequences. Then reverse the perspective. Can those affected inspect the reasons, contest a decision and initiate a change to the governing rule?
 
+Identify whose reputation supports reliance. Ask whether the institution lending its name can inspect a disputed answer and issue an effective correction.
+
 ## Practical check
 
 Trace a disputed decision from both sides. If inspection and correction improve for both, the predicted divergence is absent. For example, a researcher may be able to use a model yet lack permission to inspect a disputed decision.
 
-[Access and oversight](access.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Concept index](README.md)
+[Access and oversight](access.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Borrowed trust](borrowed-trust.md) · [Concept index](README.md)

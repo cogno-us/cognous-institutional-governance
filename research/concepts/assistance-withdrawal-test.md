@@ -4,10 +4,12 @@ Measure what a person or team can still do after assistance is removed. A strong
 
 In a classroom trial, students using a general chat interface performed better during practice but worse on the following unaided exam. A guided tutor largely mitigated that penalty. The trial measured short-term learning.
 
+Distinguish losing a learned ability from losing project staff who always supplied it. Establish who performed each step before withdrawing support in simulation.
+
 ## Practical check
 
 Compare baseline ability, assisted output and unaided performance against a matched alternative. Add a delayed test on unfamiliar problems to assess retention and transfer. Use equivalent tasks and preserve accessibility accommodations. For consequential work, simulate withdrawal rather than interrupting service.
 
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §3.2](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report) · [Bastani et al. (2025)](https://doi.org/10.1073/pnas.2422633122).
 
-[Regeneration of competence](regeneration.md) · [Concept index](README.md)
+[Regeneration of competence](regeneration.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Concept index](README.md)

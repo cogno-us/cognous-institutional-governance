@@ -10,8 +10,10 @@ Compare the right to use a service with the power to change it. Ask a local auth
 
 Ask a person affected by an automated assessment to identify and contest its decisive premise through ordinary channels. An agency may retain access to the evidence while the person lacks a usable route to it.
 
+Check who can define a locally valid task and reject imported evaluation criteria even when the institution owns the data.
+
 ## Practical check
 
 Rehearse loss of the primary supplier. Ask an authorized successor to recover the relevant version, explain its limits, test an alternative assumption and publish a correction through a permitted route. Record elapsed time, cost, unavailable evidence and which steps still require the supplier. Compare with the actual decision deadline.
 
-[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Concept index](README.md)

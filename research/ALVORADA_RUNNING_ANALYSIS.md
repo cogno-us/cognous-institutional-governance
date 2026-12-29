@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Capacity after deployment](#how-does-deployment-change-the-ability-to-govern) · [Restart decisions](#what-warrants-restarting-a-collective-activity) · [Institutional accountability](#who-can-hold-the-governing-institution-accountable) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Capacity after deployment](#how-does-deployment-change-the-ability-to-govern) · [Restart decisions](#what-warrants-restarting-a-collective-activity) · [Institutional accountability](#who-can-hold-the-governing-institution-accountable) · [Deployment fit](#when-does-capability-become-a-useful-service) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -581,6 +581,24 @@ The [scoring framework](https://arxiv.org/abs/2608.18122) weights policy and imp
 5. Identify [procurement-induced governance constraints](concepts/procurement-induced-governance-constraints.md) before purchase. Exercise audit, withdrawal and transfer of open appeals.
 6. Distinguish adequate investigation with no finding, silence in accessible records and inadequate access. Never reward opacity as evidence of safety.
 7. Renew reliance for the actual language, population, workload and institutional setting. Use the [four-layer study](ALVORADA_GOVERNABILITY_INDEX.md) to identify which findings survive changes in context.
+
+## When does capability become a useful service?
+
+[New America’s Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/) (Kapur and Rosenberg, July 2026) examines 53 selected projects from 13 sources alongside interviews and surveys. The authors coded data constraints in 42 cases (79%), social and institutional embeddedness in 38 (72%), infrastructure in 30 (57%) and compute in seven (13%). Categories overlap. The second category includes deliberate integration work even where no failure occurred. Interviews gave compute greater prominence.
+
+Published projects can exclude attempts that never got started. Two model-assisted coding passes and manual checks for supporting text in 75% of cases leave uncertainty about omissions and classification. These frequencies describe documented projects. They cannot establish the return on the next dollar invested.
+
+Three mechanisms suggest different interventions.
+
+- **Evidence.** In Rwanda, narrating images can preserve relationships that labels discard. Test [epistemic readiness](concepts/epistemic-readiness.md) by asking local reviewers to resolve disagreements from the retained record.
+- **Design.** AymurAI faced hardware constraints in courts processing data locally. [Reducing capability requirements](concepts/capability-requirement-reduction.md) may make local control affordable. Test exception costs and quality before accepting a smaller model.
+- **Reliance.** [Borrowed trust](concepts/borrowed-trust.md) can encourage uptake while users infer protections beyond an intermediary’s endorsement. Check what users disclose outside the intended task and who can intervene.
+
+Thailand’s retinal screening experience illustrates [bottleneck displacement](concepts/bottleneck-displacement.md). Even accurate classification leaves open what happens when an image cannot be processed. Compare a model upgrade with improved capture conditions and funded follow-up. If timely completion improves equally across sites without workflow changes, the claim that local conditions bind in those sites weakens.
+
+### Implications for Optimal Governance
+
+Choose the least burdensome arrangement that satisfies mandatory protections and delivers the intended benefit under ordinary conditions. Compare the existing service, a narrower assisted task and broader delegation. Test governance complementarity by varying review capacity and model capability independently. Count costs borne by staff and households, including those who drop out. Reassess after temporary support ends. Preserve separate findings for permission, realized benefit and durable power to correct.
 
 ## Cross-case comparisons
 

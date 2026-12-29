@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 186 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 195 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -117,6 +117,14 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Understanding Gradient](understanding-gradient.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md)
 
 [Countervailing intelligence](countervailing-intelligence.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md)
+
+## What makes a service work in its intended setting?
+
+[Contextual fit](contextual-fit.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Epistemic readiness](epistemic-readiness.md)
+
+[Contextual information loss](contextual-information-loss.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Borrowed trust](borrowed-trust.md)
+
+[Trust scope creep](trust-scope-creep.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Exceptional support dependence](exceptional-support-dependence.md)
 
 ## What makes knowledge trustworthy?
 

@@ -12,10 +12,12 @@ Include the future cost of losing or building independent expertise. After equal
 
 Count the cost of retaining access to past decisions through supplier changes. A lower subscription price may defer expense into future investigations, conversion work and unfinished appeals.
 
+Test complementarity by changing the workflow and model separately and together. A reliable exception route may let a simpler model serve more people safely.
+
 ## Practical check
 
 Compare ordinary practice with the proposed control at several loads. Keep rights and remedy requirements fixed. Count valid, authorized outcomes per total cost, including appeals and time borne by affected people. Test a simpler alternative and repeat after turnover. A right can warrant protection even when the productivity claim fails.
 
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
-[Optimal governance](optimal.md) · [Governability ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
+[Optimal governance](optimal.md) · [Governability ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Concept index](README.md)

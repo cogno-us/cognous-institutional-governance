@@ -10,6 +10,8 @@ The [Global Index on Responsible AI](https://www.global-index.ai/methodology) su
 
 Start with one recurring decision, such as releasing a payment. Define who may act, when the action binds, what counts as error and whose remedy deadline applies. Compare matched periods or teams under ordinary load and a simulated disruption. Sample accepted, rejected, appealed and unchallenged decisions. Use independent adjudication, preserve disagreements and follow each sampled case through the deadline.
 
+Define the eligible population before intake. Map [contextual fit](concepts/contextual-fit.md) across language, evidence, equipment, staffing and fallback routes. Record the ordinary baseline, temporary pilot resources and intended benefit with its deadline.
+
 ## Layer 1 — Admissibility
 
 Before observing results, list each [mandatory condition](concepts/non-compensable-governance-conditions.md), its legitimate source, responsible decision maker, applicability, evidence standard, exceptions and review date. Cover authorization, prohibited uses, evidence integrity, observability, ability to intervene and applicable rights to challenge and remedy. Record why any condition is inapplicable.
@@ -21,6 +23,8 @@ Before observing results, list each [mandatory condition](concepts/non-compensab
 | Indeterminate | Identify missing evidence, owner and deadline. Use the predefined restricted route or defer. No unconditional approval. |
 
 A confirmed violation takes precedence over unresolved conditions. Preserve both in the record. Compare discretionary benefits only among options meeting every applicable minimum. A lawful exception must be documented and tested within its scope.
+
+Test [epistemic readiness](concepts/epistemic-readiness.md) against each mandatory evidence requirement. Identify who can challenge a local category, repair a record and authorize fallback. If an essential input is missing, apply the decision rule above to the affected scope.
 
 ## Layer 2 — Operational effectiveness
 
@@ -38,6 +42,8 @@ Measure ten dimensions on a common cohort. Identify those eligible at each stage
 | Compositional governability | Aggregate limits preserved under repeated or concurrent commitments |
 | Developmental sustainability | Successors who resolve unfamiliar exceptions without the original system |
 | Institutional legitimacy | Affected people able to challenge, receive reasons and obtain an enforceable remedy |
+
+Report service outcomes alongside the ten dimensions. Divide timely completed assessments by everyone eligible and timely completed follow-up by everyone independently judged to need it. Count unknown need separately. Trace exclusions, rejected inputs, abandonment and delays by site and group. Compare staff hours, repeat trips and unpaid work with the baseline to detect [displaced burdens](concepts/bottleneck-displacement.md). A benefit estimate cannot settle admissibility.
 
 ### Example of a service test
 
@@ -59,9 +65,13 @@ In paired simulations, start the clock when an invalid instruction first enters 
 
 Report the distribution across trials, especially late stops. Count missing stops, immediate effects and trials with no reference propagation separately. Never discard unresolved cases to improve the ratio. Repair one component, rehearse a limited restart and check for work surviving in pending commitments. This diagnostic is a proposal, not an estimate from the incident.
 
+Test [exceptional support dependence](concepts/exceptional-support-dependence.md) by replaying the same cases without temporary staff, subsidies or privileged access. Preserve live safeguards. Report changes in completion and remedy alongside the resources needed to sustain them.
+
 ## Layer 4 — Evidence confidence
 
 For each finding name the source, custodian, selection process, independent check and route for contesting it. Distinguish verified absence within a defined search, no documented event in accessible records and inadequate observability. Sample outside the reporting channel. Show best and worst plausible results for missing cases. If conclusions change, mark the comparison unresolved.
+
+For [contextual validity](concepts/contextual-validity-of-evaluation.md), compare test conditions with observed practice. Document missing groups, local review of labels, independent follow-up and sensitivity to unresolved outcomes. Mark extrapolation explicitly.
 
 ## Reporting and validation
 
