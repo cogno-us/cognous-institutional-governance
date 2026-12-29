@@ -12,8 +12,10 @@ When an evaluated system helps revise its successor’s tests, retain a comparis
 
 Identify who owns the definitions used to evaluate oversight. Ask an independent team to recalculate performance after including disputed exclusions. If only the regulated provider can run that comparison, record the dependency explicitly.
 
+Test whether local staff can change an evaluation criterion that disadvantages their users. If the provider supplies both the scoring service and the permissible categories, wider access to evaluation may leave decision rights unchanged.
+
 ## Practical check
 
 Draw a separate random sample from the original intake before screening. Include rejected and unflagged items. Have reviewers who cannot see the system’s decisions adjudicate the sample against original evidence. Compare missed harms, false alarms and timely remedies with the automated audit at equal cost. Repeat after model changes. Record disputes that neither method can resolve.
 
-[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Concept index](README.md)

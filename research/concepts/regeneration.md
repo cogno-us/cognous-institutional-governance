@@ -11,8 +11,10 @@ Track productive, evaluative, corrective and teaching skills over time. In each 
 
 Compare training programs by the additional staff who can independently resolve unfamiliar cases months later per hour of instruction. Check retention after the original instructor leaves and test whether graduates can teach a successor.
 
+Record a baseline before introducing assistance. Test again without it immediately and after a delay. Use unfamiliar problems to distinguish remembered answers from the ability to explain a principle and detect a plausible mistake.
+
 ## Practical check
 
 Remove the original expert in an exercise. Can a successor identify a novel exception, correct it and teach another person? Score this across cohorts, outside the four dimensions of a single loop.
 
-[Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Concept index](README.md)
+[Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Concept index](README.md)

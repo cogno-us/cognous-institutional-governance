@@ -1,0 +1,13 @@
+# Population-specific assurance
+
+The evidence supporting a use has a population boundary. Overall performance can conceal systematic mistakes for a dialect, literacy level or accessibility need. The relevant outcome may also depend on whether people can recognize a mistake and obtain help.
+
+An excellent translation score across languages can coexist with unreliable explanations of appeal deadlines in one dialect.
+
+## Practical check
+
+Specify the affected groups and consequences before testing. Recruit competent local assessors, record uncertainty for small samples and test the full route to correction. Where evidence is sparse, arrange an accessible alternative and gather evidence before expanding reliance.
+
+Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §3.6](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
+
+[Evaluation–deployment gap](evaluation-deployment-gap.md) · [Concept index](README.md)

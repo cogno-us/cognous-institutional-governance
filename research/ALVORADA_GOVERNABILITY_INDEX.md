@@ -21,6 +21,10 @@ Start with one recurring decision, such as releasing a payment. Define who may a
 | Developmental sustainability | Successors who resolve unfamiliar exceptions without the original system |
 | Institutional legitimacy | Affected people able to challenge, receive reasons and obtain an enforceable remedy |
 
+## Does the workflow change future oversight?
+
+Add a simulated [assistance withdrawal test](concepts/assistance-withdrawal-test.md) before adoption, after comparable periods of practice and at delayed follow-up. Compare direct answers with guided investigation and ordinary practice. Balance baseline skill and task difficulty. Test new exceptions and trace whether valid challenges produce remedies. Report assisted output, independent skill and the cost of training separately. A live withdrawal that would expose people to harm is unnecessary.
+
 ## Interpretation
 
 For each measure publish the eligible population, numerator, denominator, missing outcomes, uncertainty and differences by affected group. Keep field observations separate from simulated failures. Validate reviewer agreement and repeat after staff or system changes. If intervention outcomes improve only because difficult cases disappeared from the sample, withdraw the comparison.

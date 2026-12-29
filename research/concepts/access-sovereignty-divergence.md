@@ -1,0 +1,13 @@
+# Access–sovereignty divergence
+
+An institution can gain access to more capable services while losing practical influence over their conditions of use. Several suppliers may implement the same disputed eligibility rule and offer no local appeal. Switching among them leaves the rule beyond the institution’s control.
+
+Dependence on an outside supplier alone does not establish a loss. A binding right to inspect, adapt or withdraw may preserve effective choice.
+
+## Practical check
+
+Compare coverage before and after expansion. Exercise a locally justified exception, challenge the evidence, change a rule and transfer unresolved cases. Record which steps depend on supplier consent and whether affected people retain a remedy.
+
+Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §2.4](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
+
+[Epistemic sovereignty](epistemic-sovereignty.md) · [Concept index](README.md)

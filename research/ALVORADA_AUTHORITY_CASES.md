@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 31 Alvorada cases
+# Who decides what counts? Authority across 32 Alvorada cases
 
-**Research | 27 December 2026 | Interpretive comparison**
+**Research | 29 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C31.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C32.
 
 ## How to read the cases
 
@@ -583,10 +583,26 @@ The rounds used different test designs. Their percentages cannot establish impro
 
 [OpenAI, updated incident report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [OpenAI, behavioral investigation and comparison runs](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 
+### C32 · AI tutoring and independent mathematics performance
+
+**Classroom-randomized field experiment · Türkiye, 2023–24 school year · Published June 25, 2025.** Bastani and colleagues studied nearly a thousand students at one high school. After common instruction, classes practiced with ordinary resources, a general GPT-4 chat interface or a guided GPT-4 tutor with teacher-supplied solutions and common errors. Each session ended with a closed-book, unaided exam on closely related problems.
+
+Relative to controls, practice scores rose 48% with general chat and 127% with guided tutoring. On the subsequent exam the general chat group scored 17% below controls. Guided tutoring largely removed the penalty without establishing a statistically significant unaided gain over controls. These are relative differences, not percentage points.
+
+**Epistemic authority.** A correct assisted answer gives the teacher limited evidence of who can reproduce the reasoning. Students in the general chat group also underestimated the performance problem. Check independent work before treating fluency as mastery.
+
+**Normative authority.** The school determines whether the exercise is meant to produce answers, develop competence or both. A completion target alone rewards designs that can displace the practice the course intends to provide.
+
+**Executive authority.** Teachers shaped the guided tutor through problem-specific materials and instructions. The trial compared bundles of design choices. It cannot isolate the contribution of any one prompt or prove that every tutoring product will have the same effect.
+
+**Scope and next test.** The evidence concerns immediate learning in one school. Lasting skill loss and effects on professional judgment remain open. Extend the [assistance withdrawal test](concepts/assistance-withdrawal-test.md) with delayed and unfamiliar tasks. Compare independent error detection and explanation as well as scores. Record teacher preparation time.
+
+[Bastani et al., *Generative AI without guardrails can harm learning* (PNAS)](https://doi.org/10.1073/pnas.2422633122) · [Full study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) · [Correction to an author affiliation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/)
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-one cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-two cases motivate this test. They do not establish its result.

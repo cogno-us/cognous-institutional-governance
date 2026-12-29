@@ -11,8 +11,10 @@ People participate in forming an institution when they can shape its objectives,
 
 [Onur Bakiner, *Governing AI: A Primer*](https://doi.org/10.1017/9781009738347) (2026, pp. 159–163) argues for involving workers and affected communities in technology design. The distinctions above help test what that involvement permits.
 
+Let participants inspect how organizers count shared submissions and contest mistaken exclusions. Preserve the ability of people using translation tools or common templates to participate. Test whether a minority objection can still change the framing of the decision.
+
 ## Practical check
 
 Trace a proposal from a group bearing the costs. Could it introduce an alternative before procurement, obtain the evidence needed to defend it and require a reasoned disposition? Identify who could amend the rule, how dissent was preserved and who could reopen the choice. A rejected proposal can receive fair consideration. Attendance alone shows little about influence.
 
-[Agenda-setting power](agenda.md) · [Legitimacy and dissent](legitimacy.md) · [Optimal governance](optimal.md) · [Concept index](README.md)
+[Agenda-setting power](agenda.md) · [Legitimacy and dissent](legitimacy.md) · [Optimal governance](optimal.md) · [Synthetic consensus](synthetic-consensus.md) · [Concept index](README.md)

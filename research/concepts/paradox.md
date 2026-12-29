@@ -8,8 +8,10 @@ A falling error rate can encourage a large expansion in use. When reviewing a sa
 
 A successful reporting reform can make a protective program look worse. Before cutting its budget, compare independently audited harm and time to remedy with the number of reports. Reward discovery and resolution separately.
 
+A team may invest in oversight yet remove the work through which its next reviewers learn. Test the reverse possibility too. Guided investigation can build competence. Compare the next cohort’s independent performance under both designs.
+
 ## Practical check
 
 Make prevented losses visible to one group of decision-makers. Compare renewal decisions under equivalent exposure. Stable investment under pressure weakens the erosion account.
 
-[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Concept index](README.md)
+[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Concept index](README.md)

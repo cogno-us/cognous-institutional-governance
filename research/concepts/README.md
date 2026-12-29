@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 162 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 170 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -39,6 +39,16 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Assurance expiration](assurance-expiration.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md)
 
 [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Verification debt](verification-debt.md)
+
+## Who can sustain control as access expands?
+
+[Assurance affordability gap](assurance-affordability-gap.md) · [Endogenous governance capacity](endogenous-governance-capacity.md)
+
+[Corrective attention allocation](corrective-attention-allocation.md) · [Assistance withdrawal test](assistance-withdrawal-test.md)
+
+[Governance transmission mechanism](governance-transmission-mechanism.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md)
+
+[Population-specific assurance](population-specific-assurance.md) · [Synthetic consensus](synthetic-consensus.md)
 
 ## What evidence justifies continued delegation?
 
