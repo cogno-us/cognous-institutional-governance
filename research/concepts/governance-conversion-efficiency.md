@@ -4,10 +4,12 @@ How much additional protection does a particular investment deliver per unit of 
 
 The comparison concerns the contribution of a control. A program that expands permissible production raises a separate question about governance as productive capital.
 
+With review hours fixed, compare allocations by the additional timely corrections each produces. Keep mandatory protections intact and inspect a random sample of bypassed cases to estimate what prioritization misses.
+
 ## Practical check
 
 Compare matched offices or stagger introduction. Measure additional justified corrections completed before the deadline per staff hour, counting appeals and work shifted to applicants. Track false stops and severity separately. If outcomes would have improved anyway, do not credit the full change to the intervention.
 
 Related evidence for this proposed concept — [Stanford AI Index 2026, responsible ai](https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai).
 
-[Governance as productive capital](governance-as-productive-capital.md) · [Concept index](README.md)
+[Governance as productive capital](governance-as-productive-capital.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Concept index](README.md)

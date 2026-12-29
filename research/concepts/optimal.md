@@ -45,8 +45,12 @@ Compare delay with a reversible trial and wider authorization. Identify harms th
 
 For each control, name the outcome it should change, the comparison that would reveal its contribution and the assumptions under which the evidence remains valid. Fund independent detection and a route to remedy. If reports increase while audited harm falls, protect the reporting channel and investigate the remaining failures.
 
+## What should receive scarce review time?
+
+Reserve compulsory review and meaningful appeal first. Allocate remaining attention by the likely benefit of a timely intervention, including consequences for dependent decisions. Keep a random sample outside priority routes and enough supervised practice to develop future reviewers. Reassess the allocation after a workload surge or change in population.
+
 ## Practical check
 
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.
 
-[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Evidence dilemma](evidence-dilemma.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Concept index](README.md)
+[Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Evidence dilemma](evidence-dilemma.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Concept index](README.md)

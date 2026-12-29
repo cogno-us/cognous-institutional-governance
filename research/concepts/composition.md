@@ -23,8 +23,10 @@ At higher throughput, more actions may complete between a warning and a binding 
 
 Trace repeated approvals to shared evidence. A hundred decisions made under one outdated rule may require a single policy correction and a hundred individual remedies. Count both obligations and verify that the repair reaches every affected person.
 
+When public submissions inform a decision, distinguish the number of messages from independent endorsements. Test whether apparently separate contributions share a source and whether their aggregate weight survives a reasonable alternative grouping.
+
 ## Practical check
 
 Compare simultaneous reservations with later reconciliation. For a personalized video feed, distinguish accepting the next item from being able to stop at an intended limit. Use the least intrusive evidence that resolves the risk.
 
-[Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Emergent collective organization](emergent-collective-organization.md) · [Governability ceiling](governability-ceiling.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Concept index](README.md)
+[Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Emergent collective organization](emergent-collective-organization.md) · [Governability ceiling](governability-ceiling.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Synthetic consensus](synthetic-consensus.md) · [Concept index](README.md)

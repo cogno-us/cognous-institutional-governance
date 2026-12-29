@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Capacity after deployment](#how-does-deployment-change-the-ability-to-govern) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -506,6 +506,31 @@ To separate [incident visibility bias](concepts/incident-visibility-bias.md) fro
 3. Specify [assurance expiration](concepts/assurance-expiration.md). Reopen the relevant permission when the version, evidence, operating scope or remedy window changes materially.
 4. Preserve independent expertise. [Chapter 5](https://hai.stanford.edu/ai-index/2026-ai-index-report/science) reports 38.8% for the strongest agent against 83.5% for PhD experts on PaperArena. This benchmark cannot measure a society’s [verification debt](concepts/verification-debt.md). Track outstanding checks on reused claims and maintain people capable of performing them. Test successors on unfamiliar cases without automated assistance.
 5. Audit the measures themselves. Publish exclusions and uncertainty. Give independent reviewers access to disputed cases and authority to challenge definitions. Use the [proposed measurement study](ALVORADA_GOVERNABILITY_INDEX.md) to test feasibility before attempting institutional comparisons.
+
+## How does deployment change the ability to govern?
+
+The [Independent International Scientific Panel on AI, *Preliminary Report*](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report) (1 July 2026, §§2.1, 2.6, 3.7 and 4.1) judges that evaluation and governance lag advancing capabilities. It identifies more than forty types of governance instruments but finds little field evidence of their effectiveness. Its references include the International AI Safety Report and Stanford AI Index. Agreement across these assessments partly reflects shared evidence. The panel supplies a qualitative diagnosis, not a measured global rate of decline.
+
+### The institution changes too
+
+The panel treats capacity as an outcome of deployment as well as an input. [Endogenous governance capacity](concepts/endogenous-governance-capacity.md) can rise through guided practice or fall when users lose opportunities to diagnose exceptions. The same technology can contribute to both effects.
+
+[Case 32](ALVORADA_AUTHORITY_CASES.md#c32--ai-tutoring-and-independent-mathematics-performance) provides a controlled comparison. In [Bastani et al.](https://doi.org/10.1073/pnas.2422633122), assisted practice improved under both designs. The unrestricted chat group then scored 17% below controls on an immediate unaided exam. Guided tutoring largely mitigated that loss. It would be premature to infer durable superiority or permanent decline. A professional [assistance withdrawal test](concepts/assistance-withdrawal-test.md) would add delayed transfer to unfamiliar cases and measure independent detection of errors introduced by a plausible recommendation.
+
+### The conditions for effective control
+
+The panel’s unit of evaluation includes the deployed tools, users and environment. Case 30 asks whether a warning survives escalation. Case 31 asks whether a request justifies changing a safeguard. Case 32 adds a longer question. Will the next reviewer still recognize the problem? Follow the [governance transmission mechanism](concepts/governance-transmission-mechanism.md) through the final remedy and test the competence of the people responsible for each handoff.
+
+A service that becomes affordable to deploy may still exceed the budget for independent assessment, creating an [assurance affordability gap](concepts/assurance-affordability-gap.md). When access expands, test for [access–sovereignty divergence](concepts/access-sovereignty-divergence.md) by exercising an actual rule change or withdrawal. The panel’s language examples also motivate [population-specific assurance](concepts/population-specific-assurance.md). An average score cannot justify reliance where a consequential translation remains untested.
+
+### Implications for optimal governance as capacity changes
+
+1. Evaluate what the institution can do today and what it will be able to do after repeated delegation. Compare retention, recovery and independent diagnosis with a credible alternative.
+2. Protect required review and appeal. Test [corrective attention allocation](concepts/corrective-attention-allocation.md) under equal staffing. Keep random checks outside priority queues so misrouting remains detectable.
+3. Track access separately from the right and practical ability to reject, adapt or replace the service. Test local remedies before extending a permission to new groups.
+4. Follow warnings to verified relief. Where the correction deadline is shorter than the review process, move the intervention earlier or narrow execution authority.
+5. Include staff development and future supervision costs in renewal decisions. A guided workflow may justify additional preparation if it preserves independent skill. Measure that gain.
+6. Protect the integrity of collective expression. When [synthetic consensus](concepts/synthetic-consensus.md) is possible, distinguish submissions, independent participants and distinct reasons. Preserve genuine coordinated participation and a route to dispute exclusions.
 
 ## Cross-case comparisons
 

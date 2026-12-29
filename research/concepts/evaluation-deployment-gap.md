@@ -6,10 +6,12 @@ A document assistant may identify exceptions in clean files but miss them in sca
 
 Before deployment, state how large a difference would reopen authorization and which cases warrant immediate restriction. A new permission can invalidate a prior evaluation even before enough field cases accumulate to estimate the gap.
 
+Repeat the comparison within language and accessibility groups. Changes in the mix of users can shift overall accuracy even if no group’s performance changes. An unchanged average can also conceal a new failure in a small group.
+
 ## Practical check
 
 Preserve the version, task definition and scoring rule. Compare like cases in a test and a shadow deployment. Vary one condition at a time and record both model errors and final decisions. Report missing outcomes and sampling uncertainty before attributing a cause.
 
 Source — [*International AI Safety Report 2026*, §3.1](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
-[Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Assurance expiration](assurance-expiration.md) · [Concept index](README.md)
+[Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Assurance expiration](assurance-expiration.md) · [Population-specific assurance](population-specific-assurance.md) · [Concept index](README.md)

@@ -8,8 +8,10 @@ Rising exit costs are an early warning. Loss of capacity occurs when a previousl
 
 A trial can change the cost of ending it. Before each renewal, check whether records remain exportable, alternatives remain staffed and affected people can still challenge earlier decisions. Include the loss of those options in the cost of waiting for better evidence.
 
+Test whether the same adoption also creates new intervention skills. Compare an interface that supplies finished answers with one that requires the operator to locate exceptions. Check both groups again after assistance ends.
+
 ## Practical check
 
 Before expansion, define minimum service, the maximum tolerable interruption and who can order a pause. Repeat a withdrawal exercise after each expansion at matched volume and case complexity. Compare with a unit that retained an alternative channel. Trace which resource disappeared and test whether restoring it makes the intervention feasible again.
 
-[Asymmetric reversibility](asymmetry.md) · [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Evidence dilemma](evidence-dilemma.md) · [Concept index](README.md)
+[Asymmetric reversibility](asymmetry.md) · [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Evidence dilemma](evidence-dilemma.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Concept index](README.md)

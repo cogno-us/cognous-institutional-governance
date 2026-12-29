@@ -8,10 +8,12 @@ Repeat the workload test during a partial evidence outage. Estimate how much wor
 
 Document the version and operating conditions under which the workload boundary was tested. When a new integration makes commitments irreversible sooner, retest the limit against the shorter correction window before relying on an old capacity estimate.
 
+Check the budget supporting the tested limit. A pilot staffed by borrowed specialists may establish technical feasibility without establishing a workload the institution can sustain once those reviewers leave.
+
 ## Practical check
 
 Set remedy deadlines, rights and acceptable error limits before testing. Increase load in steps, including bursts and staff absence. Report the highest passing and first failing levels for each affected group. If every level passes, report a lower bound. If performance varies irregularly, report the tested ranges separately.
 
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
-[Governability Gradient](gradient.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Assurance expiration](assurance-expiration.md) · [Concept index](README.md)
+[Governability Gradient](gradient.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Assurance expiration](assurance-expiration.md) · [Assurance affordability gap](assurance-affordability-gap.md) · [Concept index](README.md)

@@ -10,8 +10,10 @@ Routine production can train the people who later supervise exceptions. Automati
 
 Track which validation tasks trainees used to perform. If automation removes practice in checking primary sources, reserve unfamiliar cases for unaided reconstruction. Score later detection of novel mistakes as well as immediate output.
 
+A randomized [mathematics trial](https://doi.org/10.1073/pnas.2422633122) found that gains during assisted practice could accompany lower scores immediately afterward without assistance. Guided tutoring largely mitigated the penalty. Longer retention and transfer to professional review require separate tests.
+
 ## Practical check
 
 Compare novice and experienced cohorts under unaided, unrestricted and guided conditions. Test delayed transfer to unfamiliar cases, separating failure to acquire a skill from erosion of an existing one.
 
-[Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Concept index](README.md)
+[Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Concept index](README.md)

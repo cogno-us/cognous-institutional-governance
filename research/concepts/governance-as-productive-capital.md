@@ -8,10 +8,12 @@ Include the cost of contesting errors in the investment calculation. A cheaper r
 
 Separate additional protection from additional throughput. A veto can reduce serious errors at unchanged volume. A faster check may expand volume with unchanged protection per case. Account for each gain once and include the cost of correcting false stops.
 
+Include the future cost of losing or building independent expertise. After equal periods of assisted work, compare time and expense required to recover sound decisions during a simulated interruption.
+
 ## Practical check
 
 Compare ordinary practice with the proposed control at several loads. Keep rights and remedy requirements fixed. Count valid, authorized outcomes per total cost, including appeals and time borne by affected people. Test a simpler alternative and repeat after turnover. A right can warrant protection even when the productivity claim fails.
 
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
-[Optimal governance](optimal.md) · [Governability ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Concept index](README.md)
+[Optimal governance](optimal.md) · [Governability ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Concept index](README.md)
