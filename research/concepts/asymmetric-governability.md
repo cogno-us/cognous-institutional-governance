@@ -6,8 +6,10 @@ A scheduling system lets a hospital reassign staff in minutes. If the same chang
 
 Tools available to affected people can change the direction of the imbalance. Compare the institution’s cost of issuing a decision with the claimant’s cost of assembling an effective challenge. Track whether independent assistance improves access to remedies for people who previously could not file.
 
+Test symmetry by reversing roles. Would a government agency accept the disclosure and appeal duties it imposes on a contractor performing the same task? Record whether a different legal mandate explains the answer.
+
 ## Practical check
 
 Compare matched shifts before and after deployment. Count required staffing changes completed on time and independently identified safety concerns that staff could obtain a ruling on before the shift. Include people unable to file an objection. Check staffing levels and workload before attributing either change to the system. Report the two directions separately.
 
-[Relational governability](relational.md) · [Governability Gradient](gradient.md) · [Asymmetric reversibility](asymmetry.md) · [Countervailing intelligence](countervailing-intelligence.md) · [Concept index](README.md)
+[Relational governability](relational.md) · [Governability Gradient](gradient.md) · [Asymmetric reversibility](asymmetry.md) · [Countervailing intelligence](countervailing-intelligence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Concept index](README.md)

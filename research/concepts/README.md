@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 179 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 186 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -31,6 +31,14 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Asymmetric evidence propagation](routing.md) · [Withdrawal latency](withdrawal.md) · [Selection and hidden errors](selection.md) · [Intervention margin](timing.md)
 
 [Governance signal attrition](governance-signal-attrition.md) · [Corrective information bottleneck](corrective-information-bottleneck.md) · [Governance compression loss](governance-compression-loss.md)
+
+## Who can hold the governing institution accountable?
+
+[Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md)
+
+[Oversight–remedy divergence](oversight-remedy-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md)
+
+[Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Governance implementation depth](governance-implementation-depth.md)
 
 ## Can the institution demonstrate that governance works?
 

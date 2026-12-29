@@ -16,8 +16,10 @@ Test whether local staff can change an evaluation criterion that disadvantages t
 
 During incident reconstruction, require a second reviewer to inspect records excluded by automated triage. Agreement among summaries based on identical selections supplies little evidence about omissions.
 
+Identify who chooses the records available to the assessor. Draw a second sample from an independent transaction ledger and compare missing cases with those in the institution’s published returns.
+
 ## Practical check
 
 Draw a separate random sample from the original intake before screening. Include rejected and unflagged items. Have reviewers who cannot see the system’s decisions adjudicate the sample against original evidence. Compare missed harms, false alarms and timely remedies with the automated audit at equal cost. Repeat after model changes. Record disputes that neither method can resolve.
 
-[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Investigative dependence](investigative-dependence.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Investigative dependence](investigative-dependence.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Concept index](README.md)

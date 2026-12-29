@@ -8,8 +8,10 @@ Exercise the power to revise the test itself. Can an outside authority add a har
 
 Compare the right to use a service with the power to change it. Ask a local authority to reject a supplier’s category, substitute a locally justified one and carry pending challenges across the transition.
 
+Ask a person affected by an automated assessment to identify and contest its decisive premise through ordinary channels. An agency may retain access to the evidence while the person lacks a usable route to it.
+
 ## Practical check
 
 Rehearse loss of the primary supplier. Ask an authorized successor to recover the relevant version, explain its limits, test an alternative assumption and publish a correction through a permitted route. Record elapsed time, cost, unavailable evidence and which steps still require the supplier. Compare with the actual decision deadline.
 
-[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Concept index](README.md)

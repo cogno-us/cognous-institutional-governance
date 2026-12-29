@@ -13,8 +13,10 @@ People participate in forming an institution when they can shape its objectives,
 
 Let participants inspect how organizers count shared submissions and contest mistaken exclusions. Preserve the ability of people using translation tools or common templates to participate. Test whether a minority objection can still change the framing of the decision.
 
+Ask who can challenge the institution’s own use of AI. Track whether a documented objection altered the agenda, rule or remedy and whether organizers published reasons when rejecting it. Consultation counts cannot answer either question.
+
 ## Practical check
 
 Trace a proposal from a group bearing the costs. Could it introduce an alternative before procurement, obtain the evidence needed to defend it and require a reasoned disposition? Identify who could amend the rule, how dissent was preserved and who could reopen the choice. A rejected proposal can receive fair consideration. Attendance alone shows little about influence.
 
-[Agenda-setting power](agenda.md) · [Legitimacy and dissent](legitimacy.md) · [Optimal governance](optimal.md) · [Synthetic consensus](synthetic-consensus.md) · [Concept index](README.md)
+[Agenda-setting power](agenda.md) · [Legitimacy and dissent](legitimacy.md) · [Optimal governance](optimal.md) · [Synthetic consensus](synthetic-consensus.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Concept index](README.md)
