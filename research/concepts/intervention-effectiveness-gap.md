@@ -12,8 +12,10 @@ A control can succeed at one level while its intended benefit remains uncertain 
 
 A delayed milestone could give reviewers time to fix a defect. An unchanged milestone could also accompany a genuine safety gain if the restriction redirected effort toward that defect. Evaluate each objective on its own evidence.
 
+Compare review decisions under routine performance targets and protected investigation time. Separate loss of authority, workload pressure and penalties for justified delay.
+
 ## Practical check
 
 For each level record the population, denominator, baseline, observation period and uncertainty. Distinguish a measured shortfall from a missing measurement. Recheck after the restriction ends to catch deferred work. Specify what evidence would justify retaining, revising or retiring the control.
 
-[Control displacement](control-displacement.md) · [Pacing and governability](pacing.md) · [Optimal governance](optimal.md) · [Concept index](README.md)
+[Control displacement](control-displacement.md) · [Pacing and governability](pacing.md) · [Optimal governance](optimal.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Concept index](README.md)

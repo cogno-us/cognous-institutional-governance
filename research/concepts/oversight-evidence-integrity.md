@@ -4,10 +4,12 @@ A reviewer needs records that reliably establish what occurred, who could change
 
 For a payment, compare the requesting service’s account with authorization records and the receiving ledger. Discrepancies justify investigation. They do not by themselves identify intentional interference.
 
+Sample from independent settlement records as well as logs. A review starting exclusively from reported actions cannot detect an entire missing event.
+
 ## Practical check
 
 Introduce an omitted event, a late record and a legitimate reversal in a simulation. Ask independent reviewers to reconstruct the sequence, mark unresolved gaps and withhold only conclusions that depend on missing evidence.
 
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
-[Evidence custody](custody.md) · [Concept index](README.md)
+[Evidence custody](custody.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)

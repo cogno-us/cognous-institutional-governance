@@ -13,8 +13,10 @@ Locate the last point at which an alternative could enter the decision at reason
 
 Track who selects the forum, defines admissible evidence and can prevent a proposal reaching a vote. Compare countries that can attend with those that can amend the operative text.
 
+A system proposing most policy changes can shape which problems reach approval. Sample missed incidents and ask who could originate a rule outside the existing proposal stream.
+
 ## Practical check
 
 Compare unconstrained proposals with a preselected menu. Invite an independent group to frame the task first. Record valuable omitted alternatives and whether an outsider can reopen the objective.
 
-[Improving inquiry](inquiry.md) · [Influence before approval](influence.md) · [Constitutive participation](constitutive-participation.md) · [Regulatory Forum Competition](regulatory-forum-competition.md) · [Concept index](README.md)
+[Improving inquiry](inquiry.md) · [Influence before approval](influence.md) · [Constitutive participation](constitutive-participation.md) · [Regulatory Forum Competition](regulatory-forum-competition.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)

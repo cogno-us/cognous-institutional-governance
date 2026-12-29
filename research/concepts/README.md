@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 212 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 222 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -101,6 +101,16 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Oversight evidence integrity](oversight-evidence-integrity.md)
 
 [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Investigative dependence](investigative-dependence.md)
+
+## How can an institution test agent authority and control?
+
+[Authority Attribution](authority-attribution.md) · [Permission Interaction Risk](permission-interaction-risk.md) · [Governability by Architectural Selection](governability-by-architectural-selection.md)
+
+[Assurance Substitutability](assurance-substitutability.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Independent Action Reconciliation](independent-action-reconciliation.md)
+
+[Termination Propagation](termination-propagation.md) · [Rule-Generation Dependence](rule-generation-dependence.md)
+
+[Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Autonomy Expansion Evidence](autonomy-expansion-evidence.md)
 
 ## What does delegation change?
 

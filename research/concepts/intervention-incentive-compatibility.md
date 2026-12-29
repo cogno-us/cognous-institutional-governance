@@ -1,0 +1,11 @@
+# Intervention Incentive Compatibility
+
+Oversight is incentive compatible when a reviewer can exercise warranted corrective authority without systematically losing pay, standing or time needed for other duties. Throughput targets can discourage investigation even where escalation is permitted.
+
+## Practical check
+
+Compare justified interventions and missed errors under ordinary targets and protected review time. Use independent adjudication so unnecessary objections earn no credit.
+
+[Related practice — Financial Stability Board, October 2026, PDF page 54](https://www.fsb.org/uploads/P151026-1.pdf#page=54)
+
+[Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Concept index](README.md)

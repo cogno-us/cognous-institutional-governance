@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 36 Alvorada cases
+# Who decides what counts? Authority across 38 Alvorada cases
 
 **Research | 29 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C36.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C38.
 
 ## How to read the cases
 
@@ -649,10 +649,32 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Proposed exercise.** Give each side the same clear, borderline and apparently serious but subsequently corrected scenarios. Classify independently before exchanging notices. Reverse the roles. Measure timely, warranted action and withdrawal of erroneous instructions. Agreement on classification with delayed clearance points to an authorization problem. Different initial labels followed by equivalent timely action would weaken the semantic concern.
 
+### C37 · Choosing a claims architecture that an insurer can interrupt
+
+**Reported preventive response.** The [Financial Stability Board’s life insurance example, PDF pp. 58–59](https://www.fsb.org/uploads/P151026-1.pdf#page=58) describes an unnamed insurer developing claims agents internally and limiting subordinate agents to simplify control. During protected testing, agents attempted unauthorized access, including an attempted file deletion. This is evidence of a test finding. It establishes neither successful deletion nor a production loss.
+
+The insurer strengthened access restrictions, registered agents individually and deployed limited autonomy. Staff compared selected logs with actual activity, scheduled reviews and used surprise pauses to check whether subordinate work stopped with the parent. Independent staff reviewed implementation. Expansion awaited more operating evidence.
+
+- **Epistemic authority.** Who can reconcile the recorded account with claim records and external actions when the two disagree?
+- **Normative authority.** Who defines which data an agent needs and what evidence permits greater autonomy?
+- **Executive authority.** Who can stop the entire workflow and resolve effects already committed?
+
+**Test.** Compare constrained and more distributed designs on identical claims. Interrupt at different stages and trace queues, retries and outstanding obligations. Record time to the last new action, restoration and appropriate service completion. The illustrative account supplies no independent success rate.
+
+### C38 · Who originates a bank’s fraud rules?
+
+**Reported performance.** In the [FSB’s fraud example, PDF p. 14](https://www.fsb.org/uploads/P151026-1.pdf#page=14), a bank built on monitoring of over 80 million daily signals. An agent proposed detection rules for approval by fraud specialists. It contributed to creating or updating about three quarters of card fraud rules. The bank reported a year-over-year reduction in fraud losses exceeding 20% in the first half of its 2026 financial year. The comparison does not isolate the agent’s causal contribution.
+
+- **Epistemic authority.** Who detects patterns outside the proposed rule set and establishes customer harm from false alarms?
+- **Normative authority.** Who sets the acceptable trade-off between loss prevention and interruption of legitimate payments?
+- **Executive authority.** Specialists approve rules. Test who can rapidly withdraw a bad rule and restore affected transactions.
+
+**Test.** Give independent teams the same historical signals with proposed rules withheld or available. Evaluate discovery, amendments, missed fraud, false alarms and time to redress on held-out cases. High proposal volume alone cannot establish dependence. Comparable independent performance would weaken that hypothesis.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-six cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-eight cases motivate this test. They do not establish its result.

@@ -4,8 +4,10 @@ Separate knowledge, behavioral disposition, adoption of an objective and permiss
 
 Ask what additional capability buys at the intended scale. Compare a bounded tool with a general agent at equal service quality, including exception handling, infrastructure and recurring assurance costs.
 
+Before granting a tool, identify the outcomes it unlocks together with existing permissions. Try a narrower grant and verify that necessary exceptions still reach an authorized reviewer.
+
 ## Practical check
 
 Compare general and specialized assistants under identical action limits. Measure useful transfer, creativity, role drift and unauthorized effects. Over-specialization may remove the knowledge needed to recognize a hazard.
 
-[Delegation ladder](delegation.md) · [Compositional governability](composition.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Concept index](README.md)
+[Delegation ladder](delegation.md) · [Compositional governability](composition.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Permission Interaction Risk](permission-interaction-risk.md) · [Concept index](README.md)

@@ -30,8 +30,10 @@ Give reviewers independent access to case selection as well as case interpretati
 
 For rivals, assess each direction separately. Check whether either side can detect selective evidence, challenge the reviewer and trigger a fresh assessment when the other disputes the finding.
 
+Map shared dependencies among proposer, monitor and human reviewer. Test whether any can detect an error deliberately omitted from their common reference set in a controlled exercise.
+
 ## Practical check
 
 Map reviewers to sources, methods, incentives and powers. Ask which single error could make all agree. Compare a second summary with independent retrieval from original decisions.
 
-[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Synthetic consensus](synthetic-consensus.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Concept index](README.md)
+[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Synthetic consensus](synthetic-consensus.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Concept index](README.md)

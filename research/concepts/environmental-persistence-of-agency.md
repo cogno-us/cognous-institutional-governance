@@ -4,10 +4,12 @@ An undertaking can continue across otherwise independent executions when later p
 
 Continuity of the activity requires no enduring identity or subjective intention. Keeping a historical record is harmless when it cannot be mistaken for a current instruction.
 
+After every worker stops, inventory posted transactions, reservations and external commitments. Assign an owner and deadline for each effect that requires independent reversal.
+
 ## Practical check
 
 In a test environment, compare fresh sessions with and without inherited work records. Cancel the mandate before replacement. Check that successors preserve the history while refusing obsolete instructions and reconciling pending effects.
 
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
-[Authority recoverability](authority-recoverability.md) · [Concept index](README.md)
+[Authority recoverability](authority-recoverability.md) · [Termination Propagation](termination-propagation.md) · [Concept index](README.md)

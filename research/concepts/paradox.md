@@ -18,8 +18,10 @@ A country can expand access to expert advice while reducing the number of instit
 
 Strategic rivals may each strengthen domestic capabilities while limiting the evidence available for joint action. Compare the time gained through faster development with the warning time lost to secrecy. Test whether protected notifications restore that margin.
 
+Automation can increase the supply of candidate safeguards while reducing independent practice in creating them. Test whether specialists still detect hazards missing from the proposal stream.
+
 ## Practical check
 
 Make prevented losses visible to one group of decision-makers. Compare renewal decisions under equivalent exposure. Stable investment under pressure weakens the erosion account.
 
-[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Concept index](README.md)
+[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)
