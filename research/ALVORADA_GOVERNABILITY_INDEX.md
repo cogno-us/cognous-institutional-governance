@@ -132,6 +132,28 @@ Use this module when prevention or correction requires more than one authority. 
 
 Distinguish public evidence, confidential independent findings and unknown performance. Silence in a public record leaves readiness unresolved. Record missing denominators as unavailable. Keep the eight findings separate and investigate whether similar language conceals different actions or different language produces equivalent protection.
 
+## Optional module for independent assurance and contested intervention
+
+Use when an external finding can affect a consequential decision. Identify applicable powers, confidentiality limits, decision deadlines and independent adjudicators in advance. Replay matched cases under cooperation, workload stress, good-faith disagreement and refusal. Include both valid findings and false alarms. Use synthetic protected reports and disclose only safe aggregate results.
+
+| Layer | Indicator | Evidence or measure |
+|---|---|---|
+| Admissibility | Evaluator access completeness | Material evidence items available for qualified review by deadline divided by independently specified items required. Distinguish confidential access, equivalent substitutes, denials and unknowns. |
+| Admissibility | Methodological independence | Material questions independently selectable and testable without case-specific developer veto divided by all questions identified by the reviewer. |
+| Admissibility | Commitment continuity | Applicable obligations with reconciled scope, owner and current status divided by all identified obligations across instruments. Flag unresolved conflicts separately. |
+| Operational effectiveness | Disputed finding resolution | Disputes with a reasoned, reviewable disposition by deadline divided by all material disputes. Report unresolved cases and wrongful restrictions. |
+| Operational effectiveness | Intervention compellability | Lawfully required interventions completed and independently verified despite resistance divided by such interventions due. Check appeal and reversal separately. |
+| Operational effectiveness | Precursor escalation effectiveness | Adjudicated warning sequences assessed in time divided by those warranting assessment. Track excessive escalation and compare with isolated signal review. |
+| Operational effectiveness | Protected escalation effectiveness | Test concerns reaching conflict-free investigation and disposition by deadline divided by protected submissions tested. Assess confidentiality and retaliation safeguards separately. |
+| Dynamic sustainability | Control retention | At each elapsed period, deployments where a specified actor can exercise a named control in time divided by deployments requiring it. Record transfers, loss and unknowns separately. |
+| Dynamic sustainability | Assurance withdrawal effectiveness | Unsupported dependent decisions reconsidered in time divided by all requiring reassessment after invalidation. Verify changed downstream effects. |
+| Evidence confidence | Evaluation diversity | Compare unique consequential failures detected by independent methods with overlap in data, test design and assumptions. Count shared misses against an external reference. |
+| Evidence confidence | Assurance dependency coverage | Sampled decisions with reconstructable direct and indirect assurance links divided by all sampled decisions relying on evaluations. Sample from decision records as well as the repository. |
+
+Preserve each finding separately. A missing public record cannot establish operational failure. A successful consensual exercise leaves compellability untested. Record the last useful time to act and test whether the outcome would change under a credible objection.
+
+[Policy context — Paris Call, November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
+
 ## Reporting and validation
 
 Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.

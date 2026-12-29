@@ -4,8 +4,10 @@ Epistemic escape capacity is the ability to revise an established interpretation
 
 A team concludes that a shipment was late. A verified timestamp in the correct time zone overturns that finding. A senior manager’s unsupported objection does not. The test is whether the team distinguishes the two and corrects any downstream decision that relied on the error.
 
+Test a concern implicating the normal approval chain. Verify that an independent recipient can preserve evidence, initiate investigation and communicate a disposition without exposing the reporter.
+
 ## Practical check
 
 After agreement forms, introduce decisive evidence, ambiguous evidence or irrelevant dissent in matched trials. Include initially correct and incorrect groups. Report justified revisions, wrongful reversals, time to correction and downstream changes separately. Repeat after longer deliberation to test whether commitment becomes harder to reverse.
 
-[Loop Intelligence](loops.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Concept index](README.md)
+[Loop Intelligence](loops.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md) · [Concept index](README.md)

@@ -9,8 +9,10 @@ A model proposes a mathematical technique. Another agent generalizes it, and a r
 
 [Anthropic’s account of its Model 8 pilot](https://www.anthropic.com/news/piloting-a-speed-limit) describes the difficulty of tracing results across agents. A missing link leaves origin uncertain. It cannot by itself establish misuse or permission.
 
+On correction, follow the finding through certifications, procurement and deployment permissions. Record alternative evidence and verify that each unsupported authorization is reconsidered before further reliance.
+
 ## Practical check
 
 Give reviewers a mixture of direct copies, paraphrases, combined results and independent discoveries with known histories. Score origin and permission decisions separately. Count missed restrictions and wrongful exclusions. Test whether a later correction reaches every affected dataset before use and whether an authorized release lifts obsolete restrictions.
 
-[Evidence custody](custody.md) · [Withdrawal latency](withdrawal.md) · [Compositional governability](composition.md) · [Concept index](README.md)
+[Evidence custody](custody.md) · [Withdrawal latency](withdrawal.md) · [Compositional governability](composition.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Concept index](README.md)

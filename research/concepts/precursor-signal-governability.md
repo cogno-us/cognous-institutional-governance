@@ -1,0 +1,11 @@
+# Precursor Signal Governability
+
+An institution can govern early warnings when it retains, relates and acts proportionately on uncertain evidence before harm is confirmed. Repeated near misses across teams may warrant investigation even if each has a plausible local explanation.
+
+## Practical check
+
+Replay a sequence with timestamps and no hindsight. Compare separate and combined judgments. Count missed warnings, unnecessary restrictions and the time left for correction.
+
+[Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
+
+[Governance transmission mechanism](governance-transmission-mechanism.md) · [Concept index](README.md)

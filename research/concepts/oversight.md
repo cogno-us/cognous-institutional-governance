@@ -6,8 +6,10 @@ Examine both directions of accountability. Can the reviewed organization disable
 
 An international verifier can become the sole judge of its own methods. Require a route for either party to challenge its evidence selection and obtain independent reconsideration without the verifier’s consent.
 
+An oversight institution may depend on the reviewed developer for its test environment. Ask who can inspect exclusions and compel a timely alternative when the reviewer disputes representativeness.
+
 ## Practical check
 
 Compare access to records and binding remedies before and after centralization. Include difficult disputes against the administrator and ordinary resource constraints.
 
-[Access and oversight](access.md) · [Relational governability](relational.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Concept index](README.md)
+[Access and oversight](access.md) · [Relational governability](relational.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Concept index](README.md)

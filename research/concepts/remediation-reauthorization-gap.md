@@ -6,10 +6,12 @@ The gap matters most when the incident invalidates assumptions behind the origin
 
 Repair evidence covers the failed condition. A wider mandate requires separate tests of new actions, affected people and rollback limits, even when the original fault is resolved.
 
+For a contested restart, separate evidence of repair from permission to resume. Specify independent review, who can challenge the finding and how a restriction is lifted if the original warning proves wrong.
+
 ## Practical check
 
 List the failed assumption, affected permissions and unresolved commitments. Rehearse withdrawal and review independent evidence before a bounded restart. Name the renewal authority, the remaining uncertainty and the conditions requiring another stop.
 
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
-[Assurance expiration](assurance-expiration.md) · [Autonomy Expansion Evidence](autonomy-expansion-evidence.md) · [Concept index](README.md)
+[Assurance expiration](assurance-expiration.md) · [Autonomy Expansion Evidence](autonomy-expansion-evidence.md) · [Contested Governability](contested-governability.md) · [Concept index](README.md)

@@ -68,6 +68,7 @@ The [Alvorada case register](ALVORADA_AUTHORITY_CASES.md) illustrates how the po
 | Two countries announce an incident channel (C36, United States–China) | Would both notify, act and correct a mistaken warning in time when the sender and recipient switch roles? |
 | An insurer limits delegation and rehearses stops (C37) | Does the final subordinate task stop before further consequences occur? |
 | A bank automates fraud rule proposals (C38) | Can specialists discover a missing rule and repair a harmful one independently? |
+| A frontier developer contests an independent finding (C39, Paris Call scenario) | Who can secure evidence, require interim protection and reverse a mistaken order before the deadline? |
 | A laboratory screens agent actions and reviews warnings (C30, METR at Anthropic) | Of the consequential events that prevention missed, which reached someone who could still intervene? Every injected example human reviewers flagged had already been blocked. |
 | A laboratory changes behavior through training (C29, Anthropic) | Do better scores predict fewer independently verified failures, and can an authorized reviewer still stop a harmful action when training falls short? |
 | A laboratory delays use of its newest model (C28, Anthropic) | Did work move elsewhere, and could reviewers trace restricted results? A recurring wait could compound across generations. Measure its effect separately from a one-time deferral and verify what protection the time bought. |
@@ -140,6 +141,6 @@ In a simulated workflow, independently vary **verification effectiveness**, **co
 
 ## Evidence limits and practical implications
 
-The 80 sampled narratives and 38 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons, technical demonstrations and a classroom experiment. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
+The 80 sampled narratives and 39 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons, technical demonstrations and a classroom experiment. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
 
 For the contract team, the practical decision is whether to keep, change or retire a review step. Track errors in signed contracts, the time required to correct them and the ability of junior lawyers to recognize unfamiliar risks without assistance. If a simpler workflow preserves all three outcomes at lower cost, that is evidence for retiring the redundant step. If quality holds only while the original senior lawyers remain available, the institution has a succession problem.

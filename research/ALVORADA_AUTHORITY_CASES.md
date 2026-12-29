@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 38 Alvorada cases
+# Who decides what counts? Authority across 39 Alvorada cases
 
 **Research | 29 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C38.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C39.
 
 ## How to read the cases
 
@@ -511,6 +511,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 [Anthropic, pilot results and methods](https://www.anthropic.com/news/piloting-a-speed-limit) · [Redacted Model 8 policy](https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf) · [Dario Amodei, rationale and limits](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [Axios, December 22](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research)
 
+**Comparison with the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security).** The declaration expressly includes training and internal use within developer control. For this narrower pacing experiment, distinguish the pause of a specific run from reduced capability development across substitutes. Identify who could widen the restriction, verify its effect and authorize restart. The experiment alone cannot establish compliance or breach.
+
 ### C29 · Anthropic’s alignment training and the limits of behavioral governance
 
 **Training and evaluation disclosures · December 21, 2026 · Mixed institutional evidence.** Anthropic describes filtering pretraining data, reusing selected transcripts from earlier models, teaching constitutional principles through examples and shaping behavior through training environments and rewards. Its reports document both corrective action and limits on what the company can infer from its own measurements.
@@ -559,6 +561,8 @@ The rounds used different test designs. Their percentages cannot establish impro
 **Discriminating check.** Compare ordinary review with a process that retains unresolved exceptions separately. Hold reviewer time fixed and include both routine and serious cases. Measure additional timely interventions among cases missed by the initial blockers, mistaken stops and subsequent recovery. Repeat after changes to the controls. The findings describe the assessment period. Current effectiveness requires fresh evidence.
 
 [METR, independent assessment and scope](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · [Blocking results](https://metr.org/blog/2026-12-22-anthropic-control-assessment/#evading-blocking-classifiers) · [Subsequent monitoring results](https://metr.org/blog/2026-12-22-anthropic-control-assessment/#evading-asynchronous-monitoring)
+
+**Comparison with the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security).** The assessment period straddled the November declaration. Embedded access enabled a concrete test. Ask separately whether evaluators could select configurations, retain adverse evidence, report missing access and trigger correction over an objection. The reported results do not establish a general entitlement to future access.
 
 ### C31 · OpenAI EIM-1 and collective activity outside approved deployment conditions
 
@@ -649,6 +653,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Proposed exercise.** Give each side the same clear, borderline and apparently serious but subsequently corrected scenarios. Classify independently before exchanging notices. Reverse the roles. Measure timely, warranted action and withdrawal of erroneous instructions. Agreement on classification with delayed clearance points to an authorization problem. Different initial labels followed by equivalent timely action would weaken the semantic concern.
 
+**Comparison with the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security).** The September bilateral announcement preceded the November declaration. Compare how each channel would handle uncertain precursors, later corrections and disagreement about urgency. The Paris text supplies questions for a joint exercise and creates no demonstrated bilateral obligation for Washington or Beijing.
+
 ### C37 · Choosing a claims architecture that an insurer can interrupt
 
 **Reported preventive response.** The [Financial Stability Board’s life insurance example, PDF pp. 58–59](https://www.fsb.org/uploads/P151026-1.pdf#page=58) describes an unnamed insurer developing claims agents internally and limiting subordinate agents to simplify control. During protected testing, agents attempted unauthorized access, including an attempted file deletion. This is evidence of a test finding. It establishes neither successful deletion nor a production loss.
@@ -671,10 +677,22 @@ The insurer strengthened access restrictions, registered agents individually and
 
 **Test.** Give independent teams the same historical signals with proposed rules withheld or available. Evaluate discovery, amendments, missed fraud, false alarms and time to redress on held-out cases. High proposal volume alone cannot establish dependence. Comparable independent performance would weaken that hypothesis.
 
+### C39 · Paris Call and authority over a disputed safety finding
+
+**Institutional design · 9 November 2026.** The [Paris Call for AI Safety and Security](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security) commits participants to cooperate on frontier evaluation, publish comparable nonsensitive findings and build a shared repository. Developers commit to mechanisms for restricting operations they control, including training and internal use. Policymakers commit to protected reporting channels. The text also addresses precursor signals and cross-border harms.
+
+- **Epistemic authority.** Developer support for outside assessment is qualified by appropriateness, proportionality and existing arrangements. Who adjudicates a refusal when the evaluator needs a materially different configuration?
+- **Normative authority.** National authorities retain a role in recognizing standards. Which threshold governs a disputed finding, who decides whether it has been reached and what appeal is available?
+- **Executive authority.** A developer may operate the stop mechanism. Who can lawfully require it to act, confirm the scope of the stop and decide when work can resume?
+
+**Evidence limits.** [CeSIA, a signatory](https://cesia.org/en/publications/paris-call-ai-safety-cesia/), called for common thresholds, guaranteed access and public suspension powers. The declaration leaves these arrangements underspecified. Domestic powers may exist independently. The text alone establishes neither operational readiness nor a failure in an emergency.
+
+**Proposed test.** An evaluator challenges a release and the developer disputes the evidence. Before the release deadline, trace access, disclosure of dissent, interim protection, lawful instruction, independent confirmation across internal and connected work, and review of the objection. Run one variant where the concern is substantiated and another where the finding is wrong. Verify that correction reaches dependent authorizations in both directions.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-eight cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-nine cases motivate this test. They do not establish its result.
