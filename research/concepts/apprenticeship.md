@@ -12,8 +12,10 @@ Track which validation tasks trainees used to perform. If automation removes pra
 
 A randomized [mathematics trial](https://doi.org/10.1073/pnas.2422633122) found that gains during assisted practice could accompany lower scores immediately afterward without assistance. Guided tutoring largely mitigated the penalty. Longer retention and transfer to professional review require separate tests.
 
+Trace progression across firms and borders. If outsourced entry work disappears, count how many people reach independent practice through alternative routes before inferring a loss of national competence.
+
 ## Practical check
 
 Compare novice and experienced cohorts under unaided, unrestricted and guided conditions. Test delayed transfer to unfamiliar cases, separating failure to acquire a skill from erosion of an existing one.
 
-[Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Concept index](README.md)
+[Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md) · [Concept index](README.md)

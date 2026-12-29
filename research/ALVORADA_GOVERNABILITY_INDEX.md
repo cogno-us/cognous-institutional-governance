@@ -26,6 +26,8 @@ A confirmed violation takes precedence over unresolved conditions. Preserve both
 
 Test [epistemic readiness](concepts/epistemic-readiness.md) against each mandatory evidence requirement. Identify who can challenge a local category, repair a record and authorize fallback. If an essential input is missing, apply the decision rule above to the affected scope.
 
+For resource-constrained programs, record minimum entitlements, authorized eligibility criteria, privacy limits and the last useful remedy date before comparing coverage. Identify the authority able to fund and execute a correction when ordinary funds run out.
+
 ## Layer 2 — Operational effectiveness
 
 Measure ten dimensions on a common cohort. Identify those eligible at each stage and count successful prevention separately from subsequent remedy. For each rate publish the numerator and denominator. A zero denominator means the rate is unavailable. Include affected people who could not start a challenge.
@@ -44,6 +46,19 @@ Measure ten dimensions on a common cohort. Identify those eligible at each stage
 | Institutional legitimacy | Affected people able to challenge, receive reasons and obtain an enforceable remedy |
 
 Report service outcomes alongside the ten dimensions. Divide timely completed assessments by everyone eligible and timely completed follow-up by everyone independently judged to need it. Count unknown need separately. Trace exclusions, rejected inputs, abandonment and delays by site and group. Compare staff hours, repeat trips and unpaid work with the baseline to detect [displaced burdens](concepts/bottleneck-displacement.md). A benefit estimate cannot settle admissibility.
+
+### Supplementary measures for constrained services
+
+Report these six measures alongside the core profile. The first three describe current delivery and the last three test sustainability. Predefine the relevant period and group breakdowns.
+
+| Measure | Operational definition |
+|---|---|
+| Effective coverage | Eligible people receiving the specified benefit by deadline divided by all eligible people, independently estimating omissions from the register. |
+| Exclusion recoverability | Wrongly excluded people restored by deadline divided by all independently confirmed wrongful exclusions, including non-appellants. |
+| Governance cost per successful outcome | Full oversight, review and remedy expenditure divided by verified correct and timely outcomes. Report household costs separately. |
+| Independent adaptation capacity | Critical changes completed and independently validated without incumbent assistance within deadline divided by all predefined critical changes tested. |
+| Supplier substitution time | Elapsed time from simulated withdrawal to independently verified restoration of essential service and open appeals. Report unfinished trials with elapsed time. |
+| Competence regeneration | Successors demonstrating independent review on unfamiliar cases divided by those scheduled to qualify. Compare qualified headcount with replacement needs. |
 
 ### Example of a service test
 
@@ -67,11 +82,15 @@ Report the distribution across trials, especially late stops. Count missing stop
 
 Test [exceptional support dependence](concepts/exceptional-support-dependence.md) by replaying the same cases without temporary staff, subsidies or privileged access. Preserve live safeguards. Report changes in completion and remedy alongside the resources needed to sustain them.
 
+Repeat adaptation and substitution exercises after staff turnover. Check whether shared regional resources remain available during simultaneous demand. Identify which failures require renewed supplier consent.
+
 ## Layer 4 — Evidence confidence
 
 For each finding name the source, custodian, selection process, independent check and route for contesting it. Distinguish verified absence within a defined search, no documented event in accessible records and inadequate observability. Sample outside the reporting channel. Show best and worst plausible results for missing cases. If conclusions change, mark the comparison unresolved.
 
 For [contextual validity](concepts/contextual-validity-of-evaluation.md), compare test conditions with observed practice. Document missing groups, local review of labels, independent follow-up and sensitivity to unresolved outcomes. Mark extrapolation explicitly.
+
+Validate the [accuracy–coverage trade-off](concepts/accuracy-coverage-trade-off.md) by varying budget per person screened at a fixed benefit level. Distinguish observed costs from modeled savings. Sample outside the administrative register, document sampling weights and bound results where eligibility is unknown. Report ranking changes after including correction costs.
 
 ## Reporting and validation
 

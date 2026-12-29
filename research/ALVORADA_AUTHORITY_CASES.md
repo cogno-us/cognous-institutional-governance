@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 34 Alvorada cases
+# Who decides what counts? Authority across 35 Alvorada cases
 
 **Research | 29 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C34.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C35.
 
 ## How to read the cases
 
@@ -625,10 +625,22 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Test.** Compare routine pathways for all eligible patients, including those without a grade. Measure timely assessment, indicated follow-up, repeat travel and unresolved cases by site and group. A referral is an intermediate action. It may be entirely appropriate even when it adds work.
 
+### C35 · Who gets screened and who receives assistance in Bangladesh?
+
+**Evidence.** [Mobarak and colleagues](https://www.nber.org/papers/w33919) compared survey-based proxy means testing, community nominations and predictions from mobile phone use. A Bangladesh program listed about 106,000 households and targeted 22,000 for $300 transfers. Detailed consumption surveys covered about 5,000 households. Proxy means testing was most accurate and yielded greater estimated welfare gains than phone targeting at the program’s scale.
+
+**Counterfactual.** In [Figure 6](https://www.nber.org/system/files/working_papers/w33919/w33919.pdf), the researchers varied budgets and screening populations. Phone targeting could produce greater gains when screening many households on a tight budget because each additional screen cost little. This modeled reversal depends on relative costs and accuracy. The study does not demonstrate a nationwide rollout or an institutional violation.
+
+- **Epistemic authority.** Who validates the poverty measure and investigates households with missing or shared phones? Compare classifications with independent consumption evidence.
+- **Normative authority.** Who sets eligibility, the benefit floor and allowable error distribution? A welfare estimate cannot authorize the denial of a protected entitlement.
+- **Executive authority.** Who can reopen a missed case, change the register and issue payment before the deadline?
+
+**Proposed test.** Compare each method with a hybrid that samples excluded households independently and funds local review. Hold total resources and transfer size fixed. Measure correct payments, missed households, appeal access, privacy costs and timely restoration by group. Repeat across budgets and include households missing from the list.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-four cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-five cases motivate this test. They do not establish its result.

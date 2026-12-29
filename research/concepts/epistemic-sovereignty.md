@@ -12,8 +12,10 @@ Ask a person affected by an automated assessment to identify and contest its dec
 
 Check who can define a locally valid task and reject imported evaluation criteria even when the institution owns the data.
 
+Separate the ability to reject an unsupported claim from the ability to change the system producing it. A regulator may have the evidence to overturn a decision while every future decision still uses the disputed rule.
+
 ## Practical check
 
 Rehearse loss of the primary supplier. Ask an authorized successor to recover the relevant version, explain its limits, test an alternative assumption and publish a correction through a permitted route. Record elapsed time, cost, unavailable evidence and which steps still require the supplier. Compare with the actual decision deadline.
 
-[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Concept index](README.md)
