@@ -1,0 +1,13 @@
+# Evaluation–deployment gap
+
+An evaluation supports a prediction about performance in use. The gap is the difference between that prediction and observed behavior under deployment conditions. It can run in either direction. A change in users, permissions or time pressure can produce a gap even when the system cannot recognize a test.
+
+A document assistant may identify exceptions in clean files but miss them in scans. Conversely, experienced staff may catch mistakes that an isolated benchmark counts as final failures.
+
+## Practical check
+
+Preserve the version, task definition and scoring rule. Compare like cases in a test and a shadow deployment. Vary one condition at a time and record both model errors and final decisions. Report missing outcomes and sampling uncertainty before attributing a cause.
+
+Source — [*International AI Safety Report 2026*, §3.1](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
+
+[Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Concept index](README.md)

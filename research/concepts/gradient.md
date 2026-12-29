@@ -53,8 +53,10 @@ Compare the share of findings people can explain with the share of consequential
 
 The gradient describes movement. The ceiling identifies a workload boundary. A team can improve from 60 to 90 timely reviews per day and still miss obligations at a load of 100. Estimate capacity under the same severity mix and deadlines before comparing periods.
 
+Use a consistent denominator. Ten times as many residual failures imply ten times the correction demand only if each requires comparable effort and timing. Estimate urgent and routine demand separately. Increasing reports after monitoring improves can otherwise make unchanged capacity appear to deteriorate.
+
 ## Practical check
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability ceiling](governability-ceiling.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability ceiling](governability-ceiling.md) · [Residual exposure growth](residual-exposure-growth.md) · [Concept index](README.md)
