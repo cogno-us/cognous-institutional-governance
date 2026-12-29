@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 203 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 212 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -171,6 +171,14 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Governance Economies of Scale](governance-economies-of-scale.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md)
 
 [Collective Competence Externality](collective-competence-externality.md) · [Cognitive Public Goods](cognitive-public-goods.md)
+
+## How can institutions govern across borders?
+
+[Governance Interoperability](governance-interoperability.md) · [Infrastructure-Mediated Authority](infrastructure-mediated-authority.md) · [Governance Importation](governance-importation.md)
+
+[Regulatory Forum Competition](regulatory-forum-competition.md) · [Semantic Treaty Gap](semantic-treaty-gap.md) · [Reciprocal Verifiability](reciprocal-verifiability.md)
+
+[Strategic Opacity Externality](strategic-opacity-externality.md) · [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) · [Implementation Asymmetry](implementation-asymmetry.md)
 
 ## Who pays for and controls correction?
 

@@ -14,8 +14,10 @@ Check who can define a locally valid task and reject imported evaluation criteri
 
 Separate the ability to reject an unsupported claim from the ability to change the system producing it. A regulator may have the evidence to overturn a decision while every future decision still uses the disputed rule.
 
+Test whether domestic experts can challenge a foreign safety claim using locally relevant evidence. A recognized external assessment may suffice if its assumptions and limits can be investigated independently.
+
 ## Practical check
 
 Rehearse loss of the primary supplier. Ask an authorized successor to recover the relevant version, explain its limits, test an alternative assumption and publish a correction through a permitted route. Record elapsed time, cost, unavailable evidence and which steps still require the supplier. Compare with the actual decision deadline.
 
-[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Concept index](README.md)

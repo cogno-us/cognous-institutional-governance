@@ -10,8 +10,10 @@ Coordinate shared constraints, isolate independent failure paths and make handof
 | Authority | Permissions, delegations, owners |
 | Temporal | Deadlines that bind several steps together |
 
+Choose the smallest shared obligation that permits timely action. Two states may keep separate approval rules while agreeing on incident thresholds, acknowledgment deadlines and a route to correct a mistaken warning.
+
 ## Practical check
 
 Disable one shared dependency in a simulation. Identify which decisions and recovery paths fail together. Check whether greater separation creates a new coordination failure.
 
-[Compositional governability](composition.md) · [Correlated judgment failure](correlation.md) · [Concept index](README.md)
+[Compositional governability](composition.md) · [Correlated judgment failure](correlation.md) · [Governance Interoperability](governance-interoperability.md) · [Concept index](README.md)

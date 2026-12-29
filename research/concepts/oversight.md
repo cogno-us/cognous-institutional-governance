@@ -4,8 +4,10 @@ The institution protecting others may acquire the power to restrict evidence abo
 
 Examine both directions of accountability. Can the reviewed organization disable scrutiny after an unfavorable decision? Can an affected person challenge the overseer without asking that organization to intervene? Protect the review function while retaining a remedy against abuse by reviewers.
 
+An international verifier can become the sole judge of its own methods. Require a route for either party to challenge its evidence selection and obtain independent reconsideration without the verifier’s consent.
+
 ## Practical check
 
 Compare access to records and binding remedies before and after centralization. Include difficult disputes against the administrator and ordinary resource constraints.
 
-[Access and oversight](access.md) · [Relational governability](relational.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Concept index](README.md)
+[Access and oversight](access.md) · [Relational governability](relational.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Concept index](README.md)
