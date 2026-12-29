@@ -11,8 +11,10 @@ Power can move upstream of approval. A system may choose which problems enter co
 
 Locate the last point at which an alternative could enter the decision at reasonable cost. Compare the options available to sponsors and affected groups at that date. A consultation after the contract is signed may still change implementation while leaving the objective beyond reach.
 
+Track who selects the forum, defines admissible evidence and can prevent a proposal reaching a vote. Compare countries that can attend with those that can amend the operative text.
+
 ## Practical check
 
 Compare unconstrained proposals with a preselected menu. Invite an independent group to frame the task first. Record valuable omitted alternatives and whether an outsider can reopen the objective.
 
-[Improving inquiry](inquiry.md) · [Influence before approval](influence.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
+[Improving inquiry](inquiry.md) · [Influence before approval](influence.md) · [Constitutive participation](constitutive-participation.md) · [Regulatory Forum Competition](regulatory-forum-competition.md) · [Concept index](README.md)

@@ -6,8 +6,10 @@ Compare groups within the same institution too. Report the time, language suppor
 
 Sample independently from the eligible population, including people absent from intake records. Compare restoration by deadline among all wrongly excluded people with restoration among those who managed to appeal.
 
+For cross-border harms, record which affected groups can reach a decision maker in every necessary jurisdiction. Test whether a successful local appeal also changes the record held abroad.
+
 ## Practical check
 
 Match deployments by release, workload and population. Compare detection, suspension and recovery. Test shared monitoring for both economies of scale and correlated omissions.
 
-[Shared resources](commons.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Concept index](README.md)
+[Shared resources](commons.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) · [Concept index](README.md)

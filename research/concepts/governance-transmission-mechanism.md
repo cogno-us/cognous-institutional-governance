@@ -10,10 +10,12 @@ A pilot can demonstrate a complete route to remedy once. To establish depth acro
 
 Follow one case past the formal handoff. Determine whether a receiving office gained the time and authority to act or merely inherited the queue.
 
+Trace a warning from the company that detected it through domestic clearance to foreign receipt, intervention and closure. Record the last useful time for each handoff and whether unresolved uncertainty can travel with the warning.
+
 ## Practical check
 
 Follow a cohort of independently confirmed problems through detection, interpretation, authorization, intervention, remedy and verification. Record the same case identifiers, losses and elapsed time at each stage. Count unresolved cases even when the originating ticket has closed.
 
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §§2.5–2.6](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
-[Loop Intelligence](loops.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Governance implementation depth](governance-implementation-depth.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Concept index](README.md)
+[Loop Intelligence](loops.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Governance implementation depth](governance-implementation-depth.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Governance Interoperability](governance-interoperability.md) · [Concept index](README.md)

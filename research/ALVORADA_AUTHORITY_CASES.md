@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 35 Alvorada cases
+# Who decides what counts? Authority across 36 Alvorada cases
 
 **Research | 29 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C35.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C36.
 
 ## How to read the cases
 
@@ -637,10 +637,22 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Proposed test.** Compare each method with a hybrid that samples excluded households independently and funds local review. Hold total resources and transfer size fixed. Measure correct payments, missed households, appeal access, privacy costs and timely restoration by group. Repeat across budgets and include households missing from the list.
 
+### C36 · Can the United States and China act on the same AI incident warning?
+
+**Public record through 29 December 2026.** After the September summit, the [White House](https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/) and [China’s Ministry of Foreign Affairs](https://www.mfa.gov.cn/mfa_eng/zy/jj/xjpdmgjxgsfw/202609/t20260926_12031663.html) announced a dialogue, a further exchange planned for November and agreement to establish an incident channel. Washington used “super intelligence” and Beijing used “artificial intelligence.” [SIPRI](https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai) identified open questions about reporting thresholds and responsible agencies. Different wording is compatible with identical practice.
+
+**Evidence limit.** The [Financial Times](https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06) reported in December that an anticipated November session had been missed. The public evidence reviewed leaves channel readiness and joint testing unresolved. Confidential arrangements may exist. There is no finding here of a missed emergency notification or deliberate breach.
+
+- **Epistemic authority.** Who can establish what happened when the developer holds the primary evidence? Can the recipient challenge the classification safely?
+- **Normative authority.** Which events trigger notice, what may remain confidential and who resolves competing obligations?
+- **Executive authority.** Which officials can transmit, acknowledge, intervene and correct a warning after hours without waiting for a summit?
+
+**Proposed exercise.** Give each side the same clear, borderline and apparently serious but subsequently corrected scenarios. Classify independently before exchanging notices. Reverse the roles. Measure timely, warranted action and withdrawal of erroneous instructions. Agreement on classification with delayed clearance points to an authorization problem. Different initial labels followed by equivalent timely action would weaken the semantic concern.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-five cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-six cases motivate this test. They do not establish its result.

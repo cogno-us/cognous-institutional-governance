@@ -92,6 +92,23 @@ For [contextual validity](concepts/contextual-validity-of-evaluation.md), compar
 
 Validate the [accuracy–coverage trade-off](concepts/accuracy-coverage-trade-off.md) by varying budget per person screened at a fixed benefit level. Distinguish observed costs from modeled savings. Sample outside the administrative register, document sampling weights and bound results where eligibility is unknown. Report ranking changes after including correction costs.
 
+## Optional module for cross-institutional decisions
+
+Use this module when prevention or correction requires more than one authority. Define one shared obligation, an independently adjudicated scenario set and a last useful intervention time. Record lawful exceptions and alternate routes. Run clear cases, disputed cases, false alarms and corrected notices in both directions, including after hours. Keep exercises separate from live incidents.
+
+| Layer | Indicator | Measurement |
+|---|---|---|
+| Admissibility | Authority continuity | Mandatory handoffs with an empowered, recognized recipient and lawful transfer route divided by all required handoffs. Flag each missing prerequisite separately. |
+| Admissibility | Semantic agreement | Scenarios producing compatible obligations under independent classification divided by all scenarios. Check shared errors against the adjudicated standard. |
+| Operational effectiveness | Reporting completeness | Independently confirmed reportable events reaching the required recipient divided by all reportable events, including those discovered outside reporting logs. |
+| Operational effectiveness | Notification latency | Detection to confirmed receipt. Separate clearance and transmission time. Report median, upper tail, overdue and unacknowledged notices. |
+| Operational effectiveness | Cross-jurisdictional remedy completion | Cases corrected in every affected jurisdiction by deadline divided by all cases requiring joint remedy. Verify downstream effects. |
+| Dynamic sustainability | Joint exercise performance | Exercises meeting every required outcome divided by exercises run, separately under turnover, outage and simultaneous demand. |
+| Dynamic sustainability | Implementation asymmetry | Compare matched tasks in each direction. Publish each party’s completion rate, time and readiness gaps alongside joint results. |
+| Evidence confidence | Reciprocal verification coverage | Material commitments each counterparty can credibly check divided by commitments due for verification in that direction. Record scope and challenge rights. |
+
+Distinguish public evidence, confidential independent findings and unknown performance. Silence in a public record leaves readiness unresolved. Record missing denominators as unavailable. Keep the eight findings separate and investigate whether similar language conceals different actions or different language produces equivalent protection.
+
 ## Reporting and validation
 
 Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.

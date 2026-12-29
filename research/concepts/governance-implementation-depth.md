@@ -6,10 +6,12 @@ Distinguish the stage reached from the rate at which cases survive each handoff.
 
 Check whether ordinary personnel can perform the documented procedure when the implementation team leaves. Record any tasks that still require a specialist.
 
+Record separately what each signatory has promised, specified, staffed, tested and sustained. Then record the highest stage demonstrated together. Two successful domestic exercises leave the international handoff untested.
+
 ## Practical check
 
 Trace commitment, rule, implementation, availability, invocation, binding decision, remedy, independent verification and durability. Record evidence and eligible cases at each stage. Mark unknown or inapplicable steps explicitly. Where prevention succeeded, verify that outcome separately rather than scoring the absence of an appeal as failure.
 
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
-[Governance transmission mechanism](governance-transmission-mechanism.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Concept index](README.md)
+[Governance transmission mechanism](governance-transmission-mechanism.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Implementation Asymmetry](implementation-asymmetry.md) · [Concept index](README.md)

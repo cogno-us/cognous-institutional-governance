@@ -16,8 +16,10 @@ Check which controls survive pressure. An institution may expand monitoring of o
 
 A country can expand access to expert advice while reducing the number of institutions able to contest it. Compare growth in decisions using imported advice with growth in locally reviewable disputes. Test whether independent regional review closes the gap.
 
+Strategic rivals may each strengthen domestic capabilities while limiting the evidence available for joint action. Compare the time gained through faster development with the warning time lost to secrecy. Test whether protected notifications restore that margin.
+
 ## Practical check
 
 Make prevented losses visible to one group of decision-makers. Compare renewal decisions under equivalent exposure. Stable investment under pressure weakens the erosion account.
 
-[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Concept index](README.md)
+[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Concept index](README.md)
