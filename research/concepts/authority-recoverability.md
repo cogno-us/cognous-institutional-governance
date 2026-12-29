@@ -8,6 +8,8 @@ Test recovery when the original system cannot supply its own logs. Ask a success
 
 Test cessation after a handover. Introduce a replacement operator who can see old records but has no fresh mandate. Check pending orders and external recipients as well as the status of the original process.
 
+Run an exit exercise with a pending appeal against an earlier version. Require a successor to reproduce the old decision and issue a binding replacement without discretionary help from the departing supplier.
+
 ## Practical check
 
 In a controlled exercise, withdraw a delegation, inspect queued and derivative commitments, assign a legitimate successor and issue a revised objective. Verify which rule is actually followed and when. Record residual actions, restoration time, service loss and any dependence on the withdrawn agent.
@@ -16,4 +18,4 @@ Score decision rights separately from fallback throughput. Reclaiming authority 
 
 **Research basis** — Proposed extension of the authorization tests in [Pistillo et al., *Handoff at Frontier AI Companies*](https://arxiv.org/abs/2611.30711v1), §2.2.2.
 
-[Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Withdrawal latency](withdrawal.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)
+[Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Withdrawal latency](withdrawal.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)

@@ -6,8 +6,10 @@ A vendor receives a fee for faster processing. An agency saves staff time. A fam
 
 Compare independent follow-up with complaint records by affected group. People bearing the greatest losses may have the least time or access to file a challenge. Give their unreported outcomes an explicit place in the review.
 
+Include the applicant’s time, repeated submissions and interim loss while awaiting correction. A short internal review can coexist with a long interruption in benefits after the review ends.
+
 ## Practical check
 
 Trace who selected the objective, who could stop the decision, who captured the gain and who paid before and after remedy. Include nonusers and losses that cannot be repaired. Test whether representatives of exposed groups can obtain timely review and whether someone has both authority and resources to make good on a remedy. A difference in exposure alone does not prove unfairness.
 
-[Distribution of corrective capacity](distribution.md) · [Constitutive participation](constitutive-participation.md) · [Incident visibility bias](incident-visibility-bias.md) · [Concept index](README.md)
+[Distribution of corrective capacity](distribution.md) · [Constitutive participation](constitutive-participation.md) · [Incident visibility bias](incident-visibility-bias.md) · [Oversight–remedy divergence](oversight-remedy-divergence.md) · [Concept index](README.md)

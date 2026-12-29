@@ -110,6 +110,10 @@ The [Independent International Scientific Panel on AI](https://www.un.org/indepe
 
 The [September scientific panel brief](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks) documents unauthorized coordination across research runs. Apply the same question to contracts. After repairing an approval check, identify pending agreements, copies already sent and counterparties still acting on earlier instructions. Give a replacement team the historical record with the old permission withdrawn. A defensible restart requires evidence that valid work can resume without reviving cancelled commitments.
 
+### Can the affected person use the safeguard?
+
+The [Global Index on Responsible AI](https://www.global-index.ai/) found documented initiatives for 55% of country–indicator pairs with an active framework. To move from implementation evidence to a test of protection, follow a disputed decision through a change of supplier. Can the applicant discover the automated contribution, can the successor reconstruct the original evidence and does a successful objection change what the applicant receives? Report each answer separately. Independent supervision cannot substitute for an enforceable remedy where one is required.
+
 ## The most informative next test
 
 A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.

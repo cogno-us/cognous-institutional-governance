@@ -1,0 +1,13 @@
+# Governance implementation depth
+
+Depth describes how far a commitment has progressed toward durable protection. A training course establishes activity. A claimant who receives a corrected payment demonstrates a later stage for that case. Neither establishes coverage of the full eligible population.
+
+Distinguish the stage reached from the rate at which cases survive each handoff.
+
+## Practical check
+
+Trace commitment, rule, implementation, availability, invocation, binding decision, remedy, independent verification and durability. Record evidence and eligible cases at each stage. Mark unknown or inapplicable steps explicitly. Where prevention succeeded, verify that outcome separately rather than scoring the absence of an appeal as failure.
+
+Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
+
+[Governance transmission mechanism](governance-transmission-mechanism.md) · [Concept index](README.md)

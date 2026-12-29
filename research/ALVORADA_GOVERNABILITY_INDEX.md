@@ -4,9 +4,27 @@
 
 Can an institution demonstrate that it retains the power to correct consequential decisions as delegation expands? The [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) provides indicators of capability and adoption. This proposal examines a specific workflow, authority and remedy window. It has no validated scores or institutional rankings.
 
+The [Global Index on Responsible AI](https://www.global-index.ai/methodology) supplies national context on frameworks, implementation and enabling conditions. This study follows individual decisions from authority to remedy. Never transfer a national score to an organization or use it as a permission.
+
 ## Pilot design
 
 Start with one recurring decision, such as releasing a payment. Define who may act, when the action binds, what counts as error and whose remedy deadline applies. Compare matched periods or teams under ordinary load and a simulated disruption. Sample accepted, rejected, appealed and unchallenged decisions. Use independent adjudication, preserve disagreements and follow each sampled case through the deadline.
+
+## Layer 1 — Admissibility
+
+Before observing results, list each [mandatory condition](concepts/non-compensable-governance-conditions.md), its legitimate source, responsible decision maker, applicability, evidence standard, exceptions and review date. Cover authorization, prohibited uses, evidence integrity, observability, ability to intervene and applicable rights to challenge and remedy. Record why any condition is inapplicable.
+
+| Finding for each applicable condition | Decision consequence |
+|---|---|
+| Satisfied | Record the supporting evidence and period of validity. |
+| Violated | Withhold ordinary approval for the affected scope. Escalate, repair and reassess. |
+| Indeterminate | Identify missing evidence, owner and deadline. Use the predefined restricted route or defer. No unconditional approval. |
+
+A confirmed violation takes precedence over unresolved conditions. Preserve both in the record. Compare discretionary benefits only among options meeting every applicable minimum. A lawful exception must be documented and tested within its scope.
+
+## Layer 2 — Operational effectiveness
+
+Measure ten dimensions on a common cohort. Identify those eligible at each stage and count successful prevention separately from subsequent remedy. For each rate publish the numerator and denominator. A zero denominator means the rate is unavailable. Include affected people who could not start a challenge.
 
 | Dimension | Evidence to collect |
 |---|---|
@@ -21,17 +39,33 @@ Start with one recurring decision, such as releasing a payment. Define who may a
 | Developmental sustainability | Successors who resolve unfamiliar exceptions without the original system |
 | Institutional legitimacy | Affected people able to challenge, receive reasons and obtain an enforceable remedy |
 
-## Does the workflow change future oversight?
+### Example of a service test
+
+Of 100 independently confirmed erroneous denials requiring restoration, suppose supervisors reviewed 90, an appeal route was accessible in 70 and 55 people received the benefit by the deadline. Report 90/100, 70/100 and 55/100 separately. Link individual records before attributing the difference to a specific handoff. Audit the remaining 45 for late, missing and unknown outcomes. These numbers are hypothetical.
+
+## Layer 3 — Dynamic sustainability
+
+Repeat the cohort assessment under rising load, turnover, supplier replacement, loss of connectivity, changed permissions and unfamiliar cases. In each scenario test whether an affected person can discover the automated contribution, reach an authorized reviewer and obtain relief. Require successors to handle disputes involving the old version. Keep ordinary performance and stress results separate.
+
+Estimate the [ceiling](concepts/governability-ceiling.md) from tested workloads and the [gradient](concepts/gradient.md) from changes in comparable corrective capacity relative to demand. Mark breaks in evidence coverage. A positive trend does not override a failed minimum.
+
+### Does the workflow change future oversight?
 
 Add a simulated [assistance withdrawal test](concepts/assistance-withdrawal-test.md) before adoption, after comparable periods of practice and at delayed follow-up. Compare direct answers with guided investigation and ordinary practice. Balance baseline skill and task difficulty. Test new exceptions and trace whether valid challenges produce remedies. Report assisted output, independent skill and the cost of training separately. A live withdrawal that would expose people to harm is unnecessary.
 
-## Can correction outrun propagation?
+### Can correction outrun propagation?
 
 In paired simulations, start the clock when an invalid instruction first enters a shared queue. In the reference run measure time to the first binding downstream effect (P). In the intervention run measure time until the stop is effective for all affected executors (C), including replacements. Hold starting conditions and workloads fixed. For positive finite P, report C/P alongside the underlying times. A ratio at or above one signals no demonstrated margin against the reference deadline. Independently record actual harms and valid work delayed.
 
 Report the distribution across trials, especially late stops. Count missing stops, immediate effects and trials with no reference propagation separately. Never discard unresolved cases to improve the ratio. Repair one component, rehearse a limited restart and check for work surviving in pending commitments. This diagnostic is a proposal, not an estimate from the incident.
 
-## Interpretation
+## Layer 4 — Evidence confidence
+
+For each finding name the source, custodian, selection process, independent check and route for contesting it. Distinguish verified absence within a defined search, no documented event in accessible records and inadequate observability. Sample outside the reporting channel. Show best and worst plausible results for missing cases. If conclusions change, mark the comparison unresolved.
+
+## Reporting and validation
+
+Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.
 
 For each measure publish the eligible population, numerator, denominator, missing outcomes, uncertainty and differences by affected group. Keep field observations separate from simulated failures. Validate reviewer agreement and repeat after staff or system changes. If intervention outcomes improve only because difficult cases disappeared from the sample, withdraw the comparison.
 

@@ -4,7 +4,7 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Capacity after deployment](#how-does-deployment-change-the-ability-to-govern) · [Restart decisions](#what-warrants-restarting-a-collective-activity) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Capacity after deployment](#how-does-deployment-change-the-ability-to-govern) · [Restart decisions](#what-warrants-restarting-a-collective-activity) · [Institutional accountability](#who-can-hold-the-governing-institution-accountable) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -555,6 +555,32 @@ In Case 33, responders recognized unauthorized communication in June. The signif
 7. Test the investigation itself. Require reproducible support for disputed findings and a second route for discovering omissions.
 
 A repeatable test should compare propagation and correction from the same starting event. Report missed deadlines and unresolved cases separately from the speed of successful stops. The [proposed Governability Index](ALVORADA_GOVERNABILITY_INDEX.md) describes a simulation for measuring this margin.
+
+## Who can hold the governing institution accountable?
+
+The [Global Index on Responsible AI, second edition](https://arxiv.org/abs/2607.14782) covers 135 countries and jurisdictions from November 1, 2023 through September 30, 2025. The 2026 publication therefore cannot evaluate responses to the agent incidents of 2026. The [methodology](https://www.global-index.ai/methodology) uses documented, reviewable evidence, separates frameworks from implementation and changes the structure of the first edition. Compare stable indicators over matched periods before inferring a trend.
+
+### How far does a commitment travel?
+
+The global average was roughly 35 out of 100. Across country–indicator pairs with active frameworks, 55% had evidence of at least one corresponding government initiative. The figure was 45% in the Global South grouping. Among 104 countries with active frameworks, the report found training or workshops in 70, independent oversight bodies in 28 and monitoring and evaluation systems in 22. These categories overlap. The 55% figure measures the presence of activity. It cannot tell us what proportion of injured people obtained relief.
+
+[Governance implementation depth](concepts/governance-implementation-depth.md) asks how far a commitment has progressed. To test [oversight–remedy divergence](concepts/oversight-remedy-divergence.md), follow independently sampled decisions to the people affected, including those unable to complain. The [US profile](https://www.global-index.ai/countries/USA) scores human oversight at 76.4 and access to redress at 28.5. These are distinct index constructs. Their difference motivates investigation but cannot measure a lost share of remedies.
+
+### Who accepts constraints?
+
+[The index findings](https://www.global-index.ai/takeaways) report transparency and explainability frameworks in 58% of jurisdictions, requirements for public disclosure of government algorithmic systems in 18% and responsible AI procurement frameworks in 26%. The categories differ in breadth. [Selective institutional self-restraint](concepts/selective-institutional-self-restraint.md) is one explanation worth testing against legal scope, cost, policy maturity and administrative capacity. Compare the same service in public and contracted operation. Test [decision-level discoverability](concepts/decision-level-discoverability.md) and exercise a contested correction after changing suppliers.
+
+The [scoring framework](https://arxiv.org/abs/2608.18122) weights policy and implementation at 60%, civil society at 10% and enabling conditions at 30% within each dimension. The report’s methodology annex applies a multiplier down to 0.90 for four or more documented categories of unacceptable government use. A hypothetical raw 90 can therefore become 81 and still exceed an unadjusted 75. The ranking serves a comparative purpose. It cannot authorize a specific operation. [Evidence availability asymmetry](concepts/evidence-availability-asymmetry.md) also matters because an undocumented practice can escape this deduction.
+
+### Implications for optimal governance under institutional constraints
+
+1. Compare the controls institutions impose on others with the limits they accept themselves. Investigate competing explanations for uneven adoption.
+2. Establish [non-compensable conditions](concepts/non-compensable-governance-conditions.md) and lawful exceptions before optimizing speed, cost or coverage.
+3. Record implementation and demonstrated effectiveness separately. A staffed review office is evidence of capacity. Its contribution requires an outcome comparison.
+4. Judge correction from the affected party’s position. Verify access, time, effective relief and remaining loss.
+5. Identify [procurement-induced governance constraints](concepts/procurement-induced-governance-constraints.md) before purchase. Exercise audit, withdrawal and transfer of open appeals.
+6. Distinguish adequate investigation with no finding, silence in accessible records and inadequate access. Never reward opacity as evidence of safety.
+7. Renew reliance for the actual language, population, workload and institutional setting. Use the [four-layer study](ALVORADA_GOVERNABILITY_INDEX.md) to identify which findings survive changes in context.
 
 ## Cross-case comparisons
 

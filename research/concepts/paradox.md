@@ -12,8 +12,10 @@ A team may invest in oversight yet remove the work through which its next review
 
 As the number of actions rises, an investigation may require the same technology it evaluates. Compare the time saved with the ability to verify disputed findings independently. Faster summaries can coexist with a shrinking ability to discover omissions.
 
+Check which controls survive pressure. An institution may expand monitoring of others while postponing independent appeal against its own decisions. Compare mandates, costs and staffing before attributing the difference to self-interest.
+
 ## Practical check
 
 Make prevented losses visible to one group of decision-makers. Compare renewal decisions under equivalent exposure. Stable investment under pressure weakens the erosion account.
 
-[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Concept index](README.md)
+[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Concept index](README.md)

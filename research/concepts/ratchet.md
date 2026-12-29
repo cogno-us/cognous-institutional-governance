@@ -12,8 +12,10 @@ Repeated successful delegation can reduce the cost of further adoption while inc
 | Epistemic | Evaluating evidence | Reviewers can see a score but cannot inspect the underlying evidence. |
 | Constitutional | Revising a mandate | The accountable body can change its policy but cannot make the system follow it. |
 
+Record the exit rights available before the first delegation. Distinguish restrictions already embedded in the purchase from the later loss of skills or alternatives. The former call for different procurement terms, the latter for continuing investment.
+
 ## Practical check
 
 Compare matched deployments of different ages, controlling for scale. Measure switching time and independent performance. Stable exit costs and preserved expertise weaken the ratchet hypothesis.
 
-[Dependence and subordination](dependence.md) · [Recovery margin](recovery.md) · [Concept index](README.md)
+[Dependence and subordination](dependence.md) · [Recovery margin](recovery.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
