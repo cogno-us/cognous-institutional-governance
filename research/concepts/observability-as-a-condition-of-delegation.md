@@ -4,10 +4,12 @@ A grant of authority can depend on continued access to evidence needed to check 
 
 The requirement should specify the minimum evidence needed for the decision. An opaque internal representation may be acceptable when independent records establish every required condition.
 
+Reassess the evidence requirement when an advisory output becomes binding. A trace identifying the source of a suggestion might suffice for drafting. Exclusion from a service may also require independent access to the original record and grounds for appeal.
+
 ## Practical check
 
 Remove one required record in a simulation. Verify that affected actions pause or move to a separately authorized route, unrelated work continues and pending commitments are reconciled. Restore access and require evidence that the record covers the gap before resuming.
 
 Related evidence for this proposed governance test — [*International AI Safety Report 2026*, §3.3](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
-[Authority recoverability](authority-recoverability.md) · [Concept index](README.md)
+[Authority recoverability](authority-recoverability.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Concept index](README.md)

@@ -4,8 +4,10 @@ This is a proposed interpretation of concentration in the infrastructure of inqu
 
 Distinguish concentration in production from concentration in infrastructure. Many small firms can depend on a single compute supplier. Conversely, one large producer can buy from several suppliers. Track output shares, supplier dependence and switching costs separately.
 
+Distinguish control of production infrastructure from control of the evidence used to govern it. A regulator with several suppliers may still rely on a single proprietary incident taxonomy. Test whether a competing classification can change an enforcement decision.
+
 ## Practical check
 
 Measure switching costs, evaluator access and the diversity of independently produced alternatives. If cheaper access expands both inquiry and effective correction, the concentration claim weakens.
 
-[Access and oversight](access.md) · [Distribution of corrective capacity](distribution.md) · [Scarcity rent erosion](scarcity-rent-erosion.md) · [Concept index](README.md)
+[Access and oversight](access.md) · [Distribution of corrective capacity](distribution.md) · [Scarcity rent erosion](scarcity-rent-erosion.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Concept index](README.md)

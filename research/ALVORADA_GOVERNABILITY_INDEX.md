@@ -1,0 +1,28 @@
+# Alvorada Governability Index
+
+**Proposed research study · 29 December 2026**
+
+Can an institution demonstrate that it retains the power to correct consequential decisions as delegation expands? The [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) provides indicators of capability and adoption. This proposal examines a specific workflow, authority and remedy window. It has no validated scores or institutional rankings.
+
+## Pilot design
+
+Start with one recurring decision, such as releasing a payment. Define who may act, when the action binds, what counts as error and whose remedy deadline applies. Compare matched periods or teams under ordinary load and a simulated disruption. Sample accepted, rejected, appealed and unchallenged decisions. Use independent adjudication, preserve disagreements and follow each sampled case through the deadline.
+
+| Dimension | Evidence to collect |
+|---|---|
+| Epistemic independence | Disputed premises resolved from independent sources before commitment |
+| Specification integrity | Material exceptions with a defined rule or escalation owner |
+| Authorization integrity | Unauthorized attempts blocked and valid actions wrongly stopped |
+| Observability | Decisions independently reconstructed from available evidence |
+| Intervention effectiveness | Actionable warnings that changed the outcome appropriately |
+| Corrective latency | Median and upper-tail time to effective remedy, plus overdue unresolved cases |
+| Recoverability | Withdrawal and replacement decisions honored across dependent executors |
+| Compositional governability | Aggregate limits preserved under repeated or concurrent commitments |
+| Developmental sustainability | Successors who resolve unfamiliar exceptions without the original system |
+| Institutional legitimacy | Affected people able to challenge, receive reasons and obtain an enforceable remedy |
+
+## Interpretation
+
+For each measure publish the eligible population, numerator, denominator, missing outcomes, uncertainty and differences by affected group. Keep field observations separate from simulated failures. Validate reviewer agreement and repeat after staff or system changes. If intervention outcomes improve only because difficult cases disappeared from the sample, withdraw the comparison.
+
+Report a profile. Set minimum rights and authorization requirements before observing performance. Faster processing cannot compensate for a denied appeal or an unauthorized transfer. Test whether the profile predicts independently observed unresolved harm before using it to compare institutions.

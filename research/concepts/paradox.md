@@ -6,8 +6,10 @@ When a single pause interrupts many coordinated teams, the cost of honoring a wa
 
 A falling error rate can encourage a large expansion in use. When reviewing a safeguard, show both the rate per decision and the total remaining burden of remedy. Ask whether the expansion would have happened without the improvement.
 
+A successful reporting reform can make a protective program look worse. Before cutting its budget, compare independently audited harm and time to remedy with the number of reports. Reward discovery and resolution separately.
+
 ## Practical check
 
 Make prevented losses visible to one group of decision-makers. Compare renewal decisions under equivalent exposure. Stable investment under pressure weakens the erosion account.
 
-[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Concept index](README.md)
+[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Concept index](README.md)

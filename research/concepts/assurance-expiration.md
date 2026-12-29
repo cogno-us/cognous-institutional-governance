@@ -1,0 +1,13 @@
+# Assurance expiration
+
+Evidence can remain historically accurate while losing its power to justify a present permission. A trial showing that reviewers catch mistakes in draft orders may cease to support deployment when a new integration sends orders directly to suppliers. The model itself need never change.
+
+An evaluation can still distinguish models while its assumptions no longer hold for a particular use. Conversely, a saturated benchmark can still establish a narrow minimum requirement.
+
+## Practical check
+
+Bind each approval to its evidence, operating assumptions, review date and material change triggers. Change a permission, data source or downstream deadline in a simulation. Check that only dependent permissions enter reassessment and that fresh evidence is required to restore them.
+
+Related evidence for this proposed concept — [Stanford AI Index 2026, technical performance](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance).
+
+[Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Concept index](README.md)

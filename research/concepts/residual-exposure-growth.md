@@ -4,10 +4,12 @@ Total expected failures can rise as the failure rate per action falls. At a resi
 
 Dependence among errors can concentrate losses into bursts that overwhelm remedy capacity even when expected counts stay constant.
 
+Where complaint access changed, estimate the share of audited failures that generated reports in each period. Rising public counts alongside falling independently observed harm would weaken an inference of rising exposure based on reports alone.
+
 ## Practical check
 
 Compare matched periods using the same action definition. Report volume, independently estimated residual rates, severity, people affected and unresolved cases at the deadline. Check whether rising reports reflect better detection or a changing case mix.
 
 Related evidence for this proposed governance test — [*International AI Safety Report 2026*, §§3.2–3.3](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
-[Governability Gradient and relative containment degradation](gradient.md) · [Concept index](README.md)
+[Governability Gradient and relative containment degradation](gradient.md) · [Incident visibility bias](incident-visibility-bias.md) · [Concept index](README.md)

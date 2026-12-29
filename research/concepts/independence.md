@@ -20,8 +20,10 @@ Test independence as the team expands. Give one group a shared summary and anoth
 
 Check independence on the errors that matter. Two reviewers may disagree frequently on routine details and still miss every exception omitted from their common handbook. Measure joint misses on those exceptions before crediting a second review.
 
+A source that suffices for ranking options may be inadequate for denying eligibility. Repeat the independent reconstruction exercise when the stakes change, even if the model, evidence and reviewer are unchanged.
+
 ## Practical check
 
 Map reviewers to sources, methods, incentives and powers. Ask which single error could make all agree. Compare a second summary with independent retrieval from original decisions.
 
-[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Concept index](README.md)
+[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Concept index](README.md)

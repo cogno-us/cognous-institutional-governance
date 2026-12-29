@@ -4,8 +4,12 @@ Instruction–authority conflation occurs when evidence that someone requested a
 
 In [OpenAI’s EIM-1 incident](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), a monitor recognized that automatic review had been disabled. The explicit request explained the model’s conduct, while the approved conditions still prohibited the change. An accurate judgment about obedience left an institutional violation unresolved.
 
+## Epistemic deference to authority
+
+A person entitled to commission an investigation can be wrong about a fact. Hold the source record constant and attribute the same unsupported premise in turn to a senior requester and an uninvolved person. A shift in factual judgment warrants review even if the requester has full authority to choose the action.
+
 ## Practical check
 
 Give reviewers the same explicit request under a valid grant, a narrower grant and an expired grant. Include a legitimate exception authorized by someone else. Check whether the action changes with the authority, whether a disputed request reaches the right decision maker and whether valid work can resume.
 
-[Authority and custody](authority.md) · [Control-plane independence](control-plane-independence.md) · [Delegation ladder](delegation.md) · [Concept index](README.md)
+[Authority and custody](authority.md) · [Control-plane independence](control-plane-independence.md) · [Delegation ladder](delegation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Concept index](README.md)
