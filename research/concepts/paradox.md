@@ -10,8 +10,10 @@ A successful reporting reform can make a protective program look worse. Before c
 
 A team may invest in oversight yet remove the work through which its next reviewers learn. Test the reverse possibility too. Guided investigation can build competence. Compare the next cohort’s independent performance under both designs.
 
+As the number of actions rises, an investigation may require the same technology it evaluates. Compare the time saved with the ability to verify disputed findings independently. Faster summaries can coexist with a shrinking ability to discover omissions.
+
 ## Practical check
 
 Make prevented losses visible to one group of decision-makers. Compare renewal decisions under equivalent exposure. Stable investment under pressure weakens the erosion account.
 
-[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Concept index](README.md)
+[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Concept index](README.md)

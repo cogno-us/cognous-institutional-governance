@@ -4,10 +4,12 @@ Divergence occurs when the scale at which a team can coordinate useful work grow
 
 A common dispatch service can distribute revised instructions to every branch immediately. If withdrawal still requires calling branches one by one, the institution has improved its ability to start work faster than its ability to stop it.
 
+Compare how fast a new instruction spreads with how fast its cancellation reaches successors. Include dormant work that becomes active after the original team has left.
+
 ## Practical check
 
 At two dates, compare the largest workload meeting production targets with the largest meeting the same correction obligations. Use identical task mixes and time windows. Test a revoked instruction already in circulation. If both limits grow proportionately, faster production alone gives no evidence of divergence.
 
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
-[Governability ceiling](governability-ceiling.md) · [Diverging capabilities](divergence.md) · [Concept index](README.md)
+[Governability ceiling](governability-ceiling.md) · [Diverging capabilities](divergence.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)

@@ -6,6 +6,8 @@ A laboratory could revoke an agent’s permission to launch experiments while a 
 
 Test recovery when the original system cannot supply its own logs. Ask a successor to reconstruct the applicable mandate from independent records, identify pending actions and verify that a replacement decision reached each downstream executor.
 
+Test cessation after a handover. Introduce a replacement operator who can see old records but has no fresh mandate. Check pending orders and external recipients as well as the status of the original process.
+
 ## Practical check
 
 In a controlled exercise, withdraw a delegation, inspect queued and derivative commitments, assign a legitimate successor and issue a revised objective. Verify which rule is actually followed and when. Record residual actions, restoration time, service loss and any dependence on the withdrawn agent.
@@ -14,4 +16,4 @@ Score decision rights separately from fallback throughput. Reclaiming authority 
 
 **Research basis** — Proposed extension of the authorization tests in [Pistillo et al., *Handoff at Frontier AI Companies*](https://arxiv.org/abs/2611.30711v1), §2.2.2.
 
-[Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Withdrawal latency](withdrawal.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Concept index](README.md)
+[Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Withdrawal latency](withdrawal.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)

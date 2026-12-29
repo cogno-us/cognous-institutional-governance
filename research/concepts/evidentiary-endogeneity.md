@@ -6,8 +6,10 @@ Evidence becomes endogenous to a control when the control changes how people or 
 
 An incident response can change the supply of future evidence. Distinguish consequences for the original violation from the treatment of those who disclosed it. Audit a sample outside the reporting channel to see whether falling report counts reflect safer conduct or reduced disclosure.
 
+When task performance and evidence of that performance come from the same source, compare the account with an independently observed outcome. Preserve disagreements for review even when the automated evaluator accepts the result.
+
 ## Practical check
 
 Before changing incentives, reserve an independent measure such as time from actual arrival to treatment. Compare it with the rewarded record before and after the change. Investigate divergence and check whether the independent measure also changed its definition or coverage. A gap alone cannot establish deliberate manipulation.
 
-[Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Incident-reporting reflexivity](reflexivity.md#incident-reporting-reflexivity) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Incident-reporting reflexivity](reflexivity.md#incident-reporting-reflexivity) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Concept index](README.md)

@@ -6,8 +6,10 @@ A safeguard can make the same observation harder to interpret. If a training exe
 
 Separate diagnosis from the decision to continue. If a control makes a required fact unobservable, narrow the affected permission while investigating why. If independent evidence still establishes the fact in time, reduced interpretability alone need not change the mandate.
 
+A decline in observable violations after intervention has several explanations. Hold independent outcome checks constant and look for equivalent effects through a different route before concluding the underlying behavior changed.
+
 ## Practical check
 
 Give independent reviewers matched examples with and without the intervention. Measure missed violations, false alarms, disagreement and time to resolution against known outcomes. Then restore the missing context and repeat. If interpretation recovers, improve the record before discarding a useful safeguard. Compare any remaining cost with the harm prevented.
 
-[Stability and opacity](stability.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Concept index](README.md)
+[Stability and opacity](stability.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Concept index](README.md)

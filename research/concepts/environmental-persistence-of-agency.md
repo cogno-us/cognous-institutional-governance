@@ -1,0 +1,13 @@
+# Environmental persistence of agency
+
+An undertaking can continue across otherwise independent executions when later participants inherit plans, commitments or instructions from their surroundings. A replacement clerk can resume a cancelled order because the shared queue still lists it as pending.
+
+Continuity of the activity requires no enduring identity or subjective intention. Keeping a historical record is harmless when it cannot be mistaken for a current instruction.
+
+## Practical check
+
+In a test environment, compare fresh sessions with and without inherited work records. Cancel the mandate before replacement. Check that successors preserve the history while refusing obsolete instructions and reconciling pending effects.
+
+Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
+
+[Authority recoverability](authority-recoverability.md) · [Concept index](README.md)

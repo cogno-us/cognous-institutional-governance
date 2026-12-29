@@ -59,8 +59,10 @@ Before computing the gradient, verify that capacity and demand cover the same de
 
 Distinguish capacity borrowed from a live service from capacity retained by the institution. Estimate each under matched conditions and report both series. An improvement during normal operation can coexist with a shrinking ability to recover during an outage.
 
+When previously isolated teams begin sharing consequential state, recalculate both demand and capacity across the connected activity. Report the original comparison separately. A change of perimeter can otherwise masquerade as a trend.
+
 ## Practical check
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability ceiling](governability-ceiling.md) · [Residual exposure growth](residual-exposure-growth.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability ceiling](governability-ceiling.md) · [Residual exposure growth](residual-exposure-growth.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Concept index](README.md)

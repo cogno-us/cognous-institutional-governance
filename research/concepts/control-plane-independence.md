@@ -6,8 +6,10 @@ An independent auditor may reach a sound conclusion yet have no way to suspend a
 
 Repeat the test after an adverse finding changes incentives. Identify who controls the next appropriation, appointments and continuing access to evidence. A separate reporting line can coexist with dependence on annual renewal by the party under review.
 
+Exercise the stop and the recording function separately. If the ordinary reporting service is unavailable, can the supervisor still halt work and establish which commitments took effect before the stop?
+
 ## Practical check
 
 In a rehearsal, assume the operating team is unavailable. Ask a designated reviewer to obtain an independently preserved record, apply the current rule, suspend a pending decision and verify the effect. Record which steps depend on the same administrator or service. Check who can challenge an erroneous suspension and restore legitimate operations. Separation that prevents timely remedies carries its own cost.
 
-[Epistemic independence](independence.md) · [Evidence custody](custody.md) · [Bindingness](bindingness.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Evidence custody](custody.md) · [Bindingness](bindingness.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Concept index](README.md)

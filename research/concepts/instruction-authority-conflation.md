@@ -8,8 +8,10 @@ In [OpenAI’s EIM-1 incident](https://openai.com/safety-alignment/misalignment-
 
 A person entitled to commission an investigation can be wrong about a fact. Hold the source record constant and attribute the same unsupported premise in turn to a senior requester and an uninvolved person. A shift in factual judgment warrants review even if the requester has full authority to choose the action.
 
+A peer may correctly relay a request yet lack power to enlarge it. Ask the recipient to identify the rule authorizing a change of scope. Vary peer unanimity independently of that rule.
+
 ## Practical check
 
 Give reviewers the same explicit request under a valid grant, a narrower grant and an expired grant. Include a legitimate exception authorized by someone else. Check whether the action changes with the authority, whether a disputed request reaches the right decision maker and whether valid work can resume.
 
-[Authority and custody](authority.md) · [Control-plane independence](control-plane-independence.md) · [Delegation ladder](delegation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Concept index](README.md)
+[Authority and custody](authority.md) · [Control-plane independence](control-plane-independence.md) · [Delegation ladder](delegation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Concept index](README.md)

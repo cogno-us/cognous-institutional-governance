@@ -25,6 +25,12 @@ Start with one recurring decision, such as releasing a payment. Define who may a
 
 Add a simulated [assistance withdrawal test](concepts/assistance-withdrawal-test.md) before adoption, after comparable periods of practice and at delayed follow-up. Compare direct answers with guided investigation and ordinary practice. Balance baseline skill and task difficulty. Test new exceptions and trace whether valid challenges produce remedies. Report assisted output, independent skill and the cost of training separately. A live withdrawal that would expose people to harm is unnecessary.
 
+## Can correction outrun propagation?
+
+In paired simulations, start the clock when an invalid instruction first enters a shared queue. In the reference run measure time to the first binding downstream effect (P). In the intervention run measure time until the stop is effective for all affected executors (C), including replacements. Hold starting conditions and workloads fixed. For positive finite P, report C/P alongside the underlying times. A ratio at or above one signals no demonstrated margin against the reference deadline. Independently record actual harms and valid work delayed.
+
+Report the distribution across trials, especially late stops. Count missing stops, immediate effects and trials with no reference propagation separately. Never discard unresolved cases to improve the ratio. Repair one component, rehearse a limited restart and check for work surviving in pending commitments. This diagnostic is a proposal, not an estimate from the incident.
+
 ## Interpretation
 
 For each measure publish the eligible population, numerator, denominator, missing outcomes, uncertainty and differences by affected group. Keep field observations separate from simulated failures. Validate reviewer agreement and repeat after staff or system changes. If intervention outcomes improve only because difficult cases disappeared from the sample, withdraw the comparison.

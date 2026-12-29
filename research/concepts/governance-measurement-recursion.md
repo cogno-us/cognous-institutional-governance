@@ -14,8 +14,10 @@ Identify who owns the definitions used to evaluate oversight. Ask an independent
 
 Test whether local staff can change an evaluation criterion that disadvantages their users. If the provider supplies both the scoring service and the permissible categories, wider access to evaluation may leave decision rights unchanged.
 
+During incident reconstruction, require a second reviewer to inspect records excluded by automated triage. Agreement among summaries based on identical selections supplies little evidence about omissions.
+
 ## Practical check
 
 Draw a separate random sample from the original intake before screening. Include rejected and unflagged items. Have reviewers who cannot see the system’s decisions adjudicate the sample against original evidence. Compare missed harms, false alarms and timely remedies with the automated audit at equal cost. Repeat after model changes. Record disputes that neither method can resolve.
 
-[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Investigative dependence](investigative-dependence.md) · [Concept index](README.md)
