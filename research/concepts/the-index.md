@@ -18,8 +18,10 @@ Make human findings usable by machines and machine-generated results understanda
 
 Preserve links from each restatement to the originating observation. Show distinct evidence sources alongside citation counts and retain the strongest unresolved counterexample. Test whether a reader can recover it after repeated summarization and identify every dependent conclusion when a premise changes.
 
+Keep the original local account linked to the standardized entry. Let reviewers recover disputed meanings and identify which derived claims need revision.
+
 ## Practical check
 
 Give a successor a disputed forecast. Compare document search with a record of claims, assumptions, audiences, actions, outcomes and corrections. Measure changed judgment and effort. Test the ability to challenge the indexer too.
 
-[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Concept index](README.md)
+[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Contextual information loss](contextual-information-loss.md) · [Concept index](README.md)

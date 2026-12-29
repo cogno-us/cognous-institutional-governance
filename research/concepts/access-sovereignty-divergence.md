@@ -6,10 +6,12 @@ Dependence on an outside supplier alone does not establish a loss. A binding rig
 
 At procurement and again after renewal, exercise a local rule change against the same scenario. A failure present from the outset points to acquisition terms. Later deterioration warrants checking dependence built through use.
 
+Ask which operations remain locally controllable when a donated service ends, including access to old records and correction of prior decisions.
+
 ## Practical check
 
 Compare coverage before and after expansion. Exercise a locally justified exception, challenge the evidence, change a rule and transfer unresolved cases. Record which steps depend on supplier consent and whether affected people retain a remedy.
 
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §2.4](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
-[Epistemic sovereignty](epistemic-sovereignty.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
+[Epistemic sovereignty](epistemic-sovereignty.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Concept index](README.md)

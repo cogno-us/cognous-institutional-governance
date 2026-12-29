@@ -8,8 +8,10 @@ An incident response can change the supply of future evidence. Distinguish conse
 
 When task performance and evidence of that performance come from the same source, compare the account with an independently observed outcome. Preserve disagreements for review even when the automated evaluator accepts the result.
 
+An endorsement can influence who participates and who feels able to complain. Collect feedback independently of the organization that introduced the service.
+
 ## Practical check
 
 Before changing incentives, reserve an independent measure such as time from actual arrival to treatment. Compare it with the rewarded record before and after the change. Investigate divergence and check whether the independent measure also changed its definition or coverage. A gap alone cannot establish deliberate manipulation.
 
-[Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Incident-reporting reflexivity](reflexivity.md#incident-reporting-reflexivity) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Incident-reporting reflexivity](reflexivity.md#incident-reporting-reflexivity) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Trust scope creep](trust-scope-creep.md) · [Concept index](README.md)

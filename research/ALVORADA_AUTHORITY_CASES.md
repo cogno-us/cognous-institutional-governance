@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 33 Alvorada cases
+# Who decides what counts? Authority across 34 Alvorada cases
 
 **Research | 29 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C33.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C34.
 
 ## How to read the cases
 
@@ -615,10 +615,20 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Proposed check.** In a simulated procurement office, suspend a shared mandate, replace the staff and repair one faulty approval check. Before reopening, verify that old commitments are reconciled, unauthorized work cannot resume through the common queue and valid orders still proceed. Compare the evidence available to local responders with what the renewal authority actually received.
 
+### C34 · Diabetic retinopathy screening in Thailand
+
+**Evidence.** [Beede and colleagues (2020)](https://research.google/pubs/a-human-centered-evaluation-of-a-deep-learning-system-deployed-in-clinics-for-the-detection-of-diabetic-retinopathy/) observed screening work in 11 Thai clinics. Lighting, image acceptance and connectivity affected whether nurses could obtain a result. Retakes and referrals can impose additional time and travel on patients. A [separate prospective study (2022)](https://pubmed.ncbi.nlm.nih.gov/35272972/) across nine sites reported 94.7% accuracy for vision-threatening diabetic retinopathy in an analysis covering 7,651 patients. The studies address different questions. Neither finding alone establishes the net effect on completed care.
+
+- **Epistemic authority.** Who decides whether an image is usable? Preserve the reason for rejection and allow qualified review. A missing classification leaves disease status unresolved.
+- **Normative authority.** Who sets the acceptable tradeoff between uncertain images, repeat visits and delay? Specify the clinical standard and how patient burdens enter that judgment.
+- **Executive authority.** Who can arrange an alternative assessment when the system cannot return a result? Track each handoff to completion.
+
+**Test.** Compare routine pathways for all eligible patients, including those without a grade. Measure timely assessment, indicated follow-up, repeat travel and unresolved cases by site and group. A referral is an intermediate action. It may be entirely appropriate even when it adds work.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-three cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-four cases motivate this test. They do not establish its result.

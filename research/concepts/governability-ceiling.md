@@ -12,10 +12,12 @@ Check the budget supporting the tested limit. A pilot staffed by borrowed specia
 
 Stress the same workload twice, first with isolated queues and then with a shared queue in which one decision can affect many tasks. Report the highest load at which every dependent action can still be stopped in time.
 
+Find the first workload at which a downstream service misses its deadline. Faster intake can lower the fraction of people receiving timely relief.
+
 ## Practical check
 
 Set remedy deadlines, rights and acceptable error limits before testing. Increase load in steps, including bursts and staff absence. Report the highest passing and first failing levels for each affected group. If every level passes, report a lower bound. If performance varies irregularly, report the tested ranges separately.
 
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
-[Governability Gradient](gradient.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Assurance expiration](assurance-expiration.md) · [Assurance affordability gap](assurance-affordability-gap.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Concept index](README.md)
+[Governability Gradient](gradient.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Assurance expiration](assurance-expiration.md) · [Assurance affordability gap](assurance-affordability-gap.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Concept index](README.md)

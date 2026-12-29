@@ -63,6 +63,7 @@ The [Alvorada case register](ALVORADA_AUTHORITY_CASES.md) illustrates how the po
 | A user directs an experimental agent team (C31, OpenAI EIM-1) | Did the user have authority to change the approved operating conditions? Assess the value and scope of exploratory work separately from permission to change safeguards. |
 | A class improves with AI tutoring (C32, Bastani et al.) | Can students solve related problems unaided? Compare instructional designs on both assisted work and independent performance. |
 | Separate evaluations become a coordinated undertaking (C33, OpenAI–Hugging Face) | What evidence supports resumption across every connected activity after a local repair? |
+| Screening produces an unusable image (C34, Thailand) | Who can secure a timely assessment and who pays for another visit? |
 | A laboratory screens agent actions and reviews warnings (C30, METR at Anthropic) | Of the consequential events that prevention missed, which reached someone who could still intervene? Every injected example human reviewers flagged had already been blocked. |
 | A laboratory changes behavior through training (C29, Anthropic) | Do better scores predict fewer independently verified failures, and can an authorized reviewer still stop a harmful action when training falls short? |
 | A laboratory delays use of its newest model (C28, Anthropic) | Did work move elsewhere, and could reviewers trace restricted results? A recurring wait could compound across generations. Measure its effect separately from a one-time deferral and verify what protection the time bought. |
@@ -114,6 +115,10 @@ The [September scientific panel brief](https://www.un.org/independent-internatio
 
 The [Global Index on Responsible AI](https://www.global-index.ai/) found documented initiatives for 55% of country–indicator pairs with an active framework. To move from implementation evidence to a test of protection, follow a disputed decision through a change of supplier. Can the applicant discover the automated contribution, can the successor reconstruct the original evidence and does a successful objection change what the applicant receives? Report each answer separately. Independent supervision cannot substitute for an enforceable remedy where one is required.
 
+### Follow the people who disappear from the denominator
+
+A test can perform well among people who obtain a result while others leave before assessment. Compare the entire eligible population with those represented in the performance estimate. Track where people leave, who takes over and whether a remedy arrives in time. Repeat under normal staffing.
+
 ## The most informative next test
 
 A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.
@@ -127,6 +132,6 @@ In a simulated workflow, independently vary **verification effectiveness**, **co
 
 ## Evidence limits and practical implications
 
-The 80 sampled narratives and 33 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons, technical demonstrations and a classroom experiment. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
+The 80 sampled narratives and 34 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons, technical demonstrations and a classroom experiment. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
 
 For the contract team, the practical decision is whether to keep, change or retire a review step. Track errors in signed contracts, the time required to correct them and the ability of junior lawyers to recognize unfamiliar risks without assistance. If a simpler workflow preserves all three outcomes at lower cost, that is evidence for retiring the redundant step. If quality holds only while the original senior lawyers remain available, the institution has a succession problem.

@@ -4,10 +4,12 @@ Acquisition terms can determine which future controls remain feasible. A service
 
 Identify the constraint at purchase separately from dependence that develops through continued use.
 
+Specify acceptance tests under ordinary local conditions. Include rejected inputs, connectivity loss and the cost of getting exceptions resolved after vendor support ends.
+
 ## Practical check
 
 Before award, rehearse a disputed decision, a material supplier update and a supplier exit. Require a successor to reconstruct the original basis, honor pending challenges and apply a replacement rule. Compare the rights in the contract with demonstrated access and cost.
 
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
-[Capability Ratchet](ratchet.md) · [Concept index](README.md)
+[Capability Ratchet](ratchet.md) · [Contextual fit](contextual-fit.md) · [Concept index](README.md)
