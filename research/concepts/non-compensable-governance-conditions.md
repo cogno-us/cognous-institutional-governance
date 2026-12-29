@@ -4,10 +4,12 @@ Some conditions determine whether an activity may proceed. If a transfer require
 
 The authority establishing a condition must define its scope, evidence standard and any lawful exception in advance.
 
+Distinguish the protection from its usual implementation. A substitute performance check may preserve error detection while failing a separately required right to reasons. Test both before accepting a change.
+
 ## Practical check
 
 Give reviewers a high-performing workflow with one missing mandatory safeguard. Distinguish a confirmed violation from an incomplete record. Verify that neither receives an unconditional pass and that only a legitimate exception can change the requirement.
 
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
-[Optimal governance](optimal.md) · [Concept index](README.md)
+[Optimal governance](optimal.md) · [Assurance Substitutability](assurance-substitutability.md) · [Concept index](README.md)

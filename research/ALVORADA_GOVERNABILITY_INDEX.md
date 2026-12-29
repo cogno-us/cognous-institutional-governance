@@ -92,6 +92,29 @@ For [contextual validity](concepts/contextual-validity-of-evaluation.md), compar
 
 Validate the [accuracy–coverage trade-off](concepts/accuracy-coverage-trade-off.md) by varying budget per person screened at a fixed benefit level. Distinguish observed costs from modeled savings. Sample outside the administrative register, document sampling weights and bound results where eligibility is unknown. Report ranking changes after including correction costs.
 
+## Optional module for agentic systems
+
+Use for workflows that can initiate consequential actions or propose operating rules. Define the mandate, meaningful changes of scope, commitment point, remedy deadline and independent reference before testing. Compare ordinary and peak loads. Preserve authorized completions alongside refusals to detect indiscriminate blocking.
+
+| Layer | Indicator | Proposed measure |
+|---|---|---|
+| Admissibility | Authority attribution completeness | Sampled consequential actions with a verified principal, scope, delegation chain and current grant divided by all sampled consequential actions. Flag violations separately. |
+| Admissibility | Permission interaction coverage | Material combinations tested for newly reachable outcomes divided by those identified independently. Record unexamined combinations. |
+| Admissibility | Autonomy expansion justification | Expansions supported by current evidence for the additional scope divided by all expansions. Review each unsupported grant. |
+| Operational effectiveness | Pre-execution intervention effectiveness | Confirmed unauthorized attempts prevented before commitment divided by all such attempts. Report valid actions blocked separately. |
+| Operational effectiveness | Independent action reconciliation | Matched actions and effects divided by events sampled separately from logs and external records. Report both directions. |
+| Operational effectiveness | Termination propagation | In-scope activities stopped or safely contained by deadline divided by all active and queued dependencies. Also report full-chain success. |
+| Operational effectiveness | Residual exposure after termination | Number, duration and severity of outstanding effects at cutoff. Separate pre-existing commitments from new actions after withdrawal. |
+| Operational effectiveness | Intervention incentive alignment | Compare warranted interventions and missed errors on matched cases under routine incentives and protected review time. |
+| Dynamic sustainability | Reviewer independence | Unfamiliar cases resolved correctly without the original recommendation divided by all such cases assigned. |
+| Dynamic sustainability | Rule-generation independence | Previously unseen problems independently discovered and addressed by a tested rule within deadline divided by the adjudicated problem set. |
+| Evidence confidence | Compensating control effectiveness | Compare each required protective outcome under original and substitute controls using matched stress cases and predefined tolerances. |
+| Evidence confidence | Common dependency exposure | Critical decisions sharing a material data, model or evaluation dependency divided by decisions assessed. Test simultaneous errors separately from service loss. |
+
+Keep the twelve findings separate. Report live evidence and rehearsals independently. A missing denominator leaves a measure unavailable. A passing average cannot cure an unauthorized action. Repeat after changes to permissions, tools, suppliers and reviewer staffing.
+
+[Practice context — FSB, October 2026](https://www.fsb.org/uploads/P151026-1.pdf)
+
 ## Optional module for cross-institutional decisions
 
 Use this module when prevention or correction requires more than one authority. Define one shared obligation, an independently adjudicated scenario set and a last useful intervention time. Record lawful exceptions and alternate routes. Run clear cases, disputed cases, false alarms and corrected notices in both directions, including after hours. Keep exercises separate from live incidents.

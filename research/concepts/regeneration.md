@@ -15,8 +15,10 @@ Record a baseline before introducing assistance. Test again without it immediate
 
 Count future instructors as well as current practitioners. Follow successive cohorts through independent review and teaching, allowing for migration and training supplied by other institutions.
 
+Rotate staff through independent rule design, validation and instruction. Check whether successor teams can develop a response to unfamiliar cases and train the next cohort.
+
 ## Practical check
 
 Remove the original expert in an exercise. Can a successor identify a novel exception, correct it and teach another person? Score this across cohorts, outside the four dimensions of a single loop.
 
-[Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Collective Competence Externality](collective-competence-externality.md) · [Concept index](README.md)
+[Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Collective Competence Externality](collective-competence-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)

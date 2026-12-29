@@ -8,8 +8,10 @@ Repeat the test after an adverse finding changes incentives. Identify who contro
 
 Exercise the stop and the recording function separately. If the ordinary reporting service is unavailable, can the supervisor still halt work and establish which commitments took effect before the stop?
 
+Place the permission check outside the proposing agent. Test that a changed instruction cannot alter the rule, select a weaker policy version or authorize a rejected action through another route.
+
 ## Practical check
 
 In a rehearsal, assume the operating team is unavailable. Ask a designated reviewer to obtain an independently preserved record, apply the current rule, suspend a pending decision and verify the effect. Record which steps depend on the same administrator or service. Check who can challenge an erroneous suspension and restore legitimate operations. Separation that prevents timely remedies carries its own cost.
 
-[Epistemic independence](independence.md) · [Evidence custody](custody.md) · [Bindingness](bindingness.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Evidence custody](custody.md) · [Bindingness](bindingness.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Authority Attribution](authority-attribution.md) · [Concept index](README.md)

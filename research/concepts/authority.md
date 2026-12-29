@@ -11,8 +11,10 @@ Trace who supplies the accepted facts, who sets the rule and who can act. Custod
 
 When a coordinator assigns the same mandate to many executors, establish whether its limit applies per executor or across the group. Require a custodian who can see outstanding commitments, freeze new ones and arrange remedies for those already made.
 
+For each delegated action retain the principal, permitted purpose, limits, onward delegation rights and policy in force. A valid service identity can coexist with an expired mandate.
+
 ## Practical check
 
 If a tester disputes a failed check, preserve the original finding alongside any objection. Give a separate reviewer the ability to restore it. Distinguish the formal grant, practical influence and legitimacy of each role.
 
-[Authority substitution](substitution.md) · [Asymmetric evidence propagation](routing.md) · [Governability ceiling](governability-ceiling.md) · [Concept index](README.md)
+[Authority substitution](substitution.md) · [Asymmetric evidence propagation](routing.md) · [Governability ceiling](governability-ceiling.md) · [Authority Attribution](authority-attribution.md) · [Concept index](README.md)

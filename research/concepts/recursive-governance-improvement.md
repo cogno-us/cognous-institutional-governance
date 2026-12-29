@@ -8,8 +8,10 @@ An explanation can improve future correction if it teaches successors how to dis
 
 Retest each revised procedure on unfamiliar cases where a unanimous conclusion is wrong and cases where it is correct. Improvement requires better discrimination between warranted correction and needless reversal. Keep the answer key outside the team revising the procedure.
 
+When one system drafts a rule and generates its tests, commission separate cases from an independent team. Preserve dissent, rejected proposals and evidence about errors outside the original objective.
+
 ## Practical check
 
 Trace two successive corrections. Give matched teams the same unfamiliar cases with and without the first improvement in a rehearsal. Hold staffing, deadlines and rights constant. Measure time to a verified remedy, wrongful interventions and detection of errors absent from the original examples. Retain an independent outcome check. Faster processing of familiar cases alone provides weak evidence of feedback.
 
-[Recursive improvement](recursion.md) · [Loop Intelligence](loops.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Concept index](README.md)
+[Recursive improvement](recursion.md) · [Loop Intelligence](loops.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)
