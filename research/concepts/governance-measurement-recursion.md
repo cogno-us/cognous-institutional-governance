@@ -10,8 +10,10 @@ Automation can also help auditors find failures that manual sampling misses. The
 
 When an evaluated system helps revise its successor’s tests, retain a comparison set under separate control and commission fresh challenges outside the improvement process. Recheck apparent gains against independently adjudicated outcomes. Retire stale tests with a recorded reason so a frozen comparison does not become the only standard.
 
+Identify who owns the definitions used to evaluate oversight. Ask an independent team to recalculate performance after including disputed exclusions. If only the regulated provider can run that comparison, record the dependency explicitly.
+
 ## Practical check
 
 Draw a separate random sample from the original intake before screening. Include rejected and unflagged items. Have reviewers who cannot see the system’s decisions adjudicate the sample against original evidence. Compare missed harms, false alarms and timely remedies with the automated audit at equal cost. Repeat after model changes. Record disputes that neither method can resolve.
 
-[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Concept index](README.md)

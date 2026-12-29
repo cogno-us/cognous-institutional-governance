@@ -96,6 +96,10 @@ In a multi-agent review, record independent judgments before discussion. Check w
 
 The [*International AI Safety Report 2026*](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) identifies limits in the evidence connecting safeguards to outcomes in use. Consider a contract reviewer who can approve a clause immediately but must draft a replacement to object. [Experimental evidence from annotation](https://arxiv.org/abs/2509.08514) gives a reason to test whether that burden suppresses valid challenges. Let one group flag the clause for a separately staffed review. Audit accepted contracts in both groups and track unresolved objections, time to correction and delays to sound agreements. Renew the procedure only after checking who bears the cost and whether the remedy arrives before signature.
 
+### Why an office that finds more errors may be doing better
+
+The [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai) records both wider adoption of governance policies and more publicly documented incidents. A contract office could experience both changes simply by opening a confidential channel for objections. Independently audit a sample of signed agreements before and after that change. Compare the share of defects discovered, the time to remedy and the number of counterparties left with an unresolved loss. A rise in reports alongside fewer unresolved harms would support keeping the channel. Counting reports alone could reward the office for closing it.
+
 ## The most informative next test
 
 A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.

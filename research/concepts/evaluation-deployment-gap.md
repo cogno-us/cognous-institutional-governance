@@ -4,10 +4,12 @@ An evaluation supports a prediction about performance in use. The gap is the dif
 
 A document assistant may identify exceptions in clean files but miss them in scans. Conversely, experienced staff may catch mistakes that an isolated benchmark counts as final failures.
 
+Before deployment, state how large a difference would reopen authorization and which cases warrant immediate restriction. A new permission can invalidate a prior evaluation even before enough field cases accumulate to estimate the gap.
+
 ## Practical check
 
 Preserve the version, task definition and scoring rule. Compare like cases in a test and a shadow deployment. Vary one condition at a time and record both model errors and final decisions. Report missing outcomes and sampling uncertainty before attributing a cause.
 
 Source — [*International AI Safety Report 2026*, §3.1](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
-[Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Concept index](README.md)
+[Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Assurance expiration](assurance-expiration.md) · [Concept index](README.md)

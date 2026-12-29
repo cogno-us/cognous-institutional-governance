@@ -9,8 +9,10 @@ Track productive, evaluative, corrective and teaching skills over time. In each 
 | Corrective | Can they fix it under pressure? |
 | Developmental | Can they teach others? |
 
+Compare training programs by the additional staff who can independently resolve unfamiliar cases months later per hour of instruction. Check retention after the original instructor leaves and test whether graduates can teach a successor.
+
 ## Practical check
 
 Remove the original expert in an exercise. Can a successor identify a novel exception, correct it and teach another person? Score this across cohorts, outside the four dimensions of a single loop.
 
-[Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Concept index](README.md)
+[Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Concept index](README.md)

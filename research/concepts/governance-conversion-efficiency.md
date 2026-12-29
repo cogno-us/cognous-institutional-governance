@@ -1,0 +1,13 @@
+# Governance conversion efficiency
+
+How much additional protection does a particular investment deliver per unit of total effort? A new review team may process many files while leaving missed deadlines unchanged. A small change in who can suspend payment might prevent losses sooner.
+
+The comparison concerns the contribution of a control. A program that expands permissible production raises a separate question about governance as productive capital.
+
+## Practical check
+
+Compare matched offices or stagger introduction. Measure additional justified corrections completed before the deadline per staff hour, counting appeals and work shifted to applicants. Track false stops and severity separately. If outcomes would have improved anyway, do not credit the full change to the intervention.
+
+Related evidence for this proposed concept — [Stanford AI Index 2026, responsible ai](https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai).
+
+[Governance as productive capital](governance-as-productive-capital.md) · [Concept index](README.md)

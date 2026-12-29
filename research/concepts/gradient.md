@@ -55,8 +55,10 @@ The gradient describes movement. The ceiling identifies a workload boundary. A t
 
 Use a consistent denominator. Ten times as many residual failures imply ten times the correction demand only if each requires comparable effort and timing. Estimate urgent and routine demand separately. Increasing reports after monitoring improves can otherwise make unchanged capacity appear to deteriorate.
 
+Before computing the gradient, verify that capacity and demand cover the same decisions, deadlines and population at both dates. If incident detection changes, bound the result across plausible detection rates. Leave the direction unresolved if those bounds admit both improvement and deterioration.
+
 ## Practical check
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability ceiling](governability-ceiling.md) · [Residual exposure growth](residual-exposure-growth.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability ceiling](governability-ceiling.md) · [Residual exposure growth](residual-exposure-growth.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Concept index](README.md)
