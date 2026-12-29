@@ -6,8 +6,10 @@ Suppose documentation takes 60 fewer minutes per shift, other checks consume 15 
 
 Governance and technical capability can be complements. Compare gains from a model upgrade with and without funded review. Count completed, warranted outcomes per eligible case and include the cost of review.
 
+Report conversion separately for each intended population. Show who could enter the service, who received the intended benefit and whose outcomes remain unknown. A gain among current users can coexist with falling reach.
+
 ## Practical check
 
 Name the intended beneficiary and outcome before deployment. Compare matched shifts with similar staffing and patient needs. Record gross savings, added work, who receives the gain and any change in service quality. If the gain and outcome use different units, report both with the conversion assumptions. Avoid ratios when the gain is zero or unmeasured.
 
-[Diverging capabilities](divergence.md) · [Optimal governance](optimal.md) · [Contextual fit](contextual-fit.md) · [Concept index](README.md)
+[Diverging capabilities](divergence.md) · [Optimal governance](optimal.md) · [Contextual fit](contextual-fit.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Concept index](README.md)

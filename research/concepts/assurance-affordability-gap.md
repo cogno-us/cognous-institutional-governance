@@ -8,10 +8,12 @@ Include data export, independent review rights, local translation and support fo
 
 Cost a narrower task with local review against a broader service with external assurance. Include unpaid work and the cost of sustaining both routes to remedy.
 
+Compare the cost of independent checks with the resources available in each jurisdiction. Test whether pooled evaluation reduces this burden without shifting agenda control to the best-funded participant.
+
 ## Practical check
 
 Price independent testing, monitoring, appeals, withdrawal and retesting after changes. Compare required specialist hours and deadlines with funded capacity. Identify which permissions remain supportable at a smaller scale.
 
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §§2.1, 2.4](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
-[Governability ceiling](governability-ceiling.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Concept index](README.md)
+[Governability ceiling](governability-ceiling.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Concept index](README.md)

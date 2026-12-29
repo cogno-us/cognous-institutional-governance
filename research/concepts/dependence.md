@@ -11,8 +11,10 @@ Augmentation and dependence vary independently. Access can increase capability a
 | Institutional | We cannot organize an alternative |
 | Constitutional | We cannot revise the objectives it serves |
 
+For an essential imported service, distinguish interruption risk from power over policy. Could the buyer refuse a new condition while maintaining the service through a qualified alternative?
+
 ## Practical check
 
 Remove the supplier while retaining the capability through a substitute. Then test withdrawal of the capability itself. Different outcomes separate supplier lock-in from deeper dependence.
 
-[Human agency](agency.md) · [Recovery margin](recovery.md) · [Concept index](README.md)
+[Human agency](agency.md) · [Recovery margin](recovery.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Concept index](README.md)

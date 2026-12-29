@@ -1,0 +1,11 @@
+# Intelligence Import Dependence
+
+Essential judgments depend on externally supplied expertise when losing access would leave a jurisdiction unable to perform them in time. Domestic hosting can still leave interpretation of a critical classification entirely with a foreign provider.
+
+## Practical check
+
+Map each essential judgment to its supplier, jurisdiction, replacement time and tested fallback. Distinguish ordinary purchasing from a dependency that could interrupt service.
+
+[Development context — World Development Report 2026](https://www.worldbank.org/en/publication/wdr2026)
+
+[Dependence and subordination](dependence.md) · [Concept index](README.md)

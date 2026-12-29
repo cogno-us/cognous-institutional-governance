@@ -6,8 +6,10 @@ Distinguish concentration in production from concentration in infrastructure. Ma
 
 Distinguish control of production infrastructure from control of the evidence used to govern it. A regulator with several suppliers may still rely on a single proprietary incident taxonomy. Test whether a competing classification can change an enforcement decision.
 
+Follow value across borders. Compare local productivity and wages with licensing payments, retained learning and control over future price changes. Concentration alone cannot show how much value users retain.
+
 ## Practical check
 
 Measure switching costs, evaluator access and the diversity of independently produced alternatives. If cheaper access expands both inquiry and effective correction, the concentration claim weakens.
 
-[Access and oversight](access.md) · [Distribution of corrective capacity](distribution.md) · [Scarcity rent erosion](scarcity-rent-erosion.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Concept index](README.md)
+[Access and oversight](access.md) · [Distribution of corrective capacity](distribution.md) · [Scarcity rent erosion](scarcity-rent-erosion.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Concept index](README.md)

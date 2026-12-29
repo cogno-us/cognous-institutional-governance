@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 195 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 203 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -161,6 +161,16 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Control displacement](control-displacement.md) · [Derivative knowledge governability](derivative-knowledge-governability.md)
 
 [Correlated judgment failure](correlation.md) · [Insurance and prevention](insurance.md) · [Cognitive rebound, governance demand and restraint](rebound.md)
+
+## How does AI change a country’s capacity to govern?
+
+[Exposure–Vulnerability Divergence](exposure-vulnerability-divergence.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md)
+
+[Adaptive Sovereignty](adaptive-sovereignty.md) · [Intelligence Import Dependence](intelligence-import-dependence.md)
+
+[Governance Economies of Scale](governance-economies-of-scale.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md)
+
+[Collective Competence Externality](collective-competence-externality.md) · [Cognitive Public Goods](cognitive-public-goods.md)
 
 ## Who pays for and controls correction?
 
