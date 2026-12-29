@@ -24,8 +24,10 @@ Treat public evidence maintenance as a recurring obligation. Budget for provenan
 
 Represent an evaluation as a versioned claim with system configuration, evaluator access, validity limits, dissent and withdrawal status. Link each consequential reuse to an owner who can reassess it.
 
+For historical archives, link machine-readable claims to original records, provenance, contested readings, gaps and rights governing reuse. Test whether communities can challenge an interpretation and whether later users can recover earlier versions.
+
 ## Practical check
 
 Give a successor a disputed forecast. Compare document search with a record of claims, assumptions, audiences, actions, outcomes and corrections. Measure changed judgment and effort. Test the ability to challenge the indexer too.
 
-[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Contextual information loss](contextual-information-loss.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Concept index](README.md)
+[Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Contextual information loss](contextual-information-loss.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Effective Normative Participation](effective-normative-participation.md) · [Concept index](README.md)

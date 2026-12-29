@@ -11,8 +11,10 @@ Choice can have intrinsic value even when delegation improves performance. A hel
 | Effectiveness | Does my action change anything? |
 | Regeneration | Will I, or my successor, still be able to do this later? |
 
+Follow choice from agenda formation through alternatives, evaluation, authorization and repair. Ask what would happen if the person rejected the proposed framing before seeing a preferred answer.
+
 ## Practical check
 
 Ask whether an affected person can understand, refuse, revise or recover from the choice. Distinguish voluntary reliance from a situation where no viable alternative remains.
 
-[Manufactured consent](consent.md) · [Dependence and subordination](dependence.md) · [Concept index](README.md)
+[Manufactured consent](consent.md) · [Dependence and subordination](dependence.md) · [Effective Normative Participation](effective-normative-participation.md) · [Concept index](README.md)

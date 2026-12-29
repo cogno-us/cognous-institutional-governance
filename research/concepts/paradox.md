@@ -22,8 +22,10 @@ Automation can increase the supply of candidate safeguards while reducing indepe
 
 Compare the growth of collective safety promises with the number of independent parties that can initiate correction. Repeat the test with a credible objection from the operator.
 
+Wider access can expand the number of decisions made for a population faster than its access to independent review. Compare new users with the people who can actually obtain correction in time.
+
 ## Practical check
 
 Make prevented losses visible to one group of decision-makers. Compare renewal decisions under equivalent exposure. Stable investment under pressure weakens the erosion account.
 
-[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Contested Governability](contested-governability.md) · [Concept index](README.md)
+[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Contested Governability](contested-governability.md) · [Governance Capacity Inequality](governance-capacity-inequality.md) · [Concept index](README.md)

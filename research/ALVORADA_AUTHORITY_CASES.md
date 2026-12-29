@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 39 Alvorada cases
+# Who decides what counts? Authority across 40 Alvorada cases
 
 **Research | 29 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C39.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C40.
 
 ## How to read the cases
 
@@ -629,6 +629,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Test.** Compare routine pathways for all eligible patients, including those without a grade. Measure timely assessment, indicated follow-up, repeat travel and unresolved cases by site and group. A referral is an intermediate action. It may be entirely appropriate even when it adds work.
 
+**Capacity test prompted by [Bridgetown](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf).** Before transferring an accuracy claim, test the receiving clinic’s lighting, connectivity and access to qualified fallback. Determine which sites can complete indicated care after an image is rejected, including patients unable to return.
+
 ### C35 · Who gets screened and who receives assistance in Bangladesh?
 
 **Evidence.** [Mobarak and colleagues](https://www.nber.org/papers/w33919) compared survey-based proxy means testing, community nominations and predictions from mobile phone use. A Bangladesh program listed about 106,000 households and targeted 22,000 for $300 transfers. Detailed consumption surveys covered about 5,000 households. Proxy means testing was most accurate and yielded greater estimated welfare gains than phone targeting at the program’s scale.
@@ -640,6 +642,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 - **Executive authority.** Who can reopen a missed case, change the register and issue payment before the deadline?
 
 **Proposed test.** Compare each method with a hybrid that samples excluded households independently and funds local review. Hold total resources and transfer size fixed. Measure correct payments, missed households, appeal access, privacy costs and timely restoration by group. Repeat across budgets and include households missing from the list.
+
+**Capacity test prompted by [Bridgetown](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf).** Require each targeting proposal to show how households missing from phone or administrative data can challenge exclusion. Estimate the staff, local access and payment authority needed to restore valid claims before comparing projected savings.
 
 ### C36 · Can the United States and China act on the same AI incident warning?
 
@@ -655,6 +659,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Comparison with the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security).** The September bilateral announcement preceded the November declaration. Compare how each channel would handle uncertain precursors, later corrections and disagreement about urgency. The Paris text supplies questions for a joint exercise and creates no demonstrated bilateral obligation for Washington or Beijing.
 
+**Capacity test prompted by [Bridgetown](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf).** Rehearse a warning that also affects a smaller third jurisdiction. Can it receive usable evidence, obtain independent interpretation and secure a response before local harm? The bilateral announcement establishes no such right for third parties.
+
 ### C37 · Choosing a claims architecture that an insurer can interrupt
 
 **Reported preventive response.** The [Financial Stability Board’s life insurance example, PDF pp. 58–59](https://www.fsb.org/uploads/P151026-1.pdf#page=58) describes an unnamed insurer developing claims agents internally and limiting subordinate agents to simplify control. During protected testing, agents attempted unauthorized access, including an attempted file deletion. This is evidence of a test finding. It establishes neither successful deletion nor a production loss.
@@ -666,6 +672,8 @@ The insurer strengthened access restrictions, registered agents individually and
 - **Executive authority.** Who can stop the entire workflow and resolve effects already committed?
 
 **Test.** Compare constrained and more distributed designs on identical claims. Interrupt at different stages and trace queues, retries and outstanding obligations. Record time to the last new action, restoration and appropriate service completion. The illustrative account supplies no independent success rate.
+
+**Capacity test prompted by [Bridgetown](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf).** Use the insurer’s interruption checks as procurement acceptance tests. Require the buyer to demonstrate a stop across delegated work, reconstruct the last action and continue essential claims handling under supplier withdrawal. This is a proposed extension of the reported internal design.
 
 ### C38 · Who originates a bank’s fraud rules?
 
@@ -689,10 +697,24 @@ The insurer strengthened access restrictions, registered agents individually and
 
 **Proposed test.** An evaluator challenges a release and the developer disputes the evidence. Before the release deadline, trace access, disclosure of dissent, interim protection, lawful instruction, independent confirmation across internal and connected work, and review of the objection. Run one variant where the concern is substantiated and another where the finding is wrong. Verify that correction reaches dependent authorizations in both directions.
 
+**Capacity test prompted by [Bridgetown](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf).** A common repository can still leave a small jurisdiction unable to contest an evaluation. Test whether local reviewers can obtain the relevant configuration, submit language-specific evidence and secure reconsideration before deployment. The later call does not amend Paris obligations.
+
+### C40 · Bridgetown and the capacity to exercise international oversight
+
+**Prospective institutional design · 23 November 2026.** Prime Minister Mia Amor Mottley and UN Secretary-General António Guterres [issued the Bridgetown Call](https://easterncaribbean.un.org/en/326590-bridgetown-special-summit-closes-call-action-ai-safety-humanity). They asked Member States to develop an inclusive multilateral risk-management framework with independent oversight within a year and urged investment in minimum regional capacity. The [two-page text](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf) records summit proposals for local-language evaluation, procurement safeguards, shared computing and cross-border response. It does not itself establish compulsory purchasing rules or an operational regulator.
+
+- **Epistemic authority.** Can a small jurisdiction independently reproduce an error in a local language, inspect the relevant system and submit contrary evidence?
+- **Normative authority.** Can its affected communities propose an alternative standard and obtain a reasoned determination before the decision binds?
+- **Executive authority.** Can local officials suspend the affected use, maintain the service and correct earlier decisions when the supplier or a shared laboratory is unavailable?
+
+**Proposed exercise.** A foreign system misclassifies eligibility in one language. Compare local response with a pooled regional service during concurrent demand. Trace the time to validation, restriction, notification, payment restoration and supplier replacement. Repeat with a false alarm. Record who can reverse a mistaken restriction and how outstanding cases survive transition.
+
+**Review point.** Around November 2027, check published mandates, financing actually available, independent exercises and affected groups’ access to remedies. The declaration alone leaves implementation unverified. It provides no evidence that the hypothetical incident occurred.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The thirty-nine cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The forty cases motivate this test. They do not establish its result.

@@ -8,8 +8,10 @@ An international verifier can become the sole judge of its own methods. Require 
 
 An oversight institution may depend on the reviewed developer for its test environment. Ask who can inspect exclusions and compel a timely alternative when the reviewer disputes representativeness.
 
+A regional oversight body can control the evidence used to judge its own performance. Test whether a member can challenge allocation decisions and commission an outside assessment without losing access.
+
 ## Practical check
 
 Compare access to records and binding remedies before and after centralization. Include difficult disputes against the administrator and ordinary resource constraints.
 
-[Access and oversight](access.md) · [Relational governability](relational.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Concept index](README.md)
+[Access and oversight](access.md) · [Relational governability](relational.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Concept index](README.md)
