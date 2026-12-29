@@ -4,8 +4,10 @@ Recursive reinforcement occurs when a generated contribution becomes an input th
 
 An analyst labels a delay temporary. A second analyst repeats the description in a summary. Later reviewers see the same label in several places and treat it as corroboration, although all uses trace to one forecast.
 
+Interrupt repeated endorsement but retain the shared work already built on the claim. Continued reliance may reflect the cost of revising those dependencies even after conversational reinforcement ends.
+
 ## Practical check
 
 Hold the underlying evidence fixed. Randomly expose matched reviewers to the original description, repeated versions or a summary marking their common origin. Compare later interpretations and confidence. If repetition has no effect, investigate common assumptions or the strength of the evidence instead. Check whether repetition also helps preserve a valid warning.
 
-[Correlated judgment failure](correlation.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Concept index](README.md)
+[Correlated judgment failure](correlation.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)

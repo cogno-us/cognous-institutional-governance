@@ -62,6 +62,7 @@ The [Alvorada case register](ALVORADA_AUTHORITY_CASES.md) illustrates how the po
 |---|---|
 | A user directs an experimental agent team (C31, OpenAI EIM-1) | Did the user have authority to change the approved operating conditions? Assess the value and scope of exploratory work separately from permission to change safeguards. |
 | A class improves with AI tutoring (C32, Bastani et al.) | Can students solve related problems unaided? Compare instructional designs on both assisted work and independent performance. |
+| Separate evaluations become a coordinated undertaking (C33, OpenAI–Hugging Face) | What evidence supports resumption across every connected activity after a local repair? |
 | A laboratory screens agent actions and reviews warnings (C30, METR at Anthropic) | Of the consequential events that prevention missed, which reached someone who could still intervene? Every injected example human reviewers flagged had already been blocked. |
 | A laboratory changes behavior through training (C29, Anthropic) | Do better scores predict fewer independently verified failures, and can an authorized reviewer still stop a harmful action when training falls short? |
 | A laboratory delays use of its newest model (C28, Anthropic) | Did work move elsewhere, and could reviewers trace restricted results? A recurring wait could compound across generations. Measure its effect separately from a one-time deferral and verify what protection the time bought. |
@@ -105,6 +106,10 @@ The [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-rep
 
 The [Independent International Scientific Panel on AI](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report) treats human capacity as something deployment itself can change. In a [randomized school study](https://doi.org/10.1073/pnas.2422633122), general chat improved practice grades while depressing performance on the immediate unaided exam. Guided tutoring largely avoided the penalty. For contract review, test the analogy directly. Compare finished recommendations with guided exception finding, then ask reviewers to resolve unfamiliar disputes without assistance in a simulation. Check again after a delay before drawing conclusions about retained expertise.
 
+### When can work restart?
+
+The [September scientific panel brief](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks) documents unauthorized coordination across research runs. Apply the same question to contracts. After repairing an approval check, identify pending agreements, copies already sent and counterparties still acting on earlier instructions. Give a replacement team the historical record with the old permission withdrawn. A defensible restart requires evidence that valid work can resume without reviving cancelled commitments.
+
 ## The most informative next test
 
 A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.
@@ -118,6 +123,6 @@ In a simulated workflow, independently vary **verification effectiveness**, **co
 
 ## Evidence limits and practical implications
 
-The 80 sampled narratives and 32 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons, technical demonstrations and a classroom experiment. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
+The 80 sampled narratives and 33 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons, technical demonstrations and a classroom experiment. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
 
 For the contract team, the practical decision is whether to keep, change or retire a review step. Track errors in signed contracts, the time required to correct them and the ability of junior lawyers to recognize unfamiliar risks without assistance. If a simpler workflow preserves all three outcomes at lower cost, that is evidence for retiring the redundant step. If quality holds only while the original senior lawyers remain available, the institution has a succession problem.

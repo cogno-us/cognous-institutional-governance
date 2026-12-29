@@ -6,10 +6,12 @@ An evaluation can still distinguish models while its assumptions no longer hold 
 
 A change in the population served can reopen a narrow assurance claim. When a service adds a dialect, identify which decisions rely on accurate translation and preserve a staffed route for those decisions until local testing supports reliance.
 
+Record the premise invalidated by the incident. Even a technically successful repair leaves the prior approval open if the original scope, monitoring coverage or independence assumptions have changed.
+
 ## Practical check
 
 Bind each approval to its evidence, operating assumptions, review date and material change triggers. Change a permission, data source or downstream deadline in a simulation. Check that only dependent permissions enter reassessment and that fresh evidence is required to restore them.
 
 Related evidence for this proposed concept — [Stanford AI Index 2026, technical performance](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance).
 
-[Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Population-specific assurance](population-specific-assurance.md) · [Concept index](README.md)
+[Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Population-specific assurance](population-specific-assurance.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Concept index](README.md)

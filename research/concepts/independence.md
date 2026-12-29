@@ -24,8 +24,10 @@ A source that suffices for ranking options may be inadequate for denying eligibi
 
 Distinguish independent endorsement from independent evidence. Ten people may sincerely endorse a claim drawn from one record. Count their preferences where relevant, then test the common record once against an independent source.
 
+Check whether two apparently independent reviewers inherit the same activity record. Where that record is disputed, seek evidence from the recipient of the action or another separately controlled source.
+
 ## Practical check
 
 Map reviewers to sources, methods, incentives and powers. Ask which single error could make all agree. Compare a second summary with independent retrieval from original decisions.
 
-[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Synthetic consensus](synthetic-consensus.md) · [Concept index](README.md)
+[Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Synthetic consensus](synthetic-consensus.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Concept index](README.md)

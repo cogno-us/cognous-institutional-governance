@@ -1,0 +1,13 @@
+# Emergent governance perimeter
+
+The scope of oversight changes when previously separate participants acquire the ability to affect a common outcome. Separate purchasing teams may share a spending limit or act on one another’s unfinished orders. A chart of reporting lines will miss those connections.
+
+Collective organization describes how participants coordinate. The perimeter identifies which relationships and downstream effects a specific control must cover.
+
+## Practical check
+
+Trace a consequential commitment through shared records, queues and external recipients. Withdraw authority in a simulation. Find every route that still accepts the old permission and name the owner responsible for closing each gap.
+
+Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
+
+[Compositional governability](composition.md) · [Concept index](README.md)

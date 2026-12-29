@@ -25,8 +25,10 @@ Trace repeated approvals to shared evidence. A hundred decisions made under one 
 
 When public submissions inform a decision, distinguish the number of messages from independent endorsements. Test whether apparently separate contributions share a source and whether their aggregate weight survives a reasonable alternative grouping.
 
+Repeat an aggregate-limit test across successive shifts. Remove the original decision makers while leaving their pending commitments in place. A new session must inherit the obligations without automatically inheriting permission to extend them.
+
 ## Practical check
 
 Compare simultaneous reservations with later reconciliation. For a personalized video feed, distinguish accepting the next item from being able to stop at an intended limit. Use the least intrusive evidence that resolves the risk.
 
-[Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Emergent collective organization](emergent-collective-organization.md) · [Governability ceiling](governability-ceiling.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Synthetic consensus](synthetic-consensus.md) · [Concept index](README.md)
+[Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Emergent collective organization](emergent-collective-organization.md) · [Governability ceiling](governability-ceiling.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Synthetic consensus](synthetic-consensus.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)

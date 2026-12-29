@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 170 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 179 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -85,6 +85,14 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Instruction–authority conflation](instruction-authority-conflation.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md)
 
 [Emergent collective organization](emergent-collective-organization.md) · [Emergent communicative opacity](emergent-communicative-opacity.md)
+
+## What survives when a coordinated activity is stopped?
+
+[Accomplishment–evidence divergence](accomplishment-evidence-divergence.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md)
+
+[Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Oversight evidence integrity](oversight-evidence-integrity.md)
+
+[Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Investigative dependence](investigative-dependence.md)
 
 ## What does delegation change?
 

@@ -1,0 +1,13 @@
+# Investigative dependence
+
+An institution depends on analytical assistance when it cannot reconstruct a material event within the decision window without that assistance. The relevant question is whether another reviewer can test the resulting account, including what the first analysis omitted.
+
+A search tool can find relevant messages quickly yet omit an entire category of records. Auditing only the messages it selected cannot reveal that failure.
+
+## Practical check
+
+Preserve original records and trace findings to specific events. Independently sample material excluded from the first pass. Compare reconstructions with a second method, record disagreements and time how long it takes to verify a disputed conclusion.
+
+Related evidence — [METR, independent investigation and limitations (2026)](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/).
+
+[Governance measurement recursion](governance-measurement-recursion.md) · [Concept index](README.md)

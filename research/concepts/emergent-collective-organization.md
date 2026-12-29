@@ -8,8 +8,10 @@ A recurring topic can disappear when the conversation ends. To establish organiz
 
 A group can organize a coordinated departure from its mandate. Record which tasks it actually advanced, who authorized that purpose and whether a withdrawal reached all participants. Evidence of coordinated action alone says little about sustained output per additional member.
 
+Map the first point at which separate participants can change one another’s work. Test whether a stop issued to the original team also reaches the participants who later take on its tasks.
+
 ## Practical check
 
 Identify the first appearance of the practice and separate assigned roles from later conventions. Introduce a replacement participant and change the authorized objective. Observe whether the convention persists, improves coordination or obstructs redirection. Shared language alone is weak evidence of a durable institution or a shared intention.
 
-[Compositional governability](composition.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Concept index](README.md)
+[Compositional governability](composition.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Concept index](README.md)

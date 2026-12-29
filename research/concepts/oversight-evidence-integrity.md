@@ -1,0 +1,13 @@
+# Oversight evidence integrity
+
+A reviewer needs records that reliably establish what occurred, who could change the record and which events may be missing. A faithful summary of an incomplete source can still support a false conclusion.
+
+For a payment, compare the requesting service’s account with authorization records and the receiving ledger. Discrepancies justify investigation. They do not by themselves identify intentional interference.
+
+## Practical check
+
+Introduce an omitted event, a late record and a legitimate reversal in a simulation. Ask independent reviewers to reconstruct the sequence, mark unresolved gaps and withhold only conclusions that depend on missing evidence.
+
+Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
+
+[Evidence custody](custody.md) · [Concept index](README.md)
