@@ -36,13 +36,13 @@ AS-0034,Anthropic · Migrating the Messages API to Rust,Research or framework,An
 AS-0035,Anthropic · Formal verification study,Research or framework,Analyzed,C22,https://www.anthropic.com/research/formal-verification,https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf,Cases / Studies,
 AS-0036,METR · OpenAI–Hugging Face incident investigation,Research or framework,Analyzed,C33,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/,,Cases / Studies,
 AS-0037,International AI Safety Report 2026,Research or framework,Analyzed,,https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026,,Studies,
-AS-0038,Stanford HAI · AI Index Report 2026,Research or framework,Analyzed,,https://hai.stanford.edu/ai-index/2026-ai-index-report,,Document / Studies,
+AS-0038,Stanford HAI · AI Index Report 2026,Research or framework,Analyzed,,https://hai.stanford.edu/ai-index/2026-ai-index-report,https://hai.stanford.edu/ai-index/2026-ai-index-report/economy https://hai.stanford.edu/ai-index/2026-ai-index-report/policy-and-governance https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai https://hai.stanford.edu/ai-index/2026-ai-index-report/science https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance,Document / Studies,
 AS-0039,"Stanford CRFM · Foundation Model Transparency Index, December 2025",Research or framework,Analyzed,,https://crfm.stanford.edu/fmti/December-2025/paper.pdf,,Studies,
 AS-0040,UN Independent International Scientific Panel on AI · Preliminary Report,Research or framework,Analyzed,,https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report,,Studies,
 AS-0041,UN scientific panel · AI agents and misalignment risks,Research or framework,Analyzed,C33,https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks,,Cases / Studies,
-AS-0042,"Global Index on Responsible AI, second edition",Research or framework,Analyzed,,https://arxiv.org/abs/2607.14782,,Studies,
+AS-0042,"Global Index on Responsible AI, second edition",Research or framework,Analyzed,,https://arxiv.org/abs/2607.14782,https://www.global-index.ai/countries/USA https://www.global-index.ai/takeaways,Studies,
 AS-0043,New America · Closing the Adoption Gap,Research or framework,Analyzed,C34,https://www.newamerica.org/insights/closing-the-adoption-gap/,,Cases / Studies,
-AS-0044,World Bank · World Development Report 2026,Research or framework,Analyzed,C35,https://www.worldbank.org/en/publication/wdr2026,,Cases / Studies,
+AS-0044,World Bank · World Development Report 2026,Research or framework,Analyzed,C35,https://www.worldbank.org/en/publication/wdr2026,https://digitallibrary.un.org/record/4130922/files/World_Development_Report_2026_The_Promise_of_Artificial_Intelligence.pdf,Cases / Studies,
 AS-0045,"Collins and Mehta, CSIS · The State of AI Global Governance and Its Implications for the US–China Summit",Research or framework,Analyzed,C36,https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit,,Cases / Studies,
 AS-0046,Financial Stability Board · Sound Practices for Responsible Adoption of Artificial Intelligence,Research or framework,Analyzed,C37 C38,https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/,https://www.fsb.org/uploads/P151026-1.pdf,Cases / Studies,
 AS-0047,Paris Call for AI Safety and Security,Research or framework,Analyzed,C28 C30 C36 C39,https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security,,Cases / Studies,
@@ -157,7 +157,7 @@ AS-0155,Singh et al. · Timely Follow-up of Abnormal Diagnostic Imaging Test Res
 AS-0156,Bailis · Coordination Avoidance in Distributed Databases,Research or framework,Awaiting analysis,,https://www.bailis.org/papers/bailis-thesis.pdf,,Pending,
 AS-0157,Woods · The Theory of Graceful Extensibility,Research or framework,Awaiting analysis,,https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html,,Pending,
 AS-0158,Haasnoot et al. · Dynamic Adaptive Policy Pathways,Research or framework,Awaiting analysis,,https://www.sciencedirect.com/science/article/pii/S095937801200146X,,Pending,
-AS-0159,AI Incident Database,Context,Listed,,https://incidentdatabase.ai/,,Bibliography,
+AS-0159,AI Incident Database,Context,Listed,,https://incidentdatabase.ai/,https://incidentdatabase.ai/research/3-history/,Bibliography,
 AS-0160,Anthropic’s measure of AI-led work,Context,Listed,,https://www.anthropic.com/institute/measuring-pace-of-ai-development,,Bibliography,
 AS-0161,GIRAI methodology,Context,Listed,,https://www.global-index.ai/methodology,,Bibliography,
 AS-0162,GIRAI · Scoring framework,Context,Listed,,https://arxiv.org/abs/2608.18122,,Bibliography,
@@ -291,3 +291,8 @@ AS-0289,Financial Times · US Tech Outages Blamed on Rush to Fix Bugs Found by A
 AS-0290,Financial Times · The Mathematicians Living Through an AI Revolution,Article,Listed,,https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061,,Reconstructed,
 AS-0291,Fortune · Anthropic’s AI Agents Make Tens of Thousands of Possible Breakthroughs in Biology,Article,Listed,,https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/,,Reconstructed,
 AS-0292,OpenAI & Anthropic · Joint statement on recent advances in cryptography,Statement,Listed,,https://openai.com/index/joint-statement-recent-advances-cryptography/,https://www.anthropic.com/news/joint-statement-cryptography,External link,
+AS-0293,Insurance Journal · Coalition account of an impersonation fraud claim (1 Dec 2026),Context,Listed,,https://amp.insurancejournal.com/news/national/2026/12/01/894052.htm,,Running analysis,Descriptive label
+AS-0294,Minnesota Attorney General · Character.AI bankruptcy agreement (17 Dec 2026),Context,Listed,,https://ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp,,Running analysis,Descriptive label
+AS-0295,"STAT · Deploying AI tools in safety-net hospitals, Parkland Health (14 Dec 2026)",Context,Listed,,https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/,,Running analysis,Descriptive label
+AS-0296,"Australian eSafety Commissioner · Periodic notice report 4, findings from July 2024 to June 2026",Context,Listed,,https://www.esafety.gov.au/industry/basic-online-safety-expectations/responses-child-sexual-exploitation-and-abuse-material-and-activity/findings-july-2024-to-june-2026-periodic/periodic-notice-report-4-a-snapshot-of-esafetys-findings,,Running analysis,Descriptive label
+AS-0297,Rhode Island Attorney General · Multistate filing seeking independent oversight of AI companies,Context,Listed,,https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent,,Running analysis,Descriptive label

@@ -2,7 +2,7 @@
 
 **29 December 2026** · [Research overview](../README.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md) · [Research synthesis](../ALVORADA_RESEARCH_SYNTHESIS.md)
 
-[External source register](register/README.md) · [Search all source IDs](register/sources.csv)
+[Research lineage](../lineage/README.md) · [External source register](register/README.md) · [Search all source IDs](register/sources.csv)
 
 Use this bibliography to find the evidence behind a governance claim or select the next study for review. The focus is practical application to AI, including the ability to challenge, interrupt and repair a decision as dependence grows.
 

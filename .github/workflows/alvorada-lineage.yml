@@ -1,0 +1,39 @@
+name: Refresh Alvorada research lineage
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'research/concepts/**'
+      - 'research/bibliography/**'
+      - 'research/ALVORADA_AUTHORITY_CASES.md'
+      - 'research/ALVORADA_RUNNING_ANALYSIS.md'
+      - 'research/lineage/**'
+      - '.github/workflows/alvorada-lineage.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: alvorada-lineage-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Check citations and refresh generated files
+        run: |
+          python3 research/bibliography/register/check.py
+          python3 research/lineage/build.py --git
+          python3 research/lineage/build.py --git --check
+      - name: Save changed indexes
+        working-directory: research/lineage
+        run: |
+          git add -- changes.csv concepts.csv sources.csv cases.csv relationships.csv timeline.md applications.md
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh Alvorada research lineage"
+          git push origin HEAD:main
