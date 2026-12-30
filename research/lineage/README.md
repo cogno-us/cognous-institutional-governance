@@ -14,16 +14,20 @@ Use this index to follow an external work into a case, see how a concept is appl
 
 ## Concept origins
 
-The [consolidated assessment](assessment.md) covers all 256 concepts in the December 2026 snapshot. The [provenance register](provenance.csv) gives the classification, confidence, formative works and reasoning for each. The [eight revised assessments](assessment.md#the-eight-revised-assessments) explain the final classifications and their limits. A future blank means unassessed. An unresolved entry means the evidence was examined and did not settle the question.
+The [consolidated assessment](assessment.md) covers all 256 concepts in the December 2026 snapshot. The [provenance register](provenance.csv) gives the classification, confidence, formative works and reasoning for each. The [eight revised assessments](https://github.com/cogno-us/cognous-institutional-governance/blob/965b8bc7ca0aaec58da2d836666b42c654ce951d/research/lineage/assessment.md#the-eight-revised-assessments) document the previous reconstruction. A future blank means unassessed. An unresolved entry means the evidence was examined and did not settle the question.
 
 | Classification | December snapshot | Basis |
 |---|---:|---|
-| Alvorada formulation | 37 | The record shows the project developing or explicitly defining the distinctive argument, instrument or measure. |
+| Distinctive formulation | 8 | The specific combination, measure or protocol appears distinctive within the comparison set. |
+| Adaptation | 16 | Alvorada translates a known mechanism into an AI governance test or procedure. |
+| Established precedent | 13 | Earlier literature supplies the central mechanism or test. |
 | Research-derived | 83 | An identifiable external work supplied the central idea or observation from which the concept was drawn. This includes incident evidence and commentary. |
 | Synthesis | 136 | The formulation combines an earlier argument with outside evidence or adapts an established principle to a specific governance problem. |
 | Unresolved | 0 | Related language or examples survive, but the transition to the present definition is missing or ambiguous. |
 
-These judgments concern the development of a particular formulation. They establish neither scholarly priority nor individual authorship. High confidence indicates an explicit formulation or attribution. Moderate confidence indicates a reconstruction across related passages. Limited evidence leaves the origin open. A publication can motivate a hypothesis without validating it.
+Only the 37 entries originally classified as Alvorada formulations received this comparison. `development_classification`, `confidence` and `rationale` preserve the historical assessment. `classification` gives the current judgment. `comparison_sources` and `literature_assessment` document credit. `practical_rank` measures editorial priority for enterprise AI governance. The `compared_with` relation links each [comparison work](../bibliography/prior-literature.md) to a concept without asserting direct influence.
+
+Confidence concerns the reconstruction of each concept’s development. The assessments establish neither scholarly priority nor individual authorship. High confidence indicates an explicit formulation or attribution. Moderate confidence indicates a reconstruction across related passages. Limited evidence leaves the origin open. A publication can motivate a hypothesis without validating it.
 
 **Two examples illustrate the distinction.** [Governance demand elasticity](../concepts/governance-demand-elasticity.md) appeared in the scaling argument before AR-014 created the standalone note. [Asymmetric recursive development](../concepts/asymmetric-recursive-development.md) arose from the analysis of Jones and colleagues (AS-0022) in that same revision. Assigning every concept added in AR-014 to the paper would erase that difference.
 
