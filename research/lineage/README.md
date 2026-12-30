@@ -18,10 +18,10 @@ The [consolidated assessment](assessment.md) covers all 256 concepts in the Dece
 
 | Classification | December snapshot | Basis |
 |---|---:|---|
-| Alvorada formulation | 30 | The record shows the project developing or explicitly defining the distinctive argument, instrument or measure. |
+| Alvorada formulation | 35 | The record shows the project developing or explicitly defining the distinctive argument, instrument or measure. |
 | Research-derived | 83 | An identifiable external work supplied the central idea or observation from which the concept was drawn. This includes incident evidence and commentary. |
 | Synthesis | 130 | The formulation combines an earlier argument with outside evidence or adapts an established principle to a specific governance problem. |
-| Unresolved | 13 | Related language or examples survive, but the transition to the present definition is missing or ambiguous. |
+| Unresolved | 8 | Related language or examples survive, but the transition to the present definition is missing or ambiguous. |
 
 These judgments concern the development of a particular formulation. They establish neither scholarly priority nor individual authorship. High confidence indicates an explicit formulation or attribution. Moderate confidence indicates a reconstruction across related passages. Limited evidence leaves the origin open. A publication can motivate a hypothesis without validating it.
 

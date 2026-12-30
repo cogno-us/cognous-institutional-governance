@@ -2,15 +2,15 @@
 
 29 December 2026 · [All 256 assessments](provenance.csv) · [Concepts and revisions](concepts.csv) · [Source index](sources.csv)
 
-Alvorada’s most common contribution is synthesis. In 130 entries, an existing argument or method helped turn an external observation into a governance question. In 30 more, the distinctive formulation can be traced to the project itself. These are counts of entries. Related notes can develop different parts of one idea.
+Alvorada’s most common contribution is synthesis. In 130 entries, an existing argument or method helped turn an external observation into a governance question. In 35 more, the distinctive formulation can be traced to the project itself. These are counts of entries. Related notes can develop different parts of one idea.
 
 | Origin | First 79 | Remaining 177 | All | Share | High confidence | Moderate | Limited |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Alvorada formulation | 20 | 10 | 30 | 11.7% | 21 | 9 | 0 |
+| Alvorada formulation | 25 | 10 | 35 | 13.7% | 25 | 10 | 0 |
 | Research-derived | 15 | 68 | 83 | 32.4% | 80 | 3 | 0 |
-| Synthesis | 31 | 99 | 130 | 50.8% | 37 | 93 | 0 |
-| Unresolved | 13 | 0 | 13 | 5.1% | 0 | 0 | 13 |
-| **Total** | **79** | **177** | **256** | **100%** | **138** | **105** | **13** |
+| Synthesis | 31 | 99 | 130 | 50.8% | 38 | 92 | 0 |
+| Unresolved | 8 | 0 | 8 | 3.1% | 0 | 0 | 8 |
+| **Total** | **79** | **177** | **256** | **100%** | **143** | **105** | **8** |
 
 The first group lacked registered citations and interpretive links. The second group already had at least one. This selection explains why comparisons between the groups require caution. Neither group is a random sample of the research program.
 
@@ -21,17 +21,18 @@ For 157 of the 177 entries, at least one previously linked work helped shape the
 - **Earlier formulation.** The [Governability Gradient](../concepts/gradient.md) compares the rate of growth of corrective capacity with the rate of growth of demand. The linked METR studies provide ways to apply the comparison. The scaling argument preceded those applications.
 - **External contribution.** The [evidence dilemma](../concepts/evidence-dilemma.md) takes its name and central problem from the International AI Safety Report (AS-0037). Alvorada applies the dilemma to the timing of decisions.
 - **Synthesis.** The [Correctness Source Problem](../concepts/source.md) credits Darlene Newman (AS-0250) for the organizational insight. Alvorada asks which source has authority to settle a specific decision. A later case can illustrate the test without supplying its origin.
-- **Unsettled origin.** The earliest clear use of [Loop Intelligence](../concepts/loops.md) treats it as an existing framework. The record supports its application to evidence, rules and action. It does not show the original act of formulation.
+- **Earlier framework.** By 30 October 2026, [Loop Intelligence](../concepts/loops.md) distinguished individual capability from the quality of correction across a system. The four questions concerned speed, fidelity, independence and bindingness. December’s exercises tested an existing framework.
+- **From question to decision rule.** On 19 December, the project framed governance as a problem of competing objectives. The comparison of fourteen cases on 20 December produced the [Optimal Governance](../concepts/optimal.md) rule. First establish which protections and rights must survive. Then compare the burdens of the arrangements that meet those conditions.
 
-The [source index](sources.csv) records 266 formative relationships linking 84 external works to 204 concepts. All 83 research-derived entries and 121 syntheses have at least one such link. The remaining nine syntheses draw on a broader principle or an antecedent for which no specific registered work could be established. Several concepts can arise from one study, so the relationship count cannot measure independent corroboration.
+The [source index](sources.csv) records 268 formative relationships linking 85 external works to 205 concepts. All 83 research-derived entries and 122 syntheses have at least one such link. The remaining nine syntheses draw on a broader principle or an antecedent for which no specific registered work could be established. Several concepts can arise from one study, so the relationship count cannot measure independent corroboration.
 
-## The 30 project formulations
+## The 35 project formulations
 
 Grouping the entries by the question they answer shows how they fit together. Follow each title to its definition. Confidence concerns provenance alone.
 
 **What puts correction under pressure?**
 
-[Governability Paradox](../concepts/paradox.md) · [Three orders of the paradox](../concepts/orders.md) · [Governability Gradient](../concepts/gradient.md) · [Coverage](../concepts/coverage.md) · [Demand and capacity drivers](../concepts/drivers.md) · [Governance demand elasticity](../concepts/governance-demand-elasticity.md) · [Functions of friction](../concepts/friction.md)
+[Governability Paradox](../concepts/paradox.md) · [Three orders of the paradox](../concepts/orders.md) · [Governability Gradient](../concepts/gradient.md) · [Coverage](../concepts/coverage.md) · [Demand and capacity drivers](../concepts/drivers.md) · [Governance demand elasticity](../concepts/governance-demand-elasticity.md) · [Functions of friction](../concepts/friction.md) · [Optimal governance](../concepts/optimal.md) · [Economics of correction](../concepts/incentives.md)
 
 **When does delegation change who governs?**
 
@@ -39,7 +40,7 @@ Grouping the entries by the question they answer shows how they fit together. Fo
 
 **Can the institution still intervene?**
 
-[Conditions for meaningful control](../concepts/control.md) · [Intervention margin](../concepts/timing.md) · [Fallback authority](../concepts/mandate.md) · [Reversal record](../concepts/record.md) · [Recovery margin](../concepts/recovery.md) · [Performance and renewal](../concepts/instruments.md) · [Fidelity](../concepts/fidelity.md)
+[Conditions for meaningful control](../concepts/control.md) · [Intervention margin](../concepts/timing.md) · [Fallback authority](../concepts/mandate.md) · [Reversal record](../concepts/record.md) · [Recovery margin](../concepts/recovery.md) · [Performance and renewal](../concepts/instruments.md) · [Loop Intelligence](../concepts/loops.md) · [Fidelity](../concepts/fidelity.md) · [Bindingness](../concepts/bindingness.md) · [Selection and hidden errors](../concepts/selection.md)
 
 **Whose choices remain open?**
 
@@ -49,23 +50,24 @@ Grouping the entries by the question they answer shows how they fit together. Fo
 
 [Abstraction capital and debt](../concepts/abstraction.md) · [Abstraction capital](../concepts/capital.md) · [Continuity of intelligence](../concepts/continuity.md) · [The Index](../concepts/the-index.md) · [Collective self-understanding](../concepts/understanding.md)
 
-## The 13 open questions
+## The 8 open questions
 
 The unresolved entries have definitions and historical evidence. The missing step is attribution. The most useful additional evidence would be an early dated definition, an explicit attribution or a draft showing how previously separate elements were joined.
 
 - **[Collective intelligence](../concepts/collective.md)** — Several discussions treat intelligence as a collective accomplishment. They do not identify the origin of the distinction between team output and decision rights.
 - **[Correlated judgment failure](../concepts/correlation.md)** — Correlated error was already a concern before the later work on convergence. Several examples fit, with no unique formative source.
 - **[The two prices of delegation](../concepts/cost.md)** — The cost of recovering control appears before the explicit two-price distinction. The surviving evidence does not locate the step that paired it with acquisition cost.
-- **[Second-order paradox and displacement](../concepts/displacement.md)** — An early second-order label described a different problem. Later discussion recognizes displaced effort, but the precise link to the named paradox remains uncertain.
 - **[Fallback capacity](../concepts/fallback.md)** — Fallback appears first as a resilience concern and later as independently available throughput. The starting point of that specific operational definition is unclear.
-- **[Economics of correction](../concepts/incentives.md)** — Earlier treatments compare compliance costs with speed and discuss the cost of correcting knowledge. Neither establishes when operating a control was first separated from bearing its consequences.
 - **[Improving inquiry](../concepts/inquiry.md)** — Improving questions and improving methods recur separately. The record does not identify the origin of the full three-level distinction.
-- **[Loop Intelligence](../concepts/loops.md)** — The first clear named use treats Loop Intelligence as an existing framework. The later assessment documents its dimensions but leaves its initial formulation undated.
-- **[Optimal governance](../concepts/optimal.md)** — A generic use of optimal governance precedes a developed framework. Neither the early wording nor later revisions establish where the complete decision rule began.
 - **[Governance by construction](../concepts/placement.md)** — Early design examples favor constraints before execution. They do not identify a single source for the rule about where to place a safeguard.
-- **[Selection and hidden errors](../concepts/selection.md)** — Selection bias, underreporting and incomplete measurement all explain missing observations. No single discussion establishes the origin of the combined diagnostic.
 - **[Stability and opacity](../concepts/stability.md)** — Earlier accounts discuss reliability and agreement. They do not establish where stable error and task-specific opacity were paired.
 - **[Forms of unpredictability](../concepts/uncertainty.md)** — The request to manage probabilistic uncertainty is explicit. The later division among uncertain rates, changing processes and unknown interactions lacks a clear first formulation.
+
+## Revision to the first assessment
+
+Earlier evidence resolves five previously open entries. In addition to Loop Intelligence and Optimal Governance, the control comparison separates [direct cost from displaced activity](../concepts/incentives.md), and the analysis of [selection](../concepts/selection.md) proposes sampling decisions outside review queues. Attribution of those two refinements remains moderately confident.
+
+The [second-order paradox](../concepts/displacement.md) combines the earlier paradox with Anthropic’s workplace observations and controlled studies (AS-0073 and AS-0015). The net harm proposition remains a hypothesis. The October evidence also establishes [bindingness](../concepts/bindingness.md) as a project formulation and strengthens the dating of [fidelity](../concepts/fidelity.md). These revisions affect seven records without adding entries.
 
 ## Method and limits
 
