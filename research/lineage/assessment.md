@@ -1,6 +1,6 @@
 # Where Alvorada’s concepts came from
 
-30 December 2026 · Revision 7 · [All 256 assessments](provenance.csv) · [Concept index](concepts.csv) · [Prior and parallel literature](../bibliography/prior-literature.md)
+30 December 2026 · Revision 8 · [All 256 assessments](provenance.csv) · [Concept index](concepts.csv) · [Prior and parallel literature](../bibliography/prior-literature.md)
 
 Alvorada developed 37 formulations within the project. Comparison with 48 works identified close precedents for 13 and specific adaptations for 16. Eight appear distinctive in how they combine ideas or define a test. The review establishes no claim of first invention.
 
@@ -27,22 +27,27 @@ The largest group turns an idea into a check an institution can run. The four S5
 
 | Level | Initial | After review | Interpretation |
 |---|---:|---:|---|
-| S1 · Restatement | 6 | 6 | An established point is restated. |
-| S2 · Application | 28 | 45 | An existing mechanism is applied to AI. |
-| S3 · Operationalization | 54 | 66 | A diagnostic, exercise or measure makes a claim testable. |
+| S1 · Restatement | 6 | 2 | An established point is restated. |
+| S2 · Application | 28 | 43 | An existing mechanism is applied to AI. |
+| S3 · Operationalization | 54 | 72 | A diagnostic, exercise or measure makes a claim testable. |
 | S4 · Integrative synthesis | 39 | 15 | An explicit relationship connects otherwise separate mechanisms. |
 | S5 · Theoretical extension | 9 | 4 | A narrower causal prediction survives comparison and can fail a specified test. |
 | **Total** | **136** | **136** | |
 
-All entries that began at S3, S4 or S5 have received a targeted comparison. The 34 entries that began at S1 or S2 remain first readings. The 102 reviewed entries draw on 171 distinct works through 262 comparison links. The comparison records overlap, independently of historical influence.
+All 136 syntheses received a targeted comparison. The register links 227 distinct works through 356 comparisons. Each row preserves the initial reasoning alongside the revised judgment.
 
-| Initial level | To S2 | To S3 | To S4 | To S5 |
-|---|---:|---:|---:|---:|
-| S3 (54) | 13 | 41 | 0 | 0 |
-| S4 (39) | 3 | 24 | 12 | 0 |
-| S5 (9) | 1 | 1 | 3 | 4 |
+| Initial level | To S1 | To S2 | To S3 | To S4 | To S5 |
+|---|---:|---:|---:|---:|---:|
+| S1 (6) | 2 | 4 | 0 | 0 | 0 |
+| S2 (28) | 0 | 22 | 6 | 0 | 0 |
+| S3 (54) | 0 | 13 | 41 | 0 | 0 |
+| S4 (39) | 0 | 3 | 24 | 12 | 0 |
+| S5 (9) | 0 | 1 | 1 | 3 | 4 |
+| **Total** | **2** | **43** | **72** | **15** | **4** |
 
-The 66 current S3 entries include 41 retained operationalizations and 25 reclassified integrations or hypotheses. Related checks may belong in one instrument. The count does not establish 66 independent inventions or validated controls.
+The final round covered the six original S1 and 28 original S2 entries. Seventeen other entries now at S2 were already assessed in higher-level reviews. The 72 current S3 entries include six from S2, 41 retained at S3 and 25 from S4 or S5. Some measure related aspects of the same problem.
+
+**Principles and applications** · [Restatements and their limits](applications-review-1.md) · [Authority and remedies](applications-review-2.md) · [Learning and evidence](applications-review-3.md) · [Resources and review](applications-review-4.md) · [Control and recovery](applications-review-5.md)
 
 **Operational comparisons** · [Reporting and remedies](s3-review-1.md) · [Delegation and recovery](s3-review-2.md) · [Assurance and evidence](s3-review-3.md) · [Independent evaluation](s3-review-4.md) · [Capacity and continuity](s3-review-5.md) · [Learning and judgment](s3-review-6.md)
 
