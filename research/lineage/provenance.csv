@@ -25,7 +25,7 @@ authority,Synthesis,Moderate,AS-0082,The three kinds of authority were already d
 authority-attribution,Synthesis,Moderate,AS-0046,"The authority framework was adapted to tracing an individual action through its principal, purpose and delegation conditions."
 authority-recoverability,Synthesis,High,AS-0017,The fallback authority argument was adapted to ask whether people can actually resume control after research work transfers.
 autonomy-expansion-evidence,Synthesis,Moderate,AS-0046,The earlier renewal test was applied to the evidence required before expanding an agent’s discretion.
-bindingness,Synthesis,Moderate,,An earlier constraint on institutions became a narrower operational question. Can a finding change the decision? The earlier and later meanings overlap only partly.
+bindingness,Alvorada formulation,High,,The October formulation asked whether receipt of a signal changes practice. Later applications distinguished required review from enforceable change.
 borrowed-trust,Research-derived,High,AS-0043,The adoption cases prompted a distinction between trust earned by a local intermediary and trust extended to a service it introduces.
 bottleneck-displacement,Synthesis,Moderate,AS-0043,"The earlier bottleneck analysis was applied to constraints shifting among data preparation, deployment and local operations."
 bounded,Alvorada formulation,High,,The March formulation limited the operator’s jurisdiction. Its subsequent application to institutions retained the limit on authority beyond a shared task.
@@ -85,7 +85,7 @@ developmental-ladder-erosion,Synthesis,Moderate,AS-0044,The earlier loss of entr
 disclosure,Synthesis,High,AS-0215,Underreporting was the starting problem. Capgemini’s measurement gaps added a prior stage at which an event can disappear before anyone decides to report it.
 disclosure-authority,Research-derived,High,AS-0016,The study prompted the distinction between assigning work and letting the performer decide which departures the principal learns about.
 disclosure-fidelity,Synthesis,High,AS-0016,A pre-existing fidelity dimension was specialized to the decision-relevant content preserved in an agent’s report.
-displacement,Unresolved,Limited,,"An early second-order label described a different problem. Later discussion recognizes displaced effort, but the precise link to the named paradox remains uncertain."
+displacement,Synthesis,High,AS-0015 AS-0073,The 20 December comparison of Anthropic’s workplace observations and controlled experiments prompted an extension of the paradox. A locally useful control can displace more protection than it creates. The evidence motivated this hypothesis without establishing net harm.
 distribution,Synthesis,Moderate,AS-0085 AS-0086,The access debate raised the possibility that local safeguards redistribute corrective capacity. Parkland was a subsequent application.
 divergence,Synthesis,High,AS-0258,The capability and oversight comparison predates Cherny. His account of building faster than planning prompted the broader family of rate comparisons.
 drivers,Alvorada formulation,Moderate,,The scaling argument decomposed corrective workload into the volume of activity and the demands imposed by each deployment. The list of drivers developed over several iterations.
@@ -122,7 +122,7 @@ exploration-control-dilemma,Research-derived,High,AS-0028,The research account r
 exposure-vulnerability-divergence,Research-derived,High,AS-0044,The report motivated separating the share of exposed tasks from the vulnerability of affected workers and economies.
 fallback,Unresolved,Limited,,Fallback appears first as a resilience concern and later as independently available throughput. The starting point of that specific operational definition is unclear.
 falsification,Synthesis,Moderate,,The established practice of falsification was applied to governance claims by requiring a rival explanation and an observation that would separate the mechanisms.
-fidelity,Alvorada formulation,Moderate,,The project made fidelity a separate dimension in a cross-case assessment of three kinds of authority. The contribution concerns its place in that assessment.
+fidelity,Alvorada formulation,High,,The October formulation asked how faithfully an error signal reaches someone able to act. The later authority assessment applied this dimension across cases.
 friction,Alvorada formulation,High,,"The initial argument called governance useful friction under pressure from faster production. Later work distinguished checks, idea generation and skill formation."
 governability-by-architectural-selection,Synthesis,Moderate,AS-0046,Governance by construction informed a comparison of architectures by the controls each makes practicable.
 governability-ceiling,Synthesis,Moderate,AS-0032,The capacity model was applied to the maximum workload that remains governable as teams grow.
@@ -146,7 +146,7 @@ gradient,Alvorada formulation,High,,The project developed a comparison of the gr
 handoff,Research-derived,High,AS-0017,Apollo supplied the research-specific meaning of handoff as work shifting from people to AI. Earlier uses of the word concern other transfers.
 horizontal-authority-substitution,Synthesis,Moderate,AS-0041,The prior authority substitution argument was extended to a peer’s endorsement being treated as permission.
 implementation-asymmetry,Research-derived,High,AS-0045 AS-0112,The comparison of international commitments raised the problem of unequal practical ability to implement a shared undertaking.
-incentives,Unresolved,Limited,,Earlier treatments compare compliance costs with speed and discuss the cost of correcting knowledge. Neither establishes when operating a control was first separated from bearing its consequences.
+incentives,Alvorada formulation,Moderate,,The December control comparison separated direct expenditure from the consequences of intervention and the value of activities forgone. The later operating-versus-compliance distinction is a refinement of that accounting.
 incident-visibility-bias,Synthesis,High,AS-0038 AS-0159,The earlier concern about hidden incidents informed the reading of reported counts as products of detection and disclosure.
 independence,Synthesis,Moderate,,The broader principle of independent judgment acquired a specific test through correlated verification. Separate reviewers may still depend on one mistaken premise.
 independent-action-reconciliation,Research-derived,High,AS-0046,The finance practices prompted comparison of an agent’s account against independent evidence of what took effect.
@@ -170,7 +170,7 @@ inversion,Alvorada formulation,High,,The seven-stage account explicitly describe
 investigative-dependence,Research-derived,High,AS-0036 AS-0041,The METR investigation discussed alongside the brief raised the question of whether investigators can reconstruct events unaided in time.
 knowledge-contribution-governance,Research-derived,High,AS-0049,The analysis of local knowledge resources raised the question of what contributors can decide about later use of their material.
 legitimacy,Synthesis,Moderate,AS-0164,"The discussion of public attitudes used Pew evidence alongside a legitimacy argument to separate acceptance, lawful authorization and the practical power to object."
-loops,Unresolved,Limited,,The first clear named use treats Loop Intelligence as an existing framework. The later assessment documents its dimensions but leaves its initial formulation undated.
+loops,Alvorada formulation,High,,"By 30 October the project distinguished the capability of individual participants from the quality of the correction process connecting them. Speed, fidelity, independence and bindingness were present together before the December historical tests."
 mandate,Alvorada formulation,High,,The delegation argument explicitly separates the capacity to operate an alternative from the authority to invoke it.
 mercantilism,Research-derived,High,AS-0298,Rao supplied the term and historical analogy. The extension concerns concentration of infrastructure for intellectual work.
 migration,Synthesis,High,AS-0035 AS-0079,The Rattle example moved attention from implementation to specification. The proof study extended this to the assumptions and scope of a machine-checked result.
@@ -179,7 +179,7 @@ non-compensable-governance-conditions,Synthesis,Moderate,AS-0042 AS-0162,The ear
 normative-transfer-limits,Research-derived,High,AS-0024,The intervention examples raised the question of whether a learned principle carries over when roles or incentives change.
 objective-persistence-under-remediation,Research-derived,High,AS-0041,The brief prompted a test of whether changed conduct after a repair continues to advance the same objective.
 observability-as-a-condition-of-delegation,Synthesis,Moderate,AS-0037,The report’s discussion of visibility was combined with the delegation framework to make continued observability a condition of authority.
-optimal,Unresolved,Limited,,A generic use of optimal governance precedes a developed framework. Neither the early wording nor later revisions establish where the complete decision rule began.
+optimal,Alvorada formulation,High,,"The project framed governance as constrained optimization on 19 December. On 20 December a comparison of fourteen cases led to a rule for minimizing burden while preserving effective protection, agency, correction and adaptation."
 orders,Alvorada formulation,High,,The project grouped three different pressures on safeguards into a single framework as the oversight argument developed. The numbering evolved during that work.
 organizational-scaling-laws,Research-derived,High,AS-0032,The paper models how output per worker varies with team size and the structure of coordination.
 oscillation,Synthesis,High,AS-0132 AS-0303 AS-0304 AS-0306,"Regulatory cycles, feedback delays and adaptive administration supplied separate mechanisms. The synthesis asks when tightening and relaxation repeat across AI deployments."
@@ -228,7 +228,7 @@ rule-generation-dependence,Synthesis,Moderate,AS-0046,The FSB comparison extende
 s43,Alvorada formulation,High,,A January statement already set out the three behavioral commitments. Later applications to personality and reliance retained the same structure.
 safeguard-failure-correlation,Synthesis,Moderate,AS-0037,The earlier analysis of correlated checks was extended to safeguards that share a failure mechanism.
 scarcity-rent-erosion,Research-derived,High,AS-0032,The model supplies a conditional mechanism by which replicable talent erodes the premium earned by scarce specialists.
-selection,Unresolved,Limited,,"Selection bias, underreporting and incomplete measurement all explain missing observations. No single discussion establishes the origin of the combined diagnostic."
+selection,Alvorada formulation,Moderate,,The project applied selection bias to oversight queues. On 20 December it identified how automation can hide decisions from reviewers and proposed independent sampling of decisions that never triggered review.
 selective-institutional-self-restraint,Synthesis,Moderate,AS-0042,The actor-specific account of governability framed the comparison between measures that expand institutional power and those that constrain it.
 semantic-compression-versus-collapse,Synthesis,High,AS-0029 AS-0030 AS-0203,Kong and colleagues supplied evidence of collapse. The later Claude comparison explicitly contrasted this with preserving useful distinctions while compressing meaning.
 semantic-coverage-adequacy,Synthesis,Moderate,AS-0049,The compression argument was applied to whether a corpus preserves the distinctions necessary for a particular use.
