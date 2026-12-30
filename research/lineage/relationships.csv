@@ -2155,9 +2155,11 @@ When can rivals act on a shared warning?,links_concept,infrastructure-mediated-a
 When does agreement stop tracking evidence?,cites,AS-0029
 When does agreement stop tracking evidence?,cites,AS-0030
 When does agreement stop tracking evidence?,cites,AS-0031
+When does agreement stop tracking evidence?,cites,AS-0533
 When does agreement stop tracking evidence?,links_concept,convergence-correctness-divergence
 When does agreement stop tracking evidence?,links_concept,endogenous-semantic-attractor
 When does agreement stop tracking evidence?,links_concept,epistemic-escape-capacity
+When does agreement stop tracking evidence?,links_concept,personality
 When does agreement stop tracking evidence?,links_concept,recursive-reinforcement
 When does agreement stop tracking evidence?,links_concept,semantic-compression-versus-collapse
 When does capability become a useful service?,cites,AS-0043
@@ -2329,6 +2331,7 @@ oversight-evidence-integrity,cites,AS-0041
 oversight-remedy-divergence,cites,AS-0042
 pacing,cites,AS-0022
 permission-interaction-risk,cites,AS-0046
+personality,cites,AS-0533
 pooled-governance-capacity,cites,AS-0048
 population-specific-assurance,cites,AS-0040
 precursor-signal-governability,cites,AS-0047
