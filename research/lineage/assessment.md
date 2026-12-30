@@ -1,10 +1,10 @@
 # Where Alvorada’s concepts came from
 
-30 December 2026 · Revision 4 · [All 256 assessments](provenance.csv) · [Concept index](concepts.csv) · [Prior and parallel literature](../bibliography/prior-literature.md)
+30 December 2026 · Revision 5 · [All 256 assessments](provenance.csv) · [Concept index](concepts.csv) · [Prior and parallel literature](../bibliography/prior-literature.md)
 
 Alvorada developed 37 formulations within the project. Comparison with 48 works identified close precedents for 13 and specific adaptations for 16. Eight appear distinctive in how they combine ideas or define a test. The review establishes no claim of first invention.
 
-The other 219 entries retain their development classifications. The comparison covered only the 37 candidates. The totals below count entries, including related aspects of the same framework.
+The other 219 entries retain their development classifications. A separate assessment below examines what the 136 syntheses contribute. The totals below count entries, including related aspects of the same framework.
 
 | Current classification | Entries | Share | High confidence | Moderate |
 |---|---:|---:|---:|---:|
@@ -15,9 +15,26 @@ The other 219 entries retain their development classifications. The comparison c
 | Synthesis | 136 | 53.1% | 41 | 95 |
 | **Total** | **256** | **100%** | **148** | **108** |
 
-Confidence concerns the historical reconstruction. The [previous assessment](https://github.com/cogno-us/cognous-institutional-governance/blob/965b8bc7ca0aaec58da2d836666b42c654ce951d/research/lineage/assessment.md) documented 37 project formulations, 83 research-derived entries and 136 syntheses. All 256 retain their historical reasoning and formative works. No development classifications remain unresolved.
+Confidence concerns the historical reconstruction. The [historical assessment](https://github.com/cogno-us/cognous-institutional-governance/blob/965b8bc7ca0aaec58da2d836666b42c654ce951d/research/lineage/assessment.md) documented 37 project formulations, 83 research-derived entries and 136 syntheses. All 256 retain their historical reasoning and formative works. No development classifications remain unresolved.
 
 The first 79 entries lacked registered citations and interpretive links. The remaining 177 had at least one. Neither group was randomly selected.
+
+## Contribution of the 136 syntheses
+
+[Every decision and rationale](syntheses.csv) · [Adversarial review](synthesis-review.md) · [Comparison bibliography](../bibliography/synthesis-literature.md)
+
+The largest group turns an idea into a check an institution can run. The four S5 entries make narrower predictions about coordination, skill transfer, successive corrections and institutional incentives. They remain hypotheses. The categories describe the principal contribution and do not rank practical value, novelty or strength of evidence.
+
+| Level | Initial | After review | Interpretation |
+|---|---:|---:|---|
+| S1 · Restatement | 6 | 6 | An established point is restated. |
+| S2 · Application | 28 | 29 | An existing mechanism is applied to AI. |
+| S3 · Operationalization | 54 | 57 | A diagnostic, exercise or measure makes a claim testable. |
+| S4 · Integrative synthesis | 39 | 40 | An explicit relationship connects otherwise separate mechanisms. |
+| S5 · Theoretical extension | 9 | 4 | A narrower causal prediction survives comparison and can fail a specified test. |
+| **Total** | **136** | **136** | |
+
+The targeted comparison covered all nine initial S5 entries and four of the 39 initial S4 entries. Seven assessments changed. The other 123 syntheses have a classification based on their definitions and development evidence. Their priority remains unexamined in this review.
 
 ## What a citation can tell us
 
