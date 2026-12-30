@@ -882,6 +882,7 @@ AS-0015,informed_formulation,collective-failure-under-local-compliance
 AS-0015,informed_formulation,collective-resource-exhaustion
 AS-0015,informed_formulation,correlated-verification
 AS-0015,informed_formulation,delegation-continuity
+AS-0015,informed_formulation,displacement
 AS-0015,informed_formulation,endogenous-governance
 AS-0015,informed_formulation,governance-debt
 AS-0015,informed_formulation,revocation-propagation
@@ -1136,6 +1137,7 @@ AS-0070,interpreted_through,decision-level-discoverability
 AS-0070,interpreted_through,substitution
 AS-0071,interpreted_through,authority-attribution
 AS-0071,interpreted_through,timing
+AS-0073,informed_formulation,displacement
 AS-0074,interpreted_through,authority
 AS-0074,interpreted_through,constitutive-participation
 AS-0077,interpreted_through,independence
