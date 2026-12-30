@@ -8,7 +8,7 @@ accuracy-coverage-trade-off,Accuracy–Coverage Trade-off,AS-0057,AS-0057,C35,,,
 actionable-disclosure-coverage,Actionable disclosure coverage,AS-0016,,,,,,AR-005,
 adaptive-sovereignty,Adaptive Sovereignty,AS-0044,,,,,Who retains the capacity to adapt?,AR-024,AR-025 AR-028 AR-029
 agency,Human agency,,AS-0003,,,,,AR-003,AR-004 AR-028
-agenda,Agenda-setting power,,AS-0027,C12,,,,AR-003,AR-004 AR-013 AR-025 AR-026
+agenda,Agenda-setting power,,AS-0019 AS-0027,C12,,,,AR-003,AR-004 AR-013 AR-025 AR-026
 aggregation-blindness,Aggregation blindness,AS-0017,AS-0098,C25,,,,AR-006,
 alignment-and-governability,Alignment and governability,,AS-0024,C29,,,What does better behavior establish?,AR-010,AR-017 AR-030
 apprenticeship,Apprenticeship paradox,AS-0054,,,,,,AR-003,AR-004 AR-019 AR-020 AR-024 AR-029
@@ -49,7 +49,7 @@ consent,Manufactured consent,,,,,,,AR-003,AR-004
 consequence-bearing-asymmetry,Consequence-bearing asymmetry,,AS-0063,C03,,C03 C04 C10 C23 C24 C25,Who benefits when discovery accelerates?,AR-015,AR-019 AR-022 AR-028
 constitutive-participation,Constitutive participation,AS-0014,AS-0074,C14,,,Who can change the rules?,AR-013,AR-020 AR-022 AR-028
 contested-governability,Contested Governability,AS-0047,AS-0047 AS-0085,C19 C39,,C14 C19 C28 C29 C36 C39 C40,What happens when a developer disputes a finding?,AR-027,
-contextual-fit,Contextual fit,AS-0043,AS-0055 AS-0058 AS-0060,C01 C34 C41,,,,AR-023,
+contextual-fit,Contextual fit,AS-0043,AS-0050 AS-0055 AS-0058 AS-0060,C01 C34 C41,,,,AR-023,
 contextual-information-loss,Contextual information loss,AS-0043,,,,,,AR-023,AR-029
 contextual-validity-of-evaluation,Contextual validity of evaluation,AS-0043,AS-0002 AS-0062 AS-0068 AS-0170,C02 C08,,C01 C02 C07 C08 C09 C15 C26 C27,,AR-023,AR-028 AR-029
 continuity,Continuity of intelligence,,,,,,,AR-003,AR-004
@@ -74,7 +74,7 @@ coverage,Coverage,,AS-0057 AS-0062 AS-0082,C02 C18 C35,,,,AR-003,AR-004 AR-030
 cross-jurisdictional-correction,Cross-Jurisdictional Correction,AS-0112,AS-0045,C36,,,,AR-025,
 custody,Evidence custody,,AS-0082 AS-0102,C17 C27,,,,AR-003,AR-004 AR-009 AR-011 AR-030
 debt,Automation debts,,,,,,,AR-003,AR-004 AR-032
-decision-comprehension,Decision comprehension,AS-0018,,,,,,AR-006,
+decision-comprehension,Decision comprehension,AS-0018,AS-0019,,,,,AR-006,
 decision-level-discoverability,Decision-level discoverability,AS-0042,AS-0070,C10,,,Who can hold the governing institution accountable?,AR-022,
 delegation,Delegation ladder,,AS-0009,,,,,AR-003,AR-004 AR-012
 delegation-continuity,Delegation continuity,,AS-0007 AS-0015,C13,,,,AR-032,
@@ -148,7 +148,7 @@ horizontal-authority-substitution,Horizontal authority substitution,AS-0041,,,,,
 implementation-asymmetry,Implementation Asymmetry,AS-0112,,,,,,AR-025,
 incentives,Economics of correction,,,,,,,AR-003,AR-004
 incident-visibility-bias,Incident visibility bias,AS-0038 AS-0159,,,,,Can governance gains be measured?,AR-019,AR-022
-independence,Epistemic independence,AS-0020,AS-0077 AS-0094,C15 C24,,,,AR-003,AR-004 AR-008 AR-011 AR-016 AR-017 AR-018 AR-019 AR-020 AR-021 AR-022 AR-025 AR-026 AR-027
+independence,Epistemic independence,AS-0020,AS-0051 AS-0077 AS-0094,C15 C24,,,,AR-003,AR-004 AR-008 AR-011 AR-016 AR-017 AR-018 AR-019 AR-020 AR-021 AR-022 AR-025 AR-026 AR-027
 independent-action-reconciliation,Independent Action Reconciliation,AS-0046,,,,,,AR-026,
 influence,Influence before approval,,,,,,,AR-003,AR-004
 infrastructure-mediated-authority,Infrastructure-Mediated Authority,AS-0045,,,,,When can rivals act on a shared warning?,AR-025,
