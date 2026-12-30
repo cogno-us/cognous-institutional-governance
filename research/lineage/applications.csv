@@ -1,0 +1,43 @@
+case,source,concepts,analytical_use
+C01,AS-0060,contextual-fit authority,A passenger acted on fare advice. Compare the answer with the policy applicable to the trip and identify who could honor the representation.
+C02,AS-0062,contextual-validity-of-evaluation coverage,The lawyer-equivalence claim requires evidence across the legal work advertised. A successful example covers only part of that claim.
+C03,AS-0063,consequence-bearing-asymmetry closure,Trace who bore the costs of a disputed match and who could actually undo the resulting exclusion.
+C04,AS-0064,trust-scope-creep authority,Test whether users of a support service could distinguish approved guidance from advice outside its remit.
+C05,AS-0065,succession procurement-as-authority-allocation,Identify who retains records and service obligations when a school system loses its technology provider.
+C06,AS-0066,control-plane-independence reversibility,Test whether an external permission boundary could prevent a destructive change and whether recovery works in practice.
+C07,AS-0067,disclosure-authority source,A business may rely on official guidance. Establish which rule controls when the answer conflicts with the law.
+C08,AS-0068,contextual-validity-of-evaluation assurance-portability,Ask which testing population supports the advertised detection rate and which uses exceed that evidence.
+C09,AS-0069,source verification-debt,Trace each cited opinion to a retrievable independent record before filing.
+C10,AS-0070,substitution decision-level-discoverability,Separate the allegations from the court’s procedural ruling. Test whether the actual basis of a disputed decision can be recovered.
+C11,AS-0071,authority-attribution timing,"For each proposed transfer of work, identify who can interrupt it and how much time remains."
+C12,AS-0027,instruction-authority-conflation agenda,Trace who could change the purpose of the work and how the original objective was displaced. C31 revisits this incident.
+C13,AS-0015,endogenous-governance unauthorized-rule-formation governance-debt revocation-propagation collective-resource-exhaustion correlated-verification delegation-continuity collective-failure-under-local-compliance,Separate operational observations from simulations. Test whether every dependent team retires a withdrawn instruction and whether checks share the same evidence.
+C14,AS-0074,constitutive-participation authority,Trace how an amendment reallocates the right to set obligations. Proposed text alone cannot show implementation.
+C15,AS-0077,independence substitution,Distinguish a worker’s formal discretion from the availability of independent evidence for contesting a recommendation.
+C16,AS-0079,source specification-discretion,A verified implementation can meet a disputed specification. Identify who sets the intended behavior.
+C17,AS-0082,oversight-evidence-integrity custody,Determine whether an evaluator has access to a record that the evaluated system cannot change.
+C18,AS-0082,corrective-information-bottleneck coverage,Check what fraction of relevant events is selected for human review and what remains unseen.
+C19,AS-0085,contested-governability access,Examine who controls evaluator access and what evidence an independent assessor can retain.
+C20,AS-0089,infrastructure-recursion verification,"When production tools also manage delivery, identify the point where independent review can still intervene."
+C21,AS-0034,bottleneck-displacement verification,Compare time spent producing a migration with time spent establishing equivalent behavior.
+C22,AS-0035,abstraction capital,Determine which obligations a reused proof discharges and which assumptions need checking again.
+C23,AS-0090,composition closure,Separate account closure from the wider question of whether the risk was resolved. Do not infer responsibility from the report alone.
+C24,AS-0094,independence corrective-attention-allocation,Check when competing evidence reached the decision maker and whether it changed the action.
+C25,AS-0098,aggregation-blindness composition,Assess cumulative exposure across a sequence of recommendations and preserve the distinction between a regulatory finding and a disputed claim.
+C26,AS-0100,correlated-verification source,Test citations against independently retrieved opinions. A citation error alone cannot establish the absence of judicial judgment.
+C27,AS-0102,assurance-expiration custody,Identify which verification records survive a disputed assurance and can be checked independently.
+C28,AS-0023,control-displacement capability-overhang,Measure the work that continued during a pause as well as the activity that stopped.
+C29,AS-0024,intervention-induced-opacity alignment-and-governability,Determine whether the intervention changes the evidence available to the evaluator.
+C30,AS-0026,governance-signal-attrition corrective-information-bottleneck,Follow warnings from detection to an authorized response before the relevant deadline.
+C31,AS-0027,emergent-collective-organization instruction-authority-conflation,Assess how collaboration changed the scope of authorized work. C12 and C31 share an incident and must not count as independent replications.
+C32,AS-0054,assistance-withdrawal-test endogenous-governance-capacity,Compare assisted performance with unaided assessment. Separate short-term performance from durable skill.
+C33,AS-0036,remediation-reauthorization-gap emergent-governance-perimeter,Identify what changed after containment and who authorized the next evaluation.
+C34,AS-0055,contextual-fit bottleneck-displacement,Measure referral completion and local workflow constraints alongside screening performance.
+C35,AS-0057,accuracy-coverage-trade-off coverage,Hold the eligible population in view when comparing selection quality with how many people can be screened.
+C36,AS-0045,reciprocal-verifiability cross-jurisdictional-correction,Separate the promise to notify a counterpart from its ability to verify and act on a warning.
+C37,AS-0046,termination-propagation authority-attribution,Check that a stop instruction reaches dependent services before a claim is settled.
+C38,AS-0046,epistemic-concentration-risk authority-attribution,Identify whether the party proposing fraud rules also selects the evidence used to approve them.
+C39,AS-0047,contested-governability evaluator-access-independence,Ask what happens when a developer disputes the finding or limits further evaluation.
+C40,AS-0048,minimum-viable-governance-capacity assurance-portability,Identify the resources required to exercise a shared right in a particular jurisdiction.
+C41,AS-0058,governance-mediated-augmentation contextual-fit,Distinguish the effect of the supported classroom arrangement from that of unrestricted access alone.
+C42,AS-0059,recommendation-selection-capacity initial-competence-threshold,Examine who can tell which business recommendations apply before averaging the effect of advice across owners.
