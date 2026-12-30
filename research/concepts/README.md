@@ -38,7 +38,7 @@ How could a change in one part of the system affect another?
 
 **Delegation and influence** · [T10](../propositions/capacity.md#t10)
 
-[Authority inversion](inversion.md) · [Authority substitution](substitution.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Recursive behavioral inheritance](recursive-behavioral-inheritance.md) · [Handoff](handoff.md) · [Specification discretion](specification-discretion.md) · [Capability Ratchet](ratchet.md) · [Delegation ladder](delegation.md) · [Agenda-setting power](agenda.md) · [Influence before approval](influence.md) · [Personality and reliance](personality.md) · [Endogenous governance](endogenous-governance.md)
+[Authority inversion](inversion.md) · [Authority substitution](substitution.md) ([Prediction as a de facto decision](substitution.md#prediction-as-a-de-facto-decision)) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Recursive behavioral inheritance](recursive-behavioral-inheritance.md) · [Handoff](handoff.md) · [Specification discretion](specification-discretion.md) · [Capability Ratchet](ratchet.md) · [Delegation ladder](delegation.md) · [Agenda-setting power](agenda.md) · [Influence before approval](influence.md) · [Personality and reliance](personality.md) · [Endogenous governance](endogenous-governance.md)
 
 **Learning and reuse** · [T09](../propositions/capacity.md#t09)
 
