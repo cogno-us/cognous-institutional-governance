@@ -13,7 +13,7 @@ AS-0011,Targeted review,,,endogenous-governance,,,
 AS-0012,Targeted review,,,composition,,,
 AS-0013,Targeted review,,,collective-failure-under-local-compliance,,,
 AS-0014,Analyzed,,constitutive-participation corrective-institution-survivability,,Who can change the rules?,AR-013,asymmetric-governability constitutive-participation corrective-institution-survivability structural-correction
-AS-0015,Analyzed,C13,,collective-failure-under-local-compliance collective-resource-exhaustion correlated-verification delegation-continuity endogenous-governance governance-debt revocation-propagation unauthorized-rule-formation,Cross-case comparisons | How agent teams make and retire rules,AR-004 AR-032,collective-failure-under-local-compliance collective-resource-exhaustion correlated-verification delegation-continuity endogenous-governance governance-debt revocation-propagation unauthorized-rule-formation withdrawal
+AS-0015,Analyzed,C13,,collective-failure-under-local-compliance collective-resource-exhaustion correlated-verification delegation-continuity endogenous-governance governance-debt revocation-propagation unauthorized-rule-formation,Cross-case comparisons | How agent teams make and retire rules,AR-004 AR-032,collective-failure-under-local-compliance collective-resource-exhaustion correlated-verification delegation-continuity displacement endogenous-governance governance-debt revocation-propagation unauthorized-rule-formation withdrawal
 AS-0016,Analyzed,,actionable-disclosure-coverage compositional-degradation-of-disclosure disclosure-authority disclosure-fidelity,,When agents omit material deviations,AR-005,actionable-disclosure-coverage compositional-degradation-of-disclosure disclosure-authority disclosure-fidelity
 AS-0017,Analyzed,,aggregation-blindness authority-recoverability closed-loop-exposure effective-handoff handoff,,Who controls AI research?,AR-006,aggregation-blindness authority-recoverability closed-loop-exposure effective-handoff handoff
 AS-0018,Analyzed,,decision-comprehension,,Who controls AI research?,AR-006,closed-loop-exposure decision-comprehension
@@ -71,7 +71,7 @@ AS-0069,Case evidence,C09,,source verification-debt,Cross-case comparisons,AR-00
 AS-0070,Case evidence,C10,,decision-level-discoverability substitution,Cross-case comparisons,AR-004,
 AS-0071,Case evidence,C11,,authority-attribution timing,,,
 AS-0072,Case evidence,C11,,,Cross-case comparisons,AR-004,
-AS-0073,Case evidence,C13,,,,,
+AS-0073,Case evidence,C13,,,,,displacement
 AS-0074,Case evidence,C14,,authority constitutive-participation,Cross-case comparisons,AR-004,
 AS-0075,Case evidence,C14,,,,,
 AS-0076,Case evidence,C14,,,,,
