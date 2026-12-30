@@ -6,7 +6,7 @@ Use this index to follow an external work into a case, see how a concept is appl
 |---|---|
 | Where did the concept come from? | [Consolidated assessment](assessment.md) · [Origin assessments](provenance.csv) · [How to read them](#concept-origins) |
 | What changed and why? | [Analysis timeline](timeline.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md) |
-| What does a case tell us? | [42 case applications](applications.md) · [Case evidence](../bibliography/cases.md) |
+| What does a case tell us? | [43 case applications](applications.md) · [Case evidence](../bibliography/cases.md) |
 | Which work underlies a concept? | [Concept index with citations and revisions](concepts.csv) · [Definitions](../concepts/README.md) |
 | Where was a publication used? | Find its ID in the [external register](../bibliography/register/sources.csv), then search the [source index](sources.csv). |
 | Which cases use the same evidence? | [Case index](cases.csv) · [Source index](sources.csv) |
@@ -57,7 +57,7 @@ The [running analysis](../ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-
 - **Interpretation.** `comparison_lens` comes from the case comparison table. `applies` and `interpreted_through` are analytical judgments. Read the matching application or comparison for the question and its limits. An application joins one case, one source and one or more concepts. Do not combine every source in a case with every concept in that case.
 - **Revision evidence.** `AR-` entries describe 32 selected historical commits, including concept-only changes. `added_citation` records a registered URL in added lines of the running analysis, including rewritten lines. `created_file` and `edited_file` describe concept notes changed in that commit. They establish repository history. They do not establish intellectual priority or direct influence. `case_focus` is an editorial selection. `analysis_section` locates the current discussion.
 - **Independence.** C12 and C31 examine the same incident. Two cases, two documents or two citations can still describe one observation.
-- **Keys.** Source IDs are permanent. Cases use C01–C42 and successors. A concept key is the filename stem under `research/concepts/`. Preserve it when revising the title. Section names are navigation labels. If a heading changes, update the associated section field in the historical register.
+- **Keys.** Source IDs are permanent. Cases use C01–C43 and successors. A concept key is the filename stem under `research/concepts/`. Preserve it when revising the title. Section names are navigation labels. If a heading changes, update the associated section field in the historical register.
 - **Gaps.** Empty cells mean the relevant link has not been established. In the initial release 138 of 297 sources had a mapped use, including all 59 reviewed works. Of 256 concepts, 143 cited registered sources directly and 177 had a citation or an explicit interpretation. All 256 had a file-creation record. A shared commit alone does not close a source gap.
 
 ## Automatic updates

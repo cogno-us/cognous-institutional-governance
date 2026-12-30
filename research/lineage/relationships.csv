@@ -1681,6 +1681,9 @@ AS-0529,tested_against,accessibility
 AS-0530,tested_against,governance-economies-of-scale
 AS-0531,tested_against,governability-by-architectural-selection
 AS-0532,tested_against,legitimacy
+AS-0535,interpreted_through,contextual-information-loss
+AS-0535,interpreted_through,decision-level-discoverability
+AS-0535,interpreted_through,substitution
 C01,applies,authority
 C01,applies,contextual-fit
 C01,bibliography,AS-0060
@@ -1722,7 +1725,11 @@ C09,comparison_lens,contextual-validity-of-evaluation
 C10,applies,decision-level-discoverability
 C10,applies,substitution
 C10,bibliography,AS-0070
+C10,bibliography,AS-0534
+C10,bibliography,AS-0537
 C10,cites,AS-0070
+C10,cites,AS-0534
+C10,cites,AS-0537
 C10,comparison_lens,consequence-bearing-asymmetry
 C11,applies,authority-attribution
 C11,applies,timing
@@ -2004,6 +2011,16 @@ C42,cites,AS-0049
 C42,cites,AS-0059
 C42,cites,AS-0118
 C42,comparison_lens,governance-mediated-augmentation
+C43,applies,contextual-information-loss
+C43,applies,decision-level-discoverability
+C43,applies,substitution
+C43,bibliography,AS-0534
+C43,bibliography,AS-0535
+C43,bibliography,AS-0536
+C43,cites,AS-0534
+C43,cites,AS-0535
+C43,cites,AS-0536
+C43,comparison_lens,consequence-bearing-asymmetry
 Can correction improve as research accelerates?,cites,AS-0022
 Can correction improve as research accelerates?,links_concept,asymmetric-recursive-development
 Can correction improve as research accelerates?,links_concept,governance-demand-elasticity

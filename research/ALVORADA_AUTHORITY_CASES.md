@@ -1,10 +1,10 @@
-# Who decides what counts? Authority across 42 Alvorada cases
+# Who decides what counts? Authority across 43 Alvorada cases
 
-**Research | 29 December 2026 | Interpretive comparison**
+**Research | 30 December 2026 | Interpretive comparison**
 
 A human signature tells us who released a decision. It tells us much less about who selected the evidence, supplied the rule or could reverse the result. Start with a consequential act and work backward. Which facts could the signer dispute? Which rule could they challenge? What would happen if they refused?
 
-For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C42.
+For the evolving framework, see the [running analysis and decision history](ALVORADA_RUNNING_ANALYSIS.md). Its [composition principle](ALVORADA_RUNNING_ANALYSIS.md#composition-as-a-baseline) applies across the register, including C23–C43.
 
 ## How to read the cases
 
@@ -16,7 +16,7 @@ For the evolving framework, see the [running analysis and decision history](ALVO
 
 For each function, record both the **recognized holder** and the **effective influence**. A vendor can control access without acquiring the institution's duties. A model can influence a decision without holding lawful office. A recipient can act on advice outside the institution. The three functions can coincide, interact or run in reverse when someone appeals.
 
-This is a purposively selected collection, not a prevalence sample. Read the evidence and its limitations before applying the proposed check. The authority assessments and suggested checks are interpretations and proposals. The additional Alvorada checks are proposals. Reported study results retain their original evidence status. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C42 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
+This is a purposively selected collection, not a prevalence sample. Read the evidence and its limitations before applying the proposed check. The authority assessments and suggested checks are interpretations and proposals. The additional Alvorada checks are proposals. Reported study results retain their original evidence status. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C43 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
 
 ## What changes in the framework?
 
@@ -50,7 +50,7 @@ Choose a question to see the relevant cases. Each ID identifies an analytical en
 | Question | Case entries |
 |---|---|
 | [Is the evidence fit for this decision?](concepts/contextual-validity-of-evaluation.md) | [C01](#c01) · [C02](#c02) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C15](#c15) · [C26](#c26) · [C27](#c27) |
-| [Who bears the consequences of a mistake?](concepts/consequence-bearing-asymmetry.md) | [C03](#c03) · [C04](#c04) · [C10](#c10) · [C23](#c23) · [C24](#c24) · [C25](#c25) |
+| [Who bears the consequences of a mistake?](concepts/consequence-bearing-asymmetry.md) | [C03](#c03) · [C04](#c04) · [C10](#c10) · [C23](#c23) · [C24](#c24) · [C25](#c25) · [C43](#c43) |
 | [Who can refuse, stop or restore an action?](concepts/authority-attribution.md) | [C05](#c05) · [C06](#c06) · [C11](#c11) · [C12](#c12) · [C13](#c13) · [C31](#c31) · [C33](#c33) · [C37](#c37) |
 | [What has actually been verified?](concepts/source.md) | [C16](#c16) · [C17](#c17) · [C18](#c18) · [C20](#c20) · [C21](#c21) · [C22](#c22) · [C30](#c30) |
 | [Can the assessor act under disagreement?](concepts/contested-governability.md) | [C14](#c14) · [C19](#c19) · [C28](#c28) · [C29](#c29) · [C36](#c36) · [C39](#c39) · [C40](#c40) |
@@ -195,9 +195,13 @@ The court sanctioned attorneys and their firm over fabricated authorities and th
 
 <a id="c10"></a>
 
-### C10 · nH Predict
+### C10 · UnitedHealthcare and Gene Lokken’s rehabilitation coverage (nH Predict)
 
-Plaintiffs alleged forecasts drove coverage denials. UnitedHealth described planning support. The February 2025 ruling did not decide causation on the merits.
+Gene Lokken was 91 when he fractured his leg and ankle in a fall. His doctors recommended rehabilitation in a nursing facility. [Dhruv Khullar reports in The New Yorker](https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction) that UnitedHealthcare ended coverage after 19 days. The family appealed unsuccessfully and reportedly spent $150,000 to continue his care over the following year.
+
+**Disputed decision.** Lokken’s estate alleged that a recovery forecast from nH Predict effectively set a cutoff despite therapists documenting continuing weakness. UnitedHealthcare denied that the software determined coverage and said reviewers applied federal criteria and the member’s plan. The precise issue is what weight the reviewer gave the forecast when it conflicted with the treating team’s assessment.
+
+**Court record.** In February 2025 the federal district court allowed contract and implied good-faith claims to proceed while dismissing other claims. The [March 2026 discovery order](https://law.justia.com/cases/federal/district-courts/minnesota/mndce/0%3A2023cv03514/211721/162/) addressed access to evidence. Neither ruling established that the forecast caused Lokken’s denial.
 
 | Function | Assessment |
 |---|---|
@@ -860,10 +864,29 @@ The insurer strengthened access restrictions, registered agents individually and
 
 **Proposed test.** Randomize guided comparison while holding advice constant. Measure initial judgment independently, record financing and feasibility, and distinguish chosen from implemented actions. Check outcomes against business records where available. A difference explained by resources alone would weaken the selection hypothesis.
 
+<a id="c43"></a>
+
+### C43 · NarxCare and Kathryn’s prescription history
+
+In July 2020, a Michigan patient identified by her middle name, Kathryn, went to hospital with severe pain associated with endometriosis. She told [Maia Szalavitz of WIRED](https://www.wired.com/story/opioid-drug-addiction-algorithm-chronic-pain/) that a staff member cited high scores in her chart when announcing that opioids would be stopped. The hospital discharged her shortly afterward. About two weeks later her gynecologist ended their relationship. The letter explicitly cited a NarxCare report. The hospital’s reasoning is less well documented.
+
+Kathryn had two dogs receiving controlled medicines. Veterinary prescriptions recorded under her name offered a possible explanation for the apparent pattern of multiple prescribers. The vendor told WIRED that animal prescriptions rarely increased scores. Kathryn was still trying to correct her record when the story appeared. [Khullar’s December 2026 account](https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction) revisits the same patient. Neither account independently reconstructs the calculation or isolates the contribution of those prescriptions.
+
+**Intended use.** [Bamboo Health](https://bamboohealth.com/narxcare-and-patients/) describes NarxCare as decision support, cautions against relying on a score alone and directs patients who dispute prescription data to the state monitoring program. Correcting a source record and persuading a practice to reconsider a prior decision are separate tasks.
+
+| Function | Assessment |
+|---|---|
+| Epistemic | A record can correctly identify who collected medication while leaving unclear who received it. Verify the intended recipient before inferring personal use. |
+| Normative | The clinical team decides what evidence warrants a change in care. A risk indicator supplies no rule for ending a professional relationship. |
+| Executive | Trace the hospital decision and the practice letter independently. Identify who could correct the record, reopen each decision and tell the patient what changed. |
+| Proposed check | In constructed files, vary only the intended recipient of a prescription. Test whether the distinction survives in the report and whether a later correction reaches every prior reviewer. Track actual reconsideration separately from receipt. |
+
+**Comparison with [C10](#c10).** Kathryn’s letter documents reliance on a report without showing its precise weight. In Lokken’s case, reliance on the forecast itself is disputed. Both require evidence of what the decision maker saw, which rule applied and who could reverse the action in time.
+
 ## How to test whether this distinction earns its keep
 
 Use de-identified or constructed decision files with known facts, authorized rules and permitted actions. Separately vary a factual error, a genuine but inapplicable rule and an action beyond delegated power. Include clean files and combinations. Keep some files out of design work.
 
 Randomly assign reviewers to the existing loop assessment or the same assessment with the three authority questions. Match time budgets and blind outcome assessors. Compare correct interventions before the deadline, valid work delayed, unresolved harms, reviewer effort and agreement on where correction belongs. Test again after a rule change or supplier withdrawal.
 
-A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The forty-two cases motivate this test. They do not establish its result.
+A useful distinction should improve the choice of intervention beyond what the existing framework predicts. If reviewers add delay without reducing consequential errors, or cannot agree on which authority failed, simplify or discard the extra step. The forty-three cases motivate this test. They do not establish its result.
