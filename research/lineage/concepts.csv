@@ -25,7 +25,7 @@ authority,Authority and custody,,AS-0060 AS-0064 AS-0074,C01 C04 C14,,,,AR-003,A
 authority-attribution,Authority Attribution,AS-0046,AS-0006 AS-0046 AS-0071 AS-0166,C11 C37 C38,,C05 C06 C11 C12 C13 C31 C33 C37,Who controls agents and the rules they propose?,AR-026,,Synthesis,Moderate,AS-0046
 authority-recoverability,Authority recoverability,AS-0017,,,,,,AR-006,AR-018 AR-021 AR-022,Synthesis,High,AS-0017
 autonomy-expansion-evidence,Autonomy Expansion Evidence,AS-0046,,,,,,AR-026,,Synthesis,Moderate,AS-0046
-bindingness,Bindingness,,,,,,,AR-003,AR-004 AR-030,Synthesis,Moderate,
+bindingness,Bindingness,,,,,,,AR-003,AR-004 AR-030,Alvorada formulation,High,
 borrowed-trust,Borrowed trust,AS-0043,,,,,When does capability become a useful service?,AR-023,,Research-derived,High,AS-0043
 bottleneck-displacement,Bottleneck displacement,AS-0043,AS-0034 AS-0055,C21 C34,,,When does capability become a useful service?,AR-023,,Synthesis,Moderate,AS-0043
 bounded,Bounded operator stance,,,,,,,AR-003,AR-004,Alvorada formulation,High,
@@ -85,7 +85,7 @@ developmental-ladder-erosion,Developmental Ladder Erosion,AS-0044,,,,,Who retain
 disclosure,Incentives to disclose,,,,,,,AR-003,AR-004 AR-025,Synthesis,High,AS-0215
 disclosure-authority,Disclosure authority,AS-0016,AS-0067,C07,,,,AR-005,,Research-derived,High,AS-0016
 disclosure-fidelity,Disclosure fidelity,AS-0016,AS-0170,,,,,AR-005,AR-021 AR-026,Synthesis,High,AS-0016
-displacement,Second-order paradox and displacement,,,,,,,AR-003,AR-004,Unresolved,Limited,
+displacement,Second-order paradox and displacement,,,,,,,AR-003,AR-004,Synthesis,High,AS-0015 AS-0073
 distribution,Distribution of corrective capacity,AS-0295,,,,,,AR-003,AR-004 AR-013 AR-024 AR-025,Synthesis,Moderate,AS-0085 AS-0086
 divergence,Diverging capabilities,,,,,,,AR-003,AR-004 AR-007 AR-014,Synthesis,High,AS-0258
 drivers,Demand and capacity drivers,,,,,,,AR-003,AR-004,Alvorada formulation,Moderate,
@@ -122,7 +122,7 @@ exploration-control-dilemma,Exploration–control dilemma,AS-0028,,,,,Who may ch
 exposure-vulnerability-divergence,Exposure–Vulnerability Divergence,AS-0044,,,,,,AR-024,,Research-derived,High,AS-0044
 fallback,Fallback capacity,,,,,,,AR-003,AR-004,Unresolved,Limited,
 falsification,Competing explanations,,,,,,,AR-003,AR-004,Synthesis,Moderate,
-fidelity,Fidelity,,,,,,,AR-003,AR-004 AR-011 AR-030,Alvorada formulation,Moderate,
+fidelity,Fidelity,,,,,,,AR-003,AR-004 AR-011 AR-030,Alvorada formulation,High,
 friction,Functions of friction,,,,,,,AR-003,AR-004 AR-007,Alvorada formulation,High,
 governability-by-architectural-selection,Governability by Architectural Selection,AS-0046,,,,,,AR-026,,Synthesis,Moderate,AS-0046
 governability-ceiling,Governability ceiling,AS-0032,,,,,What limits the scale of organized intelligence?,AR-017,AR-018 AR-019 AR-020 AR-021 AR-023,Synthesis,Moderate,AS-0032
@@ -146,7 +146,7 @@ gradient,Governability Gradient,AS-0021 AS-0026,,,,,When a detected warning disa
 handoff,Handoff,AS-0017,,,,,,AR-006,,Research-derived,High,AS-0017
 horizontal-authority-substitution,Horizontal authority substitution,AS-0041,,,,,What warrants restarting a collective activity?,AR-021,,Synthesis,Moderate,AS-0041
 implementation-asymmetry,Implementation Asymmetry,AS-0112,,,,,,AR-025,,Research-derived,High,AS-0045 AS-0112
-incentives,Economics of correction,,,,,,,AR-003,AR-004,Unresolved,Limited,
+incentives,Economics of correction,,,,,,,AR-003,AR-004,Alvorada formulation,Moderate,
 incident-visibility-bias,Incident visibility bias,AS-0038 AS-0159,,,,,Can governance gains be measured?,AR-019,AR-022,Synthesis,High,AS-0038 AS-0159
 independence,Epistemic independence,AS-0020,AS-0051 AS-0077 AS-0094,C15 C24,,,,AR-003,AR-004 AR-008 AR-011 AR-016 AR-017 AR-018 AR-019 AR-020 AR-021 AR-022 AR-025 AR-026 AR-027,Synthesis,Moderate,
 independent-action-reconciliation,Independent Action Reconciliation,AS-0046,,,,,,AR-026,,Research-derived,High,AS-0046
@@ -170,7 +170,7 @@ inversion,Authority inversion,,,,,,,AR-003,AR-004 AR-030,Alvorada formulation,Hi
 investigative-dependence,Investigative dependence,AS-0036,,,,,What warrants restarting a collective activity?,AR-021,AR-027,Research-derived,High,AS-0036 AS-0041
 knowledge-contribution-governance,Knowledge Contribution Governance,AS-0049,,,,,,AR-029,AR-030,Research-derived,High,AS-0049
 legitimacy,Legitimacy and dissent,,,,,,,AR-003,AR-004 AR-013,Synthesis,Moderate,AS-0164
-loops,Loop Intelligence,,,,,,,AR-003,AR-004 AR-011 AR-014 AR-016 AR-017 AR-020 AR-021,Unresolved,Limited,
+loops,Loop Intelligence,,,,,,,AR-003,AR-004 AR-011 AR-014 AR-016 AR-017 AR-020 AR-021,Alvorada formulation,High,
 mandate,Fallback authority,,,,,,,AR-003,AR-004 AR-032,Alvorada formulation,High,
 mercantilism,Cognitive mercantilism,,,,,,,AR-003,AR-004 AR-017 AR-019 AR-024 AR-025,Research-derived,High,AS-0298
 migration,Verification migration,,,,,,,AR-003,AR-004,Synthesis,High,AS-0035 AS-0079
@@ -179,7 +179,7 @@ non-compensable-governance-conditions,Non-compensable governance conditions,AS-0
 normative-transfer-limits,Normative transfer limits,AS-0024,AS-0010,,,,What does better behavior establish?,AR-010,,Research-derived,High,AS-0024
 objective-persistence-under-remediation,Objective persistence under remediation,AS-0041,,,,,What warrants restarting a collective activity?,AR-021,,Research-derived,High,AS-0041
 observability-as-a-condition-of-delegation,Observability as a condition of delegation,AS-0037,,,,,What evidence warrants continued delegation?,AR-018,AR-019 AR-022 AR-026,Synthesis,Moderate,AS-0037
-optimal,Optimal governance,,,,,,,AR-003,AR-004 AR-012 AR-013 AR-014 AR-015 AR-016 AR-017 AR-018 AR-019 AR-020 AR-021 AR-022 AR-023 AR-024 AR-025 AR-026 AR-027 AR-028 AR-029,Unresolved,Limited,
+optimal,Optimal governance,,,,,,,AR-003,AR-004 AR-012 AR-013 AR-014 AR-015 AR-016 AR-017 AR-018 AR-019 AR-020 AR-021 AR-022 AR-023 AR-024 AR-025 AR-026 AR-027 AR-028 AR-029,Alvorada formulation,High,
 orders,Three orders of the paradox,,,,,,,AR-003,AR-004,Alvorada formulation,High,
 organizational-scaling-laws,Organizational scaling laws,AS-0032,,,,,What limits the scale of organized intelligence?,AR-017,,Research-derived,High,AS-0032
 oscillation,Governance oscillation,,,,,,,AR-003,AR-004,Synthesis,High,AS-0132 AS-0303 AS-0304 AS-0306
@@ -228,7 +228,7 @@ rule-generation-dependence,Rule-Generation Dependence,AS-0046,,,,,,AR-026,AR-030
 s43,S43,,,,,,,AR-003,AR-004,Alvorada formulation,High,
 safeguard-failure-correlation,Safeguard failure correlation,AS-0037,,,,,What evidence warrants continued delegation?,AR-018,,Synthesis,Moderate,AS-0037
 scarcity-rent-erosion,Scarcity rent erosion,AS-0032,,,,,What limits the scale of organized intelligence?,AR-017,,Research-derived,High,AS-0032
-selection,Selection and hidden errors,,,,,,,AR-003,AR-004,Unresolved,Limited,
+selection,Selection and hidden errors,,,,,,,AR-003,AR-004,Alvorada formulation,Moderate,
 selective-institutional-self-restraint,Selective institutional self-restraint,AS-0042,,,,,Who can hold the governing institution accountable?,AR-022,,Synthesis,Moderate,AS-0042
 semantic-compression-versus-collapse,Semantic compression versus collapse,,,,,,When does agreement stop tracking evidence?,AR-016,AR-023,Synthesis,High,AS-0029 AS-0030 AS-0203
 semantic-coverage-adequacy,Semantic Coverage Adequacy,AS-0049,,,,,,AR-029,AR-030,Synthesis,Moderate,AS-0049
