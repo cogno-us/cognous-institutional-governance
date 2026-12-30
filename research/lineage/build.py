@@ -125,13 +125,28 @@ def build(use_git):
                     require('C'+num in cases,num)
                     edge('C'+num,'comparison_lens',slug)
     origins = {}
+    ranks = set()
     with (HERE/'provenance.csv').open(encoding='utf-8', newline='') as stream:
         for item in csv.DictReader(stream):
             slug = item['concept_key']
             kind = item['classification']
             refs = item['formative_sources'].split()
             require(slug in concepts and slug not in origins, 'Invalid or duplicate origin '+slug)
-            require(kind in {'Alvorada formulation', 'Research-derived', 'Synthesis', 'Unresolved'}, slug)
+            development = item['development_classification']
+            compared = item['comparison_sources'].split()
+            rank = item['practical_rank']
+            credit = item['literature_assessment'].strip()
+            if kind in {'Distinctive formulation', 'Adaptation', 'Established precedent'}:
+                require(development == 'Alvorada formulation' and not refs, slug)
+                require(len(compared) >= 2 and compared == sorted(set(compared)) and credit, slug)
+                require(rank.isdigit() and int(rank) > 0 and int(rank) not in ranks, slug)
+                ranks.add(int(rank))
+                for sid in compared:
+                    require(sid in sources, 'Unknown comparison work '+sid)
+                    edge(sid, 'compared_with', slug)
+            else:
+                require(kind == development and kind in {'Research-derived', 'Synthesis', 'Unresolved', 'Alvorada formulation'}, slug)
+                require(not (rank or compared or credit), slug)
             require(item['confidence'] in {'High', 'Moderate', 'Limited'} and item['rationale'].strip(), slug)
             require(kind != 'Research-derived' or refs, 'Missing formative work '+slug)
             require(kind not in {'Unresolved', 'Alvorada formulation'} or not refs, 'Unexpected attribution '+slug)
@@ -188,11 +203,11 @@ def build(use_git):
            'relationships.csv':table('from relation to',sorted(edges))}
     def scopes(b):
         return ' | '.join(sorted({x for x,r,y in edges if x in articles and y==b}))
-    files['concepts.csv']=table('concept_key title cited_sources interpretive_sources applied_cases case_links comparison_cases analysis_sections file_added file_revised origin_classification origin_confidence formative_sources',
+    files['concepts.csv']=table('concept_key title cited_sources interpretive_sources applied_cases case_links comparison_cases analysis_sections file_added file_revised origin_classification origin_confidence formative_sources development_classification comparison_sources practical_rank',
         ([k,t,targets(k,'cites'),reverse(k,'interpreted_through'),reverse(k,'applies'),' '.join(sorted(x for x in cases if (x,'links_concept',k) in edges)),reverse(k,'comparison_lens'),scopes(k),reverse(k,'created_file'),reverse(k,'edited_file'),
-          origins.get(k,{}).get('classification',''),origins.get(k,{}).get('confidence',''),reverse(k,'informed_formulation')] for k,t in sorted(concepts.items())))
-    files['sources.csv']=table('source_id review cases citing_concepts interpretive_concepts analysis_sections citation_added informed_formulation',
-        ([sid,r['review'],r['cases'],' '.join(sorted(x for x in concepts if (x,'cites',sid) in edges)),targets(sid,'interpreted_through'),scopes(sid),reverse(sid,'added_citation'),targets(sid,'informed_formulation')] for sid,r in sorted(sources.items())))
+          origins.get(k,{}).get('classification',''),origins.get(k,{}).get('confidence',''),reverse(k,'informed_formulation'),origins.get(k,{}).get('development_classification',''),reverse(k,'compared_with'),origins.get(k,{}).get('practical_rank','')] for k,t in sorted(concepts.items())))
+    files['sources.csv']=table('source_id review cases citing_concepts interpretive_concepts analysis_sections citation_added informed_formulation compared_concepts',
+        ([sid,r['review'],r['cases'],' '.join(sorted(x for x in concepts if (x,'cites',sid) in edges)),targets(sid,'interpreted_through'),scopes(sid),reverse(sid,'added_citation'),targets(sid,'informed_formulation'),targets(sid,'compared_with')] for sid,r in sorted(sources.items())))
     files['cases.csv']=table('case bibliography cited_in_case concept_links applied_concepts comparison_lens analysis_sections focused_changes',
         ([cid,targets(cid,'bibliography'),targets(cid,'cites'),targets(cid,'links_concept'),targets(cid,'applies'),targets(cid,'comparison_lens'),scopes(cid),reverse(cid,'case_focus case_edited')] for cid in sorted(cases)))
     use_lines=['# Case applications','','[Reading guide](README.md) · [Source register](../bibliography/register/sources.csv) · [All case evidence](../bibliography/cases.md)','',
