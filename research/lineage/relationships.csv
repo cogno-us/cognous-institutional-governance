@@ -882,6 +882,8 @@ AS-0015,interpreted_through,endogenous-governance
 AS-0015,interpreted_through,governance-debt
 AS-0015,interpreted_through,revocation-propagation
 AS-0015,interpreted_through,unauthorized-rule-formation
+AS-0019,interpreted_through,agenda
+AS-0019,interpreted_through,decision-comprehension
 AS-0023,interpreted_through,capability-overhang
 AS-0023,interpreted_through,control-displacement
 AS-0024,interpreted_through,alignment-and-governability
@@ -906,6 +908,8 @@ AS-0047,interpreted_through,contested-governability
 AS-0047,interpreted_through,evaluator-access-independence
 AS-0048,interpreted_through,assurance-portability
 AS-0048,interpreted_through,minimum-viable-governance-capacity
+AS-0050,interpreted_through,contextual-fit
+AS-0051,interpreted_through,independence
 AS-0054,interpreted_through,assistance-withdrawal-test
 AS-0054,interpreted_through,endogenous-governance-capacity
 AS-0055,interpreted_through,bottleneck-displacement
