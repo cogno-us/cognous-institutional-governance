@@ -1,18 +1,23 @@
 # Where Alvorada’s concepts came from
 
-30 December 2026 · Revision 3 · [All 256 assessments](provenance.csv) · [Concepts and revisions](concepts.csv) · [Source index](sources.csv)
+30 December 2026 · Revision 4 · [All 256 assessments](provenance.csv) · [Concept index](concepts.csv) · [Prior and parallel literature](../bibliography/prior-literature.md)
 
-Alvorada’s most common contribution is synthesis. In 136 entries, an existing argument or method helped turn an external observation into a governance question. In 37 more, the distinctive formulation can be traced to the project itself. These are counts of entries. Related notes can develop different parts of one idea.
+Alvorada developed 37 formulations within the project. Comparison with 48 works identified close precedents for 13 and specific adaptations for 16. Eight appear distinctive in how they combine ideas or define a test. The review establishes no claim of first invention.
 
-| Origin | First 79 | Remaining 177 | All | Share | High confidence | Moderate | Limited |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Alvorada formulation | 27 | 10 | 37 | 14.5% | 27 | 10 | 0 |
-| Research-derived | 15 | 68 | 83 | 32.4% | 80 | 3 | 0 |
-| Synthesis | 37 | 99 | 136 | 53.1% | 41 | 95 | 0 |
-| Unresolved | 0 | 0 | 0 | 0.0% | 0 | 0 | 0 |
-| **Total** | **79** | **177** | **256** | **100%** | **148** | **108** | **0** |
+The other 219 entries retain their development classifications. The comparison covered only the 37 candidates. The totals below count entries, including related aspects of the same framework.
 
-The first group lacked registered citations and interpretive links. The second group already had at least one. This selection explains why comparisons between the groups require caution. Neither group is a random sample of the research program.
+| Current classification | Entries | Share | High confidence | Moderate |
+|---|---:|---:|---:|---:|
+| Adaptation | 16 | 6.3% | 13 | 3 |
+| Established precedent | 13 | 5.1% | 8 | 5 |
+| Distinctive formulation | 8 | 3.1% | 6 | 2 |
+| Research-derived | 83 | 32.4% | 80 | 3 |
+| Synthesis | 136 | 53.1% | 41 | 95 |
+| **Total** | **256** | **100%** | **148** | **108** |
+
+Confidence concerns the historical reconstruction. The [previous assessment](https://github.com/cogno-us/cognous-institutional-governance/blob/965b8bc7ca0aaec58da2d836666b42c654ce951d/research/lineage/assessment.md) documented 37 project formulations, 83 research-derived entries and 136 syntheses. All 256 retain their historical reasoning and formative works. No development classifications remain unresolved.
+
+The first 79 entries lacked registered citations and interpretive links. The remaining 177 had at least one. Neither group was randomly selected.
 
 ## What a citation can tell us
 
@@ -26,74 +31,50 @@ For 157 of the 177 entries, at least one previously linked work helped shape the
 
 The [source index](sources.csv) records 274 formative relationships linking 89 external works to 210 concepts. All 83 research-derived entries and 127 syntheses have at least one such link. The remaining nine syntheses draw on a broader principle or an antecedent for which no specific registered work could be established. Several concepts can arise from one study, so the relationship count cannot measure independent corroboration.
 
-## The 37 project formulations
+## Credit for the 37 formulations
 
-Grouping the entries by the question they answer shows how they fit together. Follow each title to its definition. Confidence concerns provenance alone.
+Each row links to the definition and two comparison works. The 74 comparisons include earlier accounts, secondary sources and parallel work. A close parallel does not establish who developed an idea first. The historical record supports attribution of direct influence separately.
 
-**What puts correction under pressure?**
+**Distinctive formulation** identifies a specific combination, measure or procedure that appears distinctive in this review. **Adaptation** credits a known mechanism and identifies Alvorada’s translation into an AI governance practice. **Established precedent** credits an earlier account of the central mechanism. A useful application can still warrant its own entry.
 
-[Governability Paradox](../concepts/paradox.md) · [Three orders of the paradox](../concepts/orders.md) · [Governability Gradient](../concepts/gradient.md) · [Coverage](../concepts/coverage.md) · [Demand and capacity drivers](../concepts/drivers.md) · [Governance demand elasticity](../concepts/governance-demand-elasticity.md) · [Functions of friction](../concepts/friction.md) · [Optimal governance](../concepts/optimal.md) · [Economics of correction](../concepts/incentives.md)
+Rank reflects practical significance for enterprise AI decisions, including the ability to intervene before harm, test a control and apply it across organizations. Adjacent ranks are approximate. Rank conveys neither originality nor evidentiary strength.
 
-**When does delegation change who governs?**
-
-[The two prices of delegation](../concepts/cost.md) · [Delegation ladder](../concepts/delegation.md) · [Authority substitution](../concepts/substitution.md) · [Authority inversion](../concepts/inversion.md) · [Capability Ratchet](../concepts/ratchet.md) · [Asymmetric reversibility](../concepts/asymmetry.md) · [Dependence and subordination](../concepts/dependence.md) · [Compositional governability](../concepts/composition.md)
-
-**Can the institution still intervene?**
-
-[Conditions for meaningful control](../concepts/control.md) · [Intervention margin](../concepts/timing.md) · [Fallback authority](../concepts/mandate.md) · [Reversal record](../concepts/record.md) · [Recovery margin](../concepts/recovery.md) · [Performance and renewal](../concepts/instruments.md) · [Loop Intelligence](../concepts/loops.md) · [Fidelity](../concepts/fidelity.md) · [Bindingness](../concepts/bindingness.md) · [Selection and hidden errors](../concepts/selection.md)
-
-**Whose choices remain open?**
-
-[Bounded operator stance](../concepts/bounded.md) · [Agency Preservation Invariant](../concepts/preservation.md) · [S43](../concepts/s43.md) · [P(Enlightenment)](../concepts/enlightenment.md)
-
-**How does understanding accumulate?**
-
-[Improving inquiry](../concepts/inquiry.md) · [Abstraction capital and debt](../concepts/abstraction.md) · [Abstraction capital](../concepts/capital.md) · [Continuity of intelligence](../concepts/continuity.md) · [The Index](../concepts/the-index.md) · [Collective self-understanding](../concepts/understanding.md)
-
-## The eight revised assessments
-
-Two project formulations and six syntheses account for the eight entries previously left open. The dates below establish when a formulation was in use. A label or a later addition can have a different history. A work can inform an assessment before it receives a separate literature review.
-
-**[The two prices of delegation](../concepts/cost.md)** · Alvorada formulation · High confidence
-
-On 13 December the project explicitly paired acquisition cost with the continuing cost of retaining the ability to evaluate, replace or withdraw from a system. The distinctive contribution is treating both prices as part of one delegation decision.
-
-**[Improving inquiry](../concepts/inquiry.md)** · Alvorada formulation · High confidence
-
-On 18 December the project explicitly distinguished solving a given problem, improving a method for a class of problems and improving how questions, methods and evaluation criteria are chosen. The three levels preceded the shorter title.
-
-**[Collective intelligence](../concepts/collective.md)** · Synthesis · Moderate confidence · AS-0146
-
-On 18 December the project separated individual ability, group performance and the capability accessible to a participant. Vaccaro and colleagues informed the comparison of human and AI teams. The decision-rights question developed separately.
-
-**[Correlated judgment failure](../concepts/correlation.md)** · Synthesis · High confidence · AS-0019 AS-0282
-
-The 27 November analysis of expert judgment raised the risk of shared errors across institutions. On 21 December the insurance comparison distinguished simultaneous bad decisions from a shared outage. System-wide losses remain a hypothesis.
-
-**[Fallback capacity](../concepts/fallback.md)** · Synthesis · Moderate confidence
-
-The project adapted the established resilience concept of backup capacity. The 20 December recovery margin defined independently available capacity for a specific service and time horizon. Its first use as a safe throughput measure is less certain.
-
-**[Governance by construction](../concepts/placement.md)** · Synthesis · High confidence · AS-0202
-
-On 25 November the project compared prohibition, supervision and architectural constraints. The next day, analysis of Mirishli’s legal framework sharpened the application to enforceable conditions on selected operations. The paper motivated the comparison without testing effectiveness.
-
-**[Stability and opacity](../concepts/stability.md)** · Synthesis · Moderate confidence · AS-0246
-
-On 17 December the project extended the Bank of England consortium’s stability and convergence tests with independent correctness and responsiveness to changed evidence. The origin of the accompanying distinction about task-specific opacity remains uncertain.
-
-**[Forms of unpredictability](../concepts/uncertainty.md)** · Synthesis · High confidence · AS-0280
-
-The 13 December analysis of reporting on Amodei’s interview connected a reproducibility question to seven sources of unpredictability. Alvorada supplied the taxonomy and matched each source to a governance response.
-
-## Previous revision
-
-The 29 December revision resolved five previously open entries. In addition to Loop Intelligence and Optimal Governance, the control comparison separates [direct cost from displaced activity](../concepts/incentives.md), and the analysis of [selection](../concepts/selection.md) proposes sampling decisions outside review queues. Attribution of those two refinements remains moderately confident.
-
-The [second-order paradox](../concepts/displacement.md) combines the earlier paradox with Anthropic’s workplace observations and controlled studies (AS-0073 and AS-0015). The net harm proposition remains a hypothesis. The October evidence also establishes [bindingness](../concepts/bindingness.md) as a project formulation and strengthens the dating of [fidelity](../concepts/fidelity.md). These revisions affect seven records without adding entries.
-
-## Method and limits
-
-The assessment distinguishes the underlying idea, its explicit formulation, the name, the operational definition and the creation of the repository entry. It compared the substance of each definition with earlier formulations, the research discussed when it was proposed and its subsequent revision history. A shared term, a citation added later or inclusion in the same commit was insufficient on its own. A substantive external refinement can support a synthesis even if the underlying idea is older.
-
-The [reading guide](README.md#concept-origins) defines the four categories. The [register](provenance.csv) gives the reason for every judgment. The [timeline](timeline.md) dates repository changes. The classifications describe the available development record. They cannot establish priority across the literature, exclusive authorship, empirical validity or the number of independent inventions.
+| Rank | Concept | Assessment | Contribution and credit |
+|---:|---|---|---|
+| 1 | [Governability Gradient](../concepts/gradient.md) | Distinctive formulation | The specific trend measure and its application across types of authority are the strongest candidates for distinctiveness. The arithmetic is standard. [Kooiman on governability · AS-0326](https://repub.eur.nl/pub/99495/) · [Woods on saturation · AS-0157](https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html) |
+| 2 | [Authority substitution](../concepts/substitution.md) | Established precedent | Formal versus real authority is established. Alvorada’s useful refinement is locating the transfer in evidence, framing or rule choice. [Aghion & Tirole, 1997 · AS-0147](https://dash.harvard.edu/entities/publication/73120378-825e-6bd4-e053-0100007fdf3b) · [Agentic Loafing, 2026 · AS-0343](https://doi.org/10.1111/risa.70306) |
+| 3 | [Loop Intelligence](../concepts/loops.md) | Distinctive formulation | The four-part diagnostic is distinctive in this review. Feedback, independent reporting and organizational error correction all have older foundations. [WHO reporting guidelines · AS-0344](https://iris.who.int/bitstream/handle/10665/69797/WHO-EIP-SPO-QPS-05.3-eng.pdf) · [Argyris & Schön on learning · AS-0332](https://onlinelibrary.wiley.com/doi/full/10.1111/emre.12615) |
+| 4 | [Intervention margin](../concepts/timing.md) | Established precedent | Safety engineering already compares available time and required response time. The useful adaptation is the full delegated chain. [US NRC human factors review · AS-0335](https://www.iaea.org/sites/default/files/usa_ml12003a114.pdf) · [EU AI Act, Article 14 · AS-0233](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) |
+| 5 | [Compositional governability](../concepts/composition.md) | Established precedent | System safety already treats unsafe interactions among functioning components. Alvorada extends the test to aggregate institutional authority. [Leveson & Thomas, STPA · AS-0153](https://psas.scripts.mit.edu/home/get_file1.php?name=STPA_Handbook.pdf) · [NIST AI RMF · AS-0001](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) |
+| 6 | [Conditions for meaningful control](../concepts/control.md) | Distinctive formulation | The two groups of four are a promising project synthesis. Meaningful human control has a substantial prior literature. [Santoni de Sio & van den Hoven · AS-0312](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/full) · [EU AI Act, Article 14 · AS-0233](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) |
+| 7 | [Reversal record](../concepts/record.md) | Adaptation | Tested exit plans are established practice. The contribution is a compact record tied to each delegation and its renewal. [Basel Committee, exit plans · AS-0333](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr/30) · [NIST SP 800-34 · AS-0310](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf) |
+| 8 | [Recovery margin](../concepts/recovery.md) | Adaptation | Reserve accounting and exit capability predate this measure. Alvorada uses an absolute service gap with an independence requirement. [NERC reserve margin · AS-0340](https://www.nerc.com/programs/reliability-assessment--performance-analysis/reliability-indicators/m-1-reserve-margin) · [Du on AI exit capacity · AS-0119](https://doi.org/10.1002/aiv2.70018) |
+| 9 | [Selection and hidden errors](../concepts/selection.md) | Established precedent | Selective labels and reporting bias are established problems. The underlying mechanisms differ, but both limit inference from observed cases. [Lakkaraju et al., 2017 · AS-0341](https://pubmed.ncbi.nlm.nih.gov/29780658/) · [WHO reporting guidelines · AS-0344](https://iris.who.int/bitstream/handle/10665/69797/WHO-EIP-SPO-QPS-05.3-eng.pdf) |
+| 10 | [Fallback authority](../concepts/mandate.md) | Established precedent | Contingency planning already assigns activation roles. The two-axis comparison with capability makes missing authority easier to see. [NIST SP 800-34 · AS-0310](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf) · [Basel Committee, resilience · AS-0311](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr/20) |
+| 11 | [Capability Ratchet](../concepts/ratchet.md) | Adaptation | Automation skill loss and path-induced AI dependence are close precedents. The proposed positive feedback sequence is Alvorada’s emphasis. [Bainbridge, 1983 · AS-0148](https://www.sciencedirect.com/science/article/pii/0005109883900468) · [Yiran Du, 2026 · AS-0119](https://doi.org/10.1002/aiv2.70018) |
+| 12 | [Coverage](../concepts/coverage.md) | Established precedent | This separates familiar operational quantities. Its value lies in preventing capacity from being mistaken for delivered protection. [NIST AI RMF · AS-0001](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) · [Woods on capacity · AS-0157](https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html) |
+| 13 | [Bindingness](../concepts/bindingness.md) | Established precedent | Audit remediation and override authority predate this term. The useful question is how much practical force a finding carries. [GAO, audit follow-up · AS-0330](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-705/html/GAOREPORTS-GAO-02-705.htm) · [EU AI Act, Article 14 · AS-0233](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) |
+| 14 | [Delegation ladder](../concepts/delegation.md) | Adaptation | Functional stages and levels of automation are established. Delegation of oversight itself deserves separate attention. [Parasuraman, Sheridan & Wickens, 2000 · AS-0307](https://pubmed.ncbi.nlm.nih.gov/11760769/) · [Aghion & Tirole · AS-0147](https://dash.harvard.edu/entities/publication/73120378-825e-6bd4-e053-0100007fdf3b) |
+| 15 | [Bounded operator stance](../concepts/bounded.md) | Adaptation | The model extends least privilege and limited mandates to coordination between independent people and agents. [Saltzer & Schroeder, 1975 · AS-0328](https://web.cs.wpi.edu/~cs557/f14/papers/saltzer1975_alt.pdf) · [NIST AI RMF · AS-0001](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) |
+| 16 | [The two prices of delegation](../concepts/cost.md) | Adaptation | Switching costs and the cost of preserving alternatives are established. The paired procurement accounts are a practical presentation. [Farrell & Klemperer · AS-0339](https://eml.berkeley.edu/~farrell/ftp/lockin1.pdf) · [Du, 2026 · AS-0119](https://doi.org/10.1002/aiv2.70018) |
+| 17 | [Optimal governance](../concepts/optimal.md) | Adaptation | Constrained risk decisions and alternatives analysis are established. The synthesis gives future corrective capacity its own place. [UK HSE risk principles · AS-0338](https://assets.publishing.service.gov.uk/media/6634988fcf3b5081b14f30cd/IQ8.10.J_Document_9_Health_and_Safety_Executive__Reducing_risks__protecting_people__HSE_s_decision-making_process__2001.pdf) · [NASA risk management · AS-0345](https://www.nasa.gov/wp-content/uploads/2023/08/nasa-risk-mgmt-handbook.pdf) |
+| 18 | [Fidelity](../concepts/fidelity.md) | Established precedent | Transmission accuracy is a longstanding question. Here the concern is preservation of decision-relevant meaning, beyond Shannon’s technical model. [Shannon, 1948 · AS-0346](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf) · [WHO incident reporting · AS-0344](https://iris.who.int/bitstream/handle/10665/69797/WHO-EIP-SPO-QPS-05.3-eng.pdf) |
+| 19 | [Authority inversion](../concepts/inversion.md) | Adaptation | Automation complacency is well documented. The added hypothesis concerns how favorable results reshape institutional authority over time. [Parasuraman & Manzey, 2010 · AS-0313](https://pubmed.ncbi.nlm.nih.gov/21077562/) · [Agentic Loafing, 2026 · AS-0343](https://doi.org/10.1111/risa.70306) |
+| 20 | [Governability Paradox](../concepts/paradox.md) | Distinctive formulation | The combination of mechanisms is more distinctive than the general observation that oversight can fall behind technology. [Rasmussen, 1997 · AS-0308](https://www.sciencedirect.com/science/article/pii/S0925753597000520) · [Marchant et al., pacing problem · AS-0331](https://link.springer.com/book/10.1007/978-94-007-1356-7) |
+| 21 | [Functions of friction](../concepts/friction.md) | Adaptation | Training loss and beneficial cognitive effort have precedents. The four-function inventory helps decide what to preserve. [Bainbridge, 1983 · AS-0148](https://www.sciencedirect.com/science/article/pii/0005109883900468) · [Buçinca et al., 2021 · AS-0322](https://zbucinca.github.io/assets/pdf/publications/bucinca2021trust.pdf) |
+| 22 | [Performance and renewal](../concepts/instruments.md) | Adaptation | Continuous monitoring and ongoing authorization are established. The explicit split into three records is the local design. [NIST SP 800-37 Rev. 2 · AS-0336](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf) · [NIST AI RMF · AS-0001](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) |
+| 23 | [Agency Preservation Invariant](../concepts/preservation.md) | Established precedent | The principle has a direct AI precedent. Alvorada’s invariant is its own implementation proposal, not priority for agency preservation. [Mitelut, Smith & Vamplew, 2024 · AS-0325](https://proceedings.mlr.press/v235/mitelut24a.html) · [Sen’s capability approach · AS-0317](https://plato.stanford.edu/entries/capability-approach/) |
+| 24 | [Three orders of the paradox](../concepts/orders.md) | Distinctive formulation | The three-way organization appears distinctive. It joins established concerns and does not imply a universal sequence. [Michael Power, The Audit Society · AS-0327](https://academic.oup.com/book/26482) · [OECD compliance costs · AS-0314](https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/04/oecd-regulatory-compliance-cost-assessment-guidance_g1g400de/9789264209657-en.pdf) |
+| 25 | [Demand and capacity drivers](../concepts/drivers.md) | Adaptation | Control capacity relative to disturbances has long precedents. The project organizes the inputs for AI deployment reviews. [Ashby, requisite variety · AS-0309](https://pespmc1.vub.ac.be/books/AshbyReqVar.pdf) · [Woods, graceful extensibility · AS-0157](https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html) |
+| 26 | [Governance demand elasticity](../concepts/governance-demand-elasticity.md) | Distinctive formulation | The proposed pairing of variables is distinctive. Elasticity is standard mathematics. Observed review hours may understate unmet demand. [OpenStax, elasticity · AS-0337](https://openstax.org/books/principles-economics-3e/pages/5-key-concepts-and-summary) · [Woods on saturation · AS-0157](https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html) |
+| 27 | [Dependence and subordination](../concepts/dependence.md) | Established precedent | The distinction between dependence and exposure to arbitrary power is well established. AI suppliers provide a consequential application. [Pettit and non-domination · AS-0318](https://plato.stanford.edu/entries/domination/) · [Du, 2026 · AS-0119](https://doi.org/10.1002/aiv2.70018) |
+| 28 | [Economics of correction](../concepts/incentives.md) | Established precedent | Administrative burden and opportunity cost already have established methods. The application clarifies incentives to bypass a control. [OECD compliance cost guidance · AS-0314](https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/04/oecd-regulatory-compliance-cost-assessment-guidance_g1g400de/9789264209657-en.pdf) · [HSE risk principles · AS-0338](https://assets.publishing.service.gov.uk/media/6634988fcf3b5081b14f30cd/IQ8.10.J_Document_9_Health_and_Safety_Executive__Reducing_risks__protecting_people__HSE_s_decision-making_process__2001.pdf) |
+| 29 | [Asymmetric reversibility](../concepts/asymmetry.md) | Established precedent | Switching costs and lock-in cover much of the mechanism. This is an observable component of the broader ratchet hypothesis. [Farrell & Klemperer · AS-0339](https://eml.berkeley.edu/~farrell/ftp/lockin1.pdf) · [Du, 2026 · AS-0119](https://doi.org/10.1002/aiv2.70018) |
+| 30 | [Abstraction capital and debt](../concepts/abstraction.md) | Adaptation | Abstraction debt was named earlier. Pairing it with the value of reuse and recoverable reasoning is the adaptation. [Sculley et al., 2015 · AS-0324](https://papers.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf) · [Atulpriya Sharma, 2025 · AS-0334](https://www.infracloud.io/blogs/measuring-managing-abstraction-debt/) |
+| 31 | [S43](../concepts/s43.md) | Distinctive formulation | The three commitments as one advisory protocol appear distinctive. Honesty, non-exploitation and autonomy have older ethical foundations. [EU trustworthy AI guidelines · AS-0323](https://www.europarl.europa.eu/cmsdata/196377/AI%20HLEG_Ethics%20Guidelines%20for%20Trustworthy%20AI.pdf) · [Mitelut et al., 2024 · AS-0325](https://proceedings.mlr.press/v235/mitelut24a.html) |
+| 32 | [The Index](../concepts/the-index.md) | Adaptation | Truth maintenance and machine-readable provenance have strong antecedents. The intended institutional integration is the project contribution. [Doyle, 1979 · AS-0320](https://www.sciencedirect.com/science/article/pii/0004370279900080) · [W3C PROV-DM · AS-0319](https://www.w3.org/TR/prov-dm/) |
+| 33 | [Improving inquiry](../concepts/inquiry.md) | Adaptation | Higher-order learning predates Alvorada. The answer–method–question distinction is a useful adaptation, not an identical learning hierarchy. [Bateson’s levels of learning · AS-0316](https://www.lchc.ucsd.edu/MCA/Paper/Engestrom/Learning-by-Expanding.html) · [Tosey et al., critical review · AS-0329](https://journals.sagepub.com/doi/10.1177/1350507611426239) |
+| 34 | [Abstraction capital](../concepts/capital.md) | Adaptation | Reusable representations and modularity have long histories. The capital metaphor highlights the stock of reusable understanding. [Parnas, 1972 · AS-0342](https://experts.mcmaster.ca/scholarly-works/2169041) · [Engelbart, 1962 · AS-0321](https://dougengelbart.org/content/view/138/) |
+| 35 | [Collective self-understanding](../concepts/understanding.md) | Adaptation | Public inquiry and organizational learning anticipate the idea. Its distinctive use is as a counterweight to prediction metrics. [Dewey on public inquiry · AS-0347](https://plato.stanford.edu/entries/dewey-political/) · [Argyris & Schön · AS-0332](https://onlinelibrary.wiley.com/doi/full/10.1111/emre.12615) |
+| 36 | [Continuity of intelligence](../concepts/continuity.md) | Established precedent | Variation and selective retention have a direct conceptual precedent. The extension across AI systems does not establish a universal law. [Donald Campbell, 1960 · AS-0315](https://pubmed.ncbi.nlm.nih.gov/13690223/) · [Engelbart, 1962 · AS-0321](https://dougengelbart.org/content/view/138/) |
+| 37 | [P(Enlightenment)](../concepts/enlightenment.md) | Distinctive formulation | The paired framing with P(Orwell) is distinctive as a research question. Neither label is a calibrated probability. [Sen’s capability approach · AS-0317](https://plato.stanford.edu/entries/capability-approach/) · [Engelbart, 1962 · AS-0321](https://dougengelbart.org/content/view/138/) |
