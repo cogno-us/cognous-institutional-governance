@@ -34,7 +34,7 @@ The largest group turns an idea into a check an institution can run. The four S5
 | S5 · Theoretical extension | 9 | 4 | A narrower causal prediction survives comparison and can fail a specified test. |
 | **Total** | **136** | **136** | |
 
-The targeted comparison covered all nine initial S5 entries and four of the 39 initial S4 entries. Nine assessments changed. The other 123 syntheses have a classification based on their definitions and development evidence. Their priority remains unexamined in this review.
+The targeted comparison covered all nine initial S5 entries and four of the 39 initial S4 entries. Seven assessments changed. The other 123 syntheses have a classification based on their definitions and development evidence. Their priority remains unexamined in this review.
 
 ## What a citation can tell us
 
