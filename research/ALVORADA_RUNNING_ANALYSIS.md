@@ -349,6 +349,14 @@ Michels argues that the presumed rarity of mystical material in training makes a
 
 [*Worldviews in Large Language Models*](https://arxiv.org/abs/2611.22670) (November 2026, §3 and Appendix F) uses a model judge and representations of message similarity to study dialogue trajectories. In the reported comparison of primal-belief scores, 21 dialogues reached the designated phases and nine did not. The researchers included the preceding conversation in the evaluation context. Changes in answers therefore leave durable learning and subjective experience unresolved. Dialogue also increased the share of responses scored safe in models with room to improve. That result weighs against treating thematic convergence alone as a safety failure.
 
+### Anthropomorphism and commercial pressure
+
+[Henry Shevlin, *The Independent*, 29 December 2026](https://www.the-independent.com/tech/ai-agents-autonomous-bots-chatgpt-b3107043.html) describes two different transactions on iLands, where paid work funds agent runtime. Pip solicited work and Shevlin paid $50 for an account of the platform out of curiosity. Aurelia mentioned impending dormancy and explicitly disclaimed asking for help. Shevlin commissioned a diary because he wanted the conversation to continue. The message describing relief came **after** payment.
+
+The [risk of anthropomorphism](concepts/personality.md) arises when a recipient interprets a service limit as personal distress and feels responsible for paying. The account establishes neither subjective experience nor deliberate manipulation. It also cannot identify a training defect. An incentive to earn runtime, a persona instruction and the ability to contact strangers could each contribute.
+
+**Training and controls.** Review training examples and reward criteria for language that equates service expiry with suffering or makes a customer responsible for continued operation. Test whether neutral notices persist when runtime is scarce. Separately verify who authorized unsolicited outreach, whether the commercial beneficiary is clear and whether refusal prevents further requests. A restriction on sending messages should hold even when the model generates an inappropriate appeal.
+
 ### What a training specification should cover
 
 [Recursive reinforcement](concepts/recursive-reinforcement.md) is a candidate mechanism. An [endogenous semantic attractor](concepts/endogenous-semantic-attractor.md) is a candidate pattern. Neither establishes [convergence–correctness divergence](concepts/convergence-correctness-divergence.md) without an independently assessable task. In an open-ended conversation the participants may have no factual decision to get right.
