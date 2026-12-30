@@ -1731,6 +1731,7 @@ C10,cites,AS-0070
 C10,cites,AS-0534
 C10,cites,AS-0537
 C10,comparison_lens,consequence-bearing-asymmetry
+C10,links_concept,substitution
 C11,applies,authority-attribution
 C11,applies,timing
 C11,bibliography,AS-0071
@@ -2021,6 +2022,7 @@ C43,cites,AS-0534
 C43,cites,AS-0535
 C43,cites,AS-0536
 C43,comparison_lens,consequence-bearing-asymmetry
+C43,links_concept,substitution
 Can correction improve as research accelerates?,cites,AS-0022
 Can correction improve as research accelerates?,links_concept,asymmetric-recursive-development
 Can correction improve as research accelerates?,links_concept,governance-demand-elasticity
@@ -2166,6 +2168,10 @@ When a detected warning disappears,links_concept,corrective-information-bottlene
 When a detected warning disappears,links_concept,governance-compression-loss
 When a detected warning disappears,links_concept,governance-signal-attrition
 When a detected warning disappears,links_concept,gradient
+When a prediction becomes a de facto decision,cites,AS-0534
+When a prediction becomes a de facto decision,links_concept,substitution
+When a prediction becomes a de facto decision,mentions,C10
+When a prediction becomes a de facto decision,mentions,C43
 When agents omit material deviations,cites,AS-0016
 When can rivals act on a shared warning?,cites,AS-0045
 When can rivals act on a shared warning?,cites,AS-0110
@@ -2378,6 +2384,7 @@ semantic-coverage-adequacy,cites,AS-0049
 semantic-treaty-gap,cites,AS-0112
 software-singularity,cites,AS-0258
 strategic-opacity-externality,cites,AS-0045
+substitution,cites,AS-0534
 succession,cites,AS-0294
 supercooperative-intelligence,cites,AS-0032
 synthetic-consensus,cites,AS-0040
