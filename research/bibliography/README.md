@@ -11,7 +11,7 @@ Use this bibliography to find the evidence behind a governance claim or select t
 | [Analyzed or targeted review](studies.md) | 59 studies, frameworks and related works. Each entry identifies the question examined and links to the assessment. Targeted reviews cover selected passages or specific comparisons. |
 | [Not yet analyzed](pending.md) | 40 works identified for further analysis, including 28 AI or assurance sources and 12 background works. Each has a question to investigate. |
 | [Prior and parallel literature](prior-literature.md) | 48 works compared with 37 formulations. Comparison and standalone review are tracked separately. |
-| [Synthesis comparisons](synthesis-literature.md) | 171 works used to challenge 102 claims. [Results](../lineage/synthesis-review.md) |
+| [Synthesis comparisons](synthesis-literature.md) | 227 works used to challenge 136 claims. [Results](../lineage/synthesis-review.md) |
 | [Case evidence](cases.md) | Sources organized by case, C01–C42. A document can inform a case and also receive a separate review. These lists overlap. |
 
 ## First comparisons to make
