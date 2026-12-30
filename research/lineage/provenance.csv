@@ -1,0 +1,80 @@
+concept_key,classification,confidence,formative_sources,rationale
+accessibility,Synthesis,High,AS-0079,Rattle prompted the question of who can inspect a machine-oriented representation. Formal verification later extended the question to the scope of proofs.
+asymmetric-governability,Research-derived,High,AS-0014,The reading of Bakiner separated an institution’s growing ability to govern others from their ability to contest its decisions.
+asymmetric-recursive-development,Research-derived,High,AS-0022,"The analysis of Jones and colleagues split recursive progress into two trajectories, one for production and one for correction."
+bindingness,Synthesis,Moderate,,An earlier constraint on institutions became a narrower operational question. Can a finding change the decision? The earlier and later meanings overlap only partly.
+bounded,Alvorada formulation,High,,The March formulation limited the operator’s jurisdiction. Its subsequent application to institutions retained the limit on authority beyond a shared task.
+capture,Synthesis,High,AS-0299,"Jacobides’s account of infrastructure investment prompted a comparison of when financing closes, equipment works and organizations realize gains."
+collective,Unresolved,Limited,,Several discussions treat intelligence as a collective accomplishment. They do not identify the origin of the distinction between team output and decision rights.
+commons,Synthesis,High,AS-0132 AS-0302,"Adaptive governance and commons research supplied the shared-resource problem. Alvorada extends it to the depletion of reviewers, evidence and trust."
+consent,Synthesis,High,AS-0199,The concern about simulated intimacy preceded the reading of Harm Without Malice. The comparison sharpened the test for whether apparent consent was freely formed.
+continuity,Alvorada formulation,High,,"An existing project argument mapped proposal, evaluation and retention across substrates. The distinctive step is the comparison across levels of organization."
+convergence-correctness-divergence,Research-derived,High,AS-0029 AS-0030 AS-0031,The Claude interaction studies prompted a separate test of whether agreement rose without an independent gain in accuracy. This is a proposed test.
+correctness,Synthesis,High,AS-0079,The Rattle analysis placed familiar verification and validation questions alongside authority to choose a goal and judge its institutional effects.
+correlation,Unresolved,Limited,,"Correlated error was already a concern before the later work on convergence. Several examples fit, with no unique formative source."
+cost,Unresolved,Limited,,The cost of recovering control appears before the explicit two-price distinction. The surviving evidence does not locate the step that paired it with acquisition cost.
+coupling,Synthesis,High,AS-0132 AS-0305 AS-0306,A question about loose coupling led to a comparison of modularity and adaptive authority. The resulting design specifies what must remain coordinated and what can fail independently.
+debt,Research-derived,High,AS-0266 AS-0300,JT Yu supplied the automation debt categories. The subsequent discussion of Chengwei Liu’s judgment debt distinguished lost evaluative practice from lost visibility.
+dependence,Alvorada formulation,Moderate,,The project separated useful dependence from subordination by asking who can replace the provider or change the terms. Early accounts describe this in stages.
+disclosure,Synthesis,High,AS-0215,Underreporting was the starting problem. Capgemini’s measurement gaps added a prior stage at which an event can disappear before anyone decides to report it.
+displacement,Unresolved,Limited,,"An early second-order label described a different problem. Later discussion recognizes displaced effort, but the precise link to the named paradox remains uncertain."
+divergence,Synthesis,High,AS-0258,The capability and oversight comparison predates Cherny. His account of building faster than planning prompted the broader family of rate comparisons.
+drivers,Alvorada formulation,Moderate,,The scaling argument decomposed corrective workload into the volume of activity and the demands imposed by each deployment. The list of drivers developed over several iterations.
+emergent-communicative-opacity,Research-derived,High,AS-0027 AS-0028,The EIM-1 accounts prompted a distinction between agents’ ability to coordinate and an outsider’s ability to interpret the exchange. Intentional concealment is a separate claim.
+endogenous-loss-of-intervention-capacity,Synthesis,High,AS-0020 AS-0021 AS-0252,The earlier delegation argument already described eroding alternatives. The METR comparison prompted a sharper question about losing the capacity to intervene during successful use.
+endogenous-semantic-attractor,Research-derived,High,AS-0029 AS-0030 AS-0031,The Claude reports and follow-up work prompted a mechanism for recurring meanings sustained by interaction. The proposed mechanism remains a hypothesis.
+enlightenment,Alvorada formulation,Moderate,,The project added a positive outcome to its risk comparisons. P(Enlightenment) names the prospect of greater understanding and agency. No calibrated probability follows.
+epistemic-escape-capacity,Research-derived,High,AS-0029 AS-0030 AS-0031,The analysis of recurring interpretive patterns asked what evidence lets participants leave a settled interpretation. The proposed capacity goes beyond observing recurrence.
+epistemic-sovereignty,Synthesis,Moderate,AS-0052,The term appears in February and again in November. Lawrence’s account later sharpened the distinction between access to intelligence and control of the grounds for judgment.
+fallback,Unresolved,Limited,,Fallback appears first as a resilience concern and later as independently available throughput. The starting point of that specific operational definition is unclear.
+falsification,Synthesis,Moderate,,The established practice of falsification was applied to governance claims by requiring a rival explanation and an observation that would separate the mechanisms.
+fidelity,Alvorada formulation,Moderate,,The project made fidelity a separate dimension in a cross-case assessment of three kinds of authority. The contribution concerns its place in that assessment.
+friction,Alvorada formulation,High,,"The initial argument called governance useful friction under pressure from faster production. Later work distinguished checks, idea generation and skill formation."
+governance-compression-loss,Research-derived,High,AS-0026,The METR assessment prompted a test for information lost between a detailed activity trace and the shorter account available to a reviewer.
+governance-demand-elasticity,Alvorada formulation,High,,The original scaling model already separated demand and capacity elasticities. The later Jones comparison prompted a standalone entry for the demand term.
+governance-measurement-recursion,Research-derived,High,AS-0020 AS-0021 AS-0252,The analysis of METR’s acceleration estimates asked how evaluators can measure progress when AI also changes the process used to evaluate it.
+incentives,Unresolved,Limited,,Earlier treatments compare compliance costs with speed and discuss the cost of correcting knowledge. Neither establishes when operating a control was first separated from bearing its consequences.
+influence,Synthesis,High,AS-0019,The expert-judgment study provided a concrete route for influence without factual error. The later argument extends this to the selection of questions and standards.
+inquiry,Unresolved,Limited,,Improving questions and improving methods recur separately. The record does not identify the origin of the full three-level distinction.
+instrumental-persistence-and-corrigibility,Research-derived,High,AS-0027 AS-0028,The EIM-1 analysis distinguished persistence through an authorized obstacle from persistence against an instruction to stop.
+instruments,Alvorada formulation,High,,"The project’s instrument design separated the record of current results, the ability to govern later and the decision to renew a delegation."
+insurance,Synthesis,High,AS-0282,Reuters reported changes in underwriting. Alvorada proposed that coverage terms might make prevention economically visible. The report did not test that mechanism.
+intervention-effectiveness-gap,Research-derived,High,AS-0023 AS-0104 AS-0105,The disputed training delay prompted a test of whether slowing one stage changes overall capability growth. Compliance with the delay alone cannot answer it.
+inversion,Alvorada formulation,High,,The seven-stage account explicitly described success becoming the justification for continuing authority as independent scrutiny weakens. Earlier uses of the label have other meanings.
+legitimacy,Synthesis,Moderate,AS-0164,"The discussion of public attitudes used Pew evidence alongside a legitimacy argument to separate acceptance, lawful authorization and the practical power to object."
+loops,Unresolved,Limited,,The first clear named use treats Loop Intelligence as an existing framework. The later assessment documents its dimensions but leaves its initial formulation undated.
+mandate,Alvorada formulation,High,,The delegation argument explicitly separates the capacity to operate an alternative from the authority to invoke it.
+mercantilism,Research-derived,High,AS-0298,Rao supplied the term and historical analogy. The extension concerns concentration of infrastructure for intellectual work.
+migration,Synthesis,High,AS-0035 AS-0079,The Rattle example moved attention from implementation to specification. The proof study extended this to the assumptions and scope of a machine-checked result.
+optimal,Unresolved,Limited,,A generic use of optimal governance precedes a developed framework. Neither the early wording nor later revisions establish where the complete decision rule began.
+orders,Alvorada formulation,High,,The project grouped three different pressures on safeguards into a single framework as the oversight argument developed. The numbering evolved during that work.
+oscillation,Synthesis,High,AS-0132 AS-0303 AS-0304 AS-0306,"Regulatory cycles, feedback delays and adaptive administration supplied separate mechanisms. The synthesis asks when tightening and relaxation repeat across AI deployments."
+oversight,Synthesis,High,AS-0084 AS-0085 AS-0086,The comparison of restricted frontier access raised a new question within the paradox framework. Who can examine the institutions that control access to safety evidence?
+paradox,Alvorada formulation,High,,The founding argument paired rising need for scrutiny with growing pressure to remove it as capability increases. The mechanism appears before the title.
+personality,Synthesis,High,AS-0301,The personality benchmark supplied measurable interaction traits. The agency analysis asks when simulated intimacy or agreement displaces independent judgment.
+placement,Unresolved,Limited,,Early design examples favor constraints before execution. They do not identify a single source for the rule about where to place a safeguard.
+preservation,Alvorada formulation,High,,The March formulation treats preservation of feasible choices as an invariant. Its later governance use asks whose options shrink under assistance.
+prevention,Synthesis,Moderate,,The familiar problem of invisible prevention was joined to the economics of maintaining safeguards. The earliest numbered usage differs from the later insurance example.
+privilege,Synthesis,High,AS-0027,"The OpenAI incident prompted an extension of least privilege. Exposure to knowledge, acquiring a disposition and receiving authority to act became separate design choices."
+proof,Research-derived,High,AS-0035,The formal verification study prompted a distinction between discovering and replaying a proof and a question about shared assumptions across reused proofs.
+ratchet,Alvorada formulation,High,,The project described a self-reinforcing sequence in which successful delegation makes further adoption easier and independent recovery harder.
+rebound,Synthesis,Moderate,,The Jevons rebound argument supplied the precedent. Its governance application compares growth in decisions with the capacity to verify them.
+record,Alvorada formulation,High,,"The project proposed a named record that puts authority, budget, operators, activation conditions and evidence of recovery alongside a delegation."
+recovery,Alvorada formulation,High,,A comparison with Yampolskiy’s shutdown argument prompted a project measure. Subtract essential demand from independent fallback capacity over the same horizon.
+recursive-governance-improvement,Synthesis,High,AS-0190,The EU panel’s account of automated research prompted a parallel category for improvements to correction itself. The Jones comparison came later.
+recursive-reinforcement,Synthesis,High,AS-0029 AS-0030,Earlier work warned that generated claims could return as their own support. Claude interaction evidence extended this mechanism to repeated exchanges between agents.
+reflexivity,Synthesis,Moderate,,The familiar idea that a prediction changes behavior became a test of whether a forecast altered the response and thus the observed outcome.
+regeneration,Synthesis,Moderate,AS-0266 AS-0300,"The skill and judgment debt discussions raised the question of how expertise is replaced. The later account distinguishes production, evaluation, correction and teaching."
+relational,Synthesis,High,AS-0164,"The public attitudes comparison asked which actor could observe, decide and intervene. This actor-specific formulation predates the later Bakiner application."
+risk,Synthesis,High,,The AI Daily Brief comparison of catastrophe and concentrated control prompted a third concern. Dependence can remove practical options without a catastrophic event.
+routing,Research-derived,High,AS-0095 AS-0096 AS-0097,The Dillon reporting and court materials prompted a comparison of the routes taken by incriminating and conflicting evidence. The procedural allegations require separate assessment.
+s43,Alvorada formulation,High,,A January statement already set out the three behavioral commitments. Later applications to personality and reliance retained the same structure.
+selection,Unresolved,Limited,,"Selection bias, underreporting and incomplete measurement all explain missing observations. No single discussion establishes the origin of the combined diagnostic."
+semantic-compression-versus-collapse,Synthesis,High,AS-0029 AS-0030 AS-0203,Kong and colleagues supplied evidence of collapse. The later Claude comparison explicitly contrasted this with preserving useful distinctions while compressing meaning.
+stability,Unresolved,Limited,,Earlier accounts discuss reliability and agreement. They do not establish where stable error and task-specific opacity were paired.
+stress,Synthesis,Moderate,AS-0181,The banking maturity comparison sharpened the difference between reporting a control and showing that it works under load. Stress testing itself is an established practice.
+structural-correction,Synthesis,High,AS-0014,An earlier architectural usage distinguished changing a structure from adjusting behavior. The Bakiner analysis specified institutional correction of recurring causes and purposes.
+the-index,Alvorada formulation,High,,The January project description already identifies a machine-readable knowledge system. Later work specifies how to preserve grounds for claims and propagate revisions.
+uncertainty,Unresolved,Limited,,"The request to manage probabilistic uncertainty is explicit. The later division among uncertain rates, changing processes and unknown interactions lacks a clear first formulation."
+understanding,Alvorada formulation,High,,The project identified a collective capacity to understand how its own decisions change the world and separated that capacity from predictive performance.
+withdrawal,Research-derived,High,AS-0015,The multi-agent study supplied evidence of continued adoption after withdrawal. The analytical extension measures how long dependent uses remain active.
