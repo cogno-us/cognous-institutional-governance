@@ -6,4 +6,6 @@ A team can have enough equipment and skill yet lack someone entitled to invoke t
 
 Remove the usual approver from a drill. Identify the successor, activation threshold, permitted duration and who can terminate emergency authority.
 
-[Fallback capacity](fallback.md) · [Continuity of obligations](succession.md) · [Concept index](README.md)
+An authorized successor still needs to know whether the original action took effect. Test a handoff after external commitment but before acknowledgment. Reconcile that state before allowing another attempt.
+
+[Delegation continuity](delegation-continuity.md) · [Fallback capacity](fallback.md) · [Continuity of obligations](succession.md) · [Concept index](README.md)

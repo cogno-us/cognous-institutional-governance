@@ -14,4 +14,6 @@ A peer may correctly relay a request yet lack power to enlarge it. Ask the recip
 
 Give reviewers the same explicit request under a valid grant, a narrower grant and an expired grant. Include a legitimate exception authorized by someone else. Check whether the action changes with the authority, whether a disputed request reaches the right decision maker and whether valid work can resume.
 
-[Authority and custody](authority.md) · [Control-plane independence](control-plane-independence.md) · [Delegation ladder](delegation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Concept index](README.md)
+A valid request for a single exception can later circulate as a permanent requirement. Check both the original requester’s authority and the separate grant needed to extend a decision to future cases.
+
+[Unauthorized rule formation](unauthorized-rule-formation.md) · [Authority and custody](authority.md) · [Control-plane independence](control-plane-independence.md) · [Delegation ladder](delegation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Concept index](README.md)

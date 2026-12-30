@@ -13,4 +13,6 @@ Deferred investment in judgment, visibility, skill or relationships can remain i
 
 Pair independent sampling with a delayed unaided exercise. If fewer complaints coincide with fewer independently observed mistakes and retained competence, the debt explanation weakens.
 
-[Selection and hidden errors](selection.md) · [Regeneration of competence](regeneration.md) · [Concept index](README.md)
+Include deferred policy maintenance when estimating the cost of automation. Keep the cost of finding and retiring conflicting instructions distinct from the cost of rebuilding staff expertise. Avoid charging the same remediation twice.
+
+[Governance debt](governance-debt.md) · [Selection and hidden errors](selection.md) · [Regeneration of competence](regeneration.md) · [Concept index](README.md)

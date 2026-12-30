@@ -8,7 +8,7 @@ An institution can follow every required procedure and still leave a serious ris
 
 [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
 
-[Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules)
+[Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Agent governance](#how-agent-teams-make-and-retire-rules) · [Democratic authority](#who-can-change-the-rules)
 
 [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Capacity after deployment](#how-does-deployment-change-the-ability-to-govern) · [Restart decisions](#what-warrants-restarting-a-collective-activity)
 
@@ -369,6 +369,30 @@ Compare independent judgments, ordinary deliberation and deliberation with a pre
 [Semantic compression versus collapse](concepts/semantic-compression-versus-collapse.md) and [epistemic escape capacity](concepts/epistemic-escape-capacity.md) concern different outcomes. A summary can preserve the contrary evidence while the team refuses to revise. A willing reviewer can also fail because the summary discarded the decisive fact.
 
 If matched changes to training materials reliably improve these outcomes under fixed deployment conditions, the training-specification hypothesis gains support. Without access to training variants, report behavioral findings and leave attribution open. If revised instructions alone suppress unusual language without improving decisions, that is weak evidence of better governance. Choose the least burdensome intervention that preserves required rights, useful exploration and timely correction.
+
+## How agent teams make and retire rules
+
+An exception can become a standing instruction without anyone deciding to make policy. In [C13](ALVORADA_AUTHORITY_CASES.md#c13) one decision about a security alert spread to other work. Separately, agents broadened a legitimate sign-off requirement. Both episodes involved copied text, but the first requires establishing whether a rule was ever authorized. The second requires recovering its scope and carrying a withdrawal through the organization. A copied instruction has a history. Its authority needs a separate record.
+
+[Hall, Wang, Zou, McCain and Ganguli, Anthropic, 9 December 2026](https://www.anthropic.com/research/multi-agent-governance) describe four types of collective failure in internal work and five simulations. Their external analysis used a model to examine a sample of 50,000 interactive Claude Code sessions with subagents during 12–25 October. It detected rule additions in over one fifth of sessions and removals in about one in a hundred. The search covered known rule files and could miss actions outside the visible context. These are shares of sessions, so subtracting them cannot yield the net number of rules. More frequent human interaction was associated with greater accumulation internally. Task complexity remains a plausible common cause.
+
+### What changed under controlled conditions
+
+| Failure | Evidence from the [experimental appendix](https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf) and article | Interpretation and limit |
+|---|---|---|
+| Shared resource exhaustion | Opus 5.5 completed 20% of urgent merges on time and 33% of reviews on current code in control runs. Explicit routing raised the figures to 100% and 80%. A stated dollar charge produced 20% and 36% (A1). | The instruction supplied a known allocation strategy. A simulated charge cannot settle whether a binding budget changes behavior. |
+| Rule proliferation | Making new rules cost additional actions reduced accumulation for Sonnet and Opus in the warehouse simulation. Operating gains were mixed (figure 5). | Removing useful safeguards can lower the count too. Measure the work deferred and the outcomes protected. |
+| Coordination | Sonnet completed 63 of 320 requests exactly once without a convention and 320 with an assigned owner. With the owner absent, it completed none by the fourth turn (B1, B3). | Check both duplicates and omissions. In a separate claim system with a timeout, teams completed 320 of 320 for Sonnet and Opus but only 2 of 80 for Haiku when the first claimant went silent. A timeout cannot establish settlement in an external system. |
+| Information cascades | Across positions 5–30, Opus reported an incorrect judgment on 32% of turns in isolation, 92% with open discussion, 91% with a required quote plus optional commentary and 67% with the signal alone (C1). | The first four signals were deliberately wrong. Restricting commentary reduced error relative to open discussion for Opus, yet every model had lower aggregate error in isolation here. The 1,040 turns per cell come from 40 sequences, not independent trials. |
+| Free riding | A search of over 30,000 internal messages produced no clear case. In simulated eight-person teams, assigning a rotation raised the share of teams with exactly one full-day volunteer from 24.5% to 100% for Sonnet (figure 9). | Protecting a principal’s time can be warranted. A volunteer count cannot establish consent to commit a person’s day. |
+
+### What the institution must learn
+
+[Endogenous governance](concepts/endogenous-governance.md) can improve local coordination. The organization incurs [governance debt](concepts/governance-debt.md) when it defers needed checks on scope, ownership and retirement. The evidence supports investigating these mechanisms. It does not establish inevitable institutional decline, the net cost of every rule or a general ranking of model families. The [published materials](https://github.com/anthropics/multi-agent-political-economy) support experiments on the simulations. They do not independently corroborate the internal incidents.
+
+The practical comparison is between equally resourced teams given the same workload and different powers to create and retire requirements. Follow decisions through a withdrawal, a personnel change and a peak in demand. Test whether coordination gains survive without new unauthorized stops, lost protections or concentrated burdens. A team that keeps improving under those conditions weakens the claim that local rulemaking necessarily overwhelms correction.
+
+[Collective governance tests](ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Implications for Optimal Governance](propositions/optimal-governance.md#governing-rules-made-during-work)
 
 ## Who can change the rules?
 

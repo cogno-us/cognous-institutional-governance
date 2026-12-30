@@ -8,4 +8,6 @@ Start at the effective withdrawal decision and time the final dependent stop. Re
 
 Track the time until the last observed operative use and the share of known copies retired. Distinguish historical citation from continued enforcement. State what the search could miss.
 
-[Evidence custody](custody.md) · [Authority and custody](authority.md) · [Termination Propagation](termination-propagation.md) · [Concept index](README.md)
+Two withdrawals can have the same last observed use and very different coverage. Report the fraction of affected pathways tested, unresolved copies and any later reappearance alongside elapsed time.
+
+[Revocation propagation](revocation-propagation.md) · [Evidence custody](custody.md) · [Authority and custody](authority.md) · [Termination Propagation](termination-propagation.md) · [Concept index](README.md)

@@ -6,7 +6,7 @@ Use this bibliography to find the evidence behind a governance claim or select t
 
 | Review status | What is recorded |
 |---|---|
-| [Analyzed or targeted review](studies.md) | 58 studies, frameworks and related works. Each entry identifies the question examined and links to the assessment. Targeted reviews cover selected passages or specific comparisons. |
+| [Analyzed or targeted review](studies.md) | 59 studies, frameworks and related works. Each entry identifies the question examined and links to the assessment. Targeted reviews cover selected passages or specific comparisons. |
 | [Not yet analyzed](pending.md) | 40 works identified for further analysis, including 28 AI or assurance sources and 12 background works. Each has a question to investigate. |
 | [Case evidence](cases.md) | Sources organized by case, C01–C42. A document can inform a case and also receive a separate review. These lists overlap. |
 

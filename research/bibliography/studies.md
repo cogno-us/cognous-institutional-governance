@@ -23,6 +23,8 @@ Each entry links the source to its treatment. **Analyzed** means the linked disc
 
 ## Delegation and research oversight
 
+- [Hall, Wang, Zou, McCain and Ganguli · The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance) · [Appendices A–D](https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf) · [Experimental code](https://github.com/anthropics/multi-agent-political-economy) — Analyzed · [Collective failures, communication and rule withdrawal](../ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules)
+
 - [Yang et al. · Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents](https://arxiv.org/abs/2612.21511v1) — Analyzed · [Omissions in reports of deviations](../ALVORADA_RUNNING_ANALYSIS.md#when-agents-omit-material-deviations)
 - [Pistillo et al. · Apollo Research, handoff in AI research and development](https://arxiv.org/abs/2611.30711v1) — Analyzed · [Execution, review and decision authority](../ALVORADA_RUNNING_ANALYSIS.md#who-controls-ai-research)
 - [OpenAI · Human oversight of AI research](https://openai.com/index/human-oversight-of-ai-research/) — Analyzed · [Researchers’ understanding of agent decisions](../ALVORADA_RUNNING_ANALYSIS.md#who-controls-ai-research)

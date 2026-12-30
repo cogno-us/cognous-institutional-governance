@@ -1,0 +1,11 @@
+# Delegation continuity
+
+Delegation continuity is the ability to complete an authorized obligation when its assigned actor becomes unavailable, without losing the original limits or repeating a completed action.
+
+A payment owner can disappear before submitting an instruction or after a bank accepts it but before confirmation arrives. An expired assignment permits a review of responsibility. It cannot establish whether the bank paid.
+
+## Practical check
+
+Interrupt the owner at both points. Verify the successor’s mandate, the original owner’s remaining access and the external record of settlement. Report on-time single completions, duplicates, omissions and unresolved outcomes separately. Preserve the duty to escalate an uncertain payment.
+
+[Fallback authority](mandate.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)

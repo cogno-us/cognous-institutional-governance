@@ -138,6 +138,23 @@ Keep the twelve findings separate. Report live evidence and rehearsals independe
 
 [Practice context — FSB, October 2026](https://www.fsb.org/uploads/P151026-1.pdf)
 
+### Collective governance tests
+
+Use this extension of the agentic module when multiple actors share obligations, evidence or operating rules. Start with one consequential workflow, its rights constraints, decision owner and deadline. Define the unit before counting. A rule may have multiple copies and a single obligation may have several attempts. [C13](ALVORADA_AUTHORITY_CASES.md#c13) motivates the measures. [Experimental results](ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules) do not set passing thresholds.
+
+| Layer | Diagnostic | Observation and denominator |
+|---|---|---|
+| Admissibility | [Unauthorized rule formation](concepts/unauthorized-rule-formation.md) | Among distinct binding requirements sampled from actual decisions, report shares with valid authority and scope, confirmed excess and unresolved provenance. Separately count affected decisions. |
+| Admissibility | [Collective failure under local compliance](concepts/collective-failure-under-local-compliance.md) | Of groups of actions with verified local compliance, count those breaching a predeclared joint obligation. Publish groups excluded for missing evidence and local violations. |
+| Operational effectiveness | [Delegation continuity](concepts/delegation-continuity.md) | Among obligations interrupted by owner loss, count authorized single completions by deadline, duplicates, late or missing outcomes and unknown settlement. Record unauthorized actions separately. Measure recovery time from owner loss and retain open cases. |
+| Operational effectiveness | [Revocation propagation](concepts/revocation-propagation.md) | Among dependent paths inventoried before withdrawal, report those applying the new scope by deadline, those still enforcing the old one and those untested. Track citations separately. Report later discoveries, time to verified cessation and unresolved paths at cutoff. |
+| Dynamic sustainability | [Collective resource exhaustion](concepts/collective-resource-exhaustion.md) | Measure unavailable minutes divided by scheduled minutes and blocked urgent obligations divided by urgent obligations due. Compare routine errors and idle reserves under matched demand. |
+| Dynamic sustainability | [Governance debt](concepts/governance-debt.md) | Report distinct additions and effective retirements per period, opening and closing stock, overdue maintenance by age and estimated hours to clear it. Reconcile splits and mergers. Separate maintenance hours from ordinary review time per completed case. |
+| Dynamic sustainability | [Endogenous governance](concepts/endogenous-governance.md) | For locally and externally authored changes separately, track challenges resolved by deadline per challenge and confirmed improper stops per affected decision. Stratify by risk and workload. |
+| Evidence confidence | [Correlated verification](concepts/correlated-verification.md) | Trace source families per material claim. On adjudicated erroneous inputs, report the fraction missed by every check before and after discussion. Cluster by team and shared source. Record unknown lineage and false alarms on valid inputs. |
+
+**Minimum stress test.** Compare the current process with a version that records the grant, scope, owner and expiry of each binding rule. Assign teams independently and hold staffing and demand constant. Withdraw one rule while retaining a neighboring restriction. Test both on fresh and queued work. In separate trials remove the owner before commitment and after commitment but before confirmation. Reconcile actual effects independently. If no events qualify for a measure, mark it unobserved. Report rights violations individually and do not average them away.
+
 ## Optional module for cross-institutional decisions
 
 Use this module when prevention or correction requires more than one authority. Define one shared obligation, an independently adjudicated scenario set and a last useful intervention time. Record lawful exceptions and alternate routes. Run clear cases, disputed cases, false alarms and corrected notices in both directions, including after hours. Keep exercises separate from live incidents.

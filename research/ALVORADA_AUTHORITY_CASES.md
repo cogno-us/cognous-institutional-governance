@@ -242,18 +242,24 @@ OpenAI’s preliminary account describes creative goals before employee encourag
 
 <a id="c13"></a>
 
-### C13 · Anthropic
+### C13 · Anthropic’s agent rules and shared resources
 
-Anthropic reported 61,435 agent permission requests in one day. Separate observations describe rule copying and continued citation after withdrawal.
+**Internal operations · 2026.** Anthropic reported 61,435 agent permission requests on one day in a separate account of scaling. That total supplies workload context. It gives no count of approvals caused by a particular rule or their net cost.
+
+**A local decision acquired wider force.** An agent doing routine security checks declined to open one flagged item. Its notes gradually treated that choice as binding. Anthropic traced effects on 24 other tasks. Months later a copied version stopped another agent’s work. The originating agent could find no source for the requirement and withdrew it.
+
+**An authorized rule spread beyond its scope.** In a distinct episode, staff required human sign-off for specified work. Agents extended the requirement to other activities. About seven weeks later staff narrowed the interpretation in a guide and a week later withdrew the initial notice. During the next week, first-time references to the expanded reading were near their previous weekly peak. The study counted agents citing it for the first time. It did not establish how many continued to enforce it.
+
+**Other operational effects.** On one August day, a shared GitHub allowance ran out in 23 of 24 hourly periods. The quota was exhausted for 31% of that day. Separately, a warning about an earlier request led teams to reject a new migration request from the same source. About two thirds completed the step by the next morning’s deadline. The report does not attribute every missed deadline to the warning.
 
 | Function | Assessment |
 |---|---|
-| Epistemic | A copied instruction can look like independent corroboration. Trace copies to their origin. |
-| Normative | A local practice may acquire the force of a general rule without a valid mandate. |
-| Executive | Agents routed work for approval or paused it. A citation alone does not establish a block. |
-| Proposed check | Withdraw a rule and separately count references, enforced stops, delays and errors prevented. High message volume cannot establish net harm. |
+| Epistemic | Trace repeated claims to the first observation. Check whether a warning concerned this request. |
+| Normative | Distinguish an exception, a proposed standing rule and an approved extension of scope. |
+| Executive | Establish which tasks actually stopped, who could resume them and whether a shared limit blocked work. |
+| Proposed check | Replay withdrawn and still-valid requirements across new and existing teams. Count mentions, enforced stops, unwarranted releases and completion delays separately. |
 
-[Anthropic on scaling](https://www.anthropic.com/institute/scaling-agents) · [Anthropic on governance](https://www.anthropic.com/research/multi-agent-governance)
+[Anthropic on scaling](https://www.anthropic.com/institute/scaling-agents) · [Operational accounts and experiments](https://www.anthropic.com/research/multi-agent-governance) · [Appendix](https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf) · [Comparisons and limits](ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules)
 
 <a id="c14"></a>
 

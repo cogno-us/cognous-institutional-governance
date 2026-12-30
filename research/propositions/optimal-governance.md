@@ -27,6 +27,20 @@ Delegation can improve current output while changing who can discover, contest a
 4. Eliminate dominated options only on comparable evidence. Where rankings depend on disputed weights or uncertain forecasts, publish switching conditions and the authority responsible for choosing. Preserve dissent.
 5. Record the evidence that would trigger restriction, retirement, repair or expansion. Verify downstream correction and require a separate decision to resume after a material incident.
 
+## Governing rules made during work
+
+**Placement.** After the discussion of delegated authority, follow [C13](../ALVORADA_AUTHORITY_CASES.md#c13) from a single exception to a copied instruction. Contrast it with the separate expansion of a valid sign-off requirement. Return to both examples in the discussion of correction. Preserve the distinction between authorship, legitimate authority and operational effect.
+
+Develop three conditional claims within the existing framework. Use the [study comparison](../ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules) and [proposed measures](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) to expose each to disconfirmation.
+
+1. **Local rulemaking changes the object of supervision.** When agents can create binding practices, test whether explicit grants and review of scope reduce unauthorized extensions at comparable service levels. If centrally issued rules spread just as readily, investigate copying and distribution before attributing the problem to authorship.
+2. **Governance has continuing costs.** Count the effort of maintaining, challenging and retiring a rule alongside its immediate benefits. Compare teams across turnover and peak demand. Stable maintenance backlogs and improved protection despite rising rule counts weaken a claim of accumulating debt.
+3. **Verification depends on how evidence travels.** Compare private first judgments, exchange of observations and open discussion on matched accurate and misleading starts. Preserve source lineage. If discussion consistently repairs initial errors without increasing common misses, narrow the argument for separation.
+
+**Decision example.** Assign one payment owner and test disappearance on either side of settlement. Value the reduction in duplicates alongside missed obligations and time to reconcile. Retain independent confirmation before reassignment. A workflow that safely pauses an uncertain payment can still fail its service deadline. Report both outcomes.
+
+Keep the existing foundations and hypotheses. Endogenous rulemaking becomes an oversight-of-the-overseer problem only when rule makers can also frustrate independent challenge or correction. The simulations alone establish neither that condition nor an optimal number of rules.
+
 ## Claims to withhold
 
 The incident sample cannot establish a historical law of decline. A favorable assisted score cannot establish learning. A formal mandate cannot establish an effective remedy. The case register cannot supply a prevalence estimate, and the proposed Index has no validated universal cutoff. Preserve these limits even when an illustrative case fits the argument closely.

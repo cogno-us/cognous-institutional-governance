@@ -1,0 +1,11 @@
+# Governance debt
+
+Governance debt is deferred work needed to keep governing arrangements legitimate, consistent and correctable. A temporary approval step left without an owner, review date or means of withdrawal can create future reconciliation work across many teams.
+
+An active rule that is current and maintained creates routine operating costs. Debt arises when needed upkeep is deferred. Ten current rules may carry less debt than a single obsolete template copied into hundreds of workflows.
+
+## Practical check
+
+For each overdue obligation, record who owes the work, affected decisions, age, estimated effort to resolve and the consequence of delay. Count shared repairs once. Compare estimated effort with actual closure work. Track protected outcomes so deleting useful safeguards never counts automatically as improvement.
+
+[Automation debts](debt.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)

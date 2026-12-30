@@ -29,6 +29,10 @@ P identifies a premise. H adds an empirical assumption about a mechanism. T is o
 
 These twelve hypotheses are a tractable first program. Other mechanisms remain open. If a prediction fails, record which population, conditions and effect size were ruled out. Do not rescue a failed prediction by silently narrowing its scope after observing the result.
 
+### Collective governance comparison
+
+[C13](../ALVORADA_AUTHORITY_CASES.md#c13) suggests three extensions to existing tests. For H05, vary access to a shared reserve at fixed demand and compare urgent completion with routine service. For H06, remove an assigned owner before and after an external commitment and check both duplicate effects and missed deadlines. For H07, hold the underlying signals constant while varying whether teams share conclusions, raw observations or neither. Compare independently recorded first answers with final decisions under both accurate and misleading starts. The [study results](../ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules) motivate these comparisons. None provides a population failure rate.
+
 ## What the evidence currently supports
 
 | Starting evidence | What remains open |

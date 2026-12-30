@@ -16,6 +16,8 @@ Browse the [Alvorada bibliography](bibliography/README.md) for [reviewed work](b
 
 The [foundational propositions](propositions/README.md) distinguish definitions and value judgments from [twelve hypotheses](propositions/hypotheses.md). Each prediction specifies an independent comparison, a rival explanation and a result that would weaken it. The [Optimal Governance notes](propositions/optimal-governance.md) explain which arguments would change.
 
+For multi-agent systems, follow [Case 13](ALVORADA_AUTHORITY_CASES.md#c13) from copied instructions to [collective failures](ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules), [practical tests](ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) and [revision implications](propositions/optimal-governance.md#governing-rules-made-during-work).
+
 Use the [concept index](concepts/README.md) for individual definitions, proposed checks and related ideas.
 Start with the [research synthesis](ALVORADA_RESEARCH_SYNTHESIS.md) for the
 development of the framework, the incident sample that challenges a simple
@@ -40,7 +42,7 @@ historical argument, empirical research, design interpretation and untested clai
 | What can we learn from political leadership? | [Five leadership studies](leadership/README.md) |
 | What do philosophy, economics and social science add? | [Cross-disciplinary studies](cross-disciplinary/README.md) and [deeper synthesis](cross-disciplinary/DEEP_SYNTHESIS.md) |
 | What helps people make better decisions? | [Business and econometrics](decision-making/README.md) |
-| Who decides the facts, rules and actions? | [Authority across 31 Alvorada cases](ALVORADA_AUTHORITY_CASES.md) · [Third-order paradox](ALVORADA_AUTHORITY_CASES.md#the-third-order-governability-paradox) · [Software production and verification](ALVORADA_AUTHORITY_CASES.md#what-the-three-cases-add-together) |
+| Who decides the facts, rules and actions? | [Authority across 42 Alvorada cases](ALVORADA_AUTHORITY_CASES.md) · [Third-order paradox](ALVORADA_AUTHORITY_CASES.md#the-third-order-governability-paradox) · [Software production and verification](ALVORADA_AUTHORITY_CASES.md#what-the-three-cases-add-together) |
 | When is a warning resolved? | [Tumbler Ridge and the limits of account closure](ALVORADA_AUTHORITY_CASES.md#c23--tumbler-ridge-and-the-limits-of-account-closure) |
 | How can AI assist governance responsibly? | [Primary research and limits](AI_ASSISTED_GOVERNANCE_SOURCES.md) |
 | What does enterprise implementation add? | [Enterprise and OECD practitioner review](ENTERPRISE_GOVERNANCE_REVIEW.md): operating ownership, lifecycle, suppliers and assurance |

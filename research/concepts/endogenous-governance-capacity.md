@@ -10,4 +10,6 @@ Compare teams starting with similar skills and workloads. Track assistance desig
 
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §3.7](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
-[Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md) · [Concept index](README.md)
+Ask two questions separately. Who made the rule, and did using the system strengthen the institution’s ability to review it? A team can write excellent local procedures while losing the ability to challenge the system that drafted them.
+
+[Endogenous governance](endogenous-governance.md) · [Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md) · [Concept index](README.md)
