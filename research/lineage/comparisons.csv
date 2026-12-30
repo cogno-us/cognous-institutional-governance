@@ -19,3 +19,6 @@ AS-0169,control-responsibility-alignment evidence-availability-asymmetry,Compare
 AS-0170,contextual-validity-of-evaluation disclosure-fidelity,Test performance claims against the deployment population and disclose which work still depends on human intervention.
 AS-0250,source,Distinguish the organizational source of a correctness standard from the system generating an answer.
 AS-0258,planning-horizon-divergence specification-discretion,Compare the time to specify a software change with the time to deliver it. Check whose choices fill the gaps.
+AS-0019,agenda decision-comprehension,Compare which defensible research alternatives reach the expert and whether the expert can explain choices before accepting them.
+AS-0050,contextual-fit,Separate the observed productivity gain on selected tasks from the warrant to delegate a different class of task.
+AS-0051,independence,Compare reported critical effort with the ability to identify errors in a check conducted without the original assistant.
