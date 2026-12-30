@@ -14,6 +14,8 @@ Use this index to follow an external work into a case, see how a concept is appl
 
 ## Synthesis contributions
 
+[Nine practical instruments](../instruments/README.md) combine the 72 S3 entries into 27 tests. Use the [mapping](../instruments/mapping.csv) to trace each test back to its concepts and source IDs.
+
 [Consolidated counts](assessment.md#contribution-of-the-136-syntheses) · [Classifications and reasons](syntheses.csv) · [Adversarial review](synthesis-review.md)
 
 Maintain one row per synthesis in `syntheses.csv`. Keep the initial reading separate from the final judgment. For a targeted comparison record the works, the overlap, the remaining contribution and a test that could weaken the claim. The relation `tested_against` records a literature comparison. A work can separately have informed the formulation. Use `concept_key` to join the historical evidence in `provenance.csv`.
