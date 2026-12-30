@@ -10,17 +10,11 @@ On 29 December 2026 the register contained 292 works. Of those, 44 had an analys
 
 The register includes identifiable external research, reports, policy instruments, legal records, reporting, commentary and talks. It excludes internal publications, private records, navigation, promotional links and unidentified fragments. A reference to an external publication does not imply its claims have been verified. A descriptive label identifies the subject when an exact headline or formal citation is unavailable.
 
-## Reconstructed editions
+## Edition checks
 
-These five entries have candidate public records. Confirm the title page, date, issuing body and edition against the original before relying on page numbers or quoting the copy.
+The titles and edition details for AS-0166 through AS-0170 were checked against the five documents. AS-0168 identifies the Governance Institute of Australia’s [39-page white paper](https://www.governanceinstitute.com.au/app/uploads/2024/09/GovInst-AI-Whitepaper.pdf) on the Voluntary AI Safety Standard. The earlier link pointed to a separate deployment survey. AS-0167 includes the [Eurostat DOI](https://doi.org/10.2785/9221093). These bibliographic checks leave the substantive review status unchanged.
 
-| ID | Record to confirm |
-|---|---|
-| AS-0166 | AI Governance — A Framework for Responsible and Compliant Artificial Intelligence |
-| AS-0167 | Eurostat, EU artificial intelligence use, 2026 key results |
-| AS-0168 | Governance Institute of Australia, 2025 AI Deployment and Governance Survey Report |
-| AS-0169 | HKIMR, Governing Artificial Intelligence in Finance, AP 1/2026 |
-| AS-0170 | Nemko Digital, AI Washing in 2026 |
+## Remaining locator questions
 
 AS-0214 links a related version of Edward Meyman’s authorization paper. The title differs from the document examined. Eleven records have document evidence but no confirmed public locator. Search the qualification column for “No public locator confirmed” to find them.
 
