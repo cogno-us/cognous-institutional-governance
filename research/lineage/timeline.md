@@ -6,6 +6,7 @@ Each row describes a selected revision. A source ID marks a link in added lines.
 
 | Change | Sources | Cases | Analytical change |
 |---|---|---|---|
+| [G-77e7240e360b](https://github.com/cogno-us/cognous-institutional-governance/commit/77e7240e360bdc68abb01f1bb67394d21f2230a9) | AS-0533 | — | Sections edited — When does agreement stop tracking evidence? |
 | [AR-032](https://github.com/cogno-us/cognous-institutional-governance/commit/59dc8dd8fcab77165ac3db673c33301df91c55d3) | AS-0015 | C13 | [How agent teams make and retire rules](../ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules) — A local exception can become a standing rule. Compare the spread of a new requirement with the verified withdrawal of every dependent copy. |
 | [AR-031](https://github.com/cogno-us/cognous-institutional-governance/commit/4fde7ec2995d7e635caf2c706ca43f17beb8dfc9) | — | — | [Which propositions depend on evidence?](../ALVORADA_RUNNING_ANALYSIS.md#which-propositions-depend-on-evidence) — Separate foundational premises from conditional hypotheses. Specify competing explanations and observations that would change a conclusion. |
 | [AR-030](https://github.com/cogno-us/cognous-institutional-governance/commit/a6a811b4df9932695f3e5cf05dec1d122d6ed588) | — | — | Consolidation grouped concepts by their role in an argument and separated proposed tests from the observations that motivate them. |
