@@ -210,6 +210,8 @@ Gene Lokken was 91 when he fractured his leg and ankle in a fall. His doctors re
 | Executive | Reviewers issue or reverse decisions. The extent of their discretion is disputed. |
 | Proposed check | Compare similar files with discordant clinical evidence. Examine departures, reasons and whether review could restore care in time. |
 
+**[Prediction as a de facto decision](concepts/substitution.md#prediction-as-a-de-facto-decision).** Could the reviewer extend coverage on the treating team’s evidence before the forecast date passed? Compare the authority to approve an extension with the steps needed to let coverage end. See also [C43](#c43).
+
 [Existing C10 evidence record](../testing/sources/README.md) · [February 2025 court order](https://www.courthousenews.com/wp-content/uploads/2025/02/UHG-judge-dissmisses-counts-opinion.pdf)
 
 <a id="c11"></a>
@@ -881,7 +883,7 @@ Kathryn had two dogs receiving controlled medicines. Veterinary prescriptions re
 | Executive | Trace the hospital decision and the practice letter independently. Identify who could correct the record, reopen each decision and tell the patient what changed. |
 | Proposed check | In constructed files, vary only the intended recipient of a prescription. Test whether the distinction survives in the report and whether a later correction reaches every prior reviewer. Track actual reconsideration separately from receipt. |
 
-**Comparison with [C10](#c10).** Kathryn’s letter documents reliance on a report without showing its precise weight. In Lokken’s case, reliance on the forecast itself is disputed. Both require evidence of what the decision maker saw, which rule applied and who could reverse the action in time.
+**[Prediction as a de facto decision](concepts/substitution.md#prediction-as-a-de-facto-decision) · Comparison with [C10](#c10).** Kathryn’s letter documents reliance on a report without showing its precise weight. In Lokken’s case, reliance on the forecast itself is disputed. Both require evidence of what the decision maker saw, which rule applied and who could reverse the action in time.
 
 ## How to test whether this distinction earns its keep
 
