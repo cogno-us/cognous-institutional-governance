@@ -6,8 +6,10 @@ A research archive retains a forecast, the original observations and the softwar
 
 Assign responsibility for keeping local meanings current. Test how quickly a corrected category reaches previously classified cases.
 
+Assign a custodian for contributor permissions, contested interpretations and promised benefits. Preserve a channel for contributors to correct errors and inspect how their material was reused.
+
 ## Practical check
 
 Assign responsibility for keeping an example, a counterexample and a correction history usable. After turnover, ask a new team to explain the claim, apply it to a new setting and identify when to withdraw it. Repeat with a non-specialist audience using a task appropriate to its decisions. Track the work required to repair failed handovers.
 
-[The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Cognitive accessibility](accessibility.md) · [Epistemic readiness](epistemic-readiness.md) · [Concept index](README.md)
+[The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Cognitive accessibility](accessibility.md) · [Epistemic readiness](epistemic-readiness.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Concept index](README.md)

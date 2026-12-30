@@ -11,8 +11,10 @@ A model proposes a mathematical technique. Another agent generalizes it, and a r
 
 On correction, follow the finding through certifications, procurement and deployment permissions. Record alternative evidence and verify that each unsupported authorization is reconsidered before further reliance.
 
+At each transformation, establish which conditions follow the derived material. Check fulfillment, including benefit sharing, rather than inferring it from a recorded license. Mark unresolved rights for review.
+
 ## Practical check
 
 Give reviewers a mixture of direct copies, paraphrases, combined results and independent discoveries with known histories. Score origin and permission decisions separately. Count missed restrictions and wrongful exclusions. Test whether a later correction reaches every affected dataset before use and whether an authorized release lifts obsolete restrictions.
 
-[Evidence custody](custody.md) · [Withdrawal latency](withdrawal.md) · [Compositional governability](composition.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Concept index](README.md)
+[Evidence custody](custody.md) · [Withdrawal latency](withdrawal.md) · [Compositional governability](composition.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Concept index](README.md)

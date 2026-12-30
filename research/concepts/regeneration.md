@@ -17,8 +17,10 @@ Count future instructors as well as current practitioners. Follow successive coh
 
 Rotate staff through independent rule design, validation and instruction. Check whether successor teams can develop a response to unfamiliar cases and train the next cohort.
 
+Follow qualified trainees into posts that use their skills. Track retention, independent assignments and teaching capacity by institution. Separate departures from skills lost through disuse.
+
 ## Practical check
 
 Remove the original expert in an exercise. Can a successor identify a novel exception, correct it and teach another person? Score this across cohorts, outside the four dimensions of a single loop.
 
-[Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Collective Competence Externality](collective-competence-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)
+[Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Collective Competence Externality](collective-competence-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Concept index](README.md)

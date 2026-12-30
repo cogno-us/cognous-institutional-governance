@@ -8,8 +8,10 @@ Governance and technical capability can be complements. Compare gains from a mod
 
 Report conversion separately for each intended population. Show who could enter the service, who received the intended benefit and whose outcomes remain unknown. A gain among current users can coexist with falling reach.
 
+Compare realized benefits with a credible alternative within each starting competence group. Report uncertainty and implementation resources. An average near zero can conceal gains and losses in different groups.
+
 ## Practical check
 
 Name the intended beneficiary and outcome before deployment. Compare matched shifts with similar staffing and patient needs. Record gross savings, added work, who receives the gain and any change in service quality. If the gain and outcome use different units, report both with the conversion assumptions. Avoid ratios when the gain is zero or unmeasured.
 
-[Diverging capabilities](divergence.md) · [Optimal governance](optimal.md) · [Contextual fit](contextual-fit.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Concept index](README.md)
+[Diverging capabilities](divergence.md) · [Optimal governance](optimal.md) · [Contextual fit](contextual-fit.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Concept index](README.md)

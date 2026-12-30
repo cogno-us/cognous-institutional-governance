@@ -1,6 +1,6 @@
 # Alvorada concept index
 
-These 239 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 248 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
 
 Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
 
@@ -65,6 +65,14 @@ Choose a question below. Each entry explains one idea and suggests a way to test
 [Effective Normative Participation](effective-normative-participation.md) · [Pooled Governance Capacity](pooled-governance-capacity.md)
 
 [Dependence Redistribution](dependence-redistribution.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md)
+
+## Can people evaluate advice and retain what they learn?
+
+[Evaluation Sovereignty](evaluation-sovereignty.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Initial Competence Threshold](initial-competence-threshold.md)
+
+[Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) · [Epistemic Capital Durability](epistemic-capital-durability.md)
+
+[Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md)
 
 ## Who can sustain control as access expands?
 

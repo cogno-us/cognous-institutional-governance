@@ -176,6 +176,27 @@ Use matched disputes across groups and test a local error and a false alarm. Inc
 
 [Policy context — Bridgetown Call, November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
 
+## Optional module for evaluation and competence
+
+Use when outcomes depend on selecting advice or retaining expertise. Record initial competence on an unaided task before exposure. Compare equivalent groups and maintain separate estimates for assignment, use and implementation. Specify the support package, attrition and uncertainty. A subgroup difference alone cannot establish a competence threshold.
+
+| Layer | Indicator | Proposed measure |
+|---|---|---|
+| Admissibility | Evaluation sovereignty | Material claims independently testable on locally specified tasks divided by claims requiring local review. |
+| Admissibility | Initial competence sufficiency | Operators demonstrating required judgment before delegation divided by those assigned. Provide guided routes and reassessment. |
+| Admissibility | Contributor obligation continuity | Applicable obligations demonstrably fulfilled across sampled transformations divided by those due. Flag violations separately. |
+| Operational effectiveness | Evaluation-to-action conversion | Material findings receiving a warranted response by deadline divided by those independently judged to require one. Verify outcomes separately. |
+| Operational effectiveness | Recommendation selection quality | Report acceptance of sound advice, rejection of unsuitable advice and justified deferral on ambiguous items against independent classifications. |
+| Operational effectiveness | Differential augmentation | Estimate assisted versus comparison outcomes within prespecified baseline groups. Report the between-group difference with uncertainty. |
+| Dynamic sustainability | Independent learning retention | Change from baseline on delayed unfamiliar unaided tasks relative to a comparable group. Report loss to follow-up. |
+| Dynamic sustainability | Epistemic asset reuse | Assets revalidated and usable after supplier change divided by assets proposed for reuse. Include migration and maintenance costs. |
+| Dynamic sustainability | Competence retention | Qualified entrants still exercising the relevant skill at a specified date divided by the original qualified cohort. |
+| Dynamic sustainability | Oversight expertise availability | Critical reviews with conflict-free specialists available in time divided by reviews due, including simultaneous requests. |
+| Evidence confidence | Semantic coverage adequacy | Independently specified decisive distinctions represented accurately in the corpus divided by those sampled. Report missing critical exceptions. |
+| Evidence confidence | Evidence-generation capacity | Material interventions with credible baseline, comparison and outcome follow-up divided by those due for assessment. Record residual confounding. |
+
+[Research context — UN Scientific Panel on AI, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
+
 ## Reporting and validation
 
 Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.
