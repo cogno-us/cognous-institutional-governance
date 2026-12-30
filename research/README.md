@@ -12,6 +12,8 @@ Alvorada is effective or grants institutional authority.
 
 ## Alvorada running analysis
 
+Choose a [governance instrument](instruments/README.md) for a specific AI decision or follow the [worked payment example](instruments/example.md).
+
 Trace [sources, concepts and cases](lineage/README.md) through the [analysis timeline](lineage/timeline.md).
 
 Browse the [Alvorada bibliography](bibliography/README.md) for [reviewed work](bibliography/studies.md), [studies awaiting analysis](bibliography/pending.md) and [case sources](bibliography/cases.md).
