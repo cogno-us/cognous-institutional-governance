@@ -17,7 +17,7 @@ AS-0015,Analyzed,C13,,collective-failure-under-local-compliance collective-resou
 AS-0016,Analyzed,,actionable-disclosure-coverage compositional-degradation-of-disclosure disclosure-authority disclosure-fidelity,,When agents omit material deviations,AR-005
 AS-0017,Analyzed,,aggregation-blindness authority-recoverability closed-loop-exposure effective-handoff handoff,,Who controls AI research?,AR-006
 AS-0018,Analyzed,,decision-comprehension,,Who controls AI research?,AR-006
-AS-0019,Analyzed,,,,,
+AS-0019,Analyzed,,,agenda decision-comprehension,,
 AS-0020,Analyzed,C19,independence recursion,,Can evaluation keep pace with AI research?,AR-008
 AS-0021,Analyzed,,asymmetry evaluation-frontier-exhaustion gradient,,Can evaluation keep pace with AI research?,AR-008
 AS-0022,Analyzed,C28,intervention-amplification pacing recursion,,Can correction improve as research accelerates?,AR-014
@@ -48,8 +48,8 @@ AS-0046,Analyzed,C37 C38,assurance-substitutability authority-attribution autono
 AS-0047,Analyzed,C28 C30 C36 C39,assurance-dependency-propagation contested-governability control-retention-horizon evaluation-monoculture evaluator-access-independence governance-commitment-drift intervention-compellability precursor-signal-governability protected-epistemic-escalation,contested-governability evaluator-access-independence,What happens when a developer disputes a finding?,AR-027
 AS-0048,Analyzed,C34 C35 C36 C37 C39 C40,assurance-portability control-responsibility-alignment dependence-redistribution effective-normative-participation governance-capacity-inequality minimum-viable-governance-capacity pooled-governance-capacity procurement-as-authority-allocation,assurance-portability minimum-viable-governance-capacity,Who can exercise a shared right?,AR-028
 AS-0049,Analyzed,C40 C42,epistemic-capital-durability evaluation-sovereignty evidence-generation-capacity governance-mediated-augmentation initial-competence-threshold institutional-competence-allocation knowledge-contribution-governance recommendation-selection-capacity semantic-coverage-adequacy,,Who can select and evaluate advice?,AR-029
-AS-0050,Targeted review,,,,,
-AS-0051,Targeted review,,,,,
+AS-0050,Targeted review,,,contextual-fit,,
+AS-0051,Targeted review,,,independence,,
 AS-0052,Analyzed,,capability-conversion-efficiency countervailing-intelligence epistemic-stewardship understanding-gradient,,Who benefits when discovery accelerates?,AR-015
 AS-0053,Analyzed,,corrective-friction-asymmetry,,What evidence warrants continued delegation?,AR-018
 AS-0054,Analyzed,C32,apprenticeship assistance-withdrawal-test,assistance-withdrawal-test endogenous-governance-capacity,How does deployment change the ability to govern? | What would change the analysis,AR-001 AR-004 AR-020
