@@ -17,7 +17,7 @@ AS-0015,Analyzed,C13,,collective-failure-under-local-compliance collective-resou
 AS-0016,Analyzed,,actionable-disclosure-coverage compositional-degradation-of-disclosure disclosure-authority disclosure-fidelity,,When agents omit material deviations,AR-005,actionable-disclosure-coverage compositional-degradation-of-disclosure disclosure-authority disclosure-fidelity
 AS-0017,Analyzed,,aggregation-blindness authority-recoverability closed-loop-exposure effective-handoff handoff,,Who controls AI research?,AR-006,aggregation-blindness authority-recoverability closed-loop-exposure effective-handoff handoff
 AS-0018,Analyzed,,decision-comprehension,,Who controls AI research?,AR-006,closed-loop-exposure decision-comprehension
-AS-0019,Analyzed,,,agenda decision-comprehension,,,agenda influence
+AS-0019,Analyzed,,,agenda decision-comprehension,,,agenda correlation influence
 AS-0020,Analyzed,C19,independence recursion,,Can evaluation keep pace with AI research?,AR-008,endogenous-loss-of-intervention-capacity governance-measurement-recursion
 AS-0021,Analyzed,,asymmetry evaluation-frontier-exhaustion gradient,,Can evaluation keep pace with AI research?,AR-008,endogenous-loss-of-intervention-capacity evaluation-frontier-exhaustion governance-measurement-recursion
 AS-0022,Analyzed,C28,intervention-amplification pacing recursion,,Can correction improve as research accelerates?,AR-014,asymmetric-recursive-development intervention-amplification
@@ -144,7 +144,7 @@ AS-0142,Awaiting analysis,,,,,,
 AS-0143,Awaiting analysis,,,,What would change the analysis,AR-001 AR-004,apprenticeship
 AS-0144,Awaiting analysis,,,,,,
 AS-0145,Awaiting analysis,,,,,,
-AS-0146,Awaiting analysis,,,,,,
+AS-0146,Awaiting analysis,,,,,,collective
 AS-0147,Awaiting analysis,,,,,,
 AS-0148,Awaiting analysis,,,,,,
 AS-0149,Awaiting analysis,,,,,,
@@ -200,7 +200,7 @@ AS-0198,Listed,,,,,,
 AS-0199,Listed,,,,,,consent
 AS-0200,Listed,,,,,,
 AS-0201,Listed,,,,,,
-AS-0202,Listed,,,,,,
+AS-0202,Listed,,,,,,placement
 AS-0203,Listed,,,,,,semantic-compression-versus-collapse
 AS-0204,Listed,,,,,,
 AS-0205,Listed,,,,,,
@@ -244,7 +244,7 @@ AS-0242,Listed,,,,,,
 AS-0243,Listed,,,,,,
 AS-0244,Listed,,,,,,
 AS-0245,Listed,,,,,,
-AS-0246,Listed,,,,,,
+AS-0246,Listed,,,,,,stability
 AS-0247,Listed,,,,,,
 AS-0248,Listed,,,,,,
 AS-0249,Listed,,,,,,
@@ -278,9 +278,9 @@ AS-0276,Listed,,,,,,
 AS-0277,Listed,,,,,,
 AS-0278,Listed,,,,,,
 AS-0279,Listed,,,,,,
-AS-0280,Listed,,,,,,
+AS-0280,Listed,,,,,,uncertainty
 AS-0281,Listed,,,,,,
-AS-0282,Listed,,,,,,insurance
+AS-0282,Listed,,,,,,correlation insurance
 AS-0283,Listed,,,,,,
 AS-0284,Listed,,,,,,
 AS-0285,Listed,,,,,,
