@@ -4,7 +4,7 @@ Use this index to follow an external work into a case, see how a concept is appl
 
 | Starting point | Where to look |
 |---|---|
-| Where did the concept come from? | [Origin assessments](provenance.csv) · [How to read them](#concept-origins) |
+| Where did the concept come from? | [Consolidated assessment](assessment.md) · [Origin assessments](provenance.csv) · [How to read them](#concept-origins) |
 | What changed and why? | [Analysis timeline](timeline.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md) |
 | What does a case tell us? | [42 case applications](applications.md) · [Case evidence](../bibliography/cases.md) |
 | Which work underlies a concept? | [Concept index with citations and revisions](concepts.csv) · [Definitions](../concepts/README.md) |
@@ -14,13 +14,13 @@ Use this index to follow an external work into a case, see how a concept is appl
 
 ## Concept origins
 
-The [provenance register](provenance.csv) covers the 79 concepts that initially lacked both a direct citation and an explicit interpretive link. The other 177 have no origin verdict in this pass. A blank classification means unassessed. An unresolved classification means the evidence was examined and did not settle the question.
+The [consolidated assessment](assessment.md) covers all 256 concepts in the December 2026 snapshot. The [provenance register](provenance.csv) gives the classification, confidence, formative works and reasoning for each. A future blank means unassessed. An unresolved entry means the evidence was examined and did not settle the question.
 
-| Classification | Count in the first assessment | Basis |
+| Classification | December snapshot | Basis |
 |---|---:|---|
-| Alvorada formulation | 20 | The record shows the project developing or explicitly defining the distinctive argument, instrument or measure. |
-| Research-derived | 15 | An identifiable external work supplied the central idea or observation from which the concept was drawn. This includes incident evidence and commentary. |
-| Synthesis | 31 | The formulation combines an earlier argument with outside evidence or adapts an established principle to a specific governance problem. |
+| Alvorada formulation | 30 | The record shows the project developing or explicitly defining the distinctive argument, instrument or measure. |
+| Research-derived | 83 | An identifiable external work supplied the central idea or observation from which the concept was drawn. This includes incident evidence and commentary. |
+| Synthesis | 130 | The formulation combines an earlier argument with outside evidence or adapts an established principle to a specific governance problem. |
 | Unresolved | 13 | Related language or examples survive, but the transition to the present definition is missing or ambiguous. |
 
 These judgments concern the development of a particular formulation. They establish neither scholarly priority nor individual authorship. High confidence indicates an explicit formulation or attribution. Moderate confidence indicates a reconstruction across related passages. Limited evidence leaves the origin open. A publication can motivate a hypothesis without validating it.
