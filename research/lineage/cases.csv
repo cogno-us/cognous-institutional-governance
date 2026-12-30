@@ -1,0 +1,43 @@
+case,bibliography,cited_in_case,concept_links,applied_concepts,comparison_lens,analysis_sections,focused_changes
+C01,AS-0060 AS-0061,AS-0060,,authority contextual-fit,contextual-validity-of-evaluation,,
+C02,AS-0062,,,contextual-validity-of-evaluation coverage,contextual-validity-of-evaluation,,
+C03,AS-0063,,,closure consequence-bearing-asymmetry,consequence-bearing-asymmetry,,
+C04,AS-0064,,,authority trust-scope-creep,consequence-bearing-asymmetry,,
+C05,AS-0065,,,procurement-as-authority-allocation succession,authority-attribution,,
+C06,AS-0066,,,control-plane-independence reversibility,authority-attribution,,
+C07,AS-0067,,,disclosure-authority source,contextual-validity-of-evaluation,,
+C08,AS-0068,,,assurance-portability contextual-validity-of-evaluation,contextual-validity-of-evaluation,,
+C09,AS-0069,,,source verification-debt,contextual-validity-of-evaluation,,
+C10,AS-0070,AS-0070,,decision-level-discoverability substitution,consequence-bearing-asymmetry,,
+C11,AS-0071 AS-0072,AS-0071 AS-0072,,authority-attribution timing,authority-attribution,,
+C12,AS-0027,AS-0027,,agenda instruction-authority-conflation,authority-attribution,What warrants restarting a collective activity?,
+C13,AS-0015 AS-0073,AS-0015 AS-0073,,collective-failure-under-local-compliance collective-resource-exhaustion correlated-verification delegation-continuity endogenous-governance governance-debt revocation-propagation unauthorized-rule-formation,authority-attribution,How agent teams make and retire rules,AR-032
+C14,AS-0074 AS-0075 AS-0076,AS-0074 AS-0075 AS-0076,,authority constitutive-participation,contested-governability,,
+C15,AS-0077 AS-0078,AS-0077 AS-0078,,independence substitution,contextual-validity-of-evaluation,,
+C16,AS-0079 AS-0080 AS-0081,AS-0079 AS-0080 AS-0081,,source specification-discretion,source,,
+C17,AS-0082,AS-0082,,custody oversight-evidence-integrity,source,What warrants restarting a collective activity?,
+C18,AS-0082,AS-0082,,corrective-information-bottleneck coverage,source,What warrants restarting a collective activity?,
+C19,AS-0020 AS-0083 AS-0084 AS-0085 AS-0086 AS-0087,AS-0020 AS-0083 AS-0084 AS-0085 AS-0086 AS-0087,,access contested-governability,contested-governability,,
+C20,AS-0088 AS-0089,AS-0088 AS-0089,,infrastructure-recursion verification,source,,
+C21,AS-0034,AS-0034,,bottleneck-displacement verification,source,,
+C22,AS-0035,AS-0035,,abstraction capital,source,,
+C23,AS-0090 AS-0091 AS-0092 AS-0093,AS-0090 AS-0091 AS-0092 AS-0093,,closure composition,consequence-bearing-asymmetry,,
+C24,AS-0094 AS-0095 AS-0096 AS-0097,AS-0094 AS-0095 AS-0096 AS-0097,,corrective-attention-allocation independence,consequence-bearing-asymmetry,,AR-002
+C25,AS-0098 AS-0099,AS-0098 AS-0099,,aggregation-blindness composition,consequence-bearing-asymmetry,,AR-002
+C26,AS-0100 AS-0101,AS-0100 AS-0101,,correlated-verification source,contextual-validity-of-evaluation,,AR-002
+C27,AS-0102,AS-0102,,assurance-expiration custody,contextual-validity-of-evaluation,,AR-002
+C28,AS-0022 AS-0023 AS-0024 AS-0047 AS-0103 AS-0104 AS-0105,AS-0022 AS-0023 AS-0024 AS-0047 AS-0103 AS-0104 AS-0105,,capability-overhang control-displacement,contested-governability,,AR-009 AR-010 AR-014
+C29,AS-0024 AS-0025,AS-0024 AS-0025,,alignment-and-governability intervention-induced-opacity,contested-governability,What warrants restarting a collective activity?,AR-010
+C30,AS-0026 AS-0047,AS-0026 AS-0047,,corrective-information-bottleneck governance-signal-attrition,source,How does deployment change the ability to govern? | What evidence warrants continued delegation? | What warrants restarting a collective activity?,AR-011
+C31,AS-0027 AS-0028 AS-0029 AS-0030 AS-0031,AS-0027 AS-0028 AS-0029 AS-0030 AS-0031,,emergent-collective-organization instruction-authority-conflation,authority-attribution,How does deployment change the ability to govern? | What evidence warrants continued delegation? | What limits the scale of organized intelligence? | What warrants restarting a collective activity?,AR-012 AR-016
+C32,AS-0054 AS-0058 AS-0106,AS-0054 AS-0058 AS-0106,assistance-withdrawal-test,assistance-withdrawal-test endogenous-governance-capacity,governance-mediated-augmentation,How does deployment change the ability to govern?,AR-020
+C33,AS-0036 AS-0041 AS-0107 AS-0108 AS-0109,AS-0036 AS-0041 AS-0107 AS-0108 AS-0109,,emergent-governance-perimeter remediation-reauthorization-gap,authority-attribution,What warrants restarting a collective activity?,AR-021
+C34,AS-0043 AS-0048 AS-0055 AS-0056,AS-0048 AS-0055 AS-0056,,bottleneck-displacement contextual-fit,governance-mediated-augmentation,,AR-023
+C35,AS-0044 AS-0048 AS-0057,AS-0048 AS-0057,,accuracy-coverage-trade-off coverage,governance-mediated-augmentation,,AR-024
+C36,AS-0045 AS-0047 AS-0048 AS-0110 AS-0111 AS-0112 AS-0113 AS-0114,AS-0047 AS-0048 AS-0110 AS-0111 AS-0112 AS-0113,,cross-jurisdictional-correction reciprocal-verifiability,contested-governability,,AR-025
+C37,AS-0046 AS-0048,AS-0046 AS-0048,,authority-attribution termination-propagation,authority-attribution,,AR-026
+C38,AS-0046,AS-0046,,authority-attribution epistemic-concentration-risk,governance-mediated-augmentation,,AR-026
+C39,AS-0047 AS-0048 AS-0115 AS-0116,AS-0047 AS-0048 AS-0115,,contested-governability evaluator-access-independence,contested-governability,,AR-027
+C40,AS-0048 AS-0049 AS-0117,AS-0048 AS-0049 AS-0117,,assurance-portability minimum-viable-governance-capacity,contested-governability,,AR-028
+C41,AS-0058,AS-0058,,contextual-fit governance-mediated-augmentation,governance-mediated-augmentation,,AR-029
+C42,AS-0049 AS-0059 AS-0118,AS-0049 AS-0059 AS-0118,,initial-competence-threshold recommendation-selection-capacity,governance-mediated-augmentation,,AR-029
