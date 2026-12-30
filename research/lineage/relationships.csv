@@ -908,6 +908,7 @@ AS-0017,informed_formulation,handoff
 AS-0018,informed_formulation,closed-loop-exposure
 AS-0018,informed_formulation,decision-comprehension
 AS-0019,informed_formulation,agenda
+AS-0019,informed_formulation,correlation
 AS-0019,informed_formulation,influence
 AS-0019,interpreted_through,agenda
 AS-0019,interpreted_through,decision-comprehension
@@ -1195,6 +1196,7 @@ AS-0132,informed_formulation,commons
 AS-0132,informed_formulation,coupling
 AS-0132,informed_formulation,oscillation
 AS-0143,informed_formulation,apprenticeship
+AS-0146,informed_formulation,collective
 AS-0159,informed_formulation,incident-visibility-bias
 AS-0161,informed_formulation,evidence-availability-asymmetry
 AS-0161,informed_formulation,governance-implementation-depth
@@ -1216,8 +1218,10 @@ AS-0190,informed_formulation,pacing
 AS-0190,informed_formulation,recursion
 AS-0190,informed_formulation,recursive-governance-improvement
 AS-0199,informed_formulation,consent
+AS-0202,informed_formulation,placement
 AS-0203,informed_formulation,semantic-compression-versus-collapse
 AS-0215,informed_formulation,disclosure
+AS-0246,informed_formulation,stability
 AS-0250,informed_formulation,source
 AS-0250,interpreted_through,source
 AS-0252,informed_formulation,endogenous-loss-of-intervention-capacity
@@ -1232,6 +1236,8 @@ AS-0258,interpreted_through,planning-horizon-divergence
 AS-0258,interpreted_through,specification-discretion
 AS-0266,informed_formulation,debt
 AS-0266,informed_formulation,regeneration
+AS-0280,informed_formulation,uncertainty
+AS-0282,informed_formulation,correlation
 AS-0282,informed_formulation,insurance
 AS-0294,informed_formulation,succession
 AS-0298,informed_formulation,mercantilism
