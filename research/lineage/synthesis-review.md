@@ -8,20 +8,39 @@ The practical contribution of verification debt is an accounting rule. The more 
 
 Each entry received one primary classification based on its existing definition, practical check and development record. When an example illustrates an established point, classify the point. When the entry specifies an implementable diagnostic, credit that procedure. Reserve S4 for a relationship between mechanisms and S5 for a causal extension with a discriminating prediction. A proposed experiment below is a way to test the interpretation, not evidence that the experiment has been run.
 
-All 39 initial S4 and nine initial S5 entries have now received targeted literature comparisons. The remaining 88 entries began at S1–S3 and received no individual priority assessment. The review used 89 distinct works in 110 comparisons. Each comparison assesses overlap. Only historical evidence can establish influence.
+All entries that began at S3, S4 or S5 have received a targeted comparison. The 34 entries that began at S1 or S2 remain first readings. The 102 reviewed entries draw on 171 distinct works through 262 comparison links. The comparison records overlap, independently of historical influence.
 
 | Initial level | To S2 | To S3 | To S4 | To S5 |
 |---|---:|---:|---:|---:|
+| S3 (54) | 13 | 41 | 0 | 0 |
 | S4 (39) | 3 | 24 | 12 | 0 |
 | S5 (9) | 1 | 1 | 3 | 4 |
 
-The final 35 comparisons retained ten integrations and identified 22 operational tests and three applications. The 15 current S4 entries include 12 that began at S4 and three that began at S5. All four S5 entries remain untested hypotheses. Practical value requires a separate judgment.
+The 66 current S3 entries include 41 retained operationalizations and 25 reclassified integrations or hypotheses. Related checks may belong in one instrument. The count does not establish 66 independent inventions or validated controls.
+
+**Operational comparisons** · [Reporting and remedies](s3-review-1.md) · [Delegation and recovery](s3-review-2.md) · [Assurance and evidence](s3-review-3.md) · [Independent evaluation](s3-review-4.md) · [Capacity and continuity](s3-review-5.md) · [Learning and judgment](s3-review-6.md)
+
+## What the 54 operational comparisons changed
+
+Each review compared the entry’s procedure with work on the same decision problem. The searches included agent benchmarks, assurance engineering, human factors, audit sampling, institutional oversight and service continuity. The round used 106 works, including 70 new records. Comparisons draw on available papers, abstracts, excerpts and institutional guidance. They include preprints and contemporary parallels. Historical guidance is used as precedent. No live control was tested.
+
+**Retain S3** when an existing Alvorada entry specifies a consequential comparison, denominator, failure condition or decision boundary beyond the closest precedent examined. Writing a proposed falsification test during this review cannot itself qualify an entry for S3.
+
+**Use S2** when an established procedure is transferred to AI or organized into a usable checklist without a materially different diagnostic. The original reasoning remains in the register. An S2 check can be essential in practice.
+
+**Influence before approval** moved to S2 because the underlying experiment already varied agent preferences, observed earlier preferences and compared analysts’ reasons. The stage map remains useful for choosing where to repeat that design.
+
+**Compositional degradation of disclosure** retains S3 for separating opportunity count from the effect of combination. Yang and colleagues already made the standalone versus combined comparison. More workflows with an omission can arise from more chances to omit something, even at a constant per-deviation rate.
+
+**Governability ceiling** retains S3 for requiring rights, correct decisions and timely remedies to hold at the same tested load for each group. A queue may remain stable while the remedy deadline fails for a small group. That is the first check to run before using a throughput figure to authorize expansion.
+
+## Earlier S4 and S5 comparisons
 
 [Authority and oversight](s4-review-1.md) · [Dependence and institutional power](s4-review-2.md) · [Skills and judgment](s4-review-3.md) · [Capacity and incentives](s4-review-4.md)
 
-The first comparison covered nine potential theoretical extensions and four integrations. The second covered every remaining initial S4. The same standard applied in both rounds. Where a prior work already connects the mechanisms, an executable check can still warrant S3. A transfer to another setting without an added diagnostic warrants S2. S4 requires an identifiable connection that the comparators leave open.
+The first comparison covered nine potential theoretical extensions and four integrations. The second covered every remaining initial S4. The same standard applied in both earlier rounds. Where a prior work already connects the mechanisms, an executable check can still warrant S3. A transfer to another setting without an added diagnostic warrants S2. S4 requires an identifiable connection that the comparators leave open.
 
-## Findings from the remaining 35
+## Findings from the 35 additional S4 comparisons
 
 **Corrective friction** offers a practical experiment. An organization that requires reviewers to supply a complete replacement may never learn how many reviewers saw an error. Record recognition independently of the remedy to distinguish silent detection from agreement.
 
