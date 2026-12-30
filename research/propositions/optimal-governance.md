@@ -41,6 +41,14 @@ Develop three conditional claims within the existing framework. Use the [study c
 
 Keep the existing foundations and hypotheses. Endogenous rulemaking becomes an oversight-of-the-overseer problem only when rule makers can also frustrate independent challenge or correction. The simulations alone establish neither that condition nor an optimal number of rules.
 
+## When a forecast acquires decision authority
+
+In the section on delegation, distinguish the power to estimate an outcome from the power to determine what follows. Use [prediction as a de facto decision](../concepts/substitution.md#prediction-as-a-de-facto-decision) to show how a workflow can transfer the second power without formally delegating it. Even a perfectly calibrated forecast for a population leaves the institution responsible for the rule applied to an individual.
+
+Compare [NarxCare](../ALVORADA_AUTHORITY_CASES.md#c43) and [UnitedHealthcare](../ALVORADA_AUTHORITY_CASES.md#c10) as illustrations of evidentiary limits. A cited report and a disputed allegation of reliance carry different weight. Neither case establishes how frequently substitution occurs.
+
+**Design implication.** Compare default acceptance with an independent first judgment followed by disclosure of the forecast. Hold workload, available evidence and deadlines constant. Require a usable route for warranted exceptions in both designs. Track correct timely departures, unwarranted overrides, delay, burden on affected people and verified restoration after error. If independent review adds delay without protecting justified departures, reconsider the added step. Preserve the right to challenge regardless of which design performs better.
+
 ## Claims to withhold
 
 The incident sample cannot establish a historical law of decline. A favorable assisted score cannot establish learning. A formal mandate cannot establish an effective remedy. The case register cannot supply a prevalence estimate, and the proposed Index has no validated universal cutoff. Preserve these limits even when an illustrative case fits the argument closely.
