@@ -742,6 +742,14 @@ Separate weak judgment at entry, deterioration after delegation and an inability
 4. **Evaluate the complete intervention.** Specify staffing, training, equipment, workflow and comparison service. Retest when any essential element disappears.
 5. **Keep governance open to correction.** Budget for independent outcome measurement, subgroup analysis and delayed follow-up. Name the finding that would change the decision and who can implement that change.
 
+## When a prediction becomes a de facto decision
+
+A forecast estimates what is likely. Someone must still decide which consequences should follow. [Authority substitution](concepts/substitution.md#prediction-as-a-de-facto-decision) can occur in the design of the review process. If accepting a projected end date is automatic and challenging it takes longer than the remaining coverage period, the schedule can settle the decision before a reviewer does.
+
+[Dhruv Khullar’s account](https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction) illustrates two different evidentiary limits. In [C43, NarxCare](ALVORADA_AUTHORITY_CASES.md#c43), the practice’s letter identifies the report. It leaves open whether a correction could have changed the decision. In [C10, UnitedHealthcare](ALVORADA_AUTHORITY_CASES.md#c10), whether the forecast determined coverage is itself disputed. Reconstruct exposure, reliance and effective control separately. A high agreement rate can also arise when independent reviewers and the model see the same persuasive facts.
+
+Combine [G1](instruments/G1.md) and [G5](instruments/G5.md). Identify who authorized the link between score and action. For cases independently judged to warrant departure, measure how many departures took effect before the deadline, including those never escalated. Record missing evidence separately. Compare with cases where following the forecast was warranted to detect needless reversals. A later successful appeal counts as repair, never as timely exercise of the original choice.
+
 ## Cross-case comparisons
 
 The examples below include rulings, regulatory allegations, vendor accounts, technical demonstrations and proposed changes in policy. They illustrate distinct mechanisms. They cannot establish how frequently any mechanism occurs or whether a particular intervention would have prevented a loss.
