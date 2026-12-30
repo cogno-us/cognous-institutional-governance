@@ -1,5 +1,5 @@
 source_id,review,cases,citing_concepts,interpretive_concepts,analysis_sections,citation_added,informed_formulation,compared_concepts,challenged_concepts
-AS-0001,Targeted review,,,closure control,,,,bounded composition coverage instruments,
+AS-0001,Targeted review,,,closure control,,,,bounded composition coverage instruments,remediation-reauthorization-gap
 AS-0002,Targeted review,,,assurance-expiration contextual-validity-of-evaluation,,,,,
 AS-0003,Targeted review,,,agency rights,,,,,
 AS-0004,Targeted review,,,procurement-as-authority-allocation,,,,,
@@ -20,7 +20,7 @@ AS-0018,Analyzed,,decision-comprehension,,Who controls AI research?,AR-006,close
 AS-0019,Analyzed,,,agenda decision-comprehension,,,agenda correlation influence,,
 AS-0020,Analyzed,C19,independence recursion,,Can evaluation keep pace with AI research?,AR-008,endogenous-loss-of-intervention-capacity governance-measurement-recursion,,
 AS-0021,Analyzed,,asymmetry evaluation-frontier-exhaustion gradient,,Can evaluation keep pace with AI research?,AR-008,endogenous-loss-of-intervention-capacity evaluation-frontier-exhaustion governance-measurement-recursion,,
-AS-0022,Analyzed,C28,intervention-amplification pacing recursion,,Can correction improve as research accelerates?,AR-014,asymmetric-recursive-development intervention-amplification,,intervention-amplification
+AS-0022,Analyzed,C28,intervention-amplification pacing recursion,,Can correction improve as research accelerates?,AR-014,asymmetric-recursive-development intervention-amplification,,intervention-amplification recursion
 AS-0023,Analyzed,C28,derivative-knowledge-governability,capability-overhang control-displacement,What does a research pause change?,AR-009,control-displacement derivative-knowledge-governability intervention-effectiveness-gap,,intervention-amplification
 AS-0024,Analyzed,C28 C29,evidentiary-endogeneity intervention-induced-opacity normative-transfer-limits recursive-behavioral-inheritance,alignment-and-governability intervention-induced-opacity,What does better behavior establish?,AR-010,alignment-and-governability evidentiary-endogeneity intervention-induced-opacity normative-transfer-limits recursive-behavioral-inheritance,,
 AS-0025,Analyzed,C29,evaluation-awareness-asymmetry,,What does better behavior establish?,AR-010,evaluation-awareness-asymmetry,,
@@ -36,7 +36,7 @@ AS-0034,Analyzed,C21,,bottleneck-displacement verification,Cross-case comparison
 AS-0035,Analyzed,C22,,abstraction capital,Cross-case comparisons,AR-004,migration proof,,
 AS-0036,Analyzed,C33,investigative-dependence,emergent-governance-perimeter remediation-reauthorization-gap,What warrants restarting a collective activity?,AR-021,investigative-dependence,,
 AS-0037,Analyzed,,corrective-friction-asymmetry evaluation-deployment-gap evidence-dilemma observability-as-a-condition-of-delegation residual-exposure-growth safeguard-failure-correlation,,What evidence warrants continued delegation?,AR-018,corrective-friction-asymmetry evaluation-deployment-gap evidence-dilemma observability-as-a-condition-of-delegation residual-exposure-growth safeguard-failure-correlation,,
-AS-0038,Analyzed,,assurance-expiration epistemic-exposure-divergence governability-measurement-asymmetry governance-conversion-efficiency incident-visibility-bias recursive-regulatory-dependence verification-debt,,Can governance gains be measured?,AR-019,assurance-expiration epistemic-exposure-divergence governability-measurement-asymmetry governance-conversion-efficiency incident-visibility-bias recursive-regulatory-dependence verification-debt,,
+AS-0038,Analyzed,,assurance-expiration epistemic-exposure-divergence governability-measurement-asymmetry governance-conversion-efficiency incident-visibility-bias recursive-regulatory-dependence verification-debt,,Can governance gains be measured?,AR-019,assurance-expiration epistemic-exposure-divergence governability-measurement-asymmetry governance-conversion-efficiency incident-visibility-bias recursive-regulatory-dependence verification-debt,,governability-measurement-asymmetry
 AS-0039,Analyzed,,,,Can governance gains be measured?,AR-019,,,
 AS-0040,Analyzed,,access-sovereignty-divergence assistance-withdrawal-test assurance-affordability-gap corrective-attention-allocation endogenous-governance-capacity governance-transmission-mechanism population-specific-assurance synthetic-consensus,,How does deployment change the ability to govern?,AR-020,access-sovereignty-divergence assistance-withdrawal-test assurance-affordability-gap corrective-attention-allocation endogenous-governance-capacity governance-transmission-mechanism population-specific-assurance synthetic-consensus,,
 AS-0041,Analyzed,C33,accomplishment-evidence-divergence collective-epistemic-lock-in emergent-governance-perimeter environmental-persistence-of-agency horizontal-authority-substitution objective-persistence-under-remediation oversight-evidence-integrity remediation-reauthorization-gap,,What warrants restarting a collective activity?,AR-021,accomplishment-evidence-divergence collective-epistemic-lock-in emergent-governance-perimeter environmental-persistence-of-agency horizontal-authority-substitution investigative-dependence objective-persistence-under-remediation oversight-evidence-integrity remediation-reauthorization-gap,,
@@ -117,37 +117,37 @@ AS-0115,Case evidence,C39,,,What happens when a developer disputes a finding?,AR
 AS-0116,Case evidence,C39,,,What happens when a developer disputes a finding?,AR-027,governance-commitment-drift,,
 AS-0117,Case evidence,C40,,,Who can exercise a shared right?,AR-028,,,
 AS-0118,Case evidence,C42,,,,,,,
-AS-0119,Awaiting analysis,,,,,,,asymmetry cost dependence ratchet recovery,
+AS-0119,Awaiting analysis,,,,,,,asymmetry cost dependence ratchet recovery,epistemic-exposure-divergence risk
 AS-0120,Awaiting analysis,,,,,,,,
 AS-0121,Awaiting analysis,,,,,,,,
 AS-0122,Awaiting analysis,,,,,,,,
 AS-0123,Awaiting analysis,,,,,,,,
 AS-0124,Awaiting analysis,,,,,,,,
 AS-0125,Awaiting analysis,,,,,,,,
-AS-0126,Awaiting analysis,,,,,,,,
+AS-0126,Awaiting analysis,,,,,,,,oversight-remedy-divergence
 AS-0127,Awaiting analysis,,,,,,,,effective-handoff
 AS-0128,Awaiting analysis,,,,,,,,
 AS-0129,Awaiting analysis,,,,,,,,
 AS-0130,Awaiting analysis,,,,,,,,
-AS-0131,Awaiting analysis,,,,,,,,
+AS-0131,Awaiting analysis,,,,,,,,emergent-governance-perimeter
 AS-0132,Awaiting analysis,,,,,,commons coupling oscillation,,
 AS-0133,Awaiting analysis,,,,,,,,
 AS-0134,Awaiting analysis,,,,,,,,
-AS-0135,Awaiting analysis,,,,,,,,
+AS-0135,Awaiting analysis,,,,,,,,divergence governance-as-productive-capital migration rebound
 AS-0136,Awaiting analysis,,,,,,,,
 AS-0137,Awaiting analysis,,,,,,,,
 AS-0138,Awaiting analysis,,,,,,,,
 AS-0139,Awaiting analysis,,,,,,,,
 AS-0140,Awaiting analysis,,,,,,,,
 AS-0141,Awaiting analysis,,,,,,,,
-AS-0142,Awaiting analysis,,,,,,,,
+AS-0142,Awaiting analysis,,,,,,,,alignment-and-governability
 AS-0143,Awaiting analysis,,,,What would change the analysis,AR-001 AR-004,apprenticeship,,endogenous-governance-capacity
 AS-0144,Awaiting analysis,,,,,,,,
 AS-0145,Awaiting analysis,,,,,,,,
-AS-0146,Awaiting analysis,,,,,,collective,,
-AS-0147,Awaiting analysis,,,,,,,delegation substitution,effective-handoff
+AS-0146,Awaiting analysis,,,,,,collective,,collective
+AS-0147,Awaiting analysis,,,,,,,delegation substitution,authority effective-handoff
 AS-0148,Awaiting analysis,,,,,,,friction ratchet,endogenous-governance-capacity
-AS-0149,Awaiting analysis,,,,,,,,
+AS-0149,Awaiting analysis,,,,,,,,collective-competence-externality developmental-ladder-erosion
 AS-0150,Awaiting analysis,,,,,,,,
 AS-0151,Awaiting analysis,,,,,,,,
 AS-0152,Awaiting analysis,,,,,,,,
@@ -320,13 +320,13 @@ AS-0318,Literature comparison,,,,,,,dependence,
 AS-0319,Literature comparison,,,,,,,the-index,
 AS-0320,Literature comparison,,,,,,,the-index,
 AS-0321,Literature comparison,,,,,,,capital continuity enlightenment,
-AS-0322,Literature comparison,,,,,,,friction,governance-mediated-augmentation
+AS-0322,Literature comparison,,,,,,,friction,consent corrective-friction-asymmetry governance-mediated-augmentation
 AS-0323,Literature comparison,,,,,,,s43,
 AS-0324,Literature comparison,,,,,,,abstraction,
 AS-0325,Literature comparison,,,,,,,preservation s43,
 AS-0326,Literature comparison,,,,,,,gradient,
 AS-0327,Literature comparison,,,,,,,orders,
-AS-0328,Literature comparison,,,,,,,bounded,
+AS-0328,Literature comparison,,,,,,,bounded,privilege
 AS-0329,Literature comparison,,,,,,,inquiry,
 AS-0330,Literature comparison,,,,,,,bindingness,
 AS-0331,Literature comparison,,,,,,,paradox,
@@ -334,7 +334,7 @@ AS-0332,Literature comparison,,,,,,,loops understanding,recursive-governance-imp
 AS-0333,Literature comparison,,,,,,,record,
 AS-0334,Literature comparison,,,,,,,abstraction,
 AS-0335,Literature comparison,,,,,,,timing,
-AS-0336,Literature comparison,,,,,,,instruments,
+AS-0336,Literature comparison,,,,,,,instruments,remediation-reauthorization-gap
 AS-0337,Literature comparison,,,,,,,governance-demand-elasticity,
 AS-0338,Literature comparison,,,,,,,incentives optimal,
 AS-0339,Literature comparison,,,,,,,asymmetry cost,
@@ -350,17 +350,66 @@ AS-0348,Literature comparison,,,,,,,,coordination-governability-divergence
 AS-0349,Literature comparison,,,,,,,,coordination-governability-divergence
 AS-0350,Literature comparison,,,,,,,,displacement
 AS-0351,Literature comparison,,,,,,,,displacement
-AS-0352,Literature comparison,,,,,,,,endogenous-loss-of-intervention-capacity
-AS-0353,Literature comparison,,,,,,,,endogenous-loss-of-intervention-capacity
-AS-0354,Literature comparison,,,,,,,,epistemic-concentration-risk
+AS-0352,Literature comparison,,,,,,,,endogenous-loss-of-intervention-capacity risk
+AS-0353,Literature comparison,,,,,,,,capture endogenous-loss-of-intervention-capacity
+AS-0354,Literature comparison,,,,,,,,epistemic-concentration-risk insurance
 AS-0355,Literature comparison,,,,,,,,epistemic-concentration-risk
 AS-0356,Literature comparison,,,,,,,,prevention
 AS-0357,Literature comparison,,,,,,,,prevention
 AS-0358,Literature comparison,,,,,,,,recursive-governance-improvement
-AS-0359,Literature comparison,,,,,,,,recursive-regulatory-dependence
+AS-0359,Literature comparison,,,,,,,,oversight recursive-regulatory-dependence
 AS-0360,Literature comparison,,,,,,,,recursive-regulatory-dependence
 AS-0361,Literature comparison,,,,,,,,selective-institutional-self-restraint
 AS-0362,Literature comparison,,,,,,,,selective-institutional-self-restraint
 AS-0363,Literature comparison,,,,,,,,verification-debt
 AS-0364,Literature comparison,,,,,,,,verification-debt
 AS-0365,Literature comparison,,,,,,,,coordination-governability-divergence
+AS-0366,Literature comparison,,,,,,,,access-sovereignty-divergence dependence-redistribution epistemic-sovereignty infrastructure-mediated-authority intelligence-import-dependence
+AS-0367,Literature comparison,,,,,,,,alignment-and-governability
+AS-0368,Literature comparison,,,,,,,,collective-competence-externality
+AS-0369,Literature comparison,,,,,,,,collective-epistemic-lock-in
+AS-0370,Literature comparison,,,,,,,,collective
+AS-0371,Literature comparison,,,,,,,,capture
+AS-0372,Literature comparison,,,,,,,,dependence-redistribution
+AS-0373,Literature comparison,,,,,,,,developmental-ladder-erosion
+AS-0374,Literature comparison,,,,,,,,distribution
+AS-0375,Literature comparison,,,,,,,,divergence
+AS-0376,Literature comparison,,,,,,,,emergent-governance-perimeter
+AS-0377,Literature comparison,,,,,,,,epistemic-exposure-divergence
+AS-0378,Literature comparison,,,,,,,,epistemic-sovereignty
+AS-0379,Literature comparison,,,,,,,,governance-as-productive-capital
+AS-0380,Literature comparison,,,,,,,,horizontal-authority-substitution
+AS-0381,Literature comparison,,,,,,,,infrastructure-mediated-authority
+AS-0382,Literature comparison,,,,,,,,insurance
+AS-0383,Literature comparison,,,,,,,,access-sovereignty-divergence intelligence-import-dependence
+AS-0384,Literature comparison,,,,,,,,privilege
+AS-0385,Literature comparison,,,,,,,,consent
+AS-0386,Literature comparison,,,,,,,,personality
+AS-0387,Literature comparison,,,,,,,,procurement-as-authority-allocation
+AS-0388,Literature comparison,,,,,,,,recursion
+AS-0389,Literature comparison,,,,,,,,strategic-opacity-externality
+AS-0390,Literature comparison,,,,,,,,oversight
+AS-0391,Literature comparison,,,,,,,,migration
+AS-0392,Literature comparison,,,,,,,,corrective-friction-asymmetry
+AS-0393,Literature comparison,,,,,,,,horizontal-authority-substitution
+AS-0394,Literature comparison,,,,,,,,personality
+AS-0395,Literature comparison,,,,,,,,privilege
+AS-0396,Literature comparison,,,,,,,,oversight-remedy-divergence
+AS-0397,Literature comparison,,,,,,,,collective-epistemic-lock-in
+AS-0398,Literature comparison,,,,,,,,authority
+AS-0399,Literature comparison,,,,,,,,developmental-ladder-erosion
+AS-0400,Literature comparison,,,,,,,,distribution
+AS-0401,Literature comparison,,,,,,,,rebound
+AS-0402,Literature comparison,,,,,,,,correctness migration
+AS-0403,Literature comparison,,,,,,,,oversight
+AS-0404,Literature comparison,,,,,,,,disclosure governability-measurement-asymmetry strategic-opacity-externality
+AS-0405,Literature comparison,,,,,,,,correctness
+AS-0406,Literature comparison,,,,,,,,rebound
+AS-0407,Literature comparison,,,,,,,,disclosure
+AS-0408,Literature comparison,,,,,,,,recursion
+AS-0409,Literature comparison,,,,,,,,procurement-as-authority-allocation
+AS-0410,Literature comparison,,,,,,,,horizontal-authority-substitution
+AS-0411,Literature comparison,,,,,,,,horizontal-authority-substitution
+AS-0412,Literature comparison,,,,,,,,insurance
+AS-0413,Literature comparison,,,,,,,,strategic-opacity-externality
+AS-0414,Literature comparison,,,,,,,,privilege

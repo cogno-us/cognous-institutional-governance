@@ -8,7 +8,30 @@ The practical contribution of verification debt is an accounting rule. The more 
 
 Each entry received one primary classification based on its existing definition, practical check and development record. When an example illustrates an established point, classify the point. When the entry specifies an implementable diagnostic, credit that procedure. Reserve S4 for a relationship between mechanisms and S5 for a causal extension with a discriminating prediction. A proposed experiment below is a way to test the interpretation, not evidence that the experiment has been run.
 
-The review covered all nine initial S5 entries. Four S4 entries were selected for their consequences for delegation, regulatory independence, supplier diversification and verification backlogs. Each has a decision an organization can change, observable failure conditions and close published comparators. This is a purposive selection. The other 35 initial S4 entries have no comparative verdict here.
+All 39 initial S4 and nine initial S5 entries have now received targeted literature comparisons. The remaining 88 entries began at S1–S3 and received no individual priority assessment. The review used 89 distinct works in 110 comparisons. Each comparison assesses overlap. Only historical evidence can establish influence.
+
+| Initial level | To S2 | To S3 | To S4 | To S5 |
+|---|---:|---:|---:|---:|
+| S4 (39) | 3 | 24 | 12 | 0 |
+| S5 (9) | 1 | 1 | 3 | 4 |
+
+The final 35 comparisons retained ten integrations and identified 22 operational tests and three applications. The 15 current S4 entries include 12 that began at S4 and three that began at S5. All four S5 entries remain untested hypotheses. Practical value requires a separate judgment.
+
+[Authority and oversight](s4-review-1.md) · [Dependence and institutional power](s4-review-2.md) · [Skills and judgment](s4-review-3.md) · [Capacity and incentives](s4-review-4.md)
+
+The first comparison covered nine potential theoretical extensions and four integrations. The second covered every remaining initial S4. The same standard applied in both rounds. Where a prior work already connects the mechanisms, an executable check can still warrant S3. A transfer to another setting without an added diagnostic warrants S2. S4 requires an identifiable connection that the comparators leave open.
+
+## Findings from the remaining 35
+
+**Corrective friction** offers a practical experiment. An organization that requires reviewers to supply a complete replacement may never learn how many reviewers saw an error. Record recognition independently of the remedy to distinguish silent detection from agreement.
+
+**Governance as productive capital** depends on a strict cost boundary. A review team can process more files simply by transferring effort to applicants. Count the burden through the point of remedy before claiming additional productive capacity.
+
+**Horizontal authority substitution** moved to S3. Research already examines persuasion leading to unauthorized action. The useful test separates evidence of expertise, endorsement and a valid quorum. **Personality and reliance** also moved to S3. A shift in advice seeking has direct precedent. The remaining check asks whether independently verifying advice actually declined.
+
+For the second round, searches covered AI governance and mechanism-specific comparisons in organizational learning, authority, human factors, assurance, information economics and infrastructure. Searches followed alternate terminology, including training spillovers, overrides, concentration, recourse and specification validity. Sources include primary research, preprints, institutional guidance, publisher summaries and practitioner accounts. Some comparisons rely on abstracts or excerpts. A conceptual overlap does not show effect size, implementation success or historical priority. Historical guidance is cited for precedent only.
+
+## Initial thirteen comparisons
 
 Searches paired AI terms with mechanism-based alternatives including robot supervision, risk tradeoffs, dynamic capabilities, deferred verification, regulatory dependence and strategic disclosure. The comparison used available papers, abstracts, publisher summaries and institutional reports. It includes parallel 2026 work and older precedents. This targeted search cannot establish priority. A study may describe a mechanism without demonstrating its magnitude in enterprise use.
 
