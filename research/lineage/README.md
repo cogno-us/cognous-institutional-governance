@@ -4,12 +4,32 @@ Use this index to follow an external work into a case, see how a concept is appl
 
 | Starting point | Where to look |
 |---|---|
+| Where did the concept come from? | [Origin assessments](provenance.csv) · [How to read them](#concept-origins) |
 | What changed and why? | [Analysis timeline](timeline.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md) |
 | What does a case tell us? | [42 case applications](applications.md) · [Case evidence](../bibliography/cases.md) |
 | Which work underlies a concept? | [Concept index with citations and revisions](concepts.csv) · [Definitions](../concepts/README.md) |
 | Where was a publication used? | Find its ID in the [external register](../bibliography/register/sources.csv), then search the [source index](sources.csv). |
 | Which cases use the same evidence? | [Case index](cases.csv) · [Source index](sources.csv) |
 | What is the evidence for a connection? | [Typed relationships](relationships.csv) · [Case interpretations](applications.csv) · [Other comparisons](comparisons.csv) · [Revision records](changes.csv) |
+
+## Concept origins
+
+The [provenance register](provenance.csv) covers the 79 concepts that initially lacked both a direct citation and an explicit interpretive link. The other 177 have no origin verdict in this pass. A blank classification means unassessed. An unresolved classification means the evidence was examined and did not settle the question.
+
+| Classification | Count in the first assessment | Basis |
+|---|---:|---|
+| Alvorada formulation | 20 | The record shows the project developing or explicitly defining the distinctive argument, instrument or measure. |
+| Research-derived | 15 | An identifiable external work supplied the central idea or observation from which the concept was drawn. This includes incident evidence and commentary. |
+| Synthesis | 31 | The formulation combines an earlier argument with outside evidence or adapts an established principle to a specific governance problem. |
+| Unresolved | 13 | Related language or examples survive, but the transition to the present definition is missing or ambiguous. |
+
+These judgments concern the development of a particular formulation. They establish neither scholarly priority nor individual authorship. High confidence indicates an explicit formulation or attribution. Moderate confidence indicates a reconstruction across related passages. Limited evidence leaves the origin open. A publication can motivate a hypothesis without validating it.
+
+**Two examples illustrate the distinction.** [Governance demand elasticity](../concepts/governance-demand-elasticity.md) appeared in the scaling argument before AR-014 created the standalone note. [Asymmetric recursive development](../concepts/asymmetric-recursive-development.md) arose from the analysis of Jones and colleagues (AS-0022) in that same revision. Assigning every concept added in AR-014 to the paper would erase that difference.
+
+Search [concepts.csv](concepts.csv) by key to compare classification, formative works, applications and file history. Search [sources.csv](sources.csv) by AS identifier to follow a work in reverse. The relation `informed_formulation` records an editorial attribution to a specific formative work, including a substantive refinement in a synthesis. Later examples alone do not qualify. A synthesis can draw on a general principle or a discussion whose precise source is unavailable. Its rationale records the basis without inventing a source ID.
+
+Revise `provenance.csv` when stronger evidence appears. Preserve the concept key and explain what changed in the commit. The builder validates the classifications, keys and source IDs and regenerates both directions. It never derives an origin from term overlap or a shared commit. Private evidence locators remain outside the repository.
 
 ## A worked example
 
