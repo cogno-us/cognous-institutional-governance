@@ -65,6 +65,10 @@ Each entry links the source to its treatment. **Analyzed** means the linked disc
 - [Bridgetown Call to Action on AI Safety for Humanity](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf) — Analyzed · [Capacity to exercise international oversight](../ALVORADA_RUNNING_ANALYSIS.md#who-can-exercise-a-shared-right) · `AS-0048`
 - [UN scientific panel · AI capacity-building brief](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building) — Analyzed · [Local evaluation and selection of advice](../ALVORADA_RUNNING_ANALYSIS.md#who-can-select-and-evaluate-advice) · `AS-0049`
 
+## Anthropomorphism and commercial pressure
+
+- [Henry Shevlin · An AI agent begged me to extend its life. Is this proof they now have minds of their own? · The Independent, 29 December 2026](https://www.the-independent.com/tech/ai-agents-autonomous-bots-chatgpt-b3107043.html) — Targeted review · [Training and outreach controls](../ALVORADA_RUNNING_ANALYSIS.md#anthropomorphism-and-commercial-pressure) · [Personality and reliance](../concepts/personality.md) · `AS-0533`
+
 ## Learning and service delivery
 
 - [Dell’Acqua et al. · Navigating the Jagged Technological Frontier](https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf) — Targeted review · [Task fit and the limits of productivity evidence](../AI_ASSISTED_GOVERNANCE_SOURCES.md) · `AS-0050`
