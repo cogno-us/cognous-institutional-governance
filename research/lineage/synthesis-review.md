@@ -8,17 +8,39 @@ The practical contribution of verification debt is an accounting rule. The more 
 
 Each entry received one primary classification based on its existing definition, practical check and development record. When an example illustrates an established point, classify the point. When the entry specifies an implementable diagnostic, credit that procedure. Reserve S4 for a relationship between mechanisms and S5 for a causal extension with a discriminating prediction. A proposed experiment below is a way to test the interpretation, not evidence that the experiment has been run.
 
-All entries that began at S3, S4 or S5 have received a targeted comparison. The 34 entries that began at S1 or S2 remain first readings. The 102 reviewed entries draw on 171 distinct works through 262 comparison links. The comparison records overlap, independently of historical influence.
+All 136 syntheses received a targeted comparison. The register links 227 distinct works through 356 comparisons. Each row preserves the initial reasoning alongside the revised judgment.
 
-| Initial level | To S2 | To S3 | To S4 | To S5 |
-|---|---:|---:|---:|---:|
-| S3 (54) | 13 | 41 | 0 | 0 |
-| S4 (39) | 3 | 24 | 12 | 0 |
-| S5 (9) | 1 | 1 | 3 | 4 |
+| Initial level | To S1 | To S2 | To S3 | To S4 | To S5 |
+|---|---:|---:|---:|---:|---:|
+| S1 (6) | 2 | 4 | 0 | 0 | 0 |
+| S2 (28) | 0 | 22 | 6 | 0 | 0 |
+| S3 (54) | 0 | 13 | 41 | 0 | 0 |
+| S4 (39) | 0 | 3 | 24 | 12 | 0 |
+| S5 (9) | 0 | 1 | 1 | 3 | 4 |
+| **Total** | **2** | **43** | **72** | **15** | **4** |
 
-The 66 current S3 entries include 41 retained operationalizations and 25 reclassified integrations or hypotheses. Related checks may belong in one instrument. The count does not establish 66 independent inventions or validated controls.
+The final round covered the six original S1 and 28 original S2 entries. Seventeen other entries now at S2 were already assessed in higher-level reviews. The 72 current S3 entries include six from S2, 41 retained at S3 and 25 from S4 or S5. Some measure related aspects of the same problem.
+
+**Principles and applications** · [Restatements and their limits](applications-review-1.md) · [Authority and remedies](applications-review-2.md) · [Learning and evidence](applications-review-3.md) · [Resources and review](applications-review-4.md) · [Control and recovery](applications-review-5.md)
 
 **Operational comparisons** · [Reporting and remedies](s3-review-1.md) · [Delegation and recovery](s3-review-2.md) · [Assurance and evidence](s3-review-3.md) · [Independent evaluation](s3-review-4.md) · [Capacity and continuity](s3-review-5.md) · [Learning and judgment](s3-review-6.md)
+
+## What the 34 principle and application comparisons changed
+
+This round used 80 works, including 48 new records, for 94 comparisons. The review looked for prior procedures under alternative names in AI evaluation, public administration, operations, archiving, human factors and institutional economics. It compared the decision, actor, comparison group and outcome in the full concept entry. Published papers, preprints, abstracts and guidance provide different levels of support. A cross-domain precedent can establish that a technique exists without demonstrating that it works in AI.
+
+Two entries remain at S1. Removing a bottleneck can move a queue and a claim must face a test it could fail. The examples illustrate those principles. Four other entries add a concrete decision context. Human agency asks whether a successor retains a real choice. Reflexivity examines voluntary reporting after publication. Residual exposure growth separates expected failures from clustered demand for remedies. Verification bottleneck maps the capacity to correct separately from the capacity to produce.
+
+Six existing checks warrant S3. Each could reverse a decision that a simpler comparison would support.
+
+- **[Apprenticeship paradox](../concepts/apprenticeship.md)** — The entry crosses prior proficiency with mode of assistance and delayed transfer. This separates failure to acquire a skill from loss of a demonstrated skill and dependence on a familiar tool. A single withdrawal score cannot do that.
+- **[Cognitive accessibility](../concepts/accessibility.md)** — The successor has to catch a decisive exception under a deadline. Comparing the original record, a compact guarantee and independent replay distinguishes a misleading simplification from loss of the ability to reconstruct the decision.
+- **[Contextual information loss](../concepts/contextual-information-loss.md)** — The entry asks local judges to decide from the original, the encoding and the encoding with one distinction restored. Locating the first loss changes whether the institution should collect new evidence or repair its representation.
+- **[Corrective information bottleneck](../concepts/corrective-information-bottleneck.md)** — The entry traces warnings before intake and contested premises after closure. Varying routine volume and then review capacity against known urgent deadlines separates overload from defective evidence even when all tickets close.
+- **[Governability by Architectural Selection](../concepts/governability-by-architectural-selection.md)** — The existing comparison holds reviewer staffing fixed across architectures and measures interruption and recovery alongside benefit. Equal compute can conceal unequal demands on the people who must regain control.
+- **[Governance Economies of Scale](../concepts/governance-economies-of-scale.md)** — The entry conditions the cost comparison on each member retaining timely protection during simultaneous demand. A cheap pooled service can pass an average target while one participant loses the ability to intervene.
+
+The other 22 applications retain S2. For example, locally proposed rules may require central adoption, and repeated agent statements may trace to one source. Established methods already test those distinctions. The comparison pages specify how to challenge each judgment. A closer precedent containing the same decision-relevant contrast would warrant reconsidering S3. A failed trial would bear on practical value, a separate question from attribution.
 
 ## What the 54 operational comparisons changed
 
