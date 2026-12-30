@@ -12,6 +12,12 @@ Use this index to follow an external work into a case, see how a concept is appl
 | Which cases use the same evidence? | [Case index](cases.csv) · [Source index](sources.csv) |
 | What is the evidence for a connection? | [Typed relationships](relationships.csv) · [Case interpretations](applications.csv) · [Other comparisons](comparisons.csv) · [Revision records](changes.csv) |
 
+## Synthesis contributions
+
+[Consolidated counts](assessment.md#contribution-of-the-136-syntheses) · [Classifications and reasons](syntheses.csv) · [Adversarial review](synthesis-review.md)
+
+Maintain one row per synthesis in `syntheses.csv`. Keep the initial reading separate from the final judgment. For a targeted comparison record the works, the overlap, the remaining contribution and a test that could weaken the claim. The relation `tested_against` records a literature comparison. A work can separately have informed the formulation. Use `concept_key` to join the historical evidence in `provenance.csv`.
+
 ## Concept origins
 
 The [consolidated assessment](assessment.md) covers all 256 concepts in the December 2026 snapshot. The [provenance register](provenance.csv) gives the classification, confidence, formative works and reasoning for each. The [eight revised assessments](https://github.com/cogno-us/cognous-institutional-governance/blob/965b8bc7ca0aaec58da2d836666b42c654ce951d/research/lineage/assessment.md#the-eight-revised-assessments) document the previous reconstruction. A future blank means unassessed. An unresolved entry means the evidence was examined and did not settle the question.
