@@ -1,6 +1,6 @@
 # Where Alvorada’s concepts came from
 
-30 December 2026 · Revision 6 · [All 256 assessments](provenance.csv) · [Concept index](concepts.csv) · [Prior and parallel literature](../bibliography/prior-literature.md)
+30 December 2026 · Revision 7 · [All 256 assessments](provenance.csv) · [Concept index](concepts.csv) · [Prior and parallel literature](../bibliography/prior-literature.md)
 
 Alvorada developed 37 formulations within the project. Comparison with 48 works identified close precedents for 13 and specific adaptations for 16. Eight appear distinctive in how they combine ideas or define a test. The review establishes no claim of first invention.
 
@@ -28,22 +28,25 @@ The largest group turns an idea into a check an institution can run. The four S5
 | Level | Initial | After review | Interpretation |
 |---|---:|---:|---|
 | S1 · Restatement | 6 | 6 | An established point is restated. |
-| S2 · Application | 28 | 32 | An existing mechanism is applied to AI. |
-| S3 · Operationalization | 54 | 79 | A diagnostic, exercise or measure makes a claim testable. |
+| S2 · Application | 28 | 45 | An existing mechanism is applied to AI. |
+| S3 · Operationalization | 54 | 66 | A diagnostic, exercise or measure makes a claim testable. |
 | S4 · Integrative synthesis | 39 | 15 | An explicit relationship connects otherwise separate mechanisms. |
 | S5 · Theoretical extension | 9 | 4 | A narrower causal prediction survives comparison and can fail a specified test. |
 | **Total** | **136** | **136** | |
 
-All 39 initial S4 and nine initial S5 entries have now received targeted literature comparisons. The remaining 88 entries began at S1–S3 and received no individual priority assessment. The review used 89 distinct works in 110 comparisons. Each comparison assesses overlap. Only historical evidence can establish influence.
+All entries that began at S3, S4 or S5 have received a targeted comparison. The 34 entries that began at S1 or S2 remain first readings. The 102 reviewed entries draw on 171 distinct works through 262 comparison links. The comparison records overlap, independently of historical influence.
 
 | Initial level | To S2 | To S3 | To S4 | To S5 |
 |---|---:|---:|---:|---:|
+| S3 (54) | 13 | 41 | 0 | 0 |
 | S4 (39) | 3 | 24 | 12 | 0 |
 | S5 (9) | 1 | 1 | 3 | 4 |
 
-The final 35 comparisons retained ten integrations and identified 22 operational tests and three applications. The 15 current S4 entries include 12 that began at S4 and three that began at S5. All four S5 entries remain untested hypotheses. Practical value requires a separate judgment.
+The 66 current S3 entries include 41 retained operationalizations and 25 reclassified integrations or hypotheses. Related checks may belong in one instrument. The count does not establish 66 independent inventions or validated controls.
 
-[Authority and oversight](s4-review-1.md) · [Dependence and institutional power](s4-review-2.md) · [Skills and judgment](s4-review-3.md) · [Capacity and incentives](s4-review-4.md)
+**Operational comparisons** · [Reporting and remedies](s3-review-1.md) · [Delegation and recovery](s3-review-2.md) · [Assurance and evidence](s3-review-3.md) · [Independent evaluation](s3-review-4.md) · [Capacity and continuity](s3-review-5.md) · [Learning and judgment](s3-review-6.md)
+
+**Integration comparisons** · [Authority and oversight](s4-review-1.md) · [Dependence and institutional power](s4-review-2.md) · [Skills and judgment](s4-review-3.md) · [Capacity and incentives](s4-review-4.md)
 
 ## What a citation can tell us
 
