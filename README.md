@@ -156,6 +156,8 @@ See [LICENSE](LICENSE) and [attribution](NOTICE.md) for the existing terms and t
 
 ## Bibliography
 
+The [Alvorada bibliography](research/bibliography/README.md) separates studies already analyzed from work awaiting review and indexes sources for the 42 governance cases.
+
 Selected external sources from the October 2026 research review. These inform evaluation questions; they do not establish Cognous implementation, adoption, conformance or production qualification.
 
 - [OECD. *Agentic AI in organisations: Early insights from practitioner interviews*. OECD Artificial Intelligence Papers, No. 65 (2026)](https://doi.org/10.1787/1257a26f-en). Qualitative practitioner research on bounded autonomy, oversight and organizational deployment.
