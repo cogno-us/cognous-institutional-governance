@@ -1,0 +1,21 @@
+source,concepts,analytical_use
+AS-0001,control closure,Test the move from an assigned risk owner to a remedy whose completion can be checked.
+AS-0002,contextual-validity-of-evaluation assurance-expiration,Check when a model or deployment change invalidates the prior assessment.
+AS-0003,agency rights,Locate the person who can challenge the decision and the authority able to grant relief.
+AS-0004,procurement-as-authority-allocation,Compare a public institution’s mandate with the powers retained by the supplier.
+AS-0005,governance-implementation-depth,Look for evidence that the implementation steps alter a consequential decision.
+AS-0006,authority-attribution,Trace responsibilities from a general role to a particular authorization.
+AS-0007,delegation-continuity termination-propagation,Test the fate of downstream tasks after the original authorization is revoked.
+AS-0008,control-responsibility-alignment,Compare responsibility for an outcome with the power to change it.
+AS-0009,delegation capability-conversion-efficiency,Use practitioner accounts to identify constraints on actual delegated work.
+AS-0010,normative-transfer-limits,Check which norms remain applicable after moving a system to a different institutional setting.
+AS-0011,endogenous-governance,Distinguish an external constitution from conventions adopted during coordination.
+AS-0012,composition,Check whether local actions preserve the collective constraint.
+AS-0013,collective-failure-under-local-compliance,Identify the collective obligation separately from local permission rules.
+AS-0166,authority-attribution control,Ask what evidence an AI champion can obtain and which actions that role can stop.
+AS-0167,procurement-as-authority-allocation,Commercial acquisition data motivate questions about supplier control. Adoption rates do not measure control.
+AS-0168,governance-implementation-depth,For each voluntary guardrail look for observable evidence of implementation and an example of intervention.
+AS-0169,control-responsibility-alignment evidence-availability-asymmetry,Compare the risk categories visible to supervisors with the records a financial institution can actually produce.
+AS-0170,contextual-validity-of-evaluation disclosure-fidelity,Test performance claims against the deployment population and disclose which work still depends on human intervention.
+AS-0250,source,Distinguish the organizational source of a correctness standard from the system generating an answer.
+AS-0258,planning-horizon-divergence specification-discretion,Compare the time to specify a software change with the time to deliver it. Check whose choices fill the gaps.
