@@ -12,7 +12,7 @@ Use this bibliography to find the evidence behind a governance claim or select t
 | [Not yet analyzed](pending.md) | 40 works identified for further analysis, including 28 AI or assurance sources and 12 background works. Each has a question to investigate. |
 | [Prior and parallel literature](prior-literature.md) | 48 works compared with 37 formulations. Comparison and standalone review are tracked separately. |
 | [Synthesis comparisons](synthesis-literature.md) | 227 works used to challenge 136 claims. [Results](../lineage/synthesis-review.md) |
-| [Case evidence](cases.md) | Sources organized by case, C01–C42. A document can inform a case and also receive a separate review. These lists overlap. |
+| [Case evidence](cases.md) | Sources organized by case, C01–C43. A document can inform a case and also receive a separate review. These lists overlap. |
 
 ## First comparisons to make
 
