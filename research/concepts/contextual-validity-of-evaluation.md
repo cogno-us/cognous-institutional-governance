@@ -4,10 +4,12 @@ Evidence from a test supports use in a particular setting only to the extent tha
 
 When moving a service, compare the original test with the receiving jurisdiction’s actual rules, operators and fallback routes. Identify the smallest local test capable of overturning the transfer decision.
 
+Compare translated questions with cases authored by local speakers, including mixed-language requests and exceptions. Check whether an apparent model gap instead reflects a defective reference answer.
+
 ## Practical check
 
 Compare translated items with locally authored tasks under routine conditions. Explain where the deployment decision changes.
 
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
-[Evaluation–deployment gap](evaluation-deployment-gap.md) · [Assurance Portability](assurance-portability.md) · [Concept index](README.md)
+[Evaluation–deployment gap](evaluation-deployment-gap.md) · [Assurance Portability](assurance-portability.md) · [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) · [Concept index](README.md)

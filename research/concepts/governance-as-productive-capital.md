@@ -16,10 +16,12 @@ Test complementarity by changing the workflow and model separately and together.
 
 A national testing facility can spread fixed costs across many services. Verify that reusable tests remain locally valid and fund independent challenges to shared mistakes.
 
+Compare the recurring value of reusable evidence and evaluation sets with the cost of rebuilding them for each supplier. Discount stale tests and include the expense of maintaining independent reviewers.
+
 ## Practical check
 
 Compare ordinary practice with the proposed control at several loads. Keep rights and remedy requirements fixed. Count valid, authorized outcomes per total cost, including appeals and time borne by affected people. Test a simpler alternative and repeat after turnover. A right can warrant protection even when the productivity claim fails.
 
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
-[Optimal governance](optimal.md) · [Governability ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Concept index](README.md)
+[Optimal governance](optimal.md) · [Governability ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Concept index](README.md)

@@ -1,0 +1,11 @@
+# Epistemic Capital Durability
+
+A curated resource retains value across change when a successor can still interpret, lawfully reuse, verify and update it. An old evaluation can remain useful for comparison even after its deployment approval expires.
+
+## Practical check
+
+Replace the model or supplier. Reconstruct disputed claims from original evidence, revalidate applicable tasks and measure the work saved after maintenance and migration costs.
+
+[Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
+
+[Cognitive Public Goods](cognitive-public-goods.md) · [Concept index](README.md)

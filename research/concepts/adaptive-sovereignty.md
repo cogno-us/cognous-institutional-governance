@@ -6,10 +6,12 @@ Test a change to an imported default that conflicts with local rules. Include tr
 
 At acquisition, rehearse a locally authorized rule change with ordinary staff. Test retained access to versions, evidence and configuration after renewal or supplier exit.
 
+Before commissioning a local adaptation, identify the independent test that will establish improvement. Retain the ability to reject a change that improves average performance while breaking an essential exception.
+
 ## Practical check
 
 Change a local eligibility rule in a rehearsal. Verify that the institution can update the service, retest exceptions and reopen earlier decisions without special permission.
 
 [Development context — World Development Report 2026](https://www.worldbank.org/en/publication/wdr2026)
 
-[Epistemic sovereignty](epistemic-sovereignty.md) · [Governance Importation](governance-importation.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Concept index](README.md)
+[Epistemic sovereignty](epistemic-sovereignty.md) · [Governance Importation](governance-importation.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)

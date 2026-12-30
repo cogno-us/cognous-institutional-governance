@@ -18,8 +18,10 @@ Test whether domestic experts can challenge a foreign safety claim using locally
 
 Test whether local speakers can question an imported classification using original records, supply an alternative interpretation and correct later uses. Preserve historical disputes where sources support more than one reading.
 
+One test of epistemic sovereignty is the ability to set a local acceptance criterion and evaluate a supplier against it. Broader sovereignty also covers who can preserve and revise the underlying knowledge.
+
 ## Practical check
 
 Rehearse loss of the primary supplier. Ask an authorized successor to recover the relevant version, explain its limits, test an alternative assumption and publish a correction through a permitted route. Record elapsed time, cost, unavailable evidence and which steps still require the supplier. Compare with the actual decision deadline.
 
-[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Assurance Portability](assurance-portability.md) · [Concept index](README.md)
+[Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Assurance Portability](assurance-portability.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)

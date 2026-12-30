@@ -14,8 +14,10 @@ A randomized [mathematics trial](https://doi.org/10.1073/pnas.2422633122) found 
 
 Trace progression across firms and borders. If outsourced entry work disappears, count how many people reach independent practice through alternative routes before inferring a loss of national competence.
 
+Separate entrants who never acquired foundational skills from experienced staff who lost them. Compare entry assessments, practice opportunities and delayed independent performance across cohorts.
+
 ## Practical check
 
 Compare novice and experienced cohorts under unaided, unrestricted and guided conditions. Test delayed transfer to unfamiliar cases, separating failure to acquire a skill from erosion of an existing one.
 
-[Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md) · [Concept index](README.md)
+[Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Concept index](README.md)

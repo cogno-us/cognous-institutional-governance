@@ -8,10 +8,14 @@ With review hours fixed, compare allocations by the additional timely correction
 
 Name the outcome purchased by each investment. Training costs per employee measure delivery. The additional cost per independently verified, timely remedy requires a comparison with what would have happened without the training.
 
+### Evaluation-to-action conversion
+
+Divide material findings receiving a warranted, timely response by all findings independently judged to require a response. Predefine the deadline. Count justified continuation only after documented adjudication. Measure the resulting protection separately from the response rate.
+
 ## Practical check
 
 Compare matched offices or stagger introduction. Measure additional justified corrections completed before the deadline per staff hour, counting appeals and work shifted to applicants. Track false stops and severity separately. If outcomes would have improved anyway, do not credit the full change to the intervention.
 
 Related evidence for this proposed concept — [Stanford AI Index 2026, responsible ai](https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai).
 
-[Governance as productive capital](governance-as-productive-capital.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Governance implementation depth](governance-implementation-depth.md) · [Concept index](README.md)
+[Governance as productive capital](governance-as-productive-capital.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Governance implementation depth](governance-implementation-depth.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Concept index](README.md)
