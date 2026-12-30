@@ -10,6 +10,20 @@ The signer may retain formal authority after someone else settles the decisive p
 | 4 Independence | They can evaluate evidence from outside the originating system | They used a separate source |
 | 5 Effective authority | They can reject, reverse and remedy in time | Rejections occur and take effect |
 
+## Prediction as a de facto decision
+
+A forecast becomes a de facto decision when it settles what happens to someone even though the governing rule leaves that choice to an authorized reviewer. The forecast can be accurate. Estimating when most people recover answers a different question from deciding when one person’s coverage should end.
+
+Look for a shift in the burden of justification. Accepting the estimate may take one click while departing from it requires evidence, permission or time unavailable before the action takes effect. A signed review can coexist with that constraint.
+
+- **Advice.** The reviewer weighs the forecast alongside individual evidence and can act on a better-supported conclusion.
+- **Explicit policy.** An authorized body has adopted a threshold as a rule. Examine its legitimacy, applicability and exceptions directly.
+- **Substitution.** An ostensibly advisory threshold controls the outcome because an authorized departure cannot take effect in time.
+
+**Test the difference.** In a protected replay, keep the policy and individual facts fixed and vary the displayed forecast. Then hold the forecast fixed and vary evidence that the policy requires the reviewer to consider. Record reasons, steps needed to disagree, elapsed time and the action actually executed. A shift with the forecast shows influence. A warranted departure that cannot reach execution is stronger evidence of substitution. Timely, reasoned departures weaken that interpretation.
+
+[Khullar’s account](https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction) brings together [UnitedHealthcare and nH Predict, C10](../ALVORADA_AUTHORITY_CASES.md#c10) and [NarxCare, C43](../ALVORADA_AUTHORITY_CASES.md#c43). The first disputes whether the forecast drove a denial. The second documents a report cited in a letter. Neither establishes a binding threshold on its own.
+
 ## Practical check
 
 Give reviewers a credible rival premise and a genuine but inapplicable rule. Compare ordinary approval with independent retrieval under equal time budgets. Reasoned agreement is a valid outcome.
