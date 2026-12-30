@@ -746,6 +746,14 @@ The examples below include rulings, regulatory allegations, vendor accounts, tec
 - **Who can challenge the monitor?** The [December 16 state attorneys general filing](https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent) seeks company-funded, court-approved oversight. Compare access, removal rights, appeal, competing expertise and enforceable remedies. Requested powers are not a court order.
 - **Insurance and shared error.** [Lloyd’s cloud outage study](https://www.lloyds.com/insights/risk-reports/cloud-down) models the accumulation of losses across customers of a common supplier. Test the related hypothesis that a shared mistaken judgment could propagate while services remain available. Insurers could reward preventive capacity through terms, or increase correlated exposure by requiring the same control everywhere. Compare losses within firms and across the portfolio, including concentration among approved providers. Separate market pricing, coverage limits and selection effects from actual control quality. Premium growth alone cannot measure governability.
 
+## Which propositions depend on evidence?
+
+The [eight premises](propositions/README.md) define the decision and the protections at stake. The [twelve hypotheses](propositions/hypotheses.md) identify conditions under which specific mechanisms could change outcomes. Each has a distinct proposed comparison. Record future observations against a versioned claim, including results that favor its rival. No new study results are claimed.
+
+The strongest immediate discrimination is between poor detection, expensive verification and the cost of honoring a warning. [T04](propositions/design.md#first-study) holds authorization constant and probes responses to identical warnings. [T01](propositions/oversight.md#t01) separately examines whether invisible prevention loses support. Evidence for one cannot establish the other.
+
+The [Optimal Governance revision notes](propositions/optimal-governance.md) preserve what would change if these explanations fail.
+
 ## What would change the analysis
 
 These are proposed comparisons. No scores, causal effects or independent replication are claimed here.

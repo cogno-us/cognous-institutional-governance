@@ -12,6 +12,8 @@ Alvorada is effective or grants institutional authority.
 
 ## Alvorada running analysis
 
+The [foundational propositions](propositions/README.md) distinguish definitions and value judgments from [twelve hypotheses](propositions/hypotheses.md). Each prediction specifies an independent comparison, a rival explanation and a result that would weaken it. The [Optimal Governance notes](propositions/optimal-governance.md) explain which arguments would change.
+
 Use the [concept index](concepts/README.md) for individual definitions, proposed checks and related ideas.
 Start with the [research synthesis](ALVORADA_RESEARCH_SYNTHESIS.md) for the
 development of the framework, the incident sample that challenges a simple

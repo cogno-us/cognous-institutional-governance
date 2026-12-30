@@ -133,6 +133,10 @@ Screening costs can change which method delivers the most benefit. Compare metho
 
 ## Optimal Governance revision priorities
 
+[Foundational propositions](propositions/README.md) · [Conditional hypotheses and tests](propositions/hypotheses.md) · [Revision decisions and limits](propositions/optimal-governance.md)
+
+Treat the paradox as a family of hypotheses, the gradient as a measure and the balance among feasible options as a value-sensitive choice. A case can motivate a test without settling any of those questions.
+
 The unit of analysis is a consequential decision, its affected population and the last useful moment for intervention. The central hypothesis is that better immediate results can coexist with a declining independent ability to challenge, repair or replace the arrangement. Test each side separately. The hypothesis weakens where unaided competence and timely remedies improve alongside output under comparable conditions.
 
 | Decision | What to preserve | Discriminating comparison |
