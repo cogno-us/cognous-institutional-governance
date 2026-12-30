@@ -1,0 +1,1654 @@
+from,relation,to
+AR-001,added_citation,AS-0054
+AR-001,added_citation,AS-0143
+AR-001,added_citation,AS-0164
+AR-001,added_citation,AS-0165
+AR-001,analysis_section,Composition as a baseline
+AR-002,added_citation,AS-0163
+AR-002,added_citation,AS-0293
+AR-002,added_citation,AS-0294
+AR-002,added_citation,AS-0295
+AR-002,added_citation,AS-0296
+AR-002,added_citation,AS-0297
+AR-002,analysis_section,Cross-case comparisons
+AR-002,case_focus,C24
+AR-002,case_focus,C25
+AR-002,case_focus,C26
+AR-002,case_focus,C27
+AR-003,created_file,abstraction
+AR-003,created_file,access
+AR-003,created_file,accessibility
+AR-003,created_file,agency
+AR-003,created_file,agenda
+AR-003,created_file,apprenticeship
+AR-003,created_file,asymmetry
+AR-003,created_file,authority
+AR-003,created_file,bindingness
+AR-003,created_file,bounded
+AR-003,created_file,capital
+AR-003,created_file,capture
+AR-003,created_file,closure
+AR-003,created_file,collective
+AR-003,created_file,commons
+AR-003,created_file,composition
+AR-003,created_file,consent
+AR-003,created_file,continuity
+AR-003,created_file,control
+AR-003,created_file,correctness
+AR-003,created_file,correlation
+AR-003,created_file,cost
+AR-003,created_file,coupling
+AR-003,created_file,coverage
+AR-003,created_file,custody
+AR-003,created_file,debt
+AR-003,created_file,delegation
+AR-003,created_file,dependence
+AR-003,created_file,disclosure
+AR-003,created_file,displacement
+AR-003,created_file,distribution
+AR-003,created_file,divergence
+AR-003,created_file,drivers
+AR-003,created_file,enlightenment
+AR-003,created_file,fallback
+AR-003,created_file,falsification
+AR-003,created_file,fidelity
+AR-003,created_file,friction
+AR-003,created_file,gradient
+AR-003,created_file,incentives
+AR-003,created_file,independence
+AR-003,created_file,influence
+AR-003,created_file,inquiry
+AR-003,created_file,instruments
+AR-003,created_file,insurance
+AR-003,created_file,inversion
+AR-003,created_file,legitimacy
+AR-003,created_file,loops
+AR-003,created_file,mandate
+AR-003,created_file,mercantilism
+AR-003,created_file,migration
+AR-003,created_file,optimal
+AR-003,created_file,orders
+AR-003,created_file,oscillation
+AR-003,created_file,oversight
+AR-003,created_file,pacing
+AR-003,created_file,paradox
+AR-003,created_file,personality
+AR-003,created_file,placement
+AR-003,created_file,preservation
+AR-003,created_file,prevention
+AR-003,created_file,privilege
+AR-003,created_file,proof
+AR-003,created_file,ratchet
+AR-003,created_file,rebound
+AR-003,created_file,record
+AR-003,created_file,recovery
+AR-003,created_file,recursion
+AR-003,created_file,reflexivity
+AR-003,created_file,regeneration
+AR-003,created_file,relational
+AR-003,created_file,reversibility
+AR-003,created_file,rights
+AR-003,created_file,risk
+AR-003,created_file,routing
+AR-003,created_file,s43
+AR-003,created_file,selection
+AR-003,created_file,source
+AR-003,created_file,stability
+AR-003,created_file,stress
+AR-003,created_file,substitution
+AR-003,created_file,succession
+AR-003,created_file,the-index
+AR-003,created_file,timing
+AR-003,created_file,uncertainty
+AR-003,created_file,understanding
+AR-003,created_file,verification
+AR-003,created_file,withdrawal
+AR-004,added_citation,AS-0015
+AR-004,added_citation,AS-0027
+AR-004,added_citation,AS-0034
+AR-004,added_citation,AS-0035
+AR-004,added_citation,AS-0054
+AR-004,added_citation,AS-0061
+AR-004,added_citation,AS-0062
+AR-004,added_citation,AS-0063
+AR-004,added_citation,AS-0064
+AR-004,added_citation,AS-0065
+AR-004,added_citation,AS-0066
+AR-004,added_citation,AS-0067
+AR-004,added_citation,AS-0068
+AR-004,added_citation,AS-0069
+AR-004,added_citation,AS-0070
+AR-004,added_citation,AS-0072
+AR-004,added_citation,AS-0074
+AR-004,added_citation,AS-0077
+AR-004,added_citation,AS-0079
+AR-004,added_citation,AS-0082
+AR-004,added_citation,AS-0085
+AR-004,added_citation,AS-0088
+AR-004,added_citation,AS-0090
+AR-004,added_citation,AS-0091
+AR-004,added_citation,AS-0094
+AR-004,added_citation,AS-0096
+AR-004,added_citation,AS-0097
+AR-004,added_citation,AS-0098
+AR-004,added_citation,AS-0099
+AR-004,added_citation,AS-0100
+AR-004,added_citation,AS-0102
+AR-004,added_citation,AS-0143
+AR-004,added_citation,AS-0159
+AR-004,added_citation,AS-0164
+AR-004,added_citation,AS-0165
+AR-004,added_citation,AS-0293
+AR-004,added_citation,AS-0294
+AR-004,analysis_section,What a failed safeguard can tell us
+AR-004,edited_file,abstraction
+AR-004,edited_file,access
+AR-004,edited_file,accessibility
+AR-004,edited_file,agency
+AR-004,edited_file,agenda
+AR-004,edited_file,apprenticeship
+AR-004,edited_file,asymmetry
+AR-004,edited_file,authority
+AR-004,edited_file,bindingness
+AR-004,edited_file,bounded
+AR-004,edited_file,capital
+AR-004,edited_file,capture
+AR-004,edited_file,closure
+AR-004,edited_file,collective
+AR-004,edited_file,commons
+AR-004,edited_file,composition
+AR-004,edited_file,consent
+AR-004,edited_file,continuity
+AR-004,edited_file,control
+AR-004,edited_file,correctness
+AR-004,edited_file,correlation
+AR-004,edited_file,cost
+AR-004,edited_file,coupling
+AR-004,edited_file,coverage
+AR-004,edited_file,custody
+AR-004,edited_file,debt
+AR-004,edited_file,delegation
+AR-004,edited_file,dependence
+AR-004,edited_file,disclosure
+AR-004,edited_file,displacement
+AR-004,edited_file,distribution
+AR-004,edited_file,divergence
+AR-004,edited_file,drivers
+AR-004,edited_file,enlightenment
+AR-004,edited_file,fallback
+AR-004,edited_file,falsification
+AR-004,edited_file,fidelity
+AR-004,edited_file,friction
+AR-004,edited_file,gradient
+AR-004,edited_file,incentives
+AR-004,edited_file,independence
+AR-004,edited_file,influence
+AR-004,edited_file,inquiry
+AR-004,edited_file,instruments
+AR-004,edited_file,insurance
+AR-004,edited_file,inversion
+AR-004,edited_file,legitimacy
+AR-004,edited_file,loops
+AR-004,edited_file,mandate
+AR-004,edited_file,mercantilism
+AR-004,edited_file,migration
+AR-004,edited_file,optimal
+AR-004,edited_file,orders
+AR-004,edited_file,oscillation
+AR-004,edited_file,oversight
+AR-004,edited_file,pacing
+AR-004,edited_file,paradox
+AR-004,edited_file,personality
+AR-004,edited_file,placement
+AR-004,edited_file,preservation
+AR-004,edited_file,prevention
+AR-004,edited_file,privilege
+AR-004,edited_file,proof
+AR-004,edited_file,ratchet
+AR-004,edited_file,rebound
+AR-004,edited_file,record
+AR-004,edited_file,recovery
+AR-004,edited_file,recursion
+AR-004,edited_file,reflexivity
+AR-004,edited_file,regeneration
+AR-004,edited_file,relational
+AR-004,edited_file,reversibility
+AR-004,edited_file,rights
+AR-004,edited_file,risk
+AR-004,edited_file,routing
+AR-004,edited_file,s43
+AR-004,edited_file,selection
+AR-004,edited_file,source
+AR-004,edited_file,stability
+AR-004,edited_file,stress
+AR-004,edited_file,substitution
+AR-004,edited_file,succession
+AR-004,edited_file,the-index
+AR-004,edited_file,timing
+AR-004,edited_file,uncertainty
+AR-004,edited_file,understanding
+AR-004,edited_file,verification
+AR-004,edited_file,withdrawal
+AR-005,added_citation,AS-0016
+AR-005,analysis_section,When agents omit material deviations
+AR-005,created_file,actionable-disclosure-coverage
+AR-005,created_file,compositional-degradation-of-disclosure
+AR-005,created_file,disclosure-authority
+AR-005,created_file,disclosure-fidelity
+AR-006,added_citation,AS-0017
+AR-006,added_citation,AS-0018
+AR-006,added_citation,AS-0160
+AR-006,analysis_section,Who controls AI research?
+AR-006,created_file,aggregation-blindness
+AR-006,created_file,authority-recoverability
+AR-006,created_file,closed-loop-exposure
+AR-006,created_file,decision-comprehension
+AR-006,created_file,effective-handoff
+AR-006,created_file,handoff
+AR-007,created_file,infrastructure-recursion
+AR-007,created_file,planning-horizon-divergence
+AR-007,created_file,software-singularity
+AR-007,created_file,specification-discretion
+AR-007,edited_file,abstraction
+AR-007,edited_file,divergence
+AR-007,edited_file,friction
+AR-007,edited_file,rebound
+AR-007,edited_file,recursion
+AR-008,added_citation,AS-0020
+AR-008,added_citation,AS-0021
+AR-008,analysis_section,Can evaluation keep pace with AI research?
+AR-008,created_file,endogenous-loss-of-intervention-capacity
+AR-008,created_file,evaluation-frontier-exhaustion
+AR-008,created_file,governance-measurement-recursion
+AR-008,edited_file,asymmetry
+AR-008,edited_file,gradient
+AR-008,edited_file,independence
+AR-008,edited_file,recursion
+AR-009,added_citation,AS-0023
+AR-009,added_citation,AS-0104
+AR-009,added_citation,AS-0105
+AR-009,analysis_section,What does a research pause change?
+AR-009,case_focus,C28
+AR-009,created_file,capability-overhang
+AR-009,created_file,control-displacement
+AR-009,created_file,derivative-knowledge-governability
+AR-009,created_file,intervention-effectiveness-gap
+AR-009,edited_file,composition
+AR-009,edited_file,custody
+AR-009,edited_file,gradient
+AR-009,edited_file,pacing
+AR-009,edited_file,recursion
+AR-010,added_citation,AS-0024
+AR-010,added_citation,AS-0025
+AR-010,analysis_section,What does better behavior establish?
+AR-010,case_focus,C28
+AR-010,case_focus,C29
+AR-010,created_file,alignment-and-governability
+AR-010,created_file,evaluation-awareness-asymmetry
+AR-010,created_file,evidentiary-endogeneity
+AR-010,created_file,intervention-induced-opacity
+AR-010,created_file,normative-transfer-limits
+AR-010,created_file,recursive-behavioral-inheritance
+AR-011,added_citation,AS-0026
+AR-011,analysis_section,When a detected warning disappears
+AR-011,case_focus,C30
+AR-011,created_file,control-plane-independence
+AR-011,created_file,corrective-information-bottleneck
+AR-011,created_file,governance-compression-loss
+AR-011,created_file,governance-signal-attrition
+AR-011,edited_file,custody
+AR-011,edited_file,fidelity
+AR-011,edited_file,gradient
+AR-011,edited_file,independence
+AR-011,edited_file,loops
+AR-011,edited_file,verification
+AR-012,added_citation,AS-0026
+AR-012,added_citation,AS-0027
+AR-012,added_citation,AS-0028
+AR-012,analysis_section,Who may change the purpose of delegated work?
+AR-012,case_focus,C31
+AR-012,created_file,emergent-collective-organization
+AR-012,created_file,emergent-communicative-opacity
+AR-012,created_file,exploration-control-dilemma
+AR-012,created_file,instruction-authority-conflation
+AR-012,created_file,instrumental-persistence-and-corrigibility
+AR-012,edited_file,composition
+AR-012,edited_file,delegation
+AR-012,edited_file,evidentiary-endogeneity
+AR-012,edited_file,optimal
+AR-012,edited_file,recursive-behavioral-inheritance
+AR-012,edited_file,reflexivity
+AR-012,edited_file,specification-discretion
+AR-013,added_citation,AS-0014
+AR-013,analysis_section,Who can change the rules?
+AR-013,created_file,asymmetric-governability
+AR-013,created_file,constitutive-participation
+AR-013,created_file,corrective-institution-survivability
+AR-013,created_file,structural-correction
+AR-013,edited_file,agenda
+AR-013,edited_file,asymmetry
+AR-013,edited_file,closure
+AR-013,edited_file,control-plane-independence
+AR-013,edited_file,distribution
+AR-013,edited_file,gradient
+AR-013,edited_file,legitimacy
+AR-013,edited_file,optimal
+AR-013,edited_file,oversight
+AR-013,edited_file,relational
+AR-013,edited_file,the-index
+AR-014,added_citation,AS-0022
+AR-014,analysis_section,Can correction improve as research accelerates?
+AR-014,case_focus,C28
+AR-014,created_file,asymmetric-recursive-development
+AR-014,created_file,governance-demand-elasticity
+AR-014,created_file,intervention-amplification
+AR-014,created_file,recursive-governance-improvement
+AR-014,edited_file,divergence
+AR-014,edited_file,governance-measurement-recursion
+AR-014,edited_file,gradient
+AR-014,edited_file,loops
+AR-014,edited_file,optimal
+AR-014,edited_file,pacing
+AR-014,edited_file,recursion
+AR-014,edited_file,verification
+AR-015,added_citation,AS-0052
+AR-015,analysis_section,Who benefits when discovery accelerates?
+AR-015,created_file,capability-conversion-efficiency
+AR-015,created_file,consequence-bearing-asymmetry
+AR-015,created_file,countervailing-intelligence
+AR-015,created_file,epistemic-sovereignty
+AR-015,created_file,epistemic-stewardship
+AR-015,created_file,understanding-gradient
+AR-015,edited_file,abstraction
+AR-015,edited_file,accessibility
+AR-015,edited_file,asymmetric-governability
+AR-015,edited_file,collective
+AR-015,edited_file,gradient
+AR-015,edited_file,optimal
+AR-015,edited_file,recursive-governance-improvement
+AR-015,edited_file,the-index
+AR-015,edited_file,understanding
+AR-016,added_citation,AS-0029
+AR-016,added_citation,AS-0030
+AR-016,added_citation,AS-0031
+AR-016,analysis_section,When does agreement stop tracking evidence?
+AR-016,case_focus,C31
+AR-016,created_file,convergence-correctness-divergence
+AR-016,created_file,endogenous-semantic-attractor
+AR-016,created_file,epistemic-escape-capacity
+AR-016,created_file,recursive-reinforcement
+AR-016,created_file,semantic-compression-versus-collapse
+AR-016,edited_file,collective
+AR-016,edited_file,correlation
+AR-016,edited_file,emergent-collective-organization
+AR-016,edited_file,emergent-communicative-opacity
+AR-016,edited_file,independence
+AR-016,edited_file,loops
+AR-016,edited_file,optimal
+AR-016,edited_file,recursive-governance-improvement
+AR-016,edited_file,the-index
+AR-016,edited_file,understanding
+AR-017,added_citation,AS-0032
+AR-017,added_citation,AS-0033
+AR-017,analysis_section,What limits the scale of organized intelligence?
+AR-017,created_file,coordination-governability-divergence
+AR-017,created_file,governability-ceiling
+AR-017,created_file,governance-as-productive-capital
+AR-017,created_file,organizational-scaling-laws
+AR-017,created_file,scarcity-rent-erosion
+AR-017,created_file,supercooperative-intelligence
+AR-017,edited_file,alignment-and-governability
+AR-017,edited_file,authority
+AR-017,edited_file,collective
+AR-017,edited_file,composition
+AR-017,edited_file,correlation
+AR-017,edited_file,emergent-collective-organization
+AR-017,edited_file,gradient
+AR-017,edited_file,independence
+AR-017,edited_file,loops
+AR-017,edited_file,mercantilism
+AR-017,edited_file,optimal
+AR-017,edited_file,paradox
+AR-017,edited_file,specification-discretion
+AR-018,added_citation,AS-0037
+AR-018,added_citation,AS-0053
+AR-018,analysis_section,What evidence warrants continued delegation?
+AR-018,created_file,corrective-friction-asymmetry
+AR-018,created_file,evaluation-deployment-gap
+AR-018,created_file,evidence-dilemma
+AR-018,created_file,observability-as-a-condition-of-delegation
+AR-018,created_file,residual-exposure-growth
+AR-018,created_file,safeguard-failure-correlation
+AR-018,edited_file,authority-recoverability
+AR-018,edited_file,composition
+AR-018,edited_file,corrective-information-bottleneck
+AR-018,edited_file,endogenous-loss-of-intervention-capacity
+AR-018,edited_file,evaluation-awareness-asymmetry
+AR-018,edited_file,governability-ceiling
+AR-018,edited_file,governance-as-productive-capital
+AR-018,edited_file,governance-demand-elasticity
+AR-018,edited_file,gradient
+AR-018,edited_file,independence
+AR-018,edited_file,intervention-induced-opacity
+AR-018,edited_file,optimal
+AR-018,edited_file,paradox
+AR-019,added_citation,AS-0038
+AR-019,added_citation,AS-0039
+AR-019,added_citation,AS-0159
+AR-019,analysis_section,Can governance gains be measured?
+AR-019,created_file,assurance-expiration
+AR-019,created_file,epistemic-exposure-divergence
+AR-019,created_file,governability-measurement-asymmetry
+AR-019,created_file,governance-conversion-efficiency
+AR-019,created_file,incident-visibility-bias
+AR-019,created_file,recursive-regulatory-dependence
+AR-019,created_file,verification-debt
+AR-019,edited_file,apprenticeship
+AR-019,edited_file,consequence-bearing-asymmetry
+AR-019,edited_file,corrective-information-bottleneck
+AR-019,edited_file,epistemic-sovereignty
+AR-019,edited_file,evaluation-deployment-gap
+AR-019,edited_file,evaluation-frontier-exhaustion
+AR-019,edited_file,governability-ceiling
+AR-019,edited_file,governance-as-productive-capital
+AR-019,edited_file,governance-measurement-recursion
+AR-019,edited_file,gradient
+AR-019,edited_file,independence
+AR-019,edited_file,instruction-authority-conflation
+AR-019,edited_file,mercantilism
+AR-019,edited_file,observability-as-a-condition-of-delegation
+AR-019,edited_file,optimal
+AR-019,edited_file,paradox
+AR-019,edited_file,regeneration
+AR-019,edited_file,residual-exposure-growth
+AR-020,added_citation,AS-0040
+AR-020,added_citation,AS-0054
+AR-020,analysis_section,How does deployment change the ability to govern?
+AR-020,case_focus,C32
+AR-020,created_file,access-sovereignty-divergence
+AR-020,created_file,assistance-withdrawal-test
+AR-020,created_file,assurance-affordability-gap
+AR-020,created_file,corrective-attention-allocation
+AR-020,created_file,endogenous-governance-capacity
+AR-020,created_file,governance-transmission-mechanism
+AR-020,created_file,population-specific-assurance
+AR-020,created_file,synthetic-consensus
+AR-020,edited_file,apprenticeship
+AR-020,edited_file,assurance-expiration
+AR-020,edited_file,composition
+AR-020,edited_file,constitutive-participation
+AR-020,edited_file,convergence-correctness-divergence
+AR-020,edited_file,endogenous-loss-of-intervention-capacity
+AR-020,edited_file,epistemic-sovereignty
+AR-020,edited_file,evaluation-awareness-asymmetry
+AR-020,edited_file,evaluation-deployment-gap
+AR-020,edited_file,governability-ceiling
+AR-020,edited_file,governability-measurement-asymmetry
+AR-020,edited_file,governance-as-productive-capital
+AR-020,edited_file,governance-conversion-efficiency
+AR-020,edited_file,governance-measurement-recursion
+AR-020,edited_file,gradient
+AR-020,edited_file,independence
+AR-020,edited_file,loops
+AR-020,edited_file,optimal
+AR-020,edited_file,paradox
+AR-020,edited_file,regeneration
+AR-020,edited_file,verification-debt
+AR-021,added_citation,AS-0036
+AR-021,added_citation,AS-0041
+AR-021,analysis_section,What warrants restarting a collective activity?
+AR-021,case_focus,C33
+AR-021,created_file,accomplishment-evidence-divergence
+AR-021,created_file,collective-epistemic-lock-in
+AR-021,created_file,emergent-governance-perimeter
+AR-021,created_file,environmental-persistence-of-agency
+AR-021,created_file,horizontal-authority-substitution
+AR-021,created_file,investigative-dependence
+AR-021,created_file,objective-persistence-under-remediation
+AR-021,created_file,oversight-evidence-integrity
+AR-021,created_file,remediation-reauthorization-gap
+AR-021,edited_file,assurance-expiration
+AR-021,edited_file,authority-recoverability
+AR-021,edited_file,composition
+AR-021,edited_file,control-plane-independence
+AR-021,edited_file,convergence-correctness-divergence
+AR-021,edited_file,coordination-governability-divergence
+AR-021,edited_file,disclosure-fidelity
+AR-021,edited_file,emergent-collective-organization
+AR-021,edited_file,endogenous-semantic-attractor
+AR-021,edited_file,evidentiary-endogeneity
+AR-021,edited_file,governability-ceiling
+AR-021,edited_file,governance-measurement-recursion
+AR-021,edited_file,governance-transmission-mechanism
+AR-021,edited_file,gradient
+AR-021,edited_file,independence
+AR-021,edited_file,instruction-authority-conflation
+AR-021,edited_file,intervention-induced-opacity
+AR-021,edited_file,loops
+AR-021,edited_file,optimal
+AR-021,edited_file,paradox
+AR-021,edited_file,recursive-reinforcement
+AR-021,edited_file,source
+AR-021,edited_file,supercooperative-intelligence
+AR-022,added_citation,AS-0042
+AR-022,added_citation,AS-0161
+AR-022,added_citation,AS-0162
+AR-022,analysis_section,Who can hold the governing institution accountable?
+AR-022,created_file,decision-level-discoverability
+AR-022,created_file,evidence-availability-asymmetry
+AR-022,created_file,governance-implementation-depth
+AR-022,created_file,non-compensable-governance-conditions
+AR-022,created_file,oversight-remedy-divergence
+AR-022,created_file,procurement-induced-governance-constraints
+AR-022,created_file,selective-institutional-self-restraint
+AR-022,edited_file,access-sovereignty-divergence
+AR-022,edited_file,assurance-affordability-gap
+AR-022,edited_file,asymmetric-governability
+AR-022,edited_file,authority-recoverability
+AR-022,edited_file,consequence-bearing-asymmetry
+AR-022,edited_file,constitutive-participation
+AR-022,edited_file,corrective-institution-survivability
+AR-022,edited_file,epistemic-sovereignty
+AR-022,edited_file,governability-measurement-asymmetry
+AR-022,edited_file,governance-as-productive-capital
+AR-022,edited_file,governance-conversion-efficiency
+AR-022,edited_file,governance-measurement-recursion
+AR-022,edited_file,governance-transmission-mechanism
+AR-022,edited_file,gradient
+AR-022,edited_file,incident-visibility-bias
+AR-022,edited_file,independence
+AR-022,edited_file,observability-as-a-condition-of-delegation
+AR-022,edited_file,optimal
+AR-022,edited_file,paradox
+AR-022,edited_file,ratchet
+AR-022,edited_file,rights
+AR-023,added_citation,AS-0043
+AR-023,analysis_section,When does capability become a useful service?
+AR-023,case_focus,C34
+AR-023,created_file,borrowed-trust
+AR-023,created_file,bottleneck-displacement
+AR-023,created_file,capability-requirement-reduction
+AR-023,created_file,contextual-fit
+AR-023,created_file,contextual-information-loss
+AR-023,created_file,contextual-validity-of-evaluation
+AR-023,created_file,epistemic-readiness
+AR-023,created_file,exceptional-support-dependence
+AR-023,created_file,trust-scope-creep
+AR-023,edited_file,access-sovereignty-divergence
+AR-023,edited_file,assistance-withdrawal-test
+AR-023,edited_file,assurance-affordability-gap
+AR-023,edited_file,capability-conversion-efficiency
+AR-023,edited_file,epistemic-sovereignty
+AR-023,edited_file,epistemic-stewardship
+AR-023,edited_file,evaluation-deployment-gap
+AR-023,edited_file,evidence-availability-asymmetry
+AR-023,edited_file,evidentiary-endogeneity
+AR-023,edited_file,governability-ceiling
+AR-023,edited_file,governance-as-productive-capital
+AR-023,edited_file,governance-compression-loss
+AR-023,edited_file,governance-implementation-depth
+AR-023,edited_file,governance-transmission-mechanism
+AR-023,edited_file,gradient
+AR-023,edited_file,optimal
+AR-023,edited_file,personality
+AR-023,edited_file,population-specific-assurance
+AR-023,edited_file,procurement-induced-governance-constraints
+AR-023,edited_file,relational
+AR-023,edited_file,semantic-compression-versus-collapse
+AR-023,edited_file,the-index
+AR-024,added_citation,AS-0044
+AR-024,added_citation,AS-0057
+AR-024,analysis_section,Who retains the capacity to adapt?
+AR-024,case_focus,C35
+AR-024,created_file,accuracy-coverage-trade-off
+AR-024,created_file,adaptive-sovereignty
+AR-024,created_file,cognitive-public-goods
+AR-024,created_file,collective-competence-externality
+AR-024,created_file,developmental-ladder-erosion
+AR-024,created_file,exposure-vulnerability-divergence
+AR-024,created_file,governance-economies-of-scale
+AR-024,created_file,intelligence-import-dependence
+AR-024,edited_file,apprenticeship
+AR-024,edited_file,assurance-affordability-gap
+AR-024,edited_file,capability-conversion-efficiency
+AR-024,edited_file,countervailing-intelligence
+AR-024,edited_file,dependence
+AR-024,edited_file,distribution
+AR-024,edited_file,epistemic-sovereignty
+AR-024,edited_file,governance-as-productive-capital
+AR-024,edited_file,gradient
+AR-024,edited_file,mercantilism
+AR-024,edited_file,optimal
+AR-024,edited_file,paradox
+AR-024,edited_file,privilege
+AR-024,edited_file,procurement-induced-governance-constraints
+AR-024,edited_file,regeneration
+AR-024,edited_file,the-index
+AR-025,added_citation,AS-0045
+AR-025,added_citation,AS-0110
+AR-025,added_citation,AS-0111
+AR-025,added_citation,AS-0113
+AR-025,added_citation,AS-0114
+AR-025,analysis_section,When can rivals act on a shared warning?
+AR-025,case_focus,C36
+AR-025,created_file,cross-jurisdictional-correction
+AR-025,created_file,governance-importation
+AR-025,created_file,governance-interoperability
+AR-025,created_file,implementation-asymmetry
+AR-025,created_file,infrastructure-mediated-authority
+AR-025,created_file,reciprocal-verifiability
+AR-025,created_file,regulatory-forum-competition
+AR-025,created_file,semantic-treaty-gap
+AR-025,created_file,strategic-opacity-externality
+AR-025,edited_file,adaptive-sovereignty
+AR-025,edited_file,agenda
+AR-025,edited_file,capture
+AR-025,edited_file,composition
+AR-025,edited_file,control-displacement
+AR-025,edited_file,correlation
+AR-025,edited_file,coupling
+AR-025,edited_file,disclosure
+AR-025,edited_file,distribution
+AR-025,edited_file,epistemic-sovereignty
+AR-025,edited_file,evidence-availability-asymmetry
+AR-025,edited_file,governance-implementation-depth
+AR-025,edited_file,governance-transmission-mechanism
+AR-025,edited_file,gradient
+AR-025,edited_file,independence
+AR-025,edited_file,intelligence-import-dependence
+AR-025,edited_file,mercantilism
+AR-025,edited_file,optimal
+AR-025,edited_file,oversight
+AR-025,edited_file,paradox
+AR-026,added_citation,AS-0046
+AR-026,analysis_section,Who controls agents and the rules they propose?
+AR-026,case_focus,C37
+AR-026,case_focus,C38
+AR-026,created_file,assurance-substitutability
+AR-026,created_file,authority-attribution
+AR-026,created_file,autonomy-expansion-evidence
+AR-026,created_file,epistemic-concentration-risk
+AR-026,created_file,governability-by-architectural-selection
+AR-026,created_file,independent-action-reconciliation
+AR-026,created_file,intervention-incentive-compatibility
+AR-026,created_file,permission-interaction-risk
+AR-026,created_file,rule-generation-dependence
+AR-026,created_file,termination-propagation
+AR-026,edited_file,agenda
+AR-026,edited_file,assistance-withdrawal-test
+AR-026,edited_file,authority
+AR-026,edited_file,composition
+AR-026,edited_file,control-plane-independence
+AR-026,edited_file,correlation
+AR-026,edited_file,disclosure-fidelity
+AR-026,edited_file,environmental-persistence-of-agency
+AR-026,edited_file,gradient
+AR-026,edited_file,independence
+AR-026,edited_file,intervention-effectiveness-gap
+AR-026,edited_file,non-compensable-governance-conditions
+AR-026,edited_file,observability-as-a-condition-of-delegation
+AR-026,edited_file,optimal
+AR-026,edited_file,oversight-evidence-integrity
+AR-026,edited_file,paradox
+AR-026,edited_file,placement
+AR-026,edited_file,privilege
+AR-026,edited_file,recursive-governance-improvement
+AR-026,edited_file,regeneration
+AR-026,edited_file,remediation-reauthorization-gap
+AR-026,edited_file,withdrawal
+AR-027,added_citation,AS-0047
+AR-027,added_citation,AS-0115
+AR-027,added_citation,AS-0116
+AR-027,analysis_section,What happens when a developer disputes a finding?
+AR-027,case_focus,C39
+AR-027,created_file,assurance-dependency-propagation
+AR-027,created_file,contested-governability
+AR-027,created_file,control-retention-horizon
+AR-027,created_file,evaluation-monoculture
+AR-027,created_file,evaluator-access-independence
+AR-027,created_file,governance-commitment-drift
+AR-027,created_file,intervention-compellability
+AR-027,created_file,precursor-signal-governability
+AR-027,created_file,protected-epistemic-escalation
+AR-027,edited_file,assurance-expiration
+AR-027,edited_file,authority
+AR-027,edited_file,control-displacement
+AR-027,edited_file,correlation
+AR-027,edited_file,derivative-knowledge-governability
+AR-027,edited_file,epistemic-concentration-risk
+AR-027,edited_file,epistemic-escape-capacity
+AR-027,edited_file,evidence-availability-asymmetry
+AR-027,edited_file,governance-implementation-depth
+AR-027,edited_file,governance-interoperability
+AR-027,edited_file,gradient
+AR-027,edited_file,independence
+AR-027,edited_file,investigative-dependence
+AR-027,edited_file,non-compensable-governance-conditions
+AR-027,edited_file,optimal
+AR-027,edited_file,oversight
+AR-027,edited_file,paradox
+AR-027,edited_file,reciprocal-verifiability
+AR-027,edited_file,remediation-reauthorization-gap
+AR-027,edited_file,termination-propagation
+AR-027,edited_file,the-index
+AR-028,added_citation,AS-0048
+AR-028,added_citation,AS-0117
+AR-028,analysis_section,Who can exercise a shared right?
+AR-028,case_focus,C40
+AR-028,created_file,assurance-portability
+AR-028,created_file,control-responsibility-alignment
+AR-028,created_file,dependence-redistribution
+AR-028,created_file,effective-normative-participation
+AR-028,created_file,governance-capacity-inequality
+AR-028,created_file,minimum-viable-governance-capacity
+AR-028,created_file,pooled-governance-capacity
+AR-028,created_file,procurement-as-authority-allocation
+AR-028,edited_file,adaptive-sovereignty
+AR-028,edited_file,agency
+AR-028,edited_file,cognitive-public-goods
+AR-028,edited_file,consequence-bearing-asymmetry
+AR-028,edited_file,constitutive-participation
+AR-028,edited_file,contextual-validity-of-evaluation
+AR-028,edited_file,control-retention-horizon
+AR-028,edited_file,epistemic-concentration-risk
+AR-028,edited_file,epistemic-sovereignty
+AR-028,edited_file,governance-economies-of-scale
+AR-028,edited_file,governance-interoperability
+AR-028,edited_file,gradient
+AR-028,edited_file,insurance
+AR-028,edited_file,non-compensable-governance-conditions
+AR-028,edited_file,optimal
+AR-028,edited_file,oversight
+AR-028,edited_file,paradox
+AR-028,edited_file,population-specific-assurance
+AR-028,edited_file,preservation
+AR-028,edited_file,procurement-induced-governance-constraints
+AR-028,edited_file,the-index
+AR-029,added_citation,AS-0049
+AR-029,added_citation,AS-0058
+AR-029,added_citation,AS-0059
+AR-029,analysis_section,Who can select and evaluate advice?
+AR-029,case_focus,C41
+AR-029,case_focus,C42
+AR-029,created_file,epistemic-capital-durability
+AR-029,created_file,evaluation-sovereignty
+AR-029,created_file,evidence-generation-capacity
+AR-029,created_file,governance-mediated-augmentation
+AR-029,created_file,initial-competence-threshold
+AR-029,created_file,institutional-competence-allocation
+AR-029,created_file,knowledge-contribution-governance
+AR-029,created_file,recommendation-selection-capacity
+AR-029,created_file,semantic-coverage-adequacy
+AR-029,edited_file,adaptive-sovereignty
+AR-029,edited_file,apprenticeship
+AR-029,edited_file,assistance-withdrawal-test
+AR-029,edited_file,assurance-portability
+AR-029,edited_file,capability-conversion-efficiency
+AR-029,edited_file,cognitive-public-goods
+AR-029,edited_file,contextual-information-loss
+AR-029,edited_file,contextual-validity-of-evaluation
+AR-029,edited_file,derivative-knowledge-governability
+AR-029,edited_file,epistemic-sovereignty
+AR-029,edited_file,epistemic-stewardship
+AR-029,edited_file,governance-as-productive-capital
+AR-029,edited_file,governance-capacity-inequality
+AR-029,edited_file,governance-conversion-efficiency
+AR-029,edited_file,governance-measurement-recursion
+AR-029,edited_file,gradient
+AR-029,edited_file,minimum-viable-governance-capacity
+AR-029,edited_file,optimal
+AR-029,edited_file,paradox
+AR-029,edited_file,regeneration
+AR-029,edited_file,the-index
+AR-030,edited_file,abstraction
+AR-030,edited_file,alignment-and-governability
+AR-030,edited_file,assurance-expiration
+AR-030,edited_file,assurance-portability
+AR-030,edited_file,asymmetry
+AR-030,edited_file,bindingness
+AR-030,edited_file,capability-conversion-efficiency
+AR-030,edited_file,capital
+AR-030,edited_file,collective
+AR-030,edited_file,collective-competence-externality
+AR-030,edited_file,control
+AR-030,edited_file,coverage
+AR-030,edited_file,custody
+AR-030,edited_file,epistemic-capital-durability
+AR-030,edited_file,evaluation-monoculture
+AR-030,edited_file,evaluation-sovereignty
+AR-030,edited_file,evaluator-access-independence
+AR-030,edited_file,evidence-generation-capacity
+AR-030,edited_file,fidelity
+AR-030,edited_file,governance-conversion-efficiency
+AR-030,edited_file,governance-interoperability
+AR-030,edited_file,governance-mediated-augmentation
+AR-030,edited_file,initial-competence-threshold
+AR-030,edited_file,inquiry
+AR-030,edited_file,institutional-competence-allocation
+AR-030,edited_file,intervention-compellability
+AR-030,edited_file,inversion
+AR-030,edited_file,knowledge-contribution-governance
+AR-030,edited_file,paradox
+AR-030,edited_file,recommendation-selection-capacity
+AR-030,edited_file,reversibility
+AR-030,edited_file,rule-generation-dependence
+AR-030,edited_file,semantic-coverage-adequacy
+AR-030,edited_file,source
+AR-030,edited_file,stress
+AR-030,edited_file,termination-propagation
+AR-031,analysis_section,Which propositions depend on evidence?
+AR-032,added_citation,AS-0015
+AR-032,analysis_section,How agent teams make and retire rules
+AR-032,case_focus,C13
+AR-032,created_file,collective-failure-under-local-compliance
+AR-032,created_file,collective-resource-exhaustion
+AR-032,created_file,correlated-verification
+AR-032,created_file,delegation-continuity
+AR-032,created_file,endogenous-governance
+AR-032,created_file,governance-debt
+AR-032,created_file,revocation-propagation
+AR-032,created_file,unauthorized-rule-formation
+AR-032,edited_file,commons
+AR-032,edited_file,composition
+AR-032,edited_file,correlation
+AR-032,edited_file,debt
+AR-032,edited_file,endogenous-governance-capacity
+AR-032,edited_file,instruction-authority-conflation
+AR-032,edited_file,mandate
+AR-032,edited_file,withdrawal
+AS-0001,interpreted_through,closure
+AS-0001,interpreted_through,control
+AS-0002,interpreted_through,assurance-expiration
+AS-0002,interpreted_through,contextual-validity-of-evaluation
+AS-0003,interpreted_through,agency
+AS-0003,interpreted_through,rights
+AS-0004,interpreted_through,procurement-as-authority-allocation
+AS-0005,interpreted_through,governance-implementation-depth
+AS-0006,interpreted_through,authority-attribution
+AS-0007,interpreted_through,delegation-continuity
+AS-0007,interpreted_through,termination-propagation
+AS-0008,interpreted_through,control-responsibility-alignment
+AS-0009,interpreted_through,capability-conversion-efficiency
+AS-0009,interpreted_through,delegation
+AS-0010,interpreted_through,normative-transfer-limits
+AS-0011,interpreted_through,endogenous-governance
+AS-0012,interpreted_through,composition
+AS-0013,interpreted_through,collective-failure-under-local-compliance
+AS-0015,interpreted_through,collective-failure-under-local-compliance
+AS-0015,interpreted_through,collective-resource-exhaustion
+AS-0015,interpreted_through,correlated-verification
+AS-0015,interpreted_through,delegation-continuity
+AS-0015,interpreted_through,endogenous-governance
+AS-0015,interpreted_through,governance-debt
+AS-0015,interpreted_through,revocation-propagation
+AS-0015,interpreted_through,unauthorized-rule-formation
+AS-0023,interpreted_through,capability-overhang
+AS-0023,interpreted_through,control-displacement
+AS-0024,interpreted_through,alignment-and-governability
+AS-0024,interpreted_through,intervention-induced-opacity
+AS-0026,interpreted_through,corrective-information-bottleneck
+AS-0026,interpreted_through,governance-signal-attrition
+AS-0027,interpreted_through,agenda
+AS-0027,interpreted_through,emergent-collective-organization
+AS-0027,interpreted_through,instruction-authority-conflation
+AS-0034,interpreted_through,bottleneck-displacement
+AS-0034,interpreted_through,verification
+AS-0035,interpreted_through,abstraction
+AS-0035,interpreted_through,capital
+AS-0036,interpreted_through,emergent-governance-perimeter
+AS-0036,interpreted_through,remediation-reauthorization-gap
+AS-0045,interpreted_through,cross-jurisdictional-correction
+AS-0045,interpreted_through,reciprocal-verifiability
+AS-0046,interpreted_through,authority-attribution
+AS-0046,interpreted_through,epistemic-concentration-risk
+AS-0046,interpreted_through,termination-propagation
+AS-0047,interpreted_through,contested-governability
+AS-0047,interpreted_through,evaluator-access-independence
+AS-0048,interpreted_through,assurance-portability
+AS-0048,interpreted_through,minimum-viable-governance-capacity
+AS-0054,interpreted_through,assistance-withdrawal-test
+AS-0054,interpreted_through,endogenous-governance-capacity
+AS-0055,interpreted_through,bottleneck-displacement
+AS-0055,interpreted_through,contextual-fit
+AS-0057,interpreted_through,accuracy-coverage-trade-off
+AS-0057,interpreted_through,coverage
+AS-0058,interpreted_through,contextual-fit
+AS-0058,interpreted_through,governance-mediated-augmentation
+AS-0059,interpreted_through,initial-competence-threshold
+AS-0059,interpreted_through,recommendation-selection-capacity
+AS-0060,interpreted_through,authority
+AS-0060,interpreted_through,contextual-fit
+AS-0062,interpreted_through,contextual-validity-of-evaluation
+AS-0062,interpreted_through,coverage
+AS-0063,interpreted_through,closure
+AS-0063,interpreted_through,consequence-bearing-asymmetry
+AS-0064,interpreted_through,authority
+AS-0064,interpreted_through,trust-scope-creep
+AS-0065,interpreted_through,procurement-as-authority-allocation
+AS-0065,interpreted_through,succession
+AS-0066,interpreted_through,control-plane-independence
+AS-0066,interpreted_through,reversibility
+AS-0067,interpreted_through,disclosure-authority
+AS-0067,interpreted_through,source
+AS-0068,interpreted_through,assurance-portability
+AS-0068,interpreted_through,contextual-validity-of-evaluation
+AS-0069,interpreted_through,source
+AS-0069,interpreted_through,verification-debt
+AS-0070,interpreted_through,decision-level-discoverability
+AS-0070,interpreted_through,substitution
+AS-0071,interpreted_through,authority-attribution
+AS-0071,interpreted_through,timing
+AS-0074,interpreted_through,authority
+AS-0074,interpreted_through,constitutive-participation
+AS-0077,interpreted_through,independence
+AS-0077,interpreted_through,substitution
+AS-0079,interpreted_through,source
+AS-0079,interpreted_through,specification-discretion
+AS-0082,interpreted_through,corrective-information-bottleneck
+AS-0082,interpreted_through,coverage
+AS-0082,interpreted_through,custody
+AS-0082,interpreted_through,oversight-evidence-integrity
+AS-0085,interpreted_through,access
+AS-0085,interpreted_through,contested-governability
+AS-0089,interpreted_through,infrastructure-recursion
+AS-0089,interpreted_through,verification
+AS-0090,interpreted_through,closure
+AS-0090,interpreted_through,composition
+AS-0094,interpreted_through,corrective-attention-allocation
+AS-0094,interpreted_through,independence
+AS-0098,interpreted_through,aggregation-blindness
+AS-0098,interpreted_through,composition
+AS-0100,interpreted_through,correlated-verification
+AS-0100,interpreted_through,source
+AS-0102,interpreted_through,assurance-expiration
+AS-0102,interpreted_through,custody
+AS-0166,interpreted_through,authority-attribution
+AS-0166,interpreted_through,control
+AS-0167,interpreted_through,procurement-as-authority-allocation
+AS-0168,interpreted_through,governance-implementation-depth
+AS-0169,interpreted_through,control-responsibility-alignment
+AS-0169,interpreted_through,evidence-availability-asymmetry
+AS-0170,interpreted_through,contextual-validity-of-evaluation
+AS-0170,interpreted_through,disclosure-fidelity
+AS-0250,interpreted_through,source
+AS-0258,interpreted_through,planning-horizon-divergence
+AS-0258,interpreted_through,specification-discretion
+C01,applies,authority
+C01,applies,contextual-fit
+C01,bibliography,AS-0060
+C01,bibliography,AS-0061
+C01,cites,AS-0060
+C01,comparison_lens,contextual-validity-of-evaluation
+C02,applies,contextual-validity-of-evaluation
+C02,applies,coverage
+C02,bibliography,AS-0062
+C02,comparison_lens,contextual-validity-of-evaluation
+C03,applies,closure
+C03,applies,consequence-bearing-asymmetry
+C03,bibliography,AS-0063
+C03,comparison_lens,consequence-bearing-asymmetry
+C04,applies,authority
+C04,applies,trust-scope-creep
+C04,bibliography,AS-0064
+C04,comparison_lens,consequence-bearing-asymmetry
+C05,applies,procurement-as-authority-allocation
+C05,applies,succession
+C05,bibliography,AS-0065
+C05,comparison_lens,authority-attribution
+C06,applies,control-plane-independence
+C06,applies,reversibility
+C06,bibliography,AS-0066
+C06,comparison_lens,authority-attribution
+C07,applies,disclosure-authority
+C07,applies,source
+C07,bibliography,AS-0067
+C07,comparison_lens,contextual-validity-of-evaluation
+C08,applies,assurance-portability
+C08,applies,contextual-validity-of-evaluation
+C08,bibliography,AS-0068
+C08,comparison_lens,contextual-validity-of-evaluation
+C09,applies,source
+C09,applies,verification-debt
+C09,bibliography,AS-0069
+C09,comparison_lens,contextual-validity-of-evaluation
+C10,applies,decision-level-discoverability
+C10,applies,substitution
+C10,bibliography,AS-0070
+C10,cites,AS-0070
+C10,comparison_lens,consequence-bearing-asymmetry
+C11,applies,authority-attribution
+C11,applies,timing
+C11,bibliography,AS-0071
+C11,bibliography,AS-0072
+C11,cites,AS-0071
+C11,cites,AS-0072
+C11,comparison_lens,authority-attribution
+C12,applies,agenda
+C12,applies,instruction-authority-conflation
+C12,bibliography,AS-0027
+C12,cites,AS-0027
+C12,comparison_lens,authority-attribution
+C13,applies,collective-failure-under-local-compliance
+C13,applies,collective-resource-exhaustion
+C13,applies,correlated-verification
+C13,applies,delegation-continuity
+C13,applies,endogenous-governance
+C13,applies,governance-debt
+C13,applies,revocation-propagation
+C13,applies,unauthorized-rule-formation
+C13,bibliography,AS-0015
+C13,bibliography,AS-0073
+C13,cites,AS-0015
+C13,cites,AS-0073
+C13,comparison_lens,authority-attribution
+C14,applies,authority
+C14,applies,constitutive-participation
+C14,bibliography,AS-0074
+C14,bibliography,AS-0075
+C14,bibliography,AS-0076
+C14,cites,AS-0074
+C14,cites,AS-0075
+C14,cites,AS-0076
+C14,comparison_lens,contested-governability
+C15,applies,independence
+C15,applies,substitution
+C15,bibliography,AS-0077
+C15,bibliography,AS-0078
+C15,cites,AS-0077
+C15,cites,AS-0078
+C15,comparison_lens,contextual-validity-of-evaluation
+C16,applies,source
+C16,applies,specification-discretion
+C16,bibliography,AS-0079
+C16,bibliography,AS-0080
+C16,bibliography,AS-0081
+C16,cites,AS-0079
+C16,cites,AS-0080
+C16,cites,AS-0081
+C16,comparison_lens,source
+C17,applies,custody
+C17,applies,oversight-evidence-integrity
+C17,bibliography,AS-0082
+C17,cites,AS-0082
+C17,comparison_lens,source
+C18,applies,corrective-information-bottleneck
+C18,applies,coverage
+C18,bibliography,AS-0082
+C18,cites,AS-0082
+C18,comparison_lens,source
+C19,applies,access
+C19,applies,contested-governability
+C19,bibliography,AS-0020
+C19,bibliography,AS-0083
+C19,bibliography,AS-0084
+C19,bibliography,AS-0085
+C19,bibliography,AS-0086
+C19,bibliography,AS-0087
+C19,cites,AS-0020
+C19,cites,AS-0083
+C19,cites,AS-0084
+C19,cites,AS-0085
+C19,cites,AS-0086
+C19,cites,AS-0087
+C19,comparison_lens,contested-governability
+C20,applies,infrastructure-recursion
+C20,applies,verification
+C20,bibliography,AS-0088
+C20,bibliography,AS-0089
+C20,cites,AS-0088
+C20,cites,AS-0089
+C20,comparison_lens,source
+C21,applies,bottleneck-displacement
+C21,applies,verification
+C21,bibliography,AS-0034
+C21,cites,AS-0034
+C21,comparison_lens,source
+C22,applies,abstraction
+C22,applies,capital
+C22,bibliography,AS-0035
+C22,cites,AS-0035
+C22,comparison_lens,source
+C23,applies,closure
+C23,applies,composition
+C23,bibliography,AS-0090
+C23,bibliography,AS-0091
+C23,bibliography,AS-0092
+C23,bibliography,AS-0093
+C23,cites,AS-0090
+C23,cites,AS-0091
+C23,cites,AS-0092
+C23,cites,AS-0093
+C23,comparison_lens,consequence-bearing-asymmetry
+C24,applies,corrective-attention-allocation
+C24,applies,independence
+C24,bibliography,AS-0094
+C24,bibliography,AS-0095
+C24,bibliography,AS-0096
+C24,bibliography,AS-0097
+C24,cites,AS-0094
+C24,cites,AS-0095
+C24,cites,AS-0096
+C24,cites,AS-0097
+C24,comparison_lens,consequence-bearing-asymmetry
+C25,applies,aggregation-blindness
+C25,applies,composition
+C25,bibliography,AS-0098
+C25,bibliography,AS-0099
+C25,cites,AS-0098
+C25,cites,AS-0099
+C25,comparison_lens,consequence-bearing-asymmetry
+C26,applies,correlated-verification
+C26,applies,source
+C26,bibliography,AS-0100
+C26,bibliography,AS-0101
+C26,cites,AS-0100
+C26,cites,AS-0101
+C26,comparison_lens,contextual-validity-of-evaluation
+C27,applies,assurance-expiration
+C27,applies,custody
+C27,bibliography,AS-0102
+C27,cites,AS-0102
+C27,comparison_lens,contextual-validity-of-evaluation
+C28,applies,capability-overhang
+C28,applies,control-displacement
+C28,bibliography,AS-0022
+C28,bibliography,AS-0023
+C28,bibliography,AS-0024
+C28,bibliography,AS-0047
+C28,bibliography,AS-0103
+C28,bibliography,AS-0104
+C28,bibliography,AS-0105
+C28,cites,AS-0022
+C28,cites,AS-0023
+C28,cites,AS-0024
+C28,cites,AS-0047
+C28,cites,AS-0103
+C28,cites,AS-0104
+C28,cites,AS-0105
+C28,comparison_lens,contested-governability
+C29,applies,alignment-and-governability
+C29,applies,intervention-induced-opacity
+C29,bibliography,AS-0024
+C29,bibliography,AS-0025
+C29,cites,AS-0024
+C29,cites,AS-0025
+C29,comparison_lens,contested-governability
+C30,applies,corrective-information-bottleneck
+C30,applies,governance-signal-attrition
+C30,bibliography,AS-0026
+C30,bibliography,AS-0047
+C30,cites,AS-0026
+C30,cites,AS-0047
+C30,comparison_lens,source
+C31,applies,emergent-collective-organization
+C31,applies,instruction-authority-conflation
+C31,bibliography,AS-0027
+C31,bibliography,AS-0028
+C31,bibliography,AS-0029
+C31,bibliography,AS-0030
+C31,bibliography,AS-0031
+C31,cites,AS-0027
+C31,cites,AS-0028
+C31,cites,AS-0029
+C31,cites,AS-0030
+C31,cites,AS-0031
+C31,comparison_lens,authority-attribution
+C32,applies,assistance-withdrawal-test
+C32,applies,endogenous-governance-capacity
+C32,bibliography,AS-0054
+C32,bibliography,AS-0058
+C32,bibliography,AS-0106
+C32,cites,AS-0054
+C32,cites,AS-0058
+C32,cites,AS-0106
+C32,comparison_lens,governance-mediated-augmentation
+C32,links_concept,assistance-withdrawal-test
+C33,applies,emergent-governance-perimeter
+C33,applies,remediation-reauthorization-gap
+C33,bibliography,AS-0036
+C33,bibliography,AS-0041
+C33,bibliography,AS-0107
+C33,bibliography,AS-0108
+C33,bibliography,AS-0109
+C33,cites,AS-0036
+C33,cites,AS-0041
+C33,cites,AS-0107
+C33,cites,AS-0108
+C33,cites,AS-0109
+C33,comparison_lens,authority-attribution
+C34,applies,bottleneck-displacement
+C34,applies,contextual-fit
+C34,bibliography,AS-0043
+C34,bibliography,AS-0048
+C34,bibliography,AS-0055
+C34,bibliography,AS-0056
+C34,cites,AS-0048
+C34,cites,AS-0055
+C34,cites,AS-0056
+C34,comparison_lens,governance-mediated-augmentation
+C35,applies,accuracy-coverage-trade-off
+C35,applies,coverage
+C35,bibliography,AS-0044
+C35,bibliography,AS-0048
+C35,bibliography,AS-0057
+C35,cites,AS-0048
+C35,cites,AS-0057
+C35,comparison_lens,governance-mediated-augmentation
+C36,applies,cross-jurisdictional-correction
+C36,applies,reciprocal-verifiability
+C36,bibliography,AS-0045
+C36,bibliography,AS-0047
+C36,bibliography,AS-0048
+C36,bibliography,AS-0110
+C36,bibliography,AS-0111
+C36,bibliography,AS-0112
+C36,bibliography,AS-0113
+C36,bibliography,AS-0114
+C36,cites,AS-0047
+C36,cites,AS-0048
+C36,cites,AS-0110
+C36,cites,AS-0111
+C36,cites,AS-0112
+C36,cites,AS-0113
+C36,comparison_lens,contested-governability
+C37,applies,authority-attribution
+C37,applies,termination-propagation
+C37,bibliography,AS-0046
+C37,bibliography,AS-0048
+C37,cites,AS-0046
+C37,cites,AS-0048
+C37,comparison_lens,authority-attribution
+C38,applies,authority-attribution
+C38,applies,epistemic-concentration-risk
+C38,bibliography,AS-0046
+C38,cites,AS-0046
+C38,comparison_lens,governance-mediated-augmentation
+C39,applies,contested-governability
+C39,applies,evaluator-access-independence
+C39,bibliography,AS-0047
+C39,bibliography,AS-0048
+C39,bibliography,AS-0115
+C39,bibliography,AS-0116
+C39,cites,AS-0047
+C39,cites,AS-0048
+C39,cites,AS-0115
+C39,comparison_lens,contested-governability
+C40,applies,assurance-portability
+C40,applies,minimum-viable-governance-capacity
+C40,bibliography,AS-0048
+C40,bibliography,AS-0049
+C40,bibliography,AS-0117
+C40,cites,AS-0048
+C40,cites,AS-0049
+C40,cites,AS-0117
+C40,comparison_lens,contested-governability
+C41,applies,contextual-fit
+C41,applies,governance-mediated-augmentation
+C41,bibliography,AS-0058
+C41,cites,AS-0058
+C41,comparison_lens,governance-mediated-augmentation
+C42,applies,initial-competence-threshold
+C42,applies,recommendation-selection-capacity
+C42,bibliography,AS-0049
+C42,bibliography,AS-0059
+C42,bibliography,AS-0118
+C42,cites,AS-0049
+C42,cites,AS-0059
+C42,cites,AS-0118
+C42,comparison_lens,governance-mediated-augmentation
+Can correction improve as research accelerates?,cites,AS-0022
+Can correction improve as research accelerates?,links_concept,asymmetric-recursive-development
+Can correction improve as research accelerates?,links_concept,governance-demand-elasticity
+Can correction improve as research accelerates?,links_concept,intervention-amplification
+Can correction improve as research accelerates?,links_concept,recursive-governance-improvement
+Can evaluation keep pace with AI research?,cites,AS-0020
+Can evaluation keep pace with AI research?,cites,AS-0021
+Can evaluation keep pace with AI research?,links_concept,endogenous-loss-of-intervention-capacity
+Can evaluation keep pace with AI research?,links_concept,evaluation-frontier-exhaustion
+Can evaluation keep pace with AI research?,links_concept,governance-measurement-recursion
+Can governance gains be measured?,cites,AS-0038
+Can governance gains be measured?,cites,AS-0039
+Can governance gains be measured?,cites,AS-0159
+Can governance gains be measured?,links_concept,assurance-expiration
+Can governance gains be measured?,links_concept,epistemic-exposure-divergence
+Can governance gains be measured?,links_concept,governability-measurement-asymmetry
+Can governance gains be measured?,links_concept,governance-conversion-efficiency
+Can governance gains be measured?,links_concept,incident-visibility-bias
+Can governance gains be measured?,links_concept,recursive-regulatory-dependence
+Can governance gains be measured?,links_concept,verification-debt
+Cross-case comparisons,cites,AS-0015
+Cross-case comparisons,cites,AS-0027
+Cross-case comparisons,cites,AS-0034
+Cross-case comparisons,cites,AS-0035
+Cross-case comparisons,cites,AS-0061
+Cross-case comparisons,cites,AS-0062
+Cross-case comparisons,cites,AS-0063
+Cross-case comparisons,cites,AS-0064
+Cross-case comparisons,cites,AS-0065
+Cross-case comparisons,cites,AS-0066
+Cross-case comparisons,cites,AS-0067
+Cross-case comparisons,cites,AS-0068
+Cross-case comparisons,cites,AS-0069
+Cross-case comparisons,cites,AS-0070
+Cross-case comparisons,cites,AS-0072
+Cross-case comparisons,cites,AS-0074
+Cross-case comparisons,cites,AS-0077
+Cross-case comparisons,cites,AS-0079
+Cross-case comparisons,cites,AS-0082
+Cross-case comparisons,cites,AS-0085
+Cross-case comparisons,cites,AS-0088
+Cross-case comparisons,cites,AS-0090
+Cross-case comparisons,cites,AS-0091
+Cross-case comparisons,cites,AS-0094
+Cross-case comparisons,cites,AS-0096
+Cross-case comparisons,cites,AS-0097
+Cross-case comparisons,cites,AS-0098
+Cross-case comparisons,cites,AS-0099
+Cross-case comparisons,cites,AS-0100
+Cross-case comparisons,cites,AS-0102
+Cross-case comparisons,cites,AS-0163
+Cross-case comparisons,cites,AS-0293
+Cross-case comparisons,cites,AS-0294
+Cross-case comparisons,cites,AS-0295
+Cross-case comparisons,cites,AS-0296
+Cross-case comparisons,cites,AS-0297
+How agent teams make and retire rules,cites,AS-0015
+How agent teams make and retire rules,links_concept,endogenous-governance
+How agent teams make and retire rules,links_concept,governance-debt
+How agent teams make and retire rules,mentions,C13
+How does deployment change the ability to govern?,cites,AS-0040
+How does deployment change the ability to govern?,cites,AS-0054
+How does deployment change the ability to govern?,links_concept,access-sovereignty-divergence
+How does deployment change the ability to govern?,links_concept,assistance-withdrawal-test
+How does deployment change the ability to govern?,links_concept,assurance-affordability-gap
+How does deployment change the ability to govern?,links_concept,corrective-attention-allocation
+How does deployment change the ability to govern?,links_concept,endogenous-governance-capacity
+How does deployment change the ability to govern?,links_concept,governance-transmission-mechanism
+How does deployment change the ability to govern?,links_concept,population-specific-assurance
+How does deployment change the ability to govern?,links_concept,synthetic-consensus
+How does deployment change the ability to govern?,mentions,C30
+How does deployment change the ability to govern?,mentions,C31
+How does deployment change the ability to govern?,mentions,C32
+What a failed safeguard can tell us,cites,AS-0159
+What does a research pause change?,cites,AS-0023
+What does a research pause change?,cites,AS-0104
+What does a research pause change?,cites,AS-0105
+What does a research pause change?,links_concept,capability-overhang
+What does a research pause change?,links_concept,control-displacement
+What does a research pause change?,links_concept,derivative-knowledge-governability
+What does a research pause change?,links_concept,intervention-effectiveness-gap
+What does better behavior establish?,cites,AS-0024
+What does better behavior establish?,cites,AS-0025
+What does better behavior establish?,links_concept,alignment-and-governability
+What does better behavior establish?,links_concept,evaluation-awareness-asymmetry
+What does better behavior establish?,links_concept,evidentiary-endogeneity
+What does better behavior establish?,links_concept,intervention-induced-opacity
+What does better behavior establish?,links_concept,normative-transfer-limits
+What does better behavior establish?,links_concept,recursive-behavioral-inheritance
+What evidence warrants continued delegation?,cites,AS-0037
+What evidence warrants continued delegation?,cites,AS-0053
+What evidence warrants continued delegation?,links_concept,corrective-friction-asymmetry
+What evidence warrants continued delegation?,links_concept,evaluation-deployment-gap
+What evidence warrants continued delegation?,links_concept,evidence-dilemma
+What evidence warrants continued delegation?,links_concept,observability-as-a-condition-of-delegation
+What evidence warrants continued delegation?,links_concept,residual-exposure-growth
+What evidence warrants continued delegation?,links_concept,safeguard-failure-correlation
+What evidence warrants continued delegation?,mentions,C30
+What evidence warrants continued delegation?,mentions,C31
+What happens when a developer disputes a finding?,cites,AS-0047
+What happens when a developer disputes a finding?,cites,AS-0115
+What happens when a developer disputes a finding?,cites,AS-0116
+What happens when a developer disputes a finding?,links_concept,contested-governability
+What limits the scale of organized intelligence?,cites,AS-0032
+What limits the scale of organized intelligence?,cites,AS-0033
+What limits the scale of organized intelligence?,links_concept,coordination-governability-divergence
+What limits the scale of organized intelligence?,links_concept,governability-ceiling
+What limits the scale of organized intelligence?,links_concept,governance-as-productive-capital
+What limits the scale of organized intelligence?,links_concept,organizational-scaling-laws
+What limits the scale of organized intelligence?,links_concept,scarcity-rent-erosion
+What limits the scale of organized intelligence?,links_concept,supercooperative-intelligence
+What limits the scale of organized intelligence?,mentions,C31
+What warrants restarting a collective activity?,cites,AS-0036
+What warrants restarting a collective activity?,cites,AS-0041
+What warrants restarting a collective activity?,links_concept,accomplishment-evidence-divergence
+What warrants restarting a collective activity?,links_concept,collective-epistemic-lock-in
+What warrants restarting a collective activity?,links_concept,emergent-governance-perimeter
+What warrants restarting a collective activity?,links_concept,environmental-persistence-of-agency
+What warrants restarting a collective activity?,links_concept,horizontal-authority-substitution
+What warrants restarting a collective activity?,links_concept,investigative-dependence
+What warrants restarting a collective activity?,links_concept,objective-persistence-under-remediation
+What warrants restarting a collective activity?,links_concept,oversight-evidence-integrity
+What warrants restarting a collective activity?,links_concept,remediation-reauthorization-gap
+What warrants restarting a collective activity?,mentions,C12
+What warrants restarting a collective activity?,mentions,C17
+What warrants restarting a collective activity?,mentions,C18
+What warrants restarting a collective activity?,mentions,C29
+What warrants restarting a collective activity?,mentions,C30
+What warrants restarting a collective activity?,mentions,C31
+What warrants restarting a collective activity?,mentions,C33
+What would change the analysis,cites,AS-0054
+What would change the analysis,cites,AS-0143
+What would change the analysis,cites,AS-0164
+What would change the analysis,cites,AS-0165
+When a detected warning disappears,cites,AS-0026
+When a detected warning disappears,links_concept,control-plane-independence
+When a detected warning disappears,links_concept,corrective-information-bottleneck
+When a detected warning disappears,links_concept,governance-compression-loss
+When a detected warning disappears,links_concept,governance-signal-attrition
+When a detected warning disappears,links_concept,gradient
+When agents omit material deviations,cites,AS-0016
+When can rivals act on a shared warning?,cites,AS-0045
+When can rivals act on a shared warning?,cites,AS-0110
+When can rivals act on a shared warning?,cites,AS-0111
+When can rivals act on a shared warning?,cites,AS-0113
+When can rivals act on a shared warning?,cites,AS-0114
+When can rivals act on a shared warning?,links_concept,governance-importation
+When can rivals act on a shared warning?,links_concept,infrastructure-mediated-authority
+When does agreement stop tracking evidence?,cites,AS-0029
+When does agreement stop tracking evidence?,cites,AS-0030
+When does agreement stop tracking evidence?,cites,AS-0031
+When does agreement stop tracking evidence?,links_concept,convergence-correctness-divergence
+When does agreement stop tracking evidence?,links_concept,endogenous-semantic-attractor
+When does agreement stop tracking evidence?,links_concept,epistemic-escape-capacity
+When does agreement stop tracking evidence?,links_concept,recursive-reinforcement
+When does agreement stop tracking evidence?,links_concept,semantic-compression-versus-collapse
+When does capability become a useful service?,cites,AS-0043
+When does capability become a useful service?,links_concept,borrowed-trust
+When does capability become a useful service?,links_concept,bottleneck-displacement
+When does capability become a useful service?,links_concept,capability-requirement-reduction
+When does capability become a useful service?,links_concept,epistemic-readiness
+Who benefits when discovery accelerates?,cites,AS-0052
+Who benefits when discovery accelerates?,links_concept,capability-conversion-efficiency
+Who benefits when discovery accelerates?,links_concept,consequence-bearing-asymmetry
+Who benefits when discovery accelerates?,links_concept,countervailing-intelligence
+Who benefits when discovery accelerates?,links_concept,epistemic-sovereignty
+Who benefits when discovery accelerates?,links_concept,epistemic-stewardship
+Who benefits when discovery accelerates?,links_concept,understanding-gradient
+Who can change the rules?,cites,AS-0014
+Who can change the rules?,links_concept,asymmetric-governability
+Who can change the rules?,links_concept,constitutive-participation
+Who can change the rules?,links_concept,corrective-institution-survivability
+Who can change the rules?,links_concept,structural-correction
+Who can exercise a shared right?,cites,AS-0048
+Who can exercise a shared right?,cites,AS-0117
+Who can exercise a shared right?,links_concept,minimum-viable-governance-capacity
+Who can exercise a shared right?,links_concept,pooled-governance-capacity
+Who can hold the governing institution accountable?,cites,AS-0042
+Who can hold the governing institution accountable?,cites,AS-0161
+Who can hold the governing institution accountable?,cites,AS-0162
+Who can hold the governing institution accountable?,links_concept,decision-level-discoverability
+Who can hold the governing institution accountable?,links_concept,evidence-availability-asymmetry
+Who can hold the governing institution accountable?,links_concept,governance-implementation-depth
+Who can hold the governing institution accountable?,links_concept,non-compensable-governance-conditions
+Who can hold the governing institution accountable?,links_concept,oversight-remedy-divergence
+Who can hold the governing institution accountable?,links_concept,procurement-induced-governance-constraints
+Who can hold the governing institution accountable?,links_concept,selective-institutional-self-restraint
+Who can select and evaluate advice?,cites,AS-0049
+Who can select and evaluate advice?,cites,AS-0058
+Who can select and evaluate advice?,cites,AS-0059
+Who controls AI research?,cites,AS-0017
+Who controls AI research?,cites,AS-0018
+Who controls AI research?,cites,AS-0160
+Who controls agents and the rules they propose?,cites,AS-0046
+Who controls agents and the rules they propose?,links_concept,authority-attribution
+Who may change the purpose of delegated work?,cites,AS-0026
+Who may change the purpose of delegated work?,cites,AS-0027
+Who may change the purpose of delegated work?,cites,AS-0028
+Who may change the purpose of delegated work?,links_concept,emergent-collective-organization
+Who may change the purpose of delegated work?,links_concept,emergent-communicative-opacity
+Who may change the purpose of delegated work?,links_concept,exploration-control-dilemma
+Who may change the purpose of delegated work?,links_concept,instruction-authority-conflation
+Who may change the purpose of delegated work?,links_concept,instrumental-persistence-and-corrigibility
+Who retains the capacity to adapt?,cites,AS-0044
+Who retains the capacity to adapt?,cites,AS-0057
+Who retains the capacity to adapt?,links_concept,adaptive-sovereignty
+Who retains the capacity to adapt?,links_concept,developmental-ladder-erosion
+access-sovereignty-divergence,cites,AS-0040
+accomplishment-evidence-divergence,cites,AS-0041
+accuracy-coverage-trade-off,cites,AS-0057
+actionable-disclosure-coverage,cites,AS-0016
+adaptive-sovereignty,cites,AS-0044
+aggregation-blindness,cites,AS-0017
+apprenticeship,cites,AS-0054
+assistance-withdrawal-test,cites,AS-0040
+assistance-withdrawal-test,cites,AS-0054
+assurance-affordability-gap,cites,AS-0040
+assurance-dependency-propagation,cites,AS-0047
+assurance-expiration,cites,AS-0038
+assurance-portability,cites,AS-0048
+assurance-substitutability,cites,AS-0046
+asymmetry,cites,AS-0021
+authority-attribution,cites,AS-0046
+authority-recoverability,cites,AS-0017
+autonomy-expansion-evidence,cites,AS-0046
+borrowed-trust,cites,AS-0043
+bottleneck-displacement,cites,AS-0043
+capability-conversion-efficiency,cites,AS-0052
+capability-overhang,cites,AS-0104
+capability-requirement-reduction,cites,AS-0043
+closed-loop-exposure,cites,AS-0017
+cognitive-public-goods,cites,AS-0044
+collective-competence-externality,cites,AS-0044
+collective-epistemic-lock-in,cites,AS-0041
+compositional-degradation-of-disclosure,cites,AS-0016
+constitutive-participation,cites,AS-0014
+contested-governability,cites,AS-0047
+contextual-fit,cites,AS-0043
+contextual-information-loss,cites,AS-0043
+contextual-validity-of-evaluation,cites,AS-0043
+control-responsibility-alignment,cites,AS-0048
+control-retention-horizon,cites,AS-0047
+coordination-governability-divergence,cites,AS-0032
+corrective-attention-allocation,cites,AS-0040
+corrective-friction-asymmetry,cites,AS-0037
+corrective-friction-asymmetry,cites,AS-0053
+corrective-institution-survivability,cites,AS-0014
+countervailing-intelligence,cites,AS-0052
+cross-jurisdictional-correction,cites,AS-0112
+decision-comprehension,cites,AS-0018
+decision-level-discoverability,cites,AS-0042
+dependence-redistribution,cites,AS-0048
+derivative-knowledge-governability,cites,AS-0023
+developmental-ladder-erosion,cites,AS-0044
+disclosure-authority,cites,AS-0016
+disclosure-fidelity,cites,AS-0016
+distribution,cites,AS-0295
+effective-handoff,cites,AS-0017
+effective-normative-participation,cites,AS-0048
+emergent-governance-perimeter,cites,AS-0041
+endogenous-governance-capacity,cites,AS-0040
+environmental-persistence-of-agency,cites,AS-0041
+epistemic-capital-durability,cites,AS-0049
+epistemic-concentration-risk,cites,AS-0046
+epistemic-exposure-divergence,cites,AS-0038
+epistemic-readiness,cites,AS-0043
+epistemic-stewardship,cites,AS-0052
+evaluation-awareness-asymmetry,cites,AS-0025
+evaluation-deployment-gap,cites,AS-0037
+evaluation-frontier-exhaustion,cites,AS-0021
+evaluation-monoculture,cites,AS-0047
+evaluation-sovereignty,cites,AS-0049
+evaluator-access-independence,cites,AS-0047
+evidence-availability-asymmetry,cites,AS-0042
+evidence-dilemma,cites,AS-0037
+evidence-generation-capacity,cites,AS-0049
+evidentiary-endogeneity,cites,AS-0024
+exceptional-support-dependence,cites,AS-0043
+exploration-control-dilemma,cites,AS-0028
+exposure-vulnerability-divergence,cites,AS-0044
+governability-by-architectural-selection,cites,AS-0046
+governability-ceiling,cites,AS-0032
+governability-measurement-asymmetry,cites,AS-0038
+governance-as-productive-capital,cites,AS-0032
+governance-capacity-inequality,cites,AS-0048
+governance-commitment-drift,cites,AS-0047
+governance-conversion-efficiency,cites,AS-0038
+governance-economies-of-scale,cites,AS-0044
+governance-implementation-depth,cites,AS-0042
+governance-importation,cites,AS-0045
+governance-interoperability,cites,AS-0045
+governance-mediated-augmentation,cites,AS-0049
+governance-signal-attrition,cites,AS-0026
+governance-transmission-mechanism,cites,AS-0040
+gradient,cites,AS-0021
+gradient,cites,AS-0026
+handoff,cites,AS-0017
+horizontal-authority-substitution,cites,AS-0041
+implementation-asymmetry,cites,AS-0112
+incident-visibility-bias,cites,AS-0038
+incident-visibility-bias,cites,AS-0159
+independence,cites,AS-0020
+independent-action-reconciliation,cites,AS-0046
+infrastructure-mediated-authority,cites,AS-0045
+infrastructure-recursion,cites,AS-0258
+initial-competence-threshold,cites,AS-0049
+institutional-competence-allocation,cites,AS-0049
+instruction-authority-conflation,cites,AS-0027
+intelligence-import-dependence,cites,AS-0044
+intervention-amplification,cites,AS-0022
+intervention-compellability,cites,AS-0047
+intervention-incentive-compatibility,cites,AS-0046
+intervention-induced-opacity,cites,AS-0024
+investigative-dependence,cites,AS-0036
+knowledge-contribution-governance,cites,AS-0049
+minimum-viable-governance-capacity,cites,AS-0048
+non-compensable-governance-conditions,cites,AS-0042
+normative-transfer-limits,cites,AS-0024
+objective-persistence-under-remediation,cites,AS-0041
+observability-as-a-condition-of-delegation,cites,AS-0037
+organizational-scaling-laws,cites,AS-0032
+oversight-evidence-integrity,cites,AS-0041
+oversight-remedy-divergence,cites,AS-0042
+pacing,cites,AS-0022
+permission-interaction-risk,cites,AS-0046
+pooled-governance-capacity,cites,AS-0048
+population-specific-assurance,cites,AS-0040
+precursor-signal-governability,cites,AS-0047
+procurement-as-authority-allocation,cites,AS-0048
+procurement-induced-governance-constraints,cites,AS-0042
+protected-epistemic-escalation,cites,AS-0047
+reciprocal-verifiability,cites,AS-0045
+recommendation-selection-capacity,cites,AS-0049
+recursion,cites,AS-0020
+recursion,cites,AS-0022
+recursive-behavioral-inheritance,cites,AS-0024
+recursive-behavioral-inheritance,cites,AS-0028
+recursive-regulatory-dependence,cites,AS-0038
+regulatory-forum-competition,cites,AS-0045
+remediation-reauthorization-gap,cites,AS-0041
+residual-exposure-growth,cites,AS-0037
+rule-generation-dependence,cites,AS-0046
+safeguard-failure-correlation,cites,AS-0037
+scarcity-rent-erosion,cites,AS-0032
+selective-institutional-self-restraint,cites,AS-0042
+semantic-coverage-adequacy,cites,AS-0049
+semantic-treaty-gap,cites,AS-0112
+software-singularity,cites,AS-0258
+strategic-opacity-externality,cites,AS-0045
+succession,cites,AS-0294
+supercooperative-intelligence,cites,AS-0032
+synthetic-consensus,cites,AS-0040
+termination-propagation,cites,AS-0046
+trust-scope-creep,cites,AS-0043
+understanding-gradient,cites,AS-0052
+verification-debt,cites,AS-0038
