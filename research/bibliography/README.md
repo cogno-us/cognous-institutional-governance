@@ -2,6 +2,8 @@
 
 **29 December 2026** · [Research overview](../README.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md) · [Research synthesis](../ALVORADA_RESEARCH_SYNTHESIS.md)
 
+[External source register](register/README.md) · [Search all source IDs](register/sources.csv)
+
 Use this bibliography to find the evidence behind a governance claim or select the next study for review. The focus is practical application to AI, including the ability to challenge, interrupt and repair a decision as dependence grows.
 
 | Review status | What is recorded |
@@ -30,4 +32,4 @@ For other disciplines see the [comparative works](../COMPARATIVE_WORKS.md), [dec
 
 ## Updating the bibliography
 
-Keep a work pending until an assessment identifies the source version, the claim examined, the supporting evidence, a limitation or rival explanation and the practical consequence for AI governance. Move the entry to the reviewed list and link to that assessment. Update the counts. Link related editions, summaries and corrections together. A study’s review status says nothing about whether the proposed intervention works.
+Assign or reuse a [permanent source ID](register/README.md#maintenance) before adding a citation. Keep a work pending until an assessment identifies the source version, the claim examined, the supporting evidence, a limitation or rival explanation and the practical consequence for AI governance. Move the entry to the reviewed list and link to that assessment. Update the counts. Link related editions, summaries and corrections together. A study’s review status says nothing about whether the proposed intervention works.
