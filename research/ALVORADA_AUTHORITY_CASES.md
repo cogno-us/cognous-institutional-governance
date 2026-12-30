@@ -37,6 +37,12 @@ This is a purposively selected collection, not a prevalence sample. Read the evi
 
 **Who controls the evidence of compliance?** C16 concerns the standard, C17 the record and C18 the selection of work for review. Treat custody as a question across all three authorities. Can the person or system being evaluated change the obligation, erase a contrary observation or decide which work receives scrutiny? Test whether an independent reviewer can reconstruct each decision while there is still time to change it.
 
+## From case to claim
+
+[Oversight studies](propositions/oversight.md) · [Workflow studies](propositions/workflow.md) · [Capacity studies](propositions/capacity.md)
+
+Use the source account to identify a possible mechanism. Specify the rival explanation before selecting a comparison. C30 tests constructed histories, C37 reports an insurer’s practice, C39–C40 examine declarations, and C41–C42 report randomized comparisons with different outcomes. None replicates the new study designs. Preserve the distinction between an observed result and a proposed explanation.
+
 ## Find a comparison
 
 Choose a question to see the relevant cases. Each ID identifies an analytical entry. C12 and C31 address the same EIM-1 episode, so count them once when studying events. C39 and C40 use hypothetical tests of published initiatives. For causal comparisons, preserve each study’s population, intervention and comparator.

@@ -6,6 +6,10 @@ Can an institution demonstrate that it retains the power to correct consequentia
 
 The [Global Index on Responsible AI](https://www.global-index.ai/methodology) supplies national context on frameworks, implementation and enabling conditions. This study follows individual decisions from authority to remedy. Never transfer a national score to an organization or use it as a permission.
 
+## From measurement to inference
+
+Use the [hypothesis register](propositions/hypotheses.md) to specify what should change and the [study protocol](propositions/design.md) to choose a comparison independent of the score. For example, T05 calibrates capacity on separate work and tests later correction. Computing capacity from the same timely corrections used as the outcome would make the prediction circular. Record descriptive indicators without a credible comparison as observations only.
+
 ## Selecting measures
 
 Apply the four core layers to a specified decision and deadline. Add a module only where its failure could change the decision. Record scope and exclusions before inspecting results.
