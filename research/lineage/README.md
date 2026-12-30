@@ -14,14 +14,14 @@ Use this index to follow an external work into a case, see how a concept is appl
 
 ## Concept origins
 
-The [consolidated assessment](assessment.md) covers all 256 concepts in the December 2026 snapshot. The [provenance register](provenance.csv) gives the classification, confidence, formative works and reasoning for each. A future blank means unassessed. An unresolved entry means the evidence was examined and did not settle the question.
+The [consolidated assessment](assessment.md) covers all 256 concepts in the December 2026 snapshot. The [provenance register](provenance.csv) gives the classification, confidence, formative works and reasoning for each. The [eight revised assessments](assessment.md#the-eight-revised-assessments) explain the final classifications and their limits. A future blank means unassessed. An unresolved entry means the evidence was examined and did not settle the question.
 
 | Classification | December snapshot | Basis |
 |---|---:|---|
-| Alvorada formulation | 35 | The record shows the project developing or explicitly defining the distinctive argument, instrument or measure. |
+| Alvorada formulation | 37 | The record shows the project developing or explicitly defining the distinctive argument, instrument or measure. |
 | Research-derived | 83 | An identifiable external work supplied the central idea or observation from which the concept was drawn. This includes incident evidence and commentary. |
-| Synthesis | 130 | The formulation combines an earlier argument with outside evidence or adapts an established principle to a specific governance problem. |
-| Unresolved | 8 | Related language or examples survive, but the transition to the present definition is missing or ambiguous. |
+| Synthesis | 136 | The formulation combines an earlier argument with outside evidence or adapts an established principle to a specific governance problem. |
+| Unresolved | 0 | Related language or examples survive, but the transition to the present definition is missing or ambiguous. |
 
 These judgments concern the development of a particular formulation. They establish neither scholarly priority nor individual authorship. High confidence indicates an explicit formulation or attribution. Moderate confidence indicates a reconstruction across related passages. Limited evidence leaves the origin open. A publication can motivate a hypothesis without validating it.
 

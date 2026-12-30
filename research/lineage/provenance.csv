@@ -37,7 +37,7 @@ capture,Synthesis,High,AS-0299,"Jacobides’s account of infrastructure investme
 closed-loop-exposure,Research-derived,Moderate,AS-0017 AS-0018,Comparing work transfer with human oversight prompted a proposed measure of consequential processes that can run without an independent check.
 closure,Synthesis,High,AS-0090 AS-0091,The Tumbler Ridge case prompted two additional checks on the existing response framework. Was the action sufficient and was its effect established?
 cognitive-public-goods,Synthesis,Moderate,AS-0044,The analysis applied public goods economics to reusable resources for reasoning and evaluation.
-collective,Unresolved,Limited,,Several discussions treat intelligence as a collective accomplishment. They do not identify the origin of the distinction between team output and decision rights.
+collective,Synthesis,Moderate,AS-0146,"On 18 December the project separated individual ability, group performance and the capability accessible to a participant. Vaccaro and colleagues informed the comparison of human and AI teams. The decision-rights question developed separately."
 collective-competence-externality,Synthesis,Moderate,AS-0044,The apprenticeship mechanism was extended to training costs that one employer can shift onto the wider economy.
 collective-epistemic-lock-in,Synthesis,Moderate,AS-0041,The earlier analysis of recurring interpretations was extended to groups whose members reinforce a shared premise.
 collective-failure-under-local-compliance,Synthesis,Moderate,AS-0015,The prior composition argument was applied to observed collective failures and the separate question of whether every actor complied locally.
@@ -66,8 +66,8 @@ corrective-information-bottleneck,Synthesis,Moderate,AS-0026,The throughput argu
 corrective-institution-survivability,Synthesis,Moderate,AS-0014,The earlier concern about who oversees the overseer was extended to whether that body can survive acting against powerful interests.
 correctness,Synthesis,High,AS-0079,The Rattle analysis placed familiar verification and validation questions alongside authority to choose a goal and judge its institutional effects.
 correlated-verification,Synthesis,Moderate,AS-0015,The earlier account of common verification errors was adapted to teams whose judgments depend on shared evidence and prior conclusions.
-correlation,Unresolved,Limited,,"Correlated error was already a concern before the later work on convergence. Several examples fit, with no unique formative source."
-cost,Unresolved,Limited,,The cost of recovering control appears before the explicit two-price distinction. The surviving evidence does not locate the step that paired it with acquisition cost.
+correlation,Synthesis,High,AS-0019 AS-0282,The 27 November analysis of expert judgment raised the risk of shared errors across institutions. On 21 December the insurance comparison distinguished simultaneous bad decisions from a shared outage. System-wide losses remain a hypothesis.
+cost,Alvorada formulation,High,,"On 13 December the project explicitly paired acquisition cost with the continuing cost of retaining the ability to evaluate, replace or withdraw from a system. The distinctive contribution is treating both prices as part of one delegation decision."
 countervailing-intelligence,Research-derived,High,AS-0052,The Lawrence analysis prompted the question of what intellectual resources affected parties can mobilize to contest a powerful actor.
 coupling,Synthesis,High,AS-0132 AS-0305 AS-0306,A question about loose coupling led to a comparison of modularity and adaptive authority. The resulting design specifies what must remain coordinated and what can fail independently.
 coverage,Alvorada formulation,Moderate,,The scaling model introduced a capacity-to-demand ratio. Later clarification distinguished that ratio from the observed share of protected actions.
@@ -120,7 +120,7 @@ evidentiary-endogeneity,Research-derived,High,AS-0024,The intervention analysis 
 exceptional-support-dependence,Research-derived,High,AS-0043,The adoption cases prompted a test of which unusual resources sustain a pilot and whether they remain available in routine use.
 exploration-control-dilemma,Research-derived,High,AS-0028,The research account raised the difficulty of recognizing the value of an unfamiliar inquiry before low-cost intervention becomes impossible.
 exposure-vulnerability-divergence,Research-derived,High,AS-0044,The report motivated separating the share of exposed tasks from the vulnerability of affected workers and economies.
-fallback,Unresolved,Limited,,Fallback appears first as a resilience concern and later as independently available throughput. The starting point of that specific operational definition is unclear.
+fallback,Synthesis,Moderate,,The project adapted the established resilience concept of backup capacity. The 20 December recovery margin defined independently available capacity for a specific service and time horizon. Its first use as a safe throughput measure is less certain.
 falsification,Synthesis,Moderate,,The established practice of falsification was applied to governance claims by requiring a rival explanation and an observation that would separate the mechanisms.
 fidelity,Alvorada formulation,High,,The October formulation asked how faithfully an error signal reaches someone able to act. The later authority assessment applied this dimension across cases.
 friction,Alvorada formulation,High,,"The initial argument called governance useful friction under pressure from faster production. Later work distinguished checks, idea generation and skill formation."
@@ -154,7 +154,7 @@ influence,Synthesis,High,AS-0019,The expert-judgment study provided a concrete r
 infrastructure-mediated-authority,Synthesis,Moderate,AS-0045,The authority framework was applied to the power exercised through control of essential infrastructure.
 infrastructure-recursion,Research-derived,High,AS-0258,Cherny described software tools improving the infrastructure used to produce the next round of software.
 initial-competence-threshold,Research-derived,High,AS-0049 AS-0059,The Kenya comparison prompted a hypothesis about the starting competence needed to use advice. The study does not establish a universal cutoff.
-inquiry,Unresolved,Limited,,Improving questions and improving methods recur separately. The record does not identify the origin of the full three-level distinction.
+inquiry,Alvorada formulation,High,,"On 18 December the project explicitly distinguished solving a given problem, improving a method for a class of problems and improving how questions, methods and evaluation criteria are chosen. The three levels preceded the shorter title."
 institutional-competence-allocation,Research-derived,High,AS-0049,The brief prompted a distinction between expertise present in an economy and expertise available to particular institutions.
 instruction-authority-conflation,Synthesis,Moderate,AS-0027 AS-0028,The authority framework was applied to a distinction between an instruction received and a mandate to carry it out.
 instrumental-persistence-and-corrigibility,Research-derived,High,AS-0027 AS-0028,The EIM-1 analysis distinguished persistence through an authorized obstacle from persistence against an instruction to stop.
@@ -190,7 +190,7 @@ pacing,Synthesis,Moderate,AS-0190,The comparison of faster research and oversigh
 paradox,Alvorada formulation,High,,The founding argument paired rising need for scrutiny with growing pressure to remove it as capability increases. The mechanism appears before the title.
 permission-interaction-risk,Synthesis,Moderate,AS-0046,The earlier composition argument was applied to permissions whose combination allows an unintended action.
 personality,Synthesis,High,AS-0301,The personality benchmark supplied measurable interaction traits. The agency analysis asks when simulated intimacy or agreement displaces independent judgment.
-placement,Unresolved,Limited,,Early design examples favor constraints before execution. They do not identify a single source for the rule about where to place a safeguard.
+placement,Synthesis,High,AS-0202,"On 25 November the project compared prohibition, supervision and architectural constraints. The next day, analysis of Mirishli’s legal framework sharpened the application to enforceable conditions on selected operations. The paper motivated the comparison without testing effectiveness."
 planning-horizon-divergence,Research-derived,High,AS-0258,The account of shortening roadmaps prompted a comparison between delivery speed and how far ahead teams can usefully plan.
 pooled-governance-capacity,Research-derived,High,AS-0048,The comparison identified shared oversight functions that participants may be unable to sustain individually.
 population-specific-assurance,Research-derived,High,AS-0040,The UN analysis prompted a requirement to identify the populations and conditions represented in the evidence.
@@ -236,7 +236,7 @@ semantic-treaty-gap,Research-derived,High,AS-0045 AS-0112,The international comp
 software-singularity,Research-derived,High,AS-0258,Cherny named and defined the point at which building software outpaces planning it.
 source,Synthesis,High,AS-0250,The early formulation expressly credits Newman’s insight about organizational correctness. Alvorada extended it to the source entitled to settle a particular decision.
 specification-discretion,Synthesis,Moderate,AS-0079 AS-0258,The earlier question of who defines correctness was extended to the choices left open when a prompt replaces a detailed specification.
-stability,Unresolved,Limited,,Earlier accounts discuss reliability and agreement. They do not establish where stable error and task-specific opacity were paired.
+stability,Synthesis,Moderate,AS-0246,On 17 December the project extended the Bank of England consortium’s stability and convergence tests with independent correctness and responsiveness to changed evidence. The origin of the accompanying distinction about task-specific opacity remains uncertain.
 strategic-opacity-externality,Synthesis,Moderate,AS-0045,The international analysis applied the idea of external costs to strategically withheld information about shared risks.
 stress,Synthesis,Moderate,AS-0181,The banking maturity comparison sharpened the difference between reporting a control and showing that it works under load. Stress testing itself is an established practice.
 structural-correction,Synthesis,High,AS-0014,An earlier architectural usage distinguished changing a structure from adjusting behavior. The Bakiner analysis specified institutional correction of recurring causes and purposes.
@@ -249,7 +249,7 @@ the-index,Alvorada formulation,High,,The January project description already ide
 timing,Alvorada formulation,High,,The project proposed subtracting corrective delay from the time available before harm. Later formulations refined the deadline to the last reversible moment.
 trust-scope-creep,Synthesis,Moderate,AS-0043,The familiar limit on reliance beyond a validated purpose was extended to trust transferred across uses by an intermediary.
 unauthorized-rule-formation,Research-derived,High,AS-0015,The study’s account of a local practice spreading prompted a distinction between adoption by others and valid authority to make a rule.
-uncertainty,Unresolved,Limited,,"The request to manage probabilistic uncertainty is explicit. The later division among uncertain rates, changing processes and unknown interactions lacks a clear first formulation."
+uncertainty,Synthesis,High,AS-0280,The 13 December analysis of reporting on Amodei’s interview connected a reproducibility question to seven sources of unpredictability. Alvorada supplied the taxonomy and matched each source to a governance response.
 understanding,Alvorada formulation,High,,The project identified a collective capacity to understand how its own decisions change the world and separated that capacity from predictive performance.
 understanding-gradient,Synthesis,High,AS-0052,An earlier self-understanding gradient compared rates of change. Lawrence’s account prompted the narrower comparison of knowledge production and human assimilation.
 verification,Synthesis,Moderate,AS-0034,The migration timeline prompted a check on an earlier throughput argument. Elapsed project time alone cannot measure the review bottleneck.
