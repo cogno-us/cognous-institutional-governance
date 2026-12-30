@@ -2,6 +2,8 @@
 
 Evaluation becomes a monoculture when nominally separate reviews inherit the same material blind spot from their tests, data or assumptions. Common reporting formats can coexist with diverse methods.
 
+Vary the benchmark while holding the underlying supplier fixed. Then vary the supplier while holding the benchmark fixed. Shared omissions in the first comparison may reflect a common source outside the test.
+
 ## Practical check
 
 Compare a standard suite with independently authored local challenges. Trace shared sources and record consequential failures found only by the second approach.

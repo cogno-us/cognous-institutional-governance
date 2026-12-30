@@ -22,4 +22,4 @@ A small group may understand a poorly documented method today. A different metho
 
 Retire an upstream claim. Measure the time to find affected decisions, reconstruct reasons and repair them without the original author. Depth alone cannot establish debt.
 
-[Cognitive accessibility](accessibility.md) · [The Index](the-index.md) · [Specification discretion](specification-discretion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Concept index](README.md)
+[Cognitive accessibility](accessibility.md) · [The Index](the-index.md) · [Specification discretion](specification-discretion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Abstraction capital](capital.md) · [Concept index](README.md)

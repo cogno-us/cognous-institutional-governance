@@ -2,14 +2,7 @@
 
 Adding one more workflow may get cheaper while exiting all dependent workflows becomes more expensive. Rising exit costs alone could reflect growth in scale.
 
-| Acquisition account | Recovery account |
-| --- | --- |
-| Cost of inference | Cost of recovering expertise |
-| Implementation spending | Replacement spending |
-| Time to deployment | Time to independent operation |
-| Current staffing | Future training |
-| Integration | Migration |
-| Immediate productivity | Retained independent capability |
+Compare onboarding and exit at equivalent service volumes. Retest after adding a dependency. An increase in recovery time at fixed scale points to a change in reversibility even if normal service is faster.
 
 A research team can adopt AI assistance quickly yet need months to reconstruct an independent performance baseline. [METR describes the difficulty of recruiting specialists](https://metr.org/blog/2026-11-20-q4-2026-capability-update/) for demanding comparison tasks. That difficulty puts a price on independent measurement. Establishing that adoption itself eroded the alternative requires evidence of what the team could do before deployment.
 

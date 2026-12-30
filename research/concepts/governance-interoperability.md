@@ -12,4 +12,4 @@ Send the same borderline case through both routes. Check interpretation, accepta
 
 [International governance context — Collins and Mehta, CSIS](https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit)
 
-[Selective coupling](coupling.md) · [Precursor Signal Governability](precursor-signal-governability.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Concept index](README.md)
+[Selective coupling](coupling.md) · [Precursor Signal Governability](precursor-signal-governability.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Semantic Treaty Gap](semantic-treaty-gap.md) · [Concept index](README.md)

@@ -4,7 +4,19 @@
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates) · [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules) · [Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Capacity after deployment](#how-does-deployment-change-the-ability-to-govern) · [Restart decisions](#what-warrants-restarting-a-collective-activity) · [Institutional accountability](#who-can-hold-the-governing-institution-accountable) · [Deployment fit](#when-does-capability-become-a-useful-service) · [Development](#who-retains-the-capacity-to-adapt) · [International coordination](#when-can-rivals-act-on-a-shared-warning) · [Financial agents](#who-controls-agents-and-the-rules-they-propose) · [Disputed findings](#what-happens-when-a-developer-disputes-a-finding) · [Regional capacity](#who-can-exercise-a-shared-right) · [Learning](#who-can-select-and-evaluate-advice) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Concepts by role](concepts/README.md) · [Case comparisons](ALVORADA_AUTHORITY_CASES.md#find-a-comparison) · [Selecting measures](ALVORADA_GOVERNABILITY_INDEX.md#selecting-measures) · [Optimal Governance revision priorities](ALVORADA_RESEARCH_SYNTHESIS.md#optimal-governance-revision-priorities)
+
+[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
+
+[Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Democratic authority](#who-can-change-the-rules)
+
+[Discovery and public value](#who-benefits-when-discovery-accelerates) · [Organizational scale](#what-limits-the-scale-of-organized-intelligence) · [Safety evidence](#what-evidence-warrants-continued-delegation) · [Governance measures](#can-governance-gains-be-measured) · [Capacity after deployment](#how-does-deployment-change-the-ability-to-govern) · [Restart decisions](#what-warrants-restarting-a-collective-activity)
+
+[Institutional accountability](#who-can-hold-the-governing-institution-accountable) · [Deployment fit](#when-does-capability-become-a-useful-service) · [Development](#who-retains-the-capacity-to-adapt) · [International coordination](#when-can-rivals-act-on-a-shared-warning)
+
+[Financial agents](#who-controls-agents-and-the-rules-they-propose) · [Disputed findings](#what-happens-when-a-developer-disputes-a-finding) · [Regional capacity](#who-can-exercise-a-shared-right) · [Learning](#who-can-select-and-evaluate-advice)
+
+[Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -596,7 +608,7 @@ Three mechanisms suggest different interventions.
 
 Thailand’s retinal screening experience illustrates [bottleneck displacement](concepts/bottleneck-displacement.md). Even accurate classification leaves open what happens when an image cannot be processed. Compare a model upgrade with improved capture conditions and funded follow-up. If timely completion improves equally across sites without workflow changes, the claim that local conditions bind in those sites weakens.
 
-### Implications for Optimal Governance
+### Implications for Optimal Governance — deployment fit
 
 Choose the least burdensome arrangement that satisfies mandatory protections and delivers the intended benefit under ordinary conditions. Compare the existing service, a narrower assisted task and broader delegation. Test governance complementarity by varying review capacity and model capability independently. Count costs borne by staff and households, including those who drop out. Reassess after temporary support ends. Preserve separate findings for permission, realized benefit and durable power to correct.
 
@@ -612,7 +624,7 @@ Three hypotheses follow.
 - **Authority.** Imported tools can strengthen local control if alternatives remain viable. Test [adaptive sovereignty](concepts/adaptive-sovereignty.md) by changing an eligibility rule and resolving open appeals without the incumbent’s help. Domestic model production is one possible route.
 - **Collective competence.** Governments could also act as custodians of shared expertise. Compare pooled independent evaluation and training with separate procurement. Count local challenges resolved and successors trained, and check for dependence on a single evaluator.
 
-### Implications for Optimal Governance
+### Implications for Optimal Governance — economic development
 
 [Bangladesh targeting research](https://www.nber.org/papers/w33919) shows why the budget per household screened matters. Survey targeting performed better at the study program’s scale. In simulations, low marginal screening costs could favor phone targeting as resources per household fell. Compare both with a hybrid after funding correction. Establish whether savings actually reach eligible people.
 
@@ -628,7 +640,7 @@ The [U.S.](https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-d
 
 For a shared incident, follow detection, classification, clearance, transmission, receipt and intervention. A mandatory chain can succeed only when every indispensable step succeeds. Compare both directions and include alternate routes. Ask whether each party can verify the other’s material actions under legitimate secrecy constraints and whether someone independent can review the verifier.
 
-### Implications for Optimal Governance
+### Implications for Optimal Governance — cross-border cooperation
 
 Preserve local discretion where effects remain locally correctable. Compare compatible procedures with shared rules where delays or errors spill across borders. For each feasible design estimate residual loss plus coordination, verification, delay and dependence costs. Count overlapping effects once and retain separate measures where values cannot be combined. Require minimum protections and an effective remedy before comparing costs.
 
@@ -642,7 +654,7 @@ The [Financial Stability Board’s October 2026 report](https://www.fsb.org/2026
 
 An insurer restricted subordinate work and rehearsed interruptions. A bank retained approval over fraud rules while automating much of proposal development. Together these examples suggest testing control in both directions. Downstream, trace a stop to the last dependent effect. Upstream, remove suggested rules and see whether specialists still discover important omissions. Repeat under ordinary incentives and after staff turnover.
 
-### Implications for Optimal Governance
+### Implications for Optimal Governance — financial agents
 
 1. **Select the architecture and safeguards together.** Compare a bounded workflow, a single agent and delegated alternatives under equal demand. Count useful service, total costs, residual harm and time to repair. Require mandatory protections before choosing among feasible designs.
 2. **Justify each increase in discretion.** Identify newly reachable outcomes from permission combinations. Require evidence on affected groups, refusal, interruption and recovery for the expanded scope. Success on a narrower task leaves those questions open.
@@ -658,7 +670,7 @@ Separate the ability to evaluate, the authority to decide and the ability to exe
 
 The [2024 Seoul commitments](https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024) explicitly asked participating developers to specify severe-risk thresholds and responses. Paris emphasizes shared infrastructure and cooperation. A newer instrument’s silence does not retire an earlier undertaking. Reconcile obligations by actor and scope.
 
-### Implications for Optimal Governance
+### Implications for Optimal Governance — contested findings
 
 1. **Test [contested governability](concepts/contested-governability.md).** Compare cooperation, operational stress, good-faith dispute and strategic refusal. Require proportionate interim action, independent review, expiry and a route to reverse erroneous restrictions.
 2. **Value future intervention options.** Before distribution, compare retained controls with powers transferred to recipients. Include gains in independent scrutiny and resilience alongside expected losses from reduced recall. Avoid counting the same harm twice.
@@ -675,7 +687,7 @@ The same system may expose two populations to different risks because only one h
 
 [Pooling capacity](concepts/pooled-governance-capacity.md) may make independent assessment affordable. Compare performance during simultaneous requests and after a member exits. If access improves for the least served members while independent challenge and substitution remain viable, the claim that pooling merely relocates dependence weakens.
 
-### Implications for Optimal Governance
+### Implications for Optimal Governance — regional capacity
 
 1. **Distribution.** Specify mandatory floors for each affected group and indispensable function before comparing aggregate benefits. Publish group outcomes, uncertainties and the reasons for any weighting. Narrow the delegation where a required remedy cannot be delivered.
 2. **Investment.** Compare current deployment, a more limited service and investment in evaluation, personnel or shared infrastructure. Include recurring costs, training successors and the delay before new capacity becomes usable.
@@ -690,7 +702,7 @@ Two trials answer different questions. [Nigeria](https://documents1.worldbank.or
 
 Separate weak judgment at entry, deterioration after delegation and an inability to obtain qualified help where needed. Compare baseline and delayed independent tasks with actual staffing and response times. Training, protected practice and reassignment address different constraints.
 
-### Implications for Optimal Governance
+### Implications for Optimal Governance — learning and advice
 
 1. **Fit support to initial competence.** Compare direct advice, structured guidance and independent work. Require reproducible evidence before imposing a threshold and provide a route to qualify.
 2. **Preserve rejection.** Assess whether people can identify unsuitable advice, request missing evidence and generate a different option. Track the cost of acting on each choice.

@@ -2,14 +2,7 @@
 
 A model may correctly describe eligibility while citing a rule that has no authority in this institution. Factual support and permission require different warrants.
 
-| Level | Question |
-| --- | --- |
-| Syntactic | Is it well formed? |
-| Computational | Does it compute what was specified? |
-| Specification | Does the specification express the requirement? |
-| Semantic | Do the symbols match the real world? |
-| Institutional | Is the requirement authorized and appropriate? |
-| Objective | Is this still the right problem? |
+Trace a disputed eligibility decision to the governing text, its effective date, the authorized interpreter and the facts establishing that it applies. An accurate description of another jurisdiction’s rule can pass a language test and still fail this inquiry.
 
 Write down exactly what the accepted result proves. Where the exercise evaluates a process, include a matched example that produces the expected result without performing the required work.
 

@@ -8,4 +8,4 @@ Track training, mobility, vacancies and independent assessment skills across the
 
 [Development context — World Development Report 2026](https://www.worldbank.org/en/publication/wdr2026)
 
-[Regeneration of competence](regeneration.md) · [Concept index](README.md)
+[Regeneration of competence](regeneration.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Concept index](README.md)
