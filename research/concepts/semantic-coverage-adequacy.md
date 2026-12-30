@@ -2,6 +2,8 @@
 
 A corpus covers a task adequately when it preserves the distinctions needed to decide and repair consequential cases. Thousands of ordinary transactions can leave an important local exemption unrepresented.
 
+Check the original material before testing its summary. A missing exception in the original requires new evidence. An exception lost during transformation calls for a different representation.
+
 ## Practical check
 
 Ask practitioners and affected users to construct paired examples differing in a single decisive detail. Check source coverage, preservation through encoding and model behavior separately.

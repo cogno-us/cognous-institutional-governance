@@ -1,243 +1,121 @@
 # Alvorada concept index
 
-These 248 concepts address a practical question. When AI changes how an institution makes decisions, can the people affected still discover mistakes, challenge them and obtain a remedy?
+These 248 concepts address one question. As institutions delegate work, can affected people still discover mistakes, challenge decisions and obtain an effective remedy?
 
-Choose a question below. Each entry explains one idea and suggests a way to test it. The proposed tests do not establish that a particular control works.
+Start with a decision and a deadline. Identify the governing principle, propose a mechanism, look for its observable failure, choose an intervention and specify a test that could change the decision. Each entry appears once under its primary use. The categories organize inquiry and do not imply that a hypothesis has been validated.
 
-## What can go wrong with control?
+[1. Foundations](#foundations) · [2. Mechanisms](#mechanisms) · [3. Failure modes](#failure-modes) · [4. Institutional design](#institutional-design) · [5. Measurement and tests](#measurement-and-tests)
 
-[Governability Paradox](paradox.md) · [Three orders of the paradox](orders.md) · [First-order paradox](prevention.md) · [Third-order paradox](oversight.md)
+[Research synthesis](../ALVORADA_RESEARCH_SYNTHESIS.md) · [42 cases](../ALVORADA_AUTHORITY_CASES.md) · [Assessment modules](../ALVORADA_GOVERNABILITY_INDEX.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md)
 
-[Authority inversion](inversion.md) · [Second-order paradox and displacement](displacement.md) · [Conditions for meaningful control](control.md) · [Authority and custody](authority.md)
+## Foundations
 
-[Authority substitution](substitution.md) · [Relational governability](relational.md) · [S43](s43.md) · [Agency Preservation Invariant](preservation.md)
+What must remain possible, and who has standing to act?
 
-[Human agency](agency.md) · [Control-plane independence](control-plane-independence.md)
+**Control and purpose**
 
-## Who can shape the rules and keep correction possible?
+[Governability Paradox](paradox.md) · [Three orders of the paradox](orders.md) · [Conditions for meaningful control](control.md) · [Relational governability](relational.md) · [S43](s43.md) · [Agency Preservation Invariant](preservation.md) · [Human agency](agency.md) · [Catastrophe and dependence](risk.md) · [P(Enlightenment)](enlightenment.md)
 
-[Asymmetric governability](asymmetric-governability.md) · [Constitutive participation](constitutive-participation.md)
+**Authority and rights**
 
-[Corrective institution survivability](corrective-institution-survivability.md) · [Structural correction](structural-correction.md)
+[Authority and custody](authority.md) · [Constitutive participation](constitutive-participation.md) · [Contested Governability](contested-governability.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Effective Normative Participation](effective-normative-participation.md) · [Disclosure authority](disclosure-authority.md) · [Legitimacy and dissent](legitimacy.md) · [Rights and remedies](rights.md)
 
-## How can correction be measured?
+**Evidence and judgment**
 
-[Coverage](coverage.md) · [Governability Gradient and relative containment degradation](gradient.md) · [Demand and capacity drivers](drivers.md) · [Diverging capabilities and rate crossings](divergence.md)
+[Loop Intelligence](loops.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Correctness Source Problem](source.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md)
 
-[Intervention effectiveness gap](intervention-effectiveness-gap.md)
+**Capacity and scope**
 
-[Fidelity](fidelity.md) · [Bindingness](bindingness.md) · [Loop Intelligence](loops.md) · [Adequacy and closure](closure.md)
+[Governability Gradient](gradient.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Reversibility](reversibility.md) · [Compositional governability](composition.md) · [Continuity of intelligence](continuity.md) · [Collective intelligence](collective.md) · [Collective self-understanding](understanding.md) · [Optimal governance](optimal.md)
 
-[Asymmetric evidence propagation](routing.md) · [Withdrawal latency](withdrawal.md) · [Selection and hidden errors](selection.md) · [Intervention margin](timing.md)
+## Mechanisms
 
-[Governance signal attrition](governance-signal-attrition.md) · [Corrective information bottleneck](corrective-information-bottleneck.md) · [Governance compression loss](governance-compression-loss.md)
+How could a change in one part of the system affect another?
 
-## What happens when a safety finding is disputed?
+**Delegation and influence**
 
-[Contested Governability](contested-governability.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Intervention Compellability](intervention-compellability.md)
+[Authority inversion](inversion.md) · [Authority substitution](substitution.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Recursive behavioral inheritance](recursive-behavioral-inheritance.md) · [Handoff](handoff.md) · [Specification discretion](specification-discretion.md) · [Capability Ratchet](ratchet.md) · [Delegation ladder](delegation.md) · [Agenda-setting power](agenda.md) · [Influence before approval](influence.md) · [Personality and reliance](personality.md)
 
-[Control Retention Horizon](control-retention-horizon.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md)
+**Learning and reuse**
 
-[Precursor Signal Governability](precursor-signal-governability.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md) · [Governance Commitment Drift](governance-commitment-drift.md)
+[Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Governance transmission mechanism](governance-transmission-mechanism.md) · [Proof reuse and abstraction](proof.md) · [Abstraction capital](capital.md) · [Abstraction capital and debt](abstraction.md) · [Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md)
 
-## Who can hold the governing institution accountable?
+**Speed and scale**
 
-[Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Software singularity](software-singularity.md) · [Planning horizon divergence](planning-horizon-divergence.md) · [Infrastructure recursion](infrastructure-recursion.md) · [Emergent collective organization](emergent-collective-organization.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Scarcity rent erosion](scarcity-rent-erosion.md) · [Cognitive rebound and restraint](rebound.md) · [Governance demand elasticity](governance-demand-elasticity.md)
 
-[Oversight–remedy divergence](oversight-remedy-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md)
+**Dependence and incentives**
 
-[Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Governance implementation depth](governance-implementation-depth.md)
+[Dependence Redistribution](dependence-redistribution.md) · [Dependence and subordination](dependence.md) · [Asymmetric reversibility](asymmetry.md) · [The two prices of delegation](cost.md) · [Borrowed trust](borrowed-trust.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Collective Competence Externality](collective-competence-externality.md) · [Infrastructure-Mediated Authority](infrastructure-mediated-authority.md) · [Governance Importation](governance-importation.md) · [Regulatory Forum Competition](regulatory-forum-competition.md) · [Cognitive mercantilism](mercantilism.md) · [Incentives to disclose](disclosure.md) · [Competing clocks of capture](capture.md)
 
-## Can the institution demonstrate that governance works?
+**Feedback and change**
 
-[Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Incident visibility bias](incident-visibility-bias.md) · [Governance conversion efficiency](governance-conversion-efficiency.md)
+[Governance oscillation](oscillation.md) · [Recursive improvement](recursion.md) · [Capability overhang](capability-overhang.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Asymmetric recursive development](asymmetric-recursive-development.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Reflexivity and forecasting](reflexivity.md)
 
-[Assurance expiration](assurance-expiration.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md)
+## Failure modes
 
-[Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Verification debt](verification-debt.md)
+What could go wrong, and which competing explanation should be tested?
 
-## Who has the means to govern a shared service?
+**Loss of control**
 
-[Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Governance Capacity Inequality](governance-capacity-inequality.md)
+[First-order paradox](prevention.md) · [Third-order paradox](oversight.md) · [Second-order paradox and displacement](displacement.md) · [Asymmetric governability](asymmetric-governability.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Instruction–authority conflation](instruction-authority-conflation.md) · [Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md) · [Control displacement](control-displacement.md)
 
-[Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Assurance Portability](assurance-portability.md)
+**Evidence loss and bias**
 
-[Effective Normative Participation](effective-normative-participation.md) · [Pooled Governance Capacity](pooled-governance-capacity.md)
+[Governance signal attrition](governance-signal-attrition.md) · [Corrective information bottleneck](corrective-information-bottleneck.md) · [Governance compression loss](governance-compression-loss.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Incident visibility bias](incident-visibility-bias.md) · [Verification debt](verification-debt.md) · [Synthetic consensus](synthetic-consensus.md) · [Evidentiary endogeneity](evidentiary-endogeneity.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Accomplishment–evidence divergence](accomplishment-evidence-divergence.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Investigative dependence](investigative-dependence.md) · [Contextual information loss](contextual-information-loss.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md)
 
-[Dependence Redistribution](dependence-redistribution.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md)
+**Unequal reliance**
 
-## Can people evaluate advice and retain what they learn?
+[Governance Capacity Inequality](governance-capacity-inequality.md) · [Assurance affordability gap](assurance-affordability-gap.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Normative transfer limits](normative-transfer-limits.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Trust scope creep](trust-scope-creep.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Apprenticeship paradox](apprenticeship.md) · [Automation debts](debt.md) · [Manufactured consent](consent.md) · [Exposure–Vulnerability Divergence](exposure-vulnerability-divergence.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md) · [Intelligence Import Dependence](intelligence-import-dependence.md)
 
-[Evaluation Sovereignty](evaluation-sovereignty.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Initial Competence Threshold](initial-competence-threshold.md)
+**Interaction and common failure**
 
-[Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) · [Epistemic Capital Durability](epistemic-capital-durability.md)
+[Safeguard failure correlation](safeguard-failure-correlation.md) · [Residual exposure growth](residual-exposure-growth.md) · [Aggregation blindness](aggregation-blindness.md) · [Closed-loop exposure](closed-loop-exposure.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Permission Interaction Risk](permission-interaction-risk.md) · [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Correlated judgment failure](correlation.md) · [Semantic Treaty Gap](semantic-treaty-gap.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Implementation Asymmetry](implementation-asymmetry.md)
 
-[Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md)
+**Bottlenecks and uncertainty**
 
-## Who can sustain control as access expands?
+[Oversight–remedy divergence](oversight-remedy-divergence.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Evidence dilemma](evidence-dilemma.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Verification bottleneck](verification.md) · [Verification migration](migration.md) · [Forms of unpredictability](uncertainty.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md)
 
-[Assurance affordability gap](assurance-affordability-gap.md) · [Endogenous governance capacity](endogenous-governance-capacity.md)
+## Institutional design
 
-[Corrective attention allocation](corrective-attention-allocation.md) · [Assistance withdrawal test](assistance-withdrawal-test.md)
+Which arrangements could change the outcome?
 
-[Governance transmission mechanism](governance-transmission-mechanism.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md)
+**Decision rights**
 
-[Population-specific assurance](population-specific-assurance.md) · [Synthetic consensus](synthetic-consensus.md)
+[Control-plane independence](control-plane-independence.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Structural correction](structural-correction.md) · [Intervention Compellability](intervention-compellability.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Fallback authority](mandate.md) · [Continuity of obligations](succession.md) · [Evidence custody](custody.md) · [Bounded operator stance](bounded.md)
 
-## What evidence justifies continued delegation?
+**Agent controls**
 
-[Evidence dilemma](evidence-dilemma.md) · [Evaluation–deployment gap](evaluation-deployment-gap.md)
+[Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Governability by Architectural Selection](governability-by-architectural-selection.md) · [Assurance Substitutability](assurance-substitutability.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Autonomy Expansion Evidence](autonomy-expansion-evidence.md) · [Least Cognitive Privilege](privilege.md) · [Pacing and governability](pacing.md) · [Governance by construction](placement.md)
 
-[Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Safeguard failure correlation](safeguard-failure-correlation.md)
+**Information and challenge**
 
-[Residual exposure growth](residual-exposure-growth.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)
+[Evaluator Access Independence](evaluator-access-independence.md) · [Precursor Signal Governability](precursor-signal-governability.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Countervailing intelligence](countervailing-intelligence.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [The Index](the-index.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Improving inquiry](inquiry.md)
 
-## What does alignment training establish?
+**Resilience and coordination**
 
-[Alignment and governability](alignment-and-governability.md) · [Normative transfer limits](normative-transfer-limits.md) · [Recursive behavioral inheritance](recursive-behavioral-inheritance.md)
+[Pooled Governance Capacity](pooled-governance-capacity.md) · [Fallback capacity](fallback.md) · [Selective coupling](coupling.md) · [Insurance and prevention](insurance.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Governance Interoperability](governance-interoperability.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) · [Shared resources](commons.md)
 
-[Evidentiary endogeneity](evidentiary-endogeneity.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md)
+**Resources and incentives**
 
-## What must an agent disclose?
+[Institutional Competence Allocation](institutional-competence-allocation.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Epistemic readiness](epistemic-readiness.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Economics of correction](incentives.md) · [Access and oversight](access.md) · [Distribution of corrective capacity](distribution.md) · [Performance and renewal](instruments.md)
 
-[Disclosure authority](disclosure-authority.md) · [Disclosure fidelity](disclosure-fidelity.md)
+## Measurement and tests
 
-[Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md)
+Which observations would distinguish the explanations or overturn the decision?
 
-## Who still controls the research process?
+**Correction before the deadline**
 
-[Handoff](handoff.md) · [Effective handoff](effective-handoff.md) · [Aggregation blindness](aggregation-blindness.md)
+[Coverage](coverage.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Fidelity](fidelity.md) · [Bindingness](bindingness.md) · [Adequacy and closure](closure.md) · [Asymmetric evidence propagation](routing.md) · [Withdrawal latency](withdrawal.md) · [Selection and hidden errors](selection.md) · [Intervention margin](timing.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md)
 
-[Closed-loop exposure](closed-loop-exposure.md) · [Decision comprehension](decision-comprehension.md) · [Authority recoverability](authority-recoverability.md)
+**Assurance and evidence**
 
-## What changes when software becomes faster to build than to plan?
+[Governance Commitment Drift](governance-commitment-drift.md) · [Governance implementation depth](governance-implementation-depth.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assurance expiration](assurance-expiration.md) · [Assurance Portability](assurance-portability.md) · [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Population-specific assurance](population-specific-assurance.md) · [Disclosure fidelity](disclosure-fidelity.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Stability and opacity](stability.md)
 
-[Software singularity](software-singularity.md) · [Specification discretion](specification-discretion.md) · [Planning horizon divergence](planning-horizon-divergence.md) · [Infrastructure recursion](infrastructure-recursion.md)
+**Delegation and recovery**
 
-## How can a team explore while remaining under direction?
+[Control Retention Horizon](control-retention-horizon.md) · [Effective handoff](effective-handoff.md) · [Decision comprehension](decision-comprehension.md) · [Authority recoverability](authority-recoverability.md) · [Authority Attribution](authority-attribution.md) · [Termination Propagation](termination-propagation.md) · [Reversal record](record.md) · [Recovery margin](recovery.md) · [Stress testing](stress.md)
 
-[Instruction–authority conflation](instruction-authority-conflation.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md)
+**Competence and outcomes**
 
-[Emergent collective organization](emergent-collective-organization.md) · [Emergent communicative opacity](emergent-communicative-opacity.md)
-
-## What survives when a coordinated activity is stopped?
-
-[Accomplishment–evidence divergence](accomplishment-evidence-divergence.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md)
-
-[Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Oversight evidence integrity](oversight-evidence-integrity.md)
-
-[Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Investigative dependence](investigative-dependence.md)
-
-## How can an institution test agent authority and control?
-
-[Authority Attribution](authority-attribution.md) · [Permission Interaction Risk](permission-interaction-risk.md) · [Governability by Architectural Selection](governability-by-architectural-selection.md)
-
-[Assurance Substitutability](assurance-substitutability.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Independent Action Reconciliation](independent-action-reconciliation.md)
-
-[Termination Propagation](termination-propagation.md) · [Rule-Generation Dependence](rule-generation-dependence.md)
-
-[Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Autonomy Expansion Evidence](autonomy-expansion-evidence.md)
-
-## What does delegation change?
-
-[Capability Ratchet](ratchet.md) · [Dependence and subordination](dependence.md) · [Reversibility](reversibility.md) · [Asymmetric reversibility](asymmetry.md)
-
-[Fallback capacity](fallback.md) · [Fallback authority](mandate.md) · [Reversal record](record.md) · [Recovery margin](recovery.md)
-
-[Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md)
-
-[Delegation ladder](delegation.md) · [The two prices of delegation](cost.md) · [Continuity of obligations](succession.md) · [Evidence custody](custody.md)
-
-## Who can understand and use new capabilities?
-
-[Understanding Gradient](understanding-gradient.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md)
-
-[Countervailing intelligence](countervailing-intelligence.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md)
-
-## What makes a service work in its intended setting?
-
-[Contextual fit](contextual-fit.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Epistemic readiness](epistemic-readiness.md)
-
-[Contextual information loss](contextual-information-loss.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Borrowed trust](borrowed-trust.md)
-
-[Trust scope creep](trust-scope-creep.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Exceptional support dependence](exceptional-support-dependence.md)
-
-## What makes knowledge trustworthy?
-
-[Verification bottleneck](verification.md) · [Verification migration](migration.md) · [Correctness Source Problem](source.md) · [Levels of correctness](correctness.md)
-
-[Proof reuse and abstraction](proof.md) · [Epistemic independence](independence.md) · [Stability and opacity](stability.md) · [Abstraction capital](capital.md)
-
-[Abstraction capital, debt and governable abstraction](abstraction.md) · [Cognitive accessibility](accessibility.md) · [Agenda-setting power](agenda.md) · [The Index](the-index.md)
-
-## Who can still learn and choose?
-
-[Apprenticeship paradox](apprenticeship.md) · [Regeneration of competence](regeneration.md) · [Functions of friction and functional displacement](friction.md) · [Automation debts](debt.md)
-
-[Manufactured consent](consent.md) · [Influence before approval](influence.md) · [Personality and reliance](personality.md)
-
-## When does agreement stop tracking evidence?
-
-[Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md)
-
-[Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Epistemic escape capacity](epistemic-escape-capacity.md)
-
-## What limits the scale of organized work?
-
-[Organizational scaling laws](organizational-scaling-laws.md) · [Supercooperative intelligence](supercooperative-intelligence.md)
-
-[Governability ceiling](governability-ceiling.md) · [Coordination–governability divergence](coordination-governability-divergence.md)
-
-[Scarcity rent erosion](scarcity-rent-erosion.md) · [Governance as productive capital](governance-as-productive-capital.md)
-
-## How do local choices combine?
-
-[Compositional governability](composition.md) · [Selective coupling](coupling.md) · [Forms of unpredictability](uncertainty.md) · [Governance oscillation](oscillation.md)
-
-[Control displacement](control-displacement.md) · [Derivative knowledge governability](derivative-knowledge-governability.md)
-
-[Correlated judgment failure](correlation.md) · [Insurance and prevention](insurance.md) · [Cognitive rebound, governance demand and restraint](rebound.md)
-
-## How does AI change a country’s capacity to govern?
-
-[Exposure–Vulnerability Divergence](exposure-vulnerability-divergence.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md)
-
-[Adaptive Sovereignty](adaptive-sovereignty.md) · [Intelligence Import Dependence](intelligence-import-dependence.md)
-
-[Governance Economies of Scale](governance-economies-of-scale.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md)
-
-[Collective Competence Externality](collective-competence-externality.md) · [Cognitive Public Goods](cognitive-public-goods.md)
-
-## How can institutions govern across borders?
-
-[Governance Interoperability](governance-interoperability.md) · [Infrastructure-Mediated Authority](infrastructure-mediated-authority.md) · [Governance Importation](governance-importation.md)
-
-[Regulatory Forum Competition](regulatory-forum-competition.md) · [Semantic Treaty Gap](semantic-treaty-gap.md) · [Reciprocal Verifiability](reciprocal-verifiability.md)
-
-[Strategic Opacity Externality](strategic-opacity-externality.md) · [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) · [Implementation Asymmetry](implementation-asymmetry.md)
-
-## Who pays for and controls correction?
-
-[Economics of correction](incentives.md) · [Shared resources](commons.md) · [Cognitive mercantilism](mercantilism.md) · [Access and oversight](access.md)
-
-[Distribution of corrective capacity](distribution.md) · [Incentives to disclose](disclosure.md) · [Competing clocks of capture](capture.md) · [Legitimacy and dissent](legitimacy.md)
-
-## Can a system improve its own judgment?
-
-[Recursive improvement](recursion.md) · [Least Cognitive Privilege](privilege.md) · [Catastrophe and dependence](risk.md) · [Pacing and governability](pacing.md)
-
-[Capability overhang](capability-overhang.md) · [Intervention amplification](intervention-amplification.md)
-
-[Recursive governance improvement](recursive-governance-improvement.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Asymmetric recursive development](asymmetric-recursive-development.md)
-
-[Continuity of intelligence](continuity.md) · [Bounded operator stance](bounded.md) · [Collective intelligence](collective.md) · [Collective self-understanding](understanding.md)
-
-[Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Governance measurement recursion](governance-measurement-recursion.md)
-
-[Improving inquiry](inquiry.md) · [Reflexivity and forecasting](reflexivity.md) · [P(Enlightenment)](enlightenment.md)
-
-## How should a control be chosen?
-
-[Optimal governance](optimal.md) · [Governance by construction](placement.md) · [Performance and renewal](instruments.md) · [Stress testing](stress.md)
-
-[Rights and remedies](rights.md) · [Competing explanations](falsification.md)
+[Initial Competence Threshold](initial-competence-threshold.md) · [Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Alignment and governability](alignment-and-governability.md) · [Understanding Gradient](understanding-gradient.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Contextual fit](contextual-fit.md) · [Cognitive accessibility](accessibility.md) · [Governability ceiling](governability-ceiling.md) · [Competing explanations](falsification.md)

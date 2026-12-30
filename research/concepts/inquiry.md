@@ -2,12 +2,7 @@
 
 Separate getting a better answer, improving the method and improving how questions and methods are chosen. The last two are method improvement and inquiry improvement. A better method can still give a precise answer to the wrong question.
 
-| Level | Delegated function | Effect |
-| --- | --- | --- |
-| 1 | Producing answers | Shapes what the institution believes |
-| 2 | Producing alternatives | Shapes what it thinks possible |
-| 3 | Formulating problems | Shapes what it notices |
-| 4 | Forming objectives | Shapes what it wants |
+Replay a failed investigation with the original question fixed, then allow the investigators to change the question. Record which facts become relevant only after reframing and whether the new inquiry changes the remedy.
 
 ## Practical check
 

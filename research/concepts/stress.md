@@ -19,4 +19,4 @@ Distinguish awareness, design, implementation, tested effectiveness and performa
 
 Use bounded simulations with known outcomes, clean controls and predeclared stop conditions. Repeat after turnover and version changes. Compare harm avoided with review effort and false intervention.
 
-[Optimal governance](optimal.md) · [Competing explanations](falsification.md) · [Concept index](README.md)
+[Optimal governance](optimal.md) · [Competing explanations](falsification.md) · [Forms of unpredictability](uncertainty.md) · [Governance oscillation](oscillation.md) · [Concept index](README.md)

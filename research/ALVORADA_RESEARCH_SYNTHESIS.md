@@ -131,6 +131,22 @@ A test can perform well among people who obtain a result while others leave befo
 
 Screening costs can change which method delivers the most benefit. Compare methods across budgets per household screened while preserving eligibility and remedy requirements. Separate measured accuracy from projected welfare. Recheck the ranking after paying for independent review and correction.
 
+## Optimal Governance revision priorities
+
+The unit of analysis is a consequential decision, its affected population and the last useful moment for intervention. The central hypothesis is that better immediate results can coexist with a declining independent ability to challenge, repair or replace the arrangement. Test each side separately. The hypothesis weakens where unaided competence and timely remedies improve alongside output under comparable conditions.
+
+| Decision | What to preserve | Discriminating comparison |
+|---|---|---|
+| May this work be delegated? | Legitimate authority and minimum protections for each group | Hold aggregate performance fixed and examine excluded users and unresolved remedies. |
+| Which design is justified? | The ability to reject advice and change course | Compare existing practice, a narrower task, guided assistance and broader autonomy with the full support costs included. |
+| Does correction work under pressure? | Independent evidence, an empowered recipient and a reversible response | Compare cooperation, high workload, a credible dispute and refusal. Include an erroneous order. |
+| Who can still do the work later? | Independent judgment and succession | Separate low entry skill, deterioration through disuse and experts unavailable where needed. Test delayed transfer on unfamiliar cases. |
+| When should authority change? | Explicit conditions for renewal, restriction and exit | Retest after a permission change, supplier loss or staff turnover. Check downstream effects after a stop. |
+
+**Decision rule.** Establish rights and feasibility before optimizing. Among admissible designs, compare realized outcomes, support and control costs, residual harm, lost options and retained competence over the same horizon. Count each effect once. Keep incomparable values separate and show which assumptions reverse the choice. Require evidence for both adding and retiring controls.
+
+**Priority comparisons.** [C32](ALVORADA_AUTHORITY_CASES.md#c32) and [C41](ALVORADA_AUTHORITY_CASES.md#c41) motivate delayed learning tests. [C38](ALVORADA_AUTHORITY_CASES.md#c38) and [C42](ALVORADA_AUTHORITY_CASES.md#c42) separate generating proposals from selecting them. [C39](ALVORADA_AUTHORITY_CASES.md#c39) and [C40](ALVORADA_AUTHORITY_CASES.md#c40) separate the right to dispute a finding from the means to act. These comparisons motivate new tests. They do not identify causal effects across settings.
+
 ## The most informative next test
 
 A check can be cheap to run and expensive to obey. Imagine a reliable check that blocks an unauthorized sale just before a team reaches its target. Measuring verification cost alone misses the incentive to override it.
@@ -144,6 +160,6 @@ In a simulated workflow, independently vary **verification effectiveness**, **co
 
 ## Evidence limits and practical implications
 
-The 80 sampled narratives and 42 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons, technical demonstrations and randomized studies. Pooling them would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
+The 80 sampled narratives and 42 curated Alvorada entries serve different purposes and may overlap. The register includes allegations, regulatory findings, policy comparisons, technical demonstrations and randomized studies. C12 and C31 analyze one EIM-1 episode from different angles. Pooling the collections would give a misleading impression of how often a particular failure occurs. The proposed tests have yet to establish whether the additional controls improve outcomes.
 
 For the contract team, the practical decision is whether to keep, change or retire a review step. Track errors in signed contracts, the time required to correct them and the ability of junior lawyers to recognize unfamiliar risks without assistance. If a simpler workflow preserves all three outcomes at lower cost, that is evidence for retiring the redundant step. If quality holds only while the original senior lawyers remain available, the institution has a succession problem.

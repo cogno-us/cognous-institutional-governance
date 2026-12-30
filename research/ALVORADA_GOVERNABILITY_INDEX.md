@@ -6,6 +6,25 @@ Can an institution demonstrate that it retains the power to correct consequentia
 
 The [Global Index on Responsible AI](https://www.global-index.ai/methodology) supplies national context on frameworks, implementation and enabling conditions. This study follows individual decisions from authority to remedy. Never transfer a national score to an organization or use it as a permission.
 
+## Selecting measures
+
+Apply the four core layers to a specified decision and deadline. Add a module only where its failure could change the decision. Record scope and exclusions before inspecting results.
+
+| Use this module | When |
+|---|---|
+| [Agent authority and control](#optional-module-for-agentic-systems) | an agent can act, delegate or shape future rules |
+| [Cross-institutional decisions](#optional-module-for-cross-institutional-decisions) | separate authorities must cooperate to deliver a remedy |
+| [Independent assurance and contested intervention](#optional-module-for-independent-assurance-and-contested-intervention) | findings, access or intervention may be disputed |
+| [Institutional capacity and sovereignty](#optional-module-for-institutional-capacity-and-sovereignty) | local powers, suppliers or regional resources determine feasibility |
+| [Evaluation and competence](#optional-module-for-evaluation-and-competence) | advice selection, retained skill or evidence generation affects the outcome |
+
+Reuse observations across modules. A single blocked transfer might inform authority, timeliness and remediation. Keep one event identifier and count any prevented loss once. The following measures answer different questions even when they use the same records.
+
+- **Evaluation.** Sovereignty concerns the power to choose a test. Capacity concerns completing it in time. Conversion concerns what the finding changed. Verify the resulting protection separately.
+- **Competence.** Entry tests establish current judgment. Withdrawal tests check independent performance. Retention follows a cohort. Regeneration measures whether successors can replace departing specialists.
+- **Interruption.** Measure reach across delegated work, elapsed time to effective stop and unresolved earlier effects separately.
+- **Distribution.** Record group-specific floors before reporting average gains. If one module finds a missing mandatory protection, keep that finding visible in every decision relying on it.
+
 ## Pilot design
 
 Start with one recurring decision, such as releasing a payment. Define who may act, when the action binds, what counts as error and whose remedy deadline applies. Compare matched periods or teams under ordinary load and a simulated disruption. Sample accepted, rejected, appealed and unchallenged decisions. Use independent adjudication, preserve disagreements and follow each sampled case through the deadline.

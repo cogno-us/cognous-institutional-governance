@@ -8,4 +8,4 @@ Withhold proposed rules in a rehearsal. Ask specialists to discover a new patter
 
 [Related practice — Financial Stability Board, October 2026, PDF page 14](https://www.fsb.org/uploads/P151026-1.pdf#page=14)
 
-[Agenda-setting power](agenda.md) · [Concept index](README.md)
+[Agenda-setting power](agenda.md) · [Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Concept index](README.md)

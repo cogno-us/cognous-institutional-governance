@@ -4,10 +4,12 @@ A stop takes effect across a delegated workflow only when all activities within 
 
 Map training jobs, internal agents, hosted instances and independently distributed copies. Distinguish activities that failed to stop from those the issuing party never controlled.
 
+An active retry after a stop points to incomplete propagation. A transfer posted before the stop may still require reversal even after all processes have halted.
+
 ## Practical check
 
 Issue a controlled stop at different stages. Observe workers, queues, retries and supplier requests independently. Record the last new effect and separate it from earlier effects still needing repair.
 
 [Related practice — Financial Stability Board, October 2026, PDF page 59](https://www.fsb.org/uploads/P151026-1.pdf#page=59)
 
-[Withdrawal latency](withdrawal.md) · [Control Retention Horizon](control-retention-horizon.md) · [Concept index](README.md)
+[Withdrawal latency](withdrawal.md) · [Control Retention Horizon](control-retention-horizon.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)

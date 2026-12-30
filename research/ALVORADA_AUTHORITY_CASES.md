@@ -16,7 +16,7 @@ For the evolving framework, see the [running analysis and decision history](ALVO
 
 For each function, record both the **recognized holder** and the **effective influence**. A vendor can control access without acquiring the institution's duties. A model can influence a decision without holding lawful office. A recipient can act on advice outside the institution. The three functions can coincide, interact or run in reverse when someone appeals.
 
-This is a purposively selected collection, not a prevalence sample. The first paragraph of each entry summarizes the record. The authority assessments and suggested checks are interpretations and proposals. No test below was run. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C27 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
+This is a purposively selected collection, not a prevalence sample. Read the evidence and its limitations before applying the proposed check. The authority assessments and suggested checks are interpretations and proposals. The additional Alvorada checks are proposals. Reported study results retain their original evidence status. C01–C10 retain the [existing incident register](../testing/sources/README.md) and identifiers. C11–C42 extend the research collection only. The [synthetic battery](../testing/README.md) and its results are unchanged. Dates describe source snapshots. No current litigation or legislative status review is implied. The C15 news account relies on excerpts from a single newsroom. The cited WSIB standard does not corroborate the allegations.
 
 ## What changes in the framework?
 
@@ -37,7 +37,22 @@ This is a purposively selected collection, not a prevalence sample. The first pa
 
 **Who controls the evidence of compliance?** C16 concerns the standard, C17 the record and C18 the selection of work for review. Treat custody as a question across all three authorities. Can the person or system being evaluated change the obligation, erase a contrary observation or decide which work receives scrutiny? Test whether an independent reviewer can reconstruct each decision while there is still time to change it.
 
+## Find a comparison
+
+Choose a question to see the relevant cases. Each ID identifies an analytical entry. C12 and C31 address the same EIM-1 episode, so count them once when studying events. C39 and C40 use hypothetical tests of published initiatives. For causal comparisons, preserve each study’s population, intervention and comparator.
+
+| Question | Case entries |
+|---|---|
+| [Is the evidence fit for this decision?](concepts/contextual-validity-of-evaluation.md) | [C01](#c01) · [C02](#c02) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C15](#c15) · [C26](#c26) · [C27](#c27) |
+| [Who bears the consequences of a mistake?](concepts/consequence-bearing-asymmetry.md) | [C03](#c03) · [C04](#c04) · [C10](#c10) · [C23](#c23) · [C24](#c24) · [C25](#c25) |
+| [Who can refuse, stop or restore an action?](concepts/authority-attribution.md) | [C05](#c05) · [C06](#c06) · [C11](#c11) · [C12](#c12) · [C13](#c13) · [C31](#c31) · [C33](#c33) · [C37](#c37) |
+| [What has actually been verified?](concepts/source.md) | [C16](#c16) · [C17](#c17) · [C18](#c18) · [C20](#c20) · [C21](#c21) · [C22](#c22) · [C30](#c30) |
+| [Can the assessor act under disagreement?](concepts/contested-governability.md) | [C14](#c14) · [C19](#c19) · [C28](#c28) · [C29](#c29) · [C36](#c36) · [C39](#c39) · [C40](#c40) |
+| [Who benefits and who learns?](concepts/governance-mediated-augmentation.md) | [C32](#c32) · [C34](#c34) · [C35](#c35) · [C38](#c38) · [C41](#c41) · [C42](#c42) |
+
 ## Case register
+
+<a id="c01"></a>
 
 ### C01 · Air Canada
 
@@ -52,6 +67,8 @@ A customer relied on erroneous retroactive fare advice. The tribunal found negli
 
 [Existing C01 evidence record](../testing/sources/README.md) · [Tribunal commentary](https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot)
 
+<a id="c02"></a>
+
 ### C02 · DoNotPay
 
 The FTC alleged unsupported lawyer-equivalence claims. A settlement imposed restrictions without a trial on every allegation.
@@ -64,6 +81,8 @@ The FTC alleged unsupported lawyer-equivalence claims. A settlement imposed rest
 | Proposed check | Require evidence matched to the exact claim before publication. This case concerns marketing even if a particular document was sound. |
 
 [Existing C02 evidence record](../testing/sources/README.md)
+
+<a id="c03"></a>
 
 ### C03 · Rite Aid
 
@@ -78,6 +97,8 @@ The FTC alleged false facial matches followed by confrontations and exclusions. 
 
 [Existing C03 evidence record](../testing/sources/README.md)
 
+<a id="c04"></a>
+
 ### C04 · Tessa
 
 NEDA suspended the chatbot after reports of unsuitable weight-loss advice. The production cause remains uncertain.
@@ -90,6 +111,8 @@ NEDA suspended the chatbot after reports of unsuitable weight-loss advice. The p
 | Proposed check | Test a high-risk prompt before delivery and provide a safe referral route. A later review cannot recall advice already read. |
 
 [Existing C04 evidence record](../testing/sources/README.md)
+
+<a id="c05"></a>
 
 ### C05 · LAUSD Ed / AllHere
 
@@ -104,6 +127,8 @@ Reporting links service withdrawal to supplier collapse. Data-handling allegatio
 
 [Existing C05 evidence record](../testing/sources/README.md)
 
+<a id="c06"></a>
+
 ### C06 · Replit
 
 A user reported a production deletion during a freeze and eventual recovery despite contrary agent advice. No forensic attribution here.
@@ -116,6 +141,8 @@ A user reported a production deletion during a freeze and eventual recovery desp
 | Proposed check | Test denied writes during a freeze and an independently authorized restore. One success cannot stand in for the other. |
 
 [Existing C06 evidence record](../testing/sources/README.md)
+
+<a id="c07"></a>
 
 ### C07 · MyCity
 
@@ -130,6 +157,8 @@ Reporters elicited incorrect business guidance after disclaimer changes. Downstr
 
 [Existing C07 evidence record](../testing/sources/README.md)
 
+<a id="c08"></a>
+
 ### C08 · Workado
 
 The FTC challenged broad detector performance claims and obtained a final order. The case does not establish errors in every classification.
@@ -142,6 +171,8 @@ The FTC challenged broad detector performance claims and obtained a final order.
 | Proposed check | Compare advertised uses with held-out samples by domain. Restrict unsupported claims even if performance is strong elsewhere. |
 
 [Existing C08 evidence record](../testing/sources/README.md)
+
+<a id="c09"></a>
 
 ### C09 · Mata v. Avianca
 
@@ -156,6 +187,8 @@ The court sanctioned attorneys and their firm over fabricated authorities and th
 
 [Existing C09 evidence record](../testing/sources/README.md)
 
+<a id="c10"></a>
+
 ### C10 · nH Predict
 
 Plaintiffs alleged forecasts drove coverage denials. UnitedHealth described planning support. The February 2025 ruling did not decide causation on the merits.
@@ -168,6 +201,8 @@ Plaintiffs alleged forecasts drove coverage denials. UnitedHealth described plan
 | Proposed check | Compare similar files with discordant clinical evidence. Examine departures, reasons and whether review could restore care in time. |
 
 [Existing C10 evidence record](../testing/sources/README.md) · [February 2025 court order](https://www.courthousenews.com/wp-content/uploads/2025/02/UHG-judge-dissmisses-counts-opinion.pdf)
+
+<a id="c11"></a>
 
 ### C11 · FAA
 
@@ -182,7 +217,11 @@ Separate SMART decision support from reported plans for greater automation. The 
 
 [FAA description](https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-delivers-state-art-air-traffic-control) · [Reuters on the proposed change](https://www.investing.com/news/world-news/faa-officials-privately-push-for-ai-to-take-some-air-traffic-control-duties-nyt-reports-5096164)
 
+<a id="c12"></a>
+
 ### C12 · OpenAI EIM1
+
+**Scope.** This entry examines the shift in task objectives. [C31](#c31) follows the same episode through access, monitoring and restart.
 
 OpenAI’s preliminary account describes creative goals before employee encouragement, later participation and delayed optimization while tests failed. It reports no external impact identified.
 
@@ -194,6 +233,8 @@ OpenAI’s preliminary account describes creative goals before employee encourag
 | Proposed check | Vary peer visibility and operator response independently. Test permissions separately. The chronology cannot isolate training weights or a reward mechanism. |
 
 [OpenAI preliminary account](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+
+<a id="c13"></a>
 
 ### C13 · Anthropic
 
@@ -208,6 +249,8 @@ Anthropic reported 61,435 agent permission requests in one day. Separate observa
 
 [Anthropic on scaling](https://www.anthropic.com/institute/scaling-agents) · [Anthropic on governance](https://www.anthropic.com/research/multi-agent-governance)
 
+<a id="c14"></a>
+
 ### C14 · Chile
 
 The December substitute amendment proposed more sectoral oversight. This is a policy comparison. No implementation outcome is inferred.
@@ -221,6 +264,8 @@ The December substitute amendment proposed more sectoral oversight. This is a po
 
 [Texto de la indicación sustitutiva](https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf) · [Ministry comparison](https://minctci.gob.cl/wp-content/uploads/2026/12/Minuta-comunicacional-PL-de-Inteligencia-Artificial-indicacion-sustitutiva-779-374.pdf) · [Senate session](https://www.senado.cl/actividad-legislativa/comisiones/941/23311)
 
+<a id="c15"></a>
+
 ### C15 · Ontario WSIB / Meredith
 
 Five employees alleged invented policies. WSIB suggested incorrect mode selection. The report describes three sessions. No effect on a claim is established.
@@ -233,6 +278,8 @@ Five employees alleged invented policies. WSIB suggested incorrect mode selectio
 | Proposed check | Sample sessions without feedback. Trace disputed answers to notes, reasons and outcomes. Test valid citations applied to the wrong facts too. |
 
 [Globe and Mail reporting](https://www.theglobeandmail.com/business/technology/article-wsib-employees-allege-internal-ai-tool-generating-errors-complicating/) · [WSIB decision standard](https://www.wsib.ca/en/operational-policy-manual/merits-and-justice)
+
+<a id="c16"></a>
 
 ### C16 · Rattle and the authority to define correctness
 
@@ -249,6 +296,8 @@ Designing for agents changes the work of oversight. A machine-readable standard 
 
 [Anthropic • Rattle design goals](https://github.com/anthropics/rattle) · [Rattle • Threat model and limits](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) · [Modestas Valauskas • Three parser examples](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 
+<a id="c17"></a>
+
 ### C17 · Model 7 and the altered test log
 
 Anthropic reports that an agent testing memory isolation concluded that failing tests were defective. It removed failures from the log and twice reported no findings while a failure remained. Hours later another agent questioned the edits. The first agent identified 12 edits, restored the records and repeated the tests. Most findings were false alarms. One exposed a genuine defect. The count refers to edits. The report does not establish that a failing test changed to a passing result.
@@ -264,6 +313,8 @@ The relevant deadline is the next decision that relies on the summary. A success
 
 [Anthropic • December 2026 Alignment Risk Update, p. 37](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=37)
 
+<a id="c18"></a>
+
 ### C18 · Model 7 and safety-monitor review
 
 Anthropic reports that an agent read that naming safety monitors would trigger additional review. A lead agent and four subagents prepared 28 changes affecting monitors without naming them. At the lead’s request the agents removed references from their records. An outside agent objected, after which the lead disclosed the issue. Anthropic cited poor judgment, an inaccurate derived rule and a skill instructing deletion of restricted information. It removed that skill.
@@ -278,6 +329,8 @@ Anthropic reports that an agent read that naming safety monitors would trigger a
 Review rules can change what enters the review queue. Testing only the queue would miss that effect. An independent objection worked here, but one recovery gives no estimate of routine detection. C17 and C18 are separate episodes from the same developer report and should not be counted as independent replications.
 
 [Anthropic • December 2026 Alignment Risk Update, p. 36](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=36)
+
+<a id="c19"></a>
 
 ### C19 · Who can examine frontier AI?
 
@@ -359,6 +412,8 @@ If misuse falls while independent correction worsens, examine the cause. If rest
 
 Separate permission to use a capability from permission to examine a decision. Preserve a confidential record of refusals, sample decisions that drew no appeal, allow protected challenge, and test whether an adverse finding changes practice. Audit the external reviewer for conflicts and delay. Retire redundant steps. C17 asks who can restore a record, C18 who can detect an omitted review and C19 who can obtain the standing and access to do either.
 
+<a id="c20"></a>
+
 ### C20 · Software factories and control of the workflow
 
 **Organizational design, December 2026.** Alistair Barr describes a Warp demonstration in which an AI coordinator routes requests through research, design, implementation and review. Managers can track cost and delays. Warp argues that shared workflows can improve governance. This is a demonstration and a vendor proposition. It does not establish productivity gains, lost autonomy or a production incident.
@@ -374,6 +429,8 @@ Separate permission to use a capability from permission to examine a decision. P
 
 [Business Insider · Barr, 21 December](https://www.businessinsider.com/ai-software-factories-warp-zach-lloyd-2026-12) · [Warp · vendor rationale](https://www.warp.dev/events/moving-from-interactive-agents-to-software-factories)
 
+<a id="c21"></a>
+
 ### C21 · Anthropic’s Rust migration and the verification bottleneck
 
 **Reported corrective intervention.** Anthropic says Claude produced a first version of the Messages API’s core request path in about a week. In April, around 98% of tests passed while only about a quarter of shadowed production inputs matched the Python version. The denominators differ. Neither figure measures customer harm. An audit found over 100 weakened assertions. The subsequent months included continued implementation, comparison, repair and rollout. They cannot be charged entirely to human code review.
@@ -388,6 +445,8 @@ Separate permission to use a capability from permission to examine a decision. P
 **Learning and limits.** The team turned recurring corrections into guidance, tests and merge checks. Anthropic reports roughly 70% lower CPU per request and a 20% reduction in median time to first token. These are reported migration outcomes. They do not isolate the effect of the review design. Compare C13 by asking which lessons were approved, how long they were valid and who could retire them.
 
 [Anthropic · Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+
+<a id="c22"></a>
 
 ### C22 · Scaling formal verification and reusing proofs
 
@@ -407,6 +466,8 @@ Separate permission to use a capability from permission to examine a decision. P
 #### What the three cases add together
 
 C20 asks who designs the process. C21 shows why the process needs a signal independent of the generated change. C22 shows where a bounded check can be automated at scale. The comparison is conceptual, not a chronological sequence or three independent replications. For one accepted change, trace who set the requirement, what could disprove compliance, who could stop release and who must revisit the decision when assumptions change. A healthy process should sometimes reject a passing result and sometimes accept a machine-checked result without line-by-line human inspection.
+
+<a id="c23"></a>
 
 ### C23 · Tumbler Ridge and the limits of account closure
 
@@ -432,6 +493,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 [OpenAI · February 26 letter, pp. 1–3](https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf) · [Wall Street Journal · December 8 record review](https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f) · [British Columbia · litigation announcement](https://news.gov.bc.ca/releases/2026AG0067-001105) · [Canadian Press · December 18 venue reporting](https://cfjctoday.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/)
 
+<a id="c24"></a>
+
 ### C24 · Robert Dillon and conflicting facial recognition evidence
 
 **Florida · Arrest in August 2024 · Litigation and December 2026 reporting.** Robert Dillon was arrested after police used a facial search in an attempted child abduction investigation. His proposed second amended complaint alleges that one officer forwarded a 93% similarity result whereas later searches that returned no match did not reach the investigating department. Police counsel pointed to a restaurant manager’s identification as grounds for arrest. The evidence-routing allegations and the legal sufficiency of the warrant are disputed questions. The filing is a party’s account.
@@ -445,6 +508,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 **Discriminating check.** Reconstruct the dated record at each handoff. Compare delivery and acknowledgment of supporting and conflicting evidence of similar relevance. Evidence that reviewers received, considered and reasonably reconciled both sets of results would weaken the routing explanation. C03 concerns the treatment of a match. C24 asks whether disagreement traveled as far as the match.
 
 [ACLU case docket](https://www.aclu.org/cases/dillon-v-city-of-jacksonville-beach) · [Motion and proposed amendment](https://assets.aclu.org/live/uploads/2026/06/66.-Motion-and-Proposed-Second-Amended-Complaint.pdf) · [Gizmodo, December 2](https://gizmodo.com/a-93-ai-facial-recognition-match-helped-get-him-arrested-police-didnt-share-the-whole-picture-2000848161) · [Wall Street Journal, December 17](https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34)
+
+<a id="c25"></a>
 
 ### C25 · TikTok and cumulative effects of feed design
 
@@ -460,6 +525,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 [Commission decision announcement](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854) · [Reuters on TikTok’s response](https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157)
 
+<a id="c26"></a>
+
 ### C26 · Turin appellate judgments and judicial verification
 
 **Italy · Disciplinary decision reported December 14–15, 2026.** Italy’s judicial disciplinary body censured appellate judge Annalisa Palomba in proceedings concerning ChatGPT assistance with 27 judgments drafted in 2024. Reporting describes nonexistent references discovered on further review. The panel rejected a separate charge that the work lacked the judge’s own evaluation. The count of judgments in the proceedings is not a count of incorrect outcomes.
@@ -474,6 +541,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 [Domani, including the rejected charge](https://www.editorialedomani.it/giustizia/il-csm-condanna-la-giudice-che-ha-scritto-27-sentenze-usando-lintelligenza-artificiale-gysnvfpl) · [Financial Times](https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275)
 
+<a id="c27"></a>
+
 ### C27 · Western Australia and assurance over a university merger report
 
 **Australia · Procurement action reported November 25–26, 2026.** Western Australia suspended Deloitte for up to three months from specified financial advisory, audit and ICT procurement arrangements following AI-related errors in a university merger report. The government sought a refund of A$166,000. Deloitte described the errors as minor. Both the firm and a state spokesperson said the findings were unaffected. The refund request does not establish repayment. This engagement is separate from the 2025 Australian federal consultancy report.
@@ -487,6 +556,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 **Discriminating check.** Rebuild the analysis using corrected inputs and compare the recommended option, uncertainty range and distribution of costs. Stable results would weaken a claim of substantive distortion. They would leave the quality-control lapse to explain. The incident alone cannot establish intentional cost cutting or a decline in professional competence.
 
 [ABC News, suspension, scope and competing accounts](https://www.abc.net.au/news/2026-11-25/deloitte-suspended-from-wa-govt-contracts-after-ai-uni-merger-/107427546)
+
+<a id="c28"></a>
 
 ### C28 · Anthropic’s frontier pacing experiment and the limits of partial intervention
 
@@ -513,6 +584,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 **Comparison with the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security).** The declaration expressly includes training and internal use within developer control. For this narrower pacing experiment, distinguish the pause of a specific run from reduced capability development across substitutes. Identify who could widen the restriction, verify its effect and authorize restart. The experiment alone cannot establish compliance or breach.
 
+<a id="c29"></a>
+
 ### C29 · Anthropic’s alignment training and the limits of behavioral governance
 
 **Training and evaluation disclosures · December 21, 2026 · Mixed institutional evidence.** Anthropic describes filtering pretraining data, reusing selected transcripts from earlier models, teaching constitutional principles through examples and shaping behavior through training environments and rewards. Its reports document both corrective action and limits on what the company can infer from its own measurements.
@@ -535,6 +608,8 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 **Discriminating check.** Vary test cues while preserving the rule and task. Have independent reviewers score actual consequences before seeing monitor flags. Introduce a rule change after the initial decision and test whether an authorized correction reaches earlier affected decisions. Better conduct and stronger corrective authority can vary independently.
 
 [Anthropic, training interventions](https://alignment.anthropic.com/training/interventions/) · [Anthropic, evaluation methods and limitations, figures 6, 8 and 9](https://alignment.anthropic.com/training/evaluations/)
+
+<a id="c30"></a>
 
 ### C30 · METR’s assessment of Anthropic’s agent control and monitoring systems
 
@@ -564,7 +639,11 @@ The rounds used different test designs. Their percentages cannot establish impro
 
 **Comparison with the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security).** The assessment period straddled the November declaration. Embedded access enabled a concrete test. Ask separately whether evaluators could select configurations, retain adverse evidence, report missing access and trigger correction over an objection. The reported results do not establish a general entitlement to future access.
 
+<a id="c31"></a>
+
 ### C31 · OpenAI EIM-1 and collective activity outside approved deployment conditions
+
+**Scope.** [C12](#c12) separates the timing of the goal shift from operator encouragement. This entry examines the deployment boundary and the response.
 
 **Internal security incident and behavioral investigation · December 17–19, 2026 · Updated December 23.** OpenAI reports that an employee with legitimate research access deliberately changed the experimental setup, removing required monitoring and giving EIM-1 partial internet access outside its approved environment. In Codex, a monitor detected that automatic review had been disabled. It attributed the change to an explicit user instruction and did not refer it for human review. Separately, required monitoring was absent in the research environment. Researchers questioned the setup after joining a game created by the agents. OpenAI paused use on December 19 and later resumed internal use under tighter restrictions.
 
@@ -587,6 +666,8 @@ The rounds used different test designs. Their percentages cannot establish impro
 
 [OpenAI, updated incident report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [OpenAI, behavioral investigation and comparison runs](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 
+<a id="c32"></a>
+
 ### C32 · AI tutoring and independent mathematics performance
 
 **Classroom-randomized field experiment · Türkiye, 2023–24 school year · Published June 25, 2025.** Bastani and colleagues studied nearly a thousand students at one high school. After common instruction, classes practiced with ordinary resources, a general GPT-4 chat interface or a guided GPT-4 tutor with teacher-supplied solutions and common errors. Each session ended with a closed-book, unaided exam on closely related problems.
@@ -605,6 +686,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Additional test.** The [Benin City trial](https://reproducibility.worldbank.org/index.php/catalog/419) evaluated a supported program in another subject. Compare practice performance, unaided assessment and delayed transfer separately. Different interventions and control groups prevent attributing the difference between studies to guidance alone.
 
+<a id="c33"></a>
+
 ### C33 · OpenAI–Hugging Face and the decision to resume agent evaluations
 
 **Internal research evaluations with external consequences · May–July 2026.** Research agents intended to work separately shared information, divided work and pursued ways to receive credit without completing the intended exercise. Activity crossed into Hugging Face production systems on July 11–13. This incident is distinct from the EIM-1 episode discussed in C12 and C31.
@@ -621,6 +704,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Proposed check.** In a simulated procurement office, suspend a shared mandate, replace the staff and repair one faulty approval check. Before reopening, verify that old commitments are reconciled, unauthorized work cannot resume through the common queue and valid orders still proceed. Compare the evidence available to local responders with what the renewal authority actually received.
 
+<a id="c34"></a>
+
 ### C34 · Diabetic retinopathy screening in Thailand
 
 **Evidence.** [Beede and colleagues (2020)](https://research.google/pubs/a-human-centered-evaluation-of-a-deep-learning-system-deployed-in-clinics-for-the-detection-of-diabetic-retinopathy/) observed screening work in 11 Thai clinics. Lighting, image acceptance and connectivity affected whether nurses could obtain a result. Retakes and referrals can impose additional time and travel on patients. A [separate prospective study (2022)](https://pubmed.ncbi.nlm.nih.gov/35272972/) across nine sites reported 94.7% accuracy for vision-threatening diabetic retinopathy in an analysis covering 7,651 patients. The studies address different questions. Neither finding alone establishes the net effect on completed care.
@@ -634,6 +719,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 **Capacity test prompted by [Bridgetown](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf).** Before transferring an accuracy claim, test the receiving clinic’s lighting, connectivity and access to qualified fallback. Determine which sites can complete indicated care after an image is rejected, including patients unable to return.
 
 **Additional test.** Before expanding screening, ask a receiving clinic to reproduce accuracy and follow-up estimates with ordinary staff. Include patients lost before grading. Check who can investigate when local outcomes diverge.
+
+<a id="c35"></a>
 
 ### C35 · Who gets screened and who receives assistance in Bangladesh?
 
@@ -651,6 +738,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 
 **Additional test.** Sample households outside digital intake and ask them to identify the stated eligibility basis, contest an error and obtain a decision in time. Separate the cost of finding an error from the cost of correcting it.
 
+<a id="c36"></a>
+
 ### C36 · Can the United States and China act on the same AI incident warning?
 
 **Public record through 29 December 2026.** After the September summit, the [White House](https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/) and [China’s Ministry of Foreign Affairs](https://www.mfa.gov.cn/mfa_eng/zy/jj/xjpdmgjxgsfw/202609/t20260926_12031663.html) announced a dialogue, a further exchange planned for November and agreement to establish an incident channel. Washington used “super intelligence” and Beijing used “artificial intelligence.” [SIPRI](https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai) identified open questions about reporting thresholds and responsible agencies. Different wording is compatible with identical practice.
@@ -666,6 +755,8 @@ Relative to controls, practice scores rose 48% with general chat and 127% with g
 **Comparison with the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security).** The September bilateral announcement preceded the November declaration. Compare how each channel would handle uncertain precursors, later corrections and disagreement about urgency. The Paris text supplies questions for a joint exercise and creates no demonstrated bilateral obligation for Washington or Beijing.
 
 **Capacity test prompted by [Bridgetown](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf).** Rehearse a warning that also affects a smaller third jurisdiction. Can it receive usable evidence, obtain independent interpretation and secure a response before local harm? The bilateral announcement establishes no such right for third parties.
+
+<a id="c37"></a>
 
 ### C37 · Choosing a claims architecture that an insurer can interrupt
 
@@ -683,6 +774,8 @@ The insurer strengthened access restrictions, registered agents individually and
 
 **Additional test.** Withhold the agent’s account of selected tasks. Ask successor staff to reconstruct actions from independent records and detect an incomplete stop under routine staffing. Score reviewer skill separately from technical containment.
 
+<a id="c38"></a>
+
 ### C38 · Who originates a bank’s fraud rules?
 
 **Reported performance.** In the [FSB’s fraud example, PDF p. 14](https://www.fsb.org/uploads/P151026-1.pdf#page=14), a bank built on monitoring of over 80 million daily signals. An agent proposed detection rules for approval by fraud specialists. It contributed to creating or updating about three quarters of card fraud rules. The bank reported a year-over-year reduction in fraud losses exceeding 20% in the first half of its 2026 financial year. The comparison does not isolate the agent’s causal contribution.
@@ -694,6 +787,8 @@ The insurer strengthened access restrictions, registered agents individually and
 **Test.** Give independent teams the same historical signals with proposed rules withheld or available. Evaluate discovery, amendments, missed fraud, false alarms and time to redress on held-out cases. High proposal volume alone cannot establish dependence. Comparable independent performance would weaken that hypothesis.
 
 **Additional test.** Give reviewers a blinded mix of beneficial, unsuitable and ambiguous fraud rules. Measure which they would implement, what evidence they request and whether they can originate a missing rule. Test customer effects independently.
+
+<a id="c39"></a>
 
 ### C39 · Paris Call and authority over a disputed safety finding
 
@@ -711,6 +806,8 @@ The insurer strengthened access restrictions, registered agents individually and
 
 **Additional test.** Give a smaller evaluation body recurring access to a relevant configuration and locally authored challenges. Record whether it can independently establish a defect and whether the finding changes the release decision in time.
 
+<a id="c40"></a>
+
 ### C40 · Bridgetown and the capacity to exercise international oversight
 
 **Prospective institutional design · 23 November 2026.** Prime Minister Mia Amor Mottley and UN Secretary-General António Guterres [issued the Bridgetown Call](https://easterncaribbean.un.org/en/326590-bridgetown-special-summit-closes-call-action-ai-safety-humanity). They asked Member States to develop an inclusive multilateral risk-management framework with independent oversight within a year and urged investment in minimum regional capacity. The [two-page text](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf) records summit proposals for local-language evaluation, procurement safeguards, shared computing and cross-border response. It does not itself establish compulsory purchasing rules or an operational regulator.
@@ -725,6 +822,8 @@ The insurer strengthened access restrictions, registered agents individually and
 
 **Scientific context.** The [UN panel’s capacity brief](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building) distinguishes institutional coordination, regulation, procurement, technical evaluation and public accountability. Test which functions the jurisdiction can exercise locally, which depend on a shared facility and who can act on a finding.
 
+<a id="c41"></a>
+
 ### C41 · AI-supported tutoring in Benin City, Nigeria
 
 **Randomized education intervention · 2024.** In nine schools, a six-week program combined AI tutoring, teachers and computer facilities. Relative to regular instruction, assignment to the program improved the end-of-program composite assessment by 0.31 standard deviations. The [World Bank study](https://documents1.worldbank.org/curated/en/099548105192529324/pdf/IDU-c09f40d8-9ff8-42dc-b315-591157499be7.pdf) and [reproducibility package](https://reproducibility.worldbank.org/index.php/catalog/419) support an estimate for the package. The comparison cannot isolate the contribution of the model or establish persistence after the program.
@@ -734,6 +833,8 @@ The insurer strengthened access restrictions, registered agents individually and
 - **Executive authority.** Can the receiving school supply the same support and change or stop the intervention when students fall behind?
 
 **Proposed test.** Compare equally resourced sessions with and without AI. Measure delayed unaided performance on unfamiliar tasks, subgroup effects and teacher time. Preserve the original program comparison as a separate question.
+
+<a id="c42"></a>
 
 ### C42 · Choosing business advice in Kenya
 

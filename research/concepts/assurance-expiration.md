@@ -16,4 +16,4 @@ Bind each approval to its evidence, operating assumptions, review date and mater
 
 Related evidence for this proposed concept — [Stanford AI Index 2026, technical performance](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance).
 
-[Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Population-specific assurance](population-specific-assurance.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Concept index](README.md)
+[Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Population-specific assurance](population-specific-assurance.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Assurance Portability](assurance-portability.md) · [Concept index](README.md)

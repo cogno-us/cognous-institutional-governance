@@ -22,4 +22,4 @@ Authority, knowledge, capacity and independence describe what a controller needs
 
 Give the reviewer a credible challenge just before the deadline. Record what they know, what they can compel and whether the remedy still works after a version change.
 
-[Authority and custody](authority.md) · [Loop Intelligence](loops.md) · [Concept index](README.md)
+[Authority and custody](authority.md) · [Loop Intelligence](loops.md) · [Coverage](coverage.md) · [Concept index](README.md)
