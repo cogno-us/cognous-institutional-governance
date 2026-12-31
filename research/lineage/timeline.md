@@ -6,6 +6,7 @@ Each row describes a selected revision. A source ID marks a link in added lines.
 
 | Change | Sources | Cases | Analytical change |
 |---|---|---|---|
+| [G-3cab6aee37f2](https://github.com/cogno-us/cognous-institutional-governance/commit/3cab6aee37f270f82a33012c6774d5d1cd24f0b6) | — | — | Automatic diff. See commit for scope. |
 | [G-1e94f0751b4b](https://github.com/cogno-us/cognous-institutional-governance/commit/1e94f0751b4b24922d86d0cd362970fb034982c3) | AS-0538 | — | Sections edited — When independent agents act at once |
 | [G-05cb7ba7bfdb](https://github.com/cogno-us/cognous-institutional-governance/commit/05cb7ba7bfdba2e105f4741fd82cbf93dde709d7) | AS-0534 | C10 C43 | Sections edited — When a prediction becomes a de facto decision |
 | [G-4461b488828e](https://github.com/cogno-us/cognous-institutional-governance/commit/4461b488828ed1fb00f765349885519672aa94c1) | — | C10 C42 C43 | Automatic diff. See commit for scope. |
