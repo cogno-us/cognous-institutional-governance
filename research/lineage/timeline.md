@@ -6,6 +6,7 @@ Each row describes a selected revision. A source ID marks a link in added lines.
 
 | Change | Sources | Cases | Analytical change |
 |---|---|---|---|
+| [G-c51019123376](https://github.com/cogno-us/cognous-institutional-governance/commit/c510191233766ed62b80f76c6f60b9bbb3fc5796) | — | — | Automatic diff. See commit for scope. |
 | [G-31b85f7e8cbc](https://github.com/cogno-us/cognous-institutional-governance/commit/31b85f7e8cbcab1985e01e46ad853c5c80dfcbf7) | — | — | Sections edited — How the framework fits together |
 | [G-4a4a1edf9d79](https://github.com/cogno-us/cognous-institutional-governance/commit/4a4a1edf9d7943a5afd8861a10fd23945e458734) | — | C23 | Sections edited — How the framework fits together, How does deployment change the ability to govern?, When a prediction becomes a de facto decision, What would change the analysis |
 | [G-3cab6aee37f2](https://github.com/cogno-us/cognous-institutional-governance/commit/3cab6aee37f270f82a33012c6774d5d1cd24f0b6) | — | — | Automatic diff. See commit for scope. |
