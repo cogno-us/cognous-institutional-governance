@@ -15,4 +15,4 @@ Reliable challenge and correction under realistic pressure would weigh against e
 [Handoff](handoff.md) · [Authority Drift](substitution.md) · [Authority recoverability](authority-recoverability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md)
+[Research corpus](../hierarchy/README.md#f24) · Peripheral · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md)

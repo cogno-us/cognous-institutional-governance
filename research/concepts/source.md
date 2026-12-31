@@ -13,4 +13,4 @@ Inject a genuine rule from another jurisdiction and a false statement attributed
 [Authority and custody](authority.md) · [Levels of correctness](correctness.md) · [Accomplishment–evidence divergence](accomplishment-evidence-divergence.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md) · [Test G1.1](../instruments/G1.md)
+[Applied framework](../hierarchy/README.md#f07) · Supporting · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md) · [Test G1.1](../instruments/G1.md)

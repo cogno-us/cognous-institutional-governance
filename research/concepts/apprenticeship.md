@@ -23,4 +23,4 @@ Compare novice and experienced cohorts under unaided, unrestricted and guided co
 [Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md) · [Test G7.1](../instruments/G7.md)
+[Applied framework](../hierarchy/README.md#f20) · Supporting · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md) · [Test G7.1](../instruments/G7.md)

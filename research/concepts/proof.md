@@ -9,4 +9,4 @@ Compare independent replay with reconstruction of the contract. Change one share
 [Abstraction capital and debt](abstraction.md) · [Verification migration](migration.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f23) · Foundation 23 · [Governance by construction](placement.md)
+[Research corpus](../hierarchy/README.md#f23) · Peripheral · Under [Governance by construction](placement.md) · Within [Optimal Governance](optimal.md)

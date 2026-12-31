@@ -19,4 +19,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 [Governance transmission mechanism](governance-transmission-mechanism.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Implementation Asymmetry](implementation-asymmetry.md) · [Governance Commitment Drift](governance-commitment-drift.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f22) · Foundation 22 · [Non-compensable governance conditions](non-compensable-governance-conditions.md)
+[Research corpus](../hierarchy/README.md#f22) · Peripheral · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)

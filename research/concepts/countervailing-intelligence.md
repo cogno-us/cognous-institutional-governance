@@ -13,4 +13,4 @@ Give matched advocates ordinary records, the institution’s automated explanati
 [Asymmetric governability](asymmetric-governability.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Rights and remedies](rights.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
+[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)

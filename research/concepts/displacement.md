@@ -9,4 +9,4 @@ Follow work across suppliers and informal channels before and after a rule chang
 [Functions of friction](friction.md) · [Selection and hidden errors](selection.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)
+[Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)

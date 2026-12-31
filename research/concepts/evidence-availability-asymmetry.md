@@ -19,4 +19,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 [Incident visibility bias](incident-visibility-bias.md) · [Epistemic readiness](epistemic-readiness.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)
+[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md)

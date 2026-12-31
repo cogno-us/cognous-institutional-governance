@@ -15,4 +15,4 @@ Proposed governance extension to the economic model in [Imas, Koh and Legg, *Org
 [Governability Ceiling](governability-ceiling.md) · [Diverging capabilities](divergence.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

@@ -15,4 +15,4 @@ List changes in language, rules, tools, population and recovery arrangements. Id
 [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Assurance expiration](assurance-expiration.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md)
+[Applied framework](../hierarchy/README.md#f24) · Supporting · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md)

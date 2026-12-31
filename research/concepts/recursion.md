@@ -21,4 +21,4 @@ Retain a frozen assessment alongside a revisable one. Have outsiders challenge b
 [Infrastructure recursion](infrastructure-recursion.md) · [Improving inquiry](inquiry.md) · [Least Cognitive Privilege](privilege.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Capability overhang](capability-overhang.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)
+[Research corpus](../hierarchy/README.md#f15) · Peripheral · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)

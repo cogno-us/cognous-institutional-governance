@@ -11,4 +11,4 @@ Name the protected outcome and mandatory obligations. Compare original and subst
 [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f22) · Foundation 22 · [Non-compensable governance conditions](non-compensable-governance-conditions.md)
+[Applied framework](../hierarchy/README.md#f22) · Supporting · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)

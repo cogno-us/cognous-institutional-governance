@@ -11,4 +11,4 @@ Place funding milestones, training, alternative procurement and exit deadlines o
 [Capability Ratchet](ratchet.md) · [Legitimacy and dissent](legitimacy.md) · [Governance Interoperability](governance-interoperability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f13) · Foundation 13 · [Intervention margin](timing.md) · [Test G8.3](../instruments/G8.md)
+[Research corpus](../hierarchy/README.md#f13) · Peripheral · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md) · [Test G8.3](../instruments/G8.md)

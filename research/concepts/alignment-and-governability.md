@@ -13,4 +13,6 @@ Run two exercises. First, hold the rule fixed and test compliance in familiar an
 [Normative transfer limits](normative-transfer-limits.md) · [Conditions for meaningful control](control.md) · [Optimal Governance](optimal.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Recursive behavioral inheritance](recursive-behavioral-inheritance.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f06) · Foundation 06 · What justifies delegation? · [Test G1.3](../instruments/G1.md)
+[Core framework](../hierarchy/README.md#f06) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Authority Drift](substitution.md) · [Test G1.3](../instruments/G1.md)
+
+Assess both faithful execution and the ability to revise the objective. A system can follow a rule perfectly after the institution loses the power to change it.

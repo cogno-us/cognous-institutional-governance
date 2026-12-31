@@ -41,4 +41,6 @@ Map reviewers to sources, methods, incentives and powers. Ask which single error
 [Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Synthetic consensus](synthetic-consensus.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f09) · Foundation 09 · What justifies delegation? · [Test G3.1](../instruments/G3.md)
+[Core framework](../hierarchy/README.md#f09) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G3.1](../instruments/G3.md)
+
+Independent challenge depends on access to evidence capable of exposing the suspected error. Several reviewers can share one blind spot.

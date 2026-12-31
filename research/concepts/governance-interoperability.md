@@ -15,4 +15,4 @@ Send the same borderline case through both routes. Check interpretation, accepta
 [Selective coupling](coupling.md) · [Precursor Signal Governability](precursor-signal-governability.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Semantic Treaty Gap](semantic-treaty-gap.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

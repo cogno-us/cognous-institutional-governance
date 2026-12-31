@@ -15,4 +15,4 @@ Weak recall alongside accurate and timely reconstruction can still support effec
 [Disclosure fidelity](disclosure-fidelity.md) · [Effective handoff](effective-handoff.md) · [Cognitive accessibility](accessibility.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)
+[Research corpus](../hierarchy/README.md#f10) · Peripheral · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md)

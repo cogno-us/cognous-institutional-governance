@@ -15,4 +15,4 @@ Vary effectiveness, running cost and pressure to override independently in eight
 [Governability Paradox](paradox.md) · [Incentives to disclose](disclosure.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f25) · Foundation 25 · [Optimal Governance](optimal.md)
+[Applied framework](../hierarchy/README.md#f25) · Supporting · Under [Optimal Governance](optimal.md)

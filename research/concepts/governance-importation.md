@@ -11,4 +11,4 @@ Compare local rules with the system’s treatment of exceptions. Have the respon
 [Adaptive Sovereignty](adaptive-sovereignty.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)
+[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)

@@ -11,4 +11,4 @@ For each overdue obligation, record who owes the work, affected decisions, age, 
 [Automation debts](debt.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)
+[Applied framework](../hierarchy/README.md#f18) · Supporting · Under [Governability Gradient](gradient.md)

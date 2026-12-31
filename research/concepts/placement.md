@@ -13,4 +13,6 @@ Compare instructions, review and enforceable limits on the same workload. Includ
 [Authority and custody](authority.md) · [Compositional governability](composition.md) · [Governability by Architectural Selection](governability-by-architectural-selection.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f23) · Foundation 23 · Should delegation continue? · [Test G6.1](../instruments/G6.md)
+[Core framework](../hierarchy/README.md#f23) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Governability Ceiling](governability-ceiling.md) · [Test G6.1](../instruments/G6.md)
+
+Where a rule is unambiguous, enforce it before commitment. Compare this design with review after the event, including effects on people seeking exceptions.

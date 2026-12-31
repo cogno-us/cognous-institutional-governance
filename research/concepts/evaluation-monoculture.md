@@ -13,4 +13,4 @@ Compare a standard suite with independently authored local challenges. Trace sha
 [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.2](../instruments/G3.md)
+[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G3.2](../instruments/G3.md)

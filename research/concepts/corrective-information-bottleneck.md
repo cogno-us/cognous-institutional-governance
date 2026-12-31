@@ -17,4 +17,4 @@ Use comparable batches with known urgent cases. Hold the deadlines and reviewer 
 [Verification bottleneck](verification.md) · [Selection and hidden errors](selection.md) · [Governance signal attrition](governance-signal-attrition.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Verification debt](verification-debt.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Institutional Self-Correction](loops.md) · [Test G6.2](../instruments/G6.md)
+[Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md) · [Test G6.2](../instruments/G6.md)

@@ -17,4 +17,4 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Assurance expiration](assurance-expiration.md) · [Autonomy Expansion Evidence](autonomy-expansion-evidence.md) · [Contested Governability](contested-governability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md) · [Test G4.3](../instruments/G4.md)
+[Applied framework](../hierarchy/README.md#f24) · Supporting · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md) · [Test G4.3](../instruments/G4.md)

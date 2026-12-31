@@ -9,4 +9,4 @@ Test whether an eligible outsider can inspect evidence, contest a refusal and se
 [Three orders of the paradox](orders.md) · [Relational governability](relational.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)
+[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md)

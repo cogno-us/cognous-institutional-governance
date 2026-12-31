@@ -11,4 +11,4 @@ Trace a changed requirement from the decision it affected back to the act that g
 [Delegation Slope](endogenous-governance-capacity.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Delegation Slope](endogenous-governance-capacity.md)
+[Research corpus](../hierarchy/README.md#f19) · Peripheral · Under [Delegation Slope](endogenous-governance-capacity.md)

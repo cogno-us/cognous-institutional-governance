@@ -19,4 +19,4 @@ At renewal obtain an assessment independent of the incumbent. Ask who could narr
 [Capability Ratchet](ratchet.md) · [Authority Drift](substitution.md) · [S43](s43.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority Drift](substitution.md)
+[Research corpus](../hierarchy/README.md#f04) · Peripheral · Under [Authority Drift](substitution.md)

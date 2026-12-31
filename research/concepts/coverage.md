@@ -11,4 +11,4 @@ Sample the complete transaction population. Estimate timely effective protection
 [Governability Gradient](gradient.md) · [Selection and hidden errors](selection.md) · [Conditions for meaningful control](control.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)
+[Applied framework](../hierarchy/README.md#f08) · Supporting · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md)

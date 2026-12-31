@@ -13,4 +13,4 @@ Give participants the same mix of sound, unsuitable and ambiguous proposals. Sco
 [Decision comprehension](decision-comprehension.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)
+[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md)

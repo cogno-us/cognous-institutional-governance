@@ -13,4 +13,4 @@ If only ordinary changes become faster, the evidence supports a productivity gai
 [Recursive improvement](recursion.md) · [Epistemic independence](independence.md) · [Governance rebound](rebound.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)
+[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

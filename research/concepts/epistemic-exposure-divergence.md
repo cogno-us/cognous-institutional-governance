@@ -13,4 +13,4 @@ Related evidence for this proposed concept — [Stanford AI Index 2026, responsi
 [Epistemic sovereignty](epistemic-sovereignty.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md) · [Test G9.1](../instruments/G9.md)
+[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md) · [Test G9.1](../instruments/G9.md)

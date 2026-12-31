@@ -11,4 +11,4 @@ Present a substantiated objection against a senior sponsor. Trace whether it cha
 [Adequacy and closure](closure.md) · [Authority and custody](authority.md) · [Institutional Self-Correction](loops.md) · [Fidelity](fidelity.md) · [Intervention Compellability](intervention-compellability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)
+[Research corpus](../hierarchy/README.md#f10) · Peripheral · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md)

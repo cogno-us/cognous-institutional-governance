@@ -11,4 +11,4 @@ Compare reachable outcomes with each permission alone and together. Include dele
 [Least Cognitive Privilege](privilege.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Applied framework](../hierarchy/README.md#f11) · Supporting · Under [Compositional governability](composition.md)

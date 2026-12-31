@@ -9,4 +9,4 @@ Ask an authorized successor to initiate a rehearsal from the record alone. Expir
 [Fallback authority](mandate.md) · [Performance and renewal](instruments.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md)
+[Research corpus](../hierarchy/README.md#f14) · Peripheral · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md)

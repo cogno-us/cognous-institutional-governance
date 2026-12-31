@@ -22,4 +22,6 @@ If a tester disputes a failed check, preserve the original finding alongside any
 [Authority Drift](substitution.md) · [Asymmetric evidence propagation](routing.md) · [Governability Ceiling](governability-ceiling.md) · [Authority Attribution](authority-attribution.md) · [Intervention Compellability](intervention-compellability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f03) · Foundation 03 · Who holds power?
+[Core framework](../hierarchy/README.md#f03) · Subordinate concept · Under [Authority Drift](substitution.md) · Also informs [Institutional Self-Correction](loops.md)
+
+Establish the baseline distribution of power over evidence, rules, action and records. Compare it over time to determine whether authority has shifted.

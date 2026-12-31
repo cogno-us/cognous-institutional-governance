@@ -17,4 +17,4 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Assurance Portability](assurance-portability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)
+[Research corpus](../hierarchy/README.md#f07) · Peripheral · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md)

@@ -17,4 +17,4 @@ Name the intended beneficiary and outcome before deployment. Compare matched shi
 [Diverging capabilities](divergence.md) · [Optimal Governance](optimal.md) · [Contextual fit](contextual-fit.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal Governance](optimal.md)
+[Research corpus](../hierarchy/README.md#f25) · Peripheral · Under [Optimal Governance](optimal.md)

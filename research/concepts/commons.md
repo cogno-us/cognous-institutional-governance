@@ -22,4 +22,4 @@ Separate cumulative depletion from a brief collision at peak demand. A review de
 [Collective resource exhaustion](collective-resource-exhaustion.md) · [Regeneration of competence](regeneration.md) · [Distribution of corrective capacity](distribution.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

@@ -13,4 +13,4 @@ Related evidence for this proposed governance test — [*International AI Safety
 [Epistemic independence](independence.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.3](../instruments/G3.md)
+[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G3.3](../instruments/G3.md)

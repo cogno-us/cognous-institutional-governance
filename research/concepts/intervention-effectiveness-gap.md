@@ -21,4 +21,4 @@ For each level record the population, denominator, baseline, observation period 
 [Control displacement](control-displacement.md) · [Pacing and governability](pacing.md) · [Optimal Governance](optimal.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f12) · Foundation 12 · [Institutional Self-Correction](loops.md)
+[Applied framework](../hierarchy/README.md#f12) · Supporting · Under [Institutional Self-Correction](loops.md)

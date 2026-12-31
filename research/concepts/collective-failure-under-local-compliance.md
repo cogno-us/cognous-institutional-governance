@@ -13,4 +13,4 @@ Specify the collective obligation in advance. Reconstruct each actor’s applica
 [Compositional governability](composition.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)
+[Applied framework](../hierarchy/README.md#f11) · Supporting · Under [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)

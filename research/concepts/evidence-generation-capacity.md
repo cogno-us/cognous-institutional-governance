@@ -13,4 +13,4 @@ Select a recent intervention. Reconstruct the comparison, dropouts, subgroup out
 [Governance measurement recursion](governance-measurement-recursion.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)
+[Applied framework](../hierarchy/README.md#f15) · Supporting · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)

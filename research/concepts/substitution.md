@@ -43,4 +43,8 @@ Give reviewers a credible rival premise and a genuine but inapplicable rule. Com
 [Authority and custody](authority.md) · [Agenda-setting power](agenda.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Public introduction · 4 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f04) · Foundation 04 · Who holds power?
+[Public introduction · 4 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f04) · Foundation
+
+**Subordinate concepts** · [Authority Substitution](substitution.md#authority-substitution) · [Authority and custody](authority.md)
+
+**Related concepts** · [Alignment and governability](alignment-and-governability.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md) · [Dependence and subordination](dependence.md)

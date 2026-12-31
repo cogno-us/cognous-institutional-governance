@@ -13,4 +13,4 @@ Compare full costs at several volumes while holding protection and case mix cons
 [Governance as productive capital](governance-as-productive-capital.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability Ceiling](governability-ceiling.md) · [Test G6.3](../instruments/G6.md)
+[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md) · [Test G6.3](../instruments/G6.md)

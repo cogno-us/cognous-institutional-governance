@@ -15,4 +15,4 @@ Issue a controlled stop at different stages. Observe workers, queues, retries an
 [Withdrawal latency](withdrawal.md) · [Control Retention Horizon](control-retention-horizon.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md) · [Test G4.2](../instruments/G4.md)
+[Research corpus](../hierarchy/README.md#f14) · Peripheral · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md) · [Test G4.2](../instruments/G4.md)

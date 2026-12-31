@@ -13,4 +13,6 @@ Trace a disputed decision from both sides. If inspection and correction improve 
 [Access and oversight](access.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Borrowed trust](borrowed-trust.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f01) · Foundation 01 · Who holds power?
+[Core framework](../hierarchy/README.md#f01) · Shared principle
+
+Who can direct or contest which decision, for whose benefit and by when? An operator can gain control while a person affected by the same system loses it.

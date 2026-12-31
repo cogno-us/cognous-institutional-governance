@@ -11,4 +11,4 @@ Rehearse a disputed finding. Name who hears the objection, who can order proport
 [Authority and custody](authority.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)
+[Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md)

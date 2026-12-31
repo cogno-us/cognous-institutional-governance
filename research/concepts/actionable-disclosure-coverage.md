@@ -23,4 +23,4 @@ A warning after a payment clears may still enable recovery but cannot prevent re
 [Disclosure authority](disclosure-authority.md) · [Disclosure fidelity](disclosure-fidelity.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Test G5.2](../instruments/G5.md)
+[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G5.2](../instruments/G5.md)

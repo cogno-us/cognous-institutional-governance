@@ -18,4 +18,6 @@ Change an assumption while keeping the formal check green. Ask an independent re
 [Proof reuse and abstraction](proof.md) · [Authority and custody](authority.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f07) · Foundation 07 · What justifies delegation? · [Test G1.1](../instruments/G1.md)
+[Core framework](../hierarchy/README.md#f07) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G1.1](../instruments/G1.md)
+
+An investigation must distinguish faulty execution, a mistaken specification and a rule adopted without legitimate authority. Each calls for a different correction.

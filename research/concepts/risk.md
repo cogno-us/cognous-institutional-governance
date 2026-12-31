@@ -9,4 +9,4 @@ Specify a causal chain and the last reversible point for each scenario. Compare 
 [Recovery margin](recovery.md) · [P(Enlightenment)](enlightenment.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md) · [Test G9.3](../instruments/G9.md)
+[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md) · [Test G9.3](../instruments/G9.md)

@@ -15,4 +15,4 @@ Identify who can reuse the resource, who keeps it current and who can contest mi
 [The Index](the-index.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)
+[Research corpus](../hierarchy/README.md#f20) · Peripheral · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md)

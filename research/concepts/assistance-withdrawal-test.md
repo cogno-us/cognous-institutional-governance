@@ -19,4 +19,4 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 [Regeneration of competence](regeneration.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)
+[Applied framework](../hierarchy/README.md#f20) · Supporting · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md)

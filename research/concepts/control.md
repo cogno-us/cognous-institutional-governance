@@ -25,4 +25,6 @@ Give the reviewer a credible challenge just before the deadline. Record what the
 [Authority and custody](authority.md) · [Institutional Self-Correction](loops.md) · [Coverage](coverage.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f10) · Foundation 10 · What justifies delegation?
+[Core framework](../hierarchy/README.md#f10) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
+
+Screen proposed arrangements for authority, knowledge, capacity and independence before comparing their benefits. A nominal supervisor can lack any of these.

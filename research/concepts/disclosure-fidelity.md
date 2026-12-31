@@ -25,4 +25,4 @@ FIDA-Bench counts a mention that alerts the user to something worth checking. Th
 [Disclosure authority](disclosure-authority.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Test G2.2](../instruments/G2.md)
+[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G2.2](../instruments/G2.md)

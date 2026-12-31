@@ -9,4 +9,4 @@ Compare extra staffing with protected inspection rights at equal cost. If staffi
 [First-order paradox](prevention.md) · [Second-order paradox and displacement](displacement.md) · [Third-order paradox](oversight.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)
+[Applied framework](../hierarchy/README.md#f16) · Supporting · Under [Governability Paradox](paradox.md)

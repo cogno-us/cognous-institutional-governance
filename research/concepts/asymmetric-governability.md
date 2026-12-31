@@ -15,4 +15,4 @@ Compare matched shifts before and after deployment. Count required staffing chan
 [Relational governability](relational.md) · [Governability Gradient](gradient.md) · [Asymmetric reversibility](asymmetry.md) · [Countervailing intelligence](countervailing-intelligence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
+[Applied framework](../hierarchy/README.md#f01) · Supporting · Under [Relational governability](relational.md)

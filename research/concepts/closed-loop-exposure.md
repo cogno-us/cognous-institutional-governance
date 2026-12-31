@@ -15,4 +15,4 @@ Distinguish a path that *can* bypass review from an observed bypass. Neither alo
 [Aggregation blindness](aggregation-blindness.md) · [Epistemic independence](independence.md) · [Intervention margin](timing.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)
+[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md)

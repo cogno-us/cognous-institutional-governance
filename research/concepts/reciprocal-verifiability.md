@@ -13,4 +13,4 @@ For each direction, identify a material breach, evidence that would reveal it, a
 [Epistemic independence](independence.md) · [Contested Governability](contested-governability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
+[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)

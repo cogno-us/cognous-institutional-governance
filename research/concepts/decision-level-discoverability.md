@@ -13,4 +13,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f05) · Foundation 05 · [Rights and remedies](rights.md)
+[Applied framework](../hierarchy/README.md#f05) · Supporting · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md)

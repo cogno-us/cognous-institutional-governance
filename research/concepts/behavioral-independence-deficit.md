@@ -11,4 +11,4 @@ State the protection expected from a second route. Compare observed joint misses
 [Temporal Coordination Misattribution](temporal-coordination-misattribution.md) · [Correlated judgment failure](correlation.md) · [Timing tests](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)
+[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)

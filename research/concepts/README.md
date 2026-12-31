@@ -7,23 +7,29 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 | Reading level | Concepts | Where to begin |
 |---|---:|---|
 | [Public introduction](../hierarchy/introduction.md) | 7 | Read the seven central questions about AI and institutional control. |
-| [Core framework](../hierarchy/README.md) | 25 | Follow the five questions below through the foundational concepts. |
-| [Applied framework](../hierarchy/README.md#f01) | 50 | Use the supporting concepts under each foundation to investigate a mechanism or design a check. |
-| [Research corpus](../hierarchy/concepts.csv) | 185 | Filter by Peripheral for specialist applications and research questions, also grouped under each foundation. |
+| [Core framework](../hierarchy/README.md) | 25 | Seven foundations, three shared principles and 15 subordinate concepts. |
+| [Applied framework](../hierarchy/README.md#f01) | 50 | Use the supporting concepts under each core entry to investigate a mechanism or design a check. |
+| [Research corpus](../hierarchy/concepts.csv) | 185 | Filter by Peripheral for specialist applications and research questions, also grouped under each core entry. |
 
 The [register](../hierarchy/concepts.csv) contains 260 distinct concepts. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
 
 ## Core framework
 
-| Governance question | Foundations in reading order |
-|---|---|
-| [Who holds power?](../hierarchy/README.md#f01) | [Relational governability](relational.md) · [Human agency](agency.md) · [Authority and custody](authority.md) · [Authority Drift](substitution.md) · [Rights and remedies](rights.md) |
-| [What justifies delegation?](../hierarchy/README.md#f06) | [Alignment and governability](alignment-and-governability.md) · [Levels of correctness](correctness.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Epistemic independence](independence.md) · [Conditions for meaningful control](control.md) |
-| [Can correction reach the outcome?](../hierarchy/README.md#f11) | [Compositional governability](composition.md) · [Institutional Self-Correction](loops.md) · [Intervention margin](timing.md) · [Reversibility](reversibility.md) · [Structural correction](structural-correction.md) |
-| [Will control survive growth?](../hierarchy/README.md#f16) | [Governability Paradox](paradox.md) · [Governability Ceiling](governability-ceiling.md) · [Governability Gradient](gradient.md) · [Delegation Slope](endogenous-governance-capacity.md) · [Regeneration of competence](regeneration.md) |
-| [Should delegation continue?](../hierarchy/README.md#f21) | [Dependence and subordination](dependence.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Governance by construction](placement.md) · [Performance and renewal](instruments.md) · [Optimal Governance](optimal.md) |
+Apply these three [shared principles](../hierarchy/README.md#shared-principles) throughout the assessment.
 
-## Subordinate concepts
+[Relational governability](relational.md) · [Human agency](agency.md) · [Compositional governability](composition.md)
+
+| Foundation | Subordinate entries |
+|---|---|
+| [Governability Paradox](paradox.md) | See the three orders within the entry. |
+| [Governability Gradient](gradient.md) | [Intervention margin](timing.md) |
+| [Institutional Self-Correction](loops.md) | [Rights and remedies](rights.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md) · [Reversibility](reversibility.md) · [Structural correction](structural-correction.md) |
+| [Authority Drift](substitution.md) | [Authority and custody](authority.md) |
+| [Delegation Slope](endogenous-governance-capacity.md) | [Regeneration of competence](regeneration.md) · [Dependence and subordination](dependence.md) |
+| [Governability Ceiling](governability-ceiling.md) | [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md) |
+| [Optimal Governance](optimal.md) | [Alignment and governability](alignment-and-governability.md) · [Conditions for meaningful control](control.md) · [Governance by construction](placement.md) · [Performance and renewal](instruments.md) |
+
+## Terms developed within existing entries
 
 - [Institutional Self-Correction](loops.md) → [Correction cycle](loops.md#correction-cycle)
 - [Authority Drift](substitution.md) → [Authority Substitution](substitution.md#authority-substitution)
@@ -33,7 +39,7 @@ These distinctions are developed within their parent entries. The [register](../
 
 ## Browse by use
 
-Each concept appears once in the subject guide below. Its original Foundations section groups principles by topic. Use the [numbered hierarchy](../hierarchy/README.md) for the 25 core selections.
+Each concept appears once in the subject guide below. Its original Foundations section groups principles by topic. Use the [hierarchy](../hierarchy/README.md) for the 25 core entries.
 
 [1. Foundations](#foundations) · [2. Mechanisms](#mechanisms) · [3. Failure modes](#failure-modes) · [4. Institutional design](#institutional-design) · [5. Measurement and tests](#measurement-and-tests)
 

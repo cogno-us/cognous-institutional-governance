@@ -15,4 +15,4 @@ Track the sequence of signals, interventions, delays and retirements. Compare ex
 [Capability Ratchet](ratchet.md) · [Intervention margin](timing.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)
+[Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)

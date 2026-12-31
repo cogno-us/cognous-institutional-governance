@@ -51,4 +51,8 @@ Reconstruct the earliest reliable signal and the last effective intervention. As
 [Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Governance transmission mechanism](governance-transmission-mechanism.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Public introduction · 3 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f12) · Foundation 12 · Can correction reach the outcome?
+[Public introduction · 3 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f12) · Foundation
+
+**Subordinate concepts** · [Correction cycle](loops.md#correction-cycle) · [Rights and remedies](rights.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md) · [Reversibility](reversibility.md) · [Structural correction](structural-correction.md)
+
+**Related concepts** · [Authority and custody](authority.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Conditions for meaningful control](control.md) · [Intervention margin](timing.md) · [Regeneration of competence](regeneration.md) · [Performance and renewal](instruments.md)

@@ -13,4 +13,4 @@ Simulate refusal. Trace the lawful order, appeal, interim protection, substitute
 [Termination Propagation](termination-propagation.md) · [Bindingness](bindingness.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md) · [Test G4.2](../instruments/G4.md)
+[Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md) · [Test G4.2](../instruments/G4.md)

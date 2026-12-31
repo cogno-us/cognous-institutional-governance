@@ -21,4 +21,4 @@ Name which rung changed and who can reclaim it. Check whether the person refusin
 [Agenda-setting power](agenda.md) · [Authority Drift](substitution.md) · [Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)
+[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)

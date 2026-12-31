@@ -17,4 +17,4 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Evidence custody](custody.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Test G2.2](../instruments/G2.md)
+[Applied framework](../hierarchy/README.md#f08) · Supporting · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G2.2](../instruments/G2.md)

@@ -10,18 +10,18 @@ Delegation can improve current output while changing who can discover, contest a
 
 ## Four reading levels for the next edition
 
-Use the [concept hierarchy](../hierarchy/README.md) to decide where an idea belongs. Keep the [eight propositions](README.md) as the grounds for the argument and the [twelve hypotheses](hypotheses.md) as claims open to challenge. The 25 foundations organize exposition. They do not create 25 new premises.
+Use the [concept hierarchy](../hierarchy/README.md) to decide where an idea belongs. Keep the [eight propositions](README.md) as the grounds for the argument and the [twelve hypotheses](hypotheses.md) as claims open to challenge. Seven foundations organize the argument. Apply three shared principles throughout and develop 15 subordinate concepts where they affect a decision.
 
 | Reading level | Editorial use |
 |---|---|
 | [Public introduction](../hierarchy/introduction.md) · 7 | Open with the widening scope of AI and the institutional capacity to govern it. Use the seven questions in the approved order below. Keep the introduction industry-free. All seven belong to the core. |
-| [Core framework](../hierarchy/README.md#f01) · 25 | Build five parts around the questions below. Introduce each foundation when the reader needs it to decide what to do. End each part by showing how the evidence changes a delegation decision. |
+| [Core framework](../hierarchy/README.md#f01) · 25 | Develop the seven foundations in sequence. Use the three principles to define the scope of each inquiry. Introduce subordinate concepts when they change the evidence or the choice. |
 | [Applied framework](../hierarchy/README.md#f06) · 50 | Place supporting distinctions in worked examples, short diagnostics and practitioner notes. Include a test when its result could change the decision. Draw selectively from the [nine instruments](../instruments/README.md), which draw on all tiers. |
 | [Research corpus](../hierarchy/concepts.csv) · 185 | Keep specialized extensions, competing mechanisms and further applications in the companion register. Bring one into the main text when it changes a conclusion or exposes a boundary. Cite evidence where a claim is made regardless of reading level. |
 
 ### The seven concepts in publication order
 
-Use these names consistently in chapter titles, figure captions, definitions, cross-references, the glossary and the index. The numbers here give the public reading order. The linked foundation numbers identify the same ideas in the longer argument.
+Use these names consistently in chapter titles, figure captions, definitions, cross-references, the glossary and the index. The numbers here give the public reading order. The links retain stable core identifiers across editions.
 
 | Concept | Revision to preserve | Evidence or limit |
 |---|---|---|
@@ -35,17 +35,25 @@ Use these names consistently in chapter titles, figure captions, definitions, cr
 
 **Keep the three capacity questions separate.** A team can develop stronger independent judgment through assisted practice while the volume of decisions grows faster than its capacity to investigate. The Delegation Slope can be positive while the Governability Gradient is negative. Whether the team has crossed its Governability Ceiling remains a separate question about obligations under load. Do not turn the three into a composite score.
 
-**Terminology and attribution.** Keep the [three subordinate concepts](../hierarchy/subordinate.csv) within their parent discussions. Retain earlier terminology only for historical source tracing. Preserve the original scope of the prior-art review. Distinctiveness of the four diagnostic dimensions together does not establish originality of institutional self-correction in general. Use the approved tables to show distinctions and reserve documented case evidence for the analytical chapters.
+**Terminology and attribution.** Keep the [three embedded terms](../hierarchy/subordinate.csv) within their parent discussions. Retain earlier terminology only for historical source tracing. Preserve the original scope of the prior-art review. Distinctiveness of the four diagnostic dimensions together does not establish originality of institutional self-correction in general. Use the approved tables to show distinctions and reserve documented case evidence for the analytical chapters.
 
-### Five questions for the main text
+### How to use the core in the manuscript
 
-1. **Who holds power?** [01–05](../hierarchy/README.md#f01) Follow the formal grant, decisive premise, record and remedy separately. Show when a prediction acquires practical authority. Ask what a person with credible contrary evidence can still change.
-2. **What justifies delegation?** [06–10](../hierarchy/README.md#f06) Separate accurate execution from a valid mandate. Specify what evidence must remain visible and which source of error an independent reviewer can detect. Name the permission that lapses if a prerequisite fails.
-3. **Can correction reach the outcome?** [11–15](../hierarchy/README.md#f11) Trace the same cohort through interacting decisions, detection, intervention and restoration. Show a reversal that comes too late, then ask whether changing the rule prevents recurrence.
-4. **Will control survive growth?** [16–20](../hierarchy/README.md#f16) Distinguish the present workload ceiling from the direction of the Gradient. Test separately whether deployment erodes or develops the next cohort’s ability to investigate. Give a successful counterexample enough space to narrow the claim.
-5. **Should delegation continue?** [21–25](../hierarchy/README.md#f21) Compare withdrawal, narrower scope and continued use. Establish mandatory protections first. Price supplier exit and retained competence. Identify who can renew the mandate, what evidence would change that choice and when review is due.
+Open each inquiry by naming who governs whom, the choices people must retain and the combined effects across decisions, actors and time. Return to these [three shared principles](../hierarchy/README.md#shared-principles) in the conclusion. Show how the answer changes when assessed from the perspective of the affected person.
 
-Use the evidence table below across these five parts. For example, use T01–T03 to examine the Paradox in part four and return to T03 when evaluating the independence of the decision maker in part two. Keep the [classification register](../hierarchy/concepts.csv) as the single directory. A concept’s prominence says nothing about its originality or the strength of its evidence.
+| Foundation | Placement and editorial test |
+|---|---|
+| Governability Paradox | Keep the three orders together. Test whether the same expansion raises exposure and pressure to remove a protective check. Use T01–T03 to examine competing explanations. |
+| Governability Gradient | Use intervention margin to show the time left in a particular decision. Compare matched periods before inferring a trend in coverage. |
+| Institutional Self-Correction | Use levels of correctness and epistemic independence to investigate an error. Distinguish reversibility, rights and remedies, and structural correction. Ask for separate evidence of individual restoration and reduced recurrence. |
+| Authority Drift | Use authority and custody to map who controls rules, records and execution. Compare the map across dates before describing a transfer. |
+| Delegation Slope | Use regeneration of competence to examine succession. Use dependence and subordination to test the practicality of refusal and exit. |
+| Governability Ceiling | Treat observability as a condition of delegation. Specify non-compensable governance conditions before testing workload limits. Name the first obligation that fails. |
+| Optimal Governance | Distinguish alignment and governability. Screen for conditions for meaningful control, compare governance by construction with later review, then use performance and renewal to decide whether to continue. |
+
+**Closing distinction.** A verified remedy supplies evidence for renewal. Require a fresh judgment about mandate, capacity, alternatives and withdrawal. Cross-reference Institutional Self-Correction here and return to the Ceiling if a mandatory condition has changed.
+
+Keep the [classification register](../hierarchy/concepts.csv) as the directory. A concept’s prominence says nothing about its originality or the strength of its evidence.
 
 <a id="proposed-order-of-the-argument"></a>
 

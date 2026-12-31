@@ -19,4 +19,4 @@ Estimate required work from independently sampled cases, including unresolved ob
 [Governability Gradient](gradient.md) · [Demand and capacity drivers](drivers.md) · [Cognitive rebound](rebound.md) · [Residual exposure growth](residual-exposure-growth.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability Ceiling](governability-ceiling.md)
+[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md)

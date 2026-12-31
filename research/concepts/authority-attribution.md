@@ -11,4 +11,4 @@ Reconstruct the principal, chain of delegation, scope, expiry and policy version
 [Authority and custody](authority.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)
+[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)

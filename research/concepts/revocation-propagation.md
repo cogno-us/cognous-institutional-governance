@@ -11,4 +11,4 @@ Inventory dependencies before withdrawal, including queued work and reusable ins
 [Withdrawal latency](withdrawal.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md) · [Test G4.2](../instruments/G4.md)
+[Research corpus](../hierarchy/README.md#f14) · Peripheral · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md) · [Test G4.2](../instruments/G4.md)

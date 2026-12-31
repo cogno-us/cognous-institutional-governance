@@ -19,4 +19,4 @@ Related evidence for this proposed concept — [Stanford AI Index 2026, technica
 [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Population-specific assurance](population-specific-assurance.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Assurance Portability](assurance-portability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md)
+[Applied framework](../hierarchy/README.md#f24) · Supporting · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md)

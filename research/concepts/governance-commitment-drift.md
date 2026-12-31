@@ -11,4 +11,4 @@ Compare the same actor and activity across versions. Record scope, trigger, dead
 [Governance implementation depth](governance-implementation-depth.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)
+[Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)

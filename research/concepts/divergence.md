@@ -30,4 +30,4 @@ Compare matched series on a defined task. Track understanding relative to comple
 [Collective intelligence](collective.md) · [Governability Gradient](gradient.md) · [Software singularity](software-singularity.md) · [Asymmetric recursive development](asymmetric-recursive-development.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)
+[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

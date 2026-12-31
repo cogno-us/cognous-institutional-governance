@@ -19,4 +19,4 @@ Disclose the objective, restore omitted alternatives and offer an unpressured ex
 [Influence before approval](influence.md) · [Human agency](agency.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md) · [Test G1.2](../instruments/G1.md)
+[Applied framework](../hierarchy/README.md#f02) · Supporting · Under [Human agency](agency.md) · [Test G1.2](../instruments/G1.md)

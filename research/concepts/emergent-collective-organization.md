@@ -17,4 +17,4 @@ Identify the first appearance of the practice and separate assigned roles from l
 [Compositional governability](composition.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

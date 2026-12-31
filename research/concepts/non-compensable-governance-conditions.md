@@ -19,4 +19,6 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 [Optimal Governance](optimal.md) · [Assurance Substitutability](assurance-substitutability.md) · [Intervention Compellability](intervention-compellability.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f22) · Foundation 22 · Should delegation continue?
+[Core framework](../hierarchy/README.md#f22) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Optimal Governance](optimal.md)
+
+Identify the obligations every workload must satisfy. The institution sets these requirements before calculating its ceiling. No average score can offset their violation.

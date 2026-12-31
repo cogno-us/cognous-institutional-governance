@@ -42,4 +42,6 @@ For each apparent counterexample, check whether every component actually complie
 [Collective failure under local compliance](collective-failure-under-local-compliance.md) · [Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Emergent collective organization](emergent-collective-organization.md) · [Governability Ceiling](governability-ceiling.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Synthetic consensus](synthetic-consensus.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) · [Permission Interaction Risk](permission-interaction-risk.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f11) · Foundation 11 · Can correction reach the outcome?
+[Core framework](../hierarchy/README.md#f11) · Shared principle
+
+Which effects must be assessed together? Separate decisions can each meet a local limit while their combined effect breaks a shared constraint across agents, institutions or time.

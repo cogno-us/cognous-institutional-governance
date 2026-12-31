@@ -17,4 +17,4 @@ Trace shared data, assumptions, benchmarks and reviewers across providers. Compa
 [Correlated judgment failure](correlation.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Dependence Redistribution](dependence-redistribution.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.2](../instruments/G3.md)
+[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G3.2](../instruments/G3.md)

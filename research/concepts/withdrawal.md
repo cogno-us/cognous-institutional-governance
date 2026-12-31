@@ -13,4 +13,4 @@ Two withdrawals can have the same last observed use and very different coverage.
 [Revocation propagation](revocation-propagation.md) · [Evidence custody](custody.md) · [Authority and custody](authority.md) · [Termination Propagation](termination-propagation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md)
+[Research corpus](../hierarchy/README.md#f14) · Peripheral · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md)

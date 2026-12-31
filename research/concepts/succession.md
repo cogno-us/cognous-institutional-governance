@@ -11,4 +11,4 @@ Rehearse transfer of open decisions, consent boundaries, restrictions, evidence,
 [Evidence custody](custody.md) · [Regeneration of competence](regeneration.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f05) · Foundation 05 · [Rights and remedies](rights.md)
+[Research corpus](../hierarchy/README.md#f05) · Peripheral · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md)

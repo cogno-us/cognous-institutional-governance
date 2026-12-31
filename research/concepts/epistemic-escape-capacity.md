@@ -13,4 +13,4 @@ After agreement forms, introduce decisive evidence, ambiguous evidence or irrele
 [Institutional Self-Correction](loops.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)
+[Research corpus](../hierarchy/README.md#f15) · Peripheral · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)

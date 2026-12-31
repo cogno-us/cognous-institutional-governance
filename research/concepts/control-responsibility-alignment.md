@@ -11,4 +11,4 @@ For a disputed outcome, trace prevention, investigation, restoration and compens
 [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)
+[Applied framework](../hierarchy/README.md#f03) · Supporting · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)

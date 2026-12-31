@@ -11,4 +11,4 @@ For each loop, identify a change that enabled a later improvement and measure th
 [Recursive governance improvement](recursive-governance-improvement.md) · [Diverging capabilities](divergence.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)
+[Applied framework](../hierarchy/README.md#f18) · Supporting · Under [Governability Gradient](gradient.md)
