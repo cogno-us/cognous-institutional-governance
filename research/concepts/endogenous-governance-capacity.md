@@ -32,6 +32,23 @@ Ask two questions separately. Who made the rule, and did using the system streng
 
 [Endogenous governance](endogenous-governance.md) · [Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md) · [Concept index](README.md)
 
+## Research foundations
+
+Bainbridge examined how automation changes opportunities to practice. Experiments in programming and mathematics have since measured what people can do independently after AI assistance.
+
+Alvorada extends the question to supervision, correction and succession. It asks how different ways of delegating affect the institution’s future competence.
+
+**Task-level evidence and an institutional hypothesis.** The experiments concern particular tasks and learners. Establishing a long-term effect requires following comparable groups over time and accounting for turnover.
+
+### Selected references
+
+- [Bainbridge (1983). Ironies of Automation](https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf) · Automatica 19, discussion of manual skills · [`AS-0148`](../bibliography/core-review/sources.md#as-0148)
+- [Shen and Tamkin (2026). How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) · arXiv 2601.20245v3, experiments · [`AS-0143`](../bibliography/core-review/sources.md#as-0143)
+- [Bastani et al. (2025). Generative AI without guardrails can harm learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) · PNAS, field experiment · [`AS-0054`](../bibliography/core-review/sources.md#as-0054)
+- [Beane (2019). Shadow Learning](https://digitaleconomy.stanford.edu/publication/shadow-learning-building-robotic-surgical-skill-when-approved-means-fail/) · Administrative Science Quarterly, Stanford summary, ethnography and interviews · [`AS-0149`](../bibliography/core-review/sources.md#as-0149)
+
+**Related case.** [METR’s study of AI coding time](https://alvorada-ai.org/AC-0003.html) What did the study measure about task duration, and what would a separate test of learning require?
+
 <!-- reading path -->
 [Public introduction · 5 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f19) · Foundation
 

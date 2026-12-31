@@ -93,6 +93,10 @@ def build(use_git):
         edges.add((a,rel,b))
     def cite(node,text):
         for url in external(text):
+            published = re.fullmatch(r'https://alvorada-ai[.]org/(AC-[0-9]{4})[.]html', url)
+            if published:
+                edge(node,'illustrated_by_public_case',published[1])
+                continue
             sid = links.get(key(url))
             if sid:
                 edge(node,'cites',sid)

@@ -12,6 +12,22 @@ Trace a disputed decision from both sides. If inspection and correction improve 
 
 [Access and oversight](access.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Borrowed trust](borrowed-trust.md) · [Concept index](README.md)
 
+## Research foundations
+
+Governance theory examines the relationship between those who govern and the activity they direct. Research on contestable AI adds the experience of people who challenge a decision.
+
+Alvorada follows the same decision from both sides. An operator may gain the power to intervene while an affected person loses the ability to challenge the result.
+
+**Comparative principle.** Documented disputes show how resistance occurs. To establish a change in power, compare what each party could actually accomplish before and after adoption.
+
+### Selected references
+
+- [Kooiman (2016). Interactive Governance and Governability](https://repub.eur.nl/pub/99495/) · Chapter summary, pp. 29–50 · [`AS-0326`](../bibliography/core-review/sources.md#as-0326)
+- [Alfrink et al. (2023). Contestable AI by Design](https://link.springer.com/article/10.1007/s11023-022-09611-z) · Minds and Machines 33, framework · [`AS-0126`](../bibliography/core-review/sources.md#as-0126)
+- [Pi et al. (2026). Push and Pushback in Contesting AI](https://arxiv.org/abs/2605.09793) · arXiv 2605.09793, thematic analysis · [`AS-0396`](../bibliography/core-review/sources.md#as-0396)
+
+**Related case.** [Rite Aid’s facial recognition alerts](https://alvorada-ai.org/AC-0002.html) Who could discover and challenge a mistaken identification?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f01) · Shared principle
 

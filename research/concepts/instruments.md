@@ -14,6 +14,22 @@ Pair throughput with unflagged errors, independent reconstruction, withdrawal la
 
 [Governability Gradient](gradient.md) · [Stress testing](stress.md) · [Concept index](README.md)
 
+## Research foundations
+
+Ongoing authorization in information systems and post-deployment monitoring in AI governance provide precedents for reconsidering earlier approvals.
+
+Alvorada separates current results, the ability to supervise future work and the decision to renew authority. Each requires its own evidence.
+
+**Adaptation of risk management practice.** A verified repair informs renewal. Continued authority also depends on current objectives, competence, alternatives and the ability to withdraw.
+
+### Selected references
+
+- [NIST (2018). Risk Management Framework for Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf) · SP 800-37 Rev. 2, Authorize and Monitor · [`AS-0336`](../bibliography/core-review/sources.md#as-0336)
+- [NIST (2023). Artificial Intelligence Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) · MANAGE 4.1 · [`AS-0001`](../bibliography/core-review/sources.md#as-0001)
+- [Clymer et al. (2024). Safety Cases](https://arxiv.org/abs/2403.10462) · arXiv 2403.10462v2, proposed arguments · [`AS-0454`](../bibliography/core-review/sources.md#as-0454)
+
+**Related case.** [Workado’s accuracy claim](https://alvorada-ai.org/AC-0013.html) How closely did the evidence behind the accuracy claim match the setting in which customers would use the product?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f24) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 

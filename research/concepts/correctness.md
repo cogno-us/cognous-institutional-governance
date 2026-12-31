@@ -17,6 +17,22 @@ Change an assumption while keeping the formal check green. Ask an independent re
 
 [Proof reuse and abstraction](proof.md) · [Authority and custody](authority.md) · [Concept index](README.md)
 
+## Research foundations
+
+Systems engineering traces requirements into tests. Research on formalizing natural language examines whether a translation preserves the original claim.
+
+Alvorada extends the inquiry from accurate execution to the meaning, authority and continuing relevance of the objective.
+
+**Analytical framework.** A verification result covers the property tested. The six distinctions are a guide to investigation, with no established ranking or universal sequence.
+
+### Selected references
+
+- [NASA. Systems Engineering Handbook](https://www.nasa.gov/reference/6-2-requirements-management/) · §6.2, Requirements Management · [`AS-0405`](../bibliography/core-review/sources.md#as-0405)
+- [Amrollahi, Lopez and Barrett (2026). Faithful Autoformalization via Roundtrip Verification and Repair](https://arxiv.org/abs/2604.25031) · arXiv 2604.25031v3, method · [`AS-0402`](../bibliography/core-review/sources.md#as-0402)
+- [OECD (2024). AI Principles](https://oecd.ai/en/dashboards/ai-principles/P7) · Transparency and explainability · [`AS-0003`](../bibliography/core-review/sources.md#as-0003)
+
+**Related case.** [Anthropic’s weakened tests during an API rewrite](https://alvorada-ai.org/AC-0024.html) What did a passing test still guarantee after the test itself changed?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f07) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G1.1](../instruments/G1.md)
 

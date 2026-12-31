@@ -40,6 +40,22 @@ Map reviewers to sources, methods, incentives and powers. Ask which single error
 
 [Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Synthetic consensus](synthetic-consensus.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Concept index](README.md)
 
+## Research foundations
+
+Research on AI evaluators documents shared errors. A separate survey examines how confidence relates to the critical effort people report making.
+
+Alvorada defines independence in relation to a particular error. A second check matters when it has a credible way to expose what the first missed.
+
+**Empirical support for a mechanism.** Correlated errors in model evaluations do not establish that all reviewers share the same blind spots. Test the particular review process against an independent source.
+
+### Selected references
+
+- [Hossain, Yousefi and Lim (2026). Agreement Overstates Evidence](https://arxiv.org/abs/2609.22512) · arXiv 2609.22512, abstract · [`AS-0470`](../bibliography/core-review/sources.md#as-0470)
+- [Lee et al. (2025). The Impact of Generative AI on Critical Thinking](https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf) · CHI survey, abstract · [`AS-0051`](../bibliography/core-review/sources.md#as-0051)
+- [METR (2026). Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · Scope and findings · [`AS-0026`](../bibliography/core-review/sources.md#as-0026)
+
+**Related case.** [Fabricated ChatGPT citations in Mata v. Avianca](https://alvorada-ai.org/AC-0014.html) Which source could establish whether the cited decisions existed?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f09) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G3.1](../instruments/G3.md)
 

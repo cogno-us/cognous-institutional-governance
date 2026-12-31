@@ -19,6 +19,22 @@ Ask whether an affected person can understand, refuse, revise or recover from th
 
 [Manufactured consent](consent.md) · [Dependence and subordination](dependence.md) · [Effective Normative Participation](effective-normative-participation.md) · [Concept index](README.md)
 
+## Research foundations
+
+Experimental economics examines the value people place on deciding for themselves. AI researchers have asked whether assistance can preserve people's future freedom to choose.
+
+Alvorada follows a choice from setting the objective through refusal, revision and recovery. It asks whether the person will still be able to exercise that choice later.
+
+**Normative principle.** Experiments can measure preferences in particular settings. They cannot determine which choices a person is entitled to retain.
+
+### Selected references
+
+- [Bartling, Fehr and Herz (2014). The Intrinsic Value of Decision Rights](https://ideas.repec.org/a/wly/emetrp/v82y2014ip2005-2039.html) · Econometrica, abstract · [`AS-0502`](../bibliography/core-review/sources.md#as-0502)
+- [Mitelut, Smith and Vamplew (2024). Intent-aligned AI Systems Must Optimize for Agency Preservation](https://proceedings.mlr.press/v235/mitelut24a.html) · ICML position paper · [`AS-0325`](../bibliography/core-review/sources.md#as-0325)
+- [OECD (2024). AI Principles](https://oecd.ai/en/dashboards/ai-principles/P7) · Transparency and explainability · [`AS-0003`](../bibliography/core-review/sources.md#as-0003)
+
+**Related case.** [New South Wales court rules on AI drafting](https://alvorada-ai.org/AC-0005.html) Which parts of preparing evidence must remain the responsibility of the person giving it?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f02) · Shared principle
 

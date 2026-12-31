@@ -89,6 +89,22 @@ Track a stable workflow and matched exposures. Report unknown or zero components
 
 [Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability Ceiling](governability-ceiling.md) · [Residual exposure growth](residual-exposure-growth.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Delegation Slope](endogenous-governance-capacity.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Contextual fit](contextual-fit.md) · [Exposure–Vulnerability Divergence](exposure-vulnerability-divergence.md) · [Implementation Asymmetry](implementation-asymmetry.md) · [Termination Propagation](termination-propagation.md) · [Intervention Compellability](intervention-compellability.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)
 
+## Research foundations
+
+Governance theory examines the fit between a governing institution and its responsibilities. Resilience and queueing models explain why more capacity can coexist with longer delays.
+
+Alvorada compares the change in effective oversight capacity with the change in demand for that oversight over matched periods.
+
+**Proposed comparative measure.** The comparison requires consistent work units, deadlines and quality standards. A single backlog cannot establish the direction of change.
+
+### Selected references
+
+- [Kooiman (2016). Interactive Governance and Governability](https://repub.eur.nl/pub/99495/) · Chapter summary, pp. 29–50 · [`AS-0326`](../bibliography/core-review/sources.md#as-0326)
+- [Woods (2018). The Theory of Graceful Extensibility](https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html) · Environment Systems and Decisions 38, abstract · [`AS-0157`](../bibliography/core-review/sources.md#as-0157)
+- [Tan (2026). The Verification Bottleneck in AI-Accelerated Knowledge Work](https://doi.org/10.47760/OAJMR.2026.v02i09.001) · Zenodo v1, model abstract · [`AS-0135`](../bibliography/core-review/sources.md#as-0135)
+
+**Related case.** [Project Glasswing’s first six weeks](https://alvorada-ai.org/AC-0001.html) Which measures of discovery and repair have comparable denominators and observation periods?
+
 <!-- reading path -->
 [Public introduction · 2 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f18) · Foundation
 

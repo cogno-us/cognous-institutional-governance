@@ -25,6 +25,22 @@ Remove the original expert in an exercise. Can a successor identify a novel exce
 
 [Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Collective Competence Externality](collective-competence-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Concept index](README.md)
 
+## Research foundations
+
+Beane documented how trainees learned outside established instruction in robotic surgery. Research on AI-assisted programming examines how the form of assistance affects independent skill.
+
+Alvorada follows competence across generations of practitioners, including the ability to teach a successor to handle unfamiliar work.
+
+**Field and experimental evidence for learning mechanisms.** Short-term gains and informal learning do not establish that an institution can replace departing experts. Follow successive cohorts into independent practice.
+
+### Selected references
+
+- [Beane (2019). Shadow Learning](https://digitaleconomy.stanford.edu/publication/shadow-learning-building-robotic-surgical-skill-when-approved-means-fail/) · Administrative Science Quarterly, Stanford summary, ethnography and interviews · [`AS-0149`](../bibliography/core-review/sources.md#as-0149)
+- [Shen and Tamkin (2026). How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) · arXiv 2601.20245v3, experiments · [`AS-0143`](../bibliography/core-review/sources.md#as-0143)
+- [Bainbridge (1983). Ironies of Automation](https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf) · Automatica 19, discussion of manual skills · [`AS-0148`](../bibliography/core-review/sources.md#as-0148)
+
+**Related case.** [METR’s study of AI coding time](https://alvorada-ai.org/AC-0003.html) Why would measuring time saved by experienced developers leave the training question open?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f20) · Subordinate concept · Under [Delegation Slope](endogenous-governance-capacity.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G7.2](../instruments/G7.md)
 

@@ -17,6 +17,22 @@ Compare the complete detection, decision and action delay with the last reversib
 
 [Reversibility](reversibility.md) · [Institutional Self-Correction](loops.md) · [Concept index](README.md)
 
+## Research foundations
+
+Safety engineers compare the time needed to act with the time available. Oversight and resilience standards likewise draw attention to effective intervention and tolerable disruption.
+
+Alvorada includes the time spent detecting, interpreting and authorizing a response, right up to the moment the action takes effect.
+
+**Established timing comparison.** A margin is measurable when both endpoints are known. Where the deadline is uncertain, report a range. One observation cannot establish a trend.
+
+### Selected references
+
+- [US Nuclear Regulatory Commission (2011). NUREG-1650, Addendum 4](https://www.iaea.org/sites/default/files/usa_ml12003a114.pdf) · PDF p. 74, operator action timing · [`AS-0335`](../bibliography/core-review/sources.md#as-0335)
+- [European Union (2024). Artificial Intelligence Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · Regulation 2024/1689, Article 14 · [`AS-0233`](../bibliography/core-review/sources.md#as-0233)
+- [Financial Conduct Authority (2021). Building Operational Resilience](https://www.fca.org.uk/publication/policy/ps21-3-operational-resilience.pdf) · PS21/3, impact tolerances and testing · [`AS-0429`](../bibliography/core-review/sources.md#as-0429)
+
+**Related case.** [Project Glasswing’s first six weeks](https://alvorada-ai.org/AC-0001.html) Which dates establish discovery and repair, and which dates would be needed to calculate exposure?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f13) · Subordinate concept · Under [Governability Gradient](gradient.md) · Also informs [Institutional Self-Correction](loops.md)
 

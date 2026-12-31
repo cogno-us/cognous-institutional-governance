@@ -16,6 +16,22 @@ Track recurrence per comparable eligible decision, including people who never ap
 
 [Adequacy and closure](closure.md) · [Institutional Self-Correction](loops.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
 
+## Research foundations
+
+Double-loop learning examines the assumptions behind recurring errors. Audit follow-up and incident reporting show why a completed response can leave the underlying problem unresolved.
+
+Alvorada tracks the individual remedy, the mechanism of failure and the objective that shaped it as separate subjects of review.
+
+**Practice grounded in organizational learning.** A fall in reported incidents could reflect weaker detection. Compare recurrence in similar work under comparable scrutiny.
+
+### Selected references
+
+- [Auqui-Caceres and Furlan (2023). Revitalizing Double-Loop Learning in Organizational Contexts](https://onlinelibrary.wiley.com/doi/full/10.1111/emre.12615) · Systematic review, online edition · [`AS-0332`](../bibliography/core-review/sources.md#as-0332)
+- [US Government Accountability Office (2002). Single Audit](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-705/html/GAOREPORTS-GAO-02-705.htm) · GAO-02-705, findings · [`AS-0330`](../bibliography/core-review/sources.md#as-0330)
+- [World Health Organization (2020). Patient Safety Incident Reporting and Learning Systems](https://www.who.int/publications/i/item/9789240010338) · Technical report, overview · [`AS-0407`](../bibliography/core-review/sources.md#as-0407)
+
+**Related case.** [Deloitte’s AI citation errors in a university merger report](https://alvorada-ai.org/AC-0030.html) How would a change in verification practice be distinguished from settlement of the original dispute?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f15) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
 

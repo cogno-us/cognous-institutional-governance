@@ -79,3 +79,7 @@ python3 research/lineage/build.py --git --check
 ```
 
 With a source snapshot, omit `--git` to rebuild from the recorded events. Use `--check` alone to check reproducibility without writing. Generated files contain repository evidence and editorial interpretations only.
+
+## Public references and case illustrations
+
+The [publication map](../bibliography/core-review/references.csv) records selected references and their roles before the December 2026 publication review. Publishing a reference adds a citation. Only historical evidence can establish that it informed the original formulation. The relation `illustrated_by_public_case` points to an AC identifier on the public site. It does not imply a shared number with a working case, an empirical test or an additional external source.

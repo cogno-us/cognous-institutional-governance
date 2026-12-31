@@ -85,3 +85,18 @@ Each entry links the source to its treatment. **Analyzed** means the linked disc
 - [Otis et al. · AI business advice in Kenya](https://doi.org/10.1287/mnsc.2024.06909) — Analyzed · [Heterogeneity and selection versus implementation](../ALVORADA_AUTHORITY_CASES.md#c42) · `AS-0059`
 
 For evaluation protocols see the [hypotheses and independent tests](../propositions/hypotheses.md). The [case bibliography](cases.md) includes additional official records, appendices, responses and reporting.
+
+## Core framework comparisons
+
+- [Du (2026). AI Dependence as a Longitudinal Governance Problem](https://doi.org/10.1002/aiv2.70018) — Targeted review · [Perspective, abstract](core-review/sources.md#as-0119) · `AS-0119`
+- [Alfrink et al. (2023). Contestable AI by Design](https://link.springer.com/article/10.1007/s11023-022-09611-z) — Targeted review · [Minds and Machines 33, framework](core-review/sources.md#as-0126) · `AS-0126`
+- [Alon-Barkat and Busuioc (2022). Human–AI Interactions in Public Sector Decision Making](https://arxiv.org/abs/2103.02381) — Targeted review · [Journal article, online edition, abstract](core-review/sources.md#as-0128) · `AS-0128`
+- [Tan (2026). The Verification Bottleneck in AI-Accelerated Knowledge Work](https://doi.org/10.47760/OAJMR.2026.v02i09.001) — Targeted review · [Zenodo v1, model abstract](core-review/sources.md#as-0135) · `AS-0135`
+- [Liu, Yu and Jiang (2026). VERA](https://arxiv.org/abs/2608.30091) — Targeted review · [arXiv 2608.30091, revocation model](core-review/sources.md#as-0141) · `AS-0141`
+- [Khan (2026). Stop Means Stop](https://arxiv.org/abs/2607.14166) — Targeted review · [arXiv 2607.14166, abstract](core-review/sources.md#as-0142) · `AS-0142`
+- [Shen and Tamkin (2026). How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245) — Targeted review · [arXiv 2601.20245v3, experiments](core-review/sources.md#as-0143) · `AS-0143`
+- [Aghion and Tirole (1997). Formal and Real Authority in Organizations](https://ideas.repec.org/a/ucp/jpolec/v105y1997i1p1-29.html) — Targeted review · [Journal of Political Economy, abstract](core-review/sources.md#as-0147) · `AS-0147`
+- [Bainbridge (1983). Ironies of Automation](https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf) — Targeted review · [Automatica 19, discussion of manual skills](core-review/sources.md#as-0148) · `AS-0148`
+- [Beane (2019). Shadow Learning](https://digitaleconomy.stanford.edu/publication/shadow-learning-building-robotic-surgical-skill-when-approved-means-fail/) — Targeted review · [Administrative Science Quarterly, Stanford summary, ethnography and interviews](core-review/sources.md#as-0149) · `AS-0149`
+- [Leveson and Thomas (2018). STPA Handbook](https://psas.scripts.mit.edu/home/get_file1.php?name=STPA_Handbook.pdf) — Targeted review · [Introduction, system interactions](core-review/sources.md#as-0153) · `AS-0153`
+- [Woods (2018). The Theory of Graceful Extensibility](https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html) — Targeted review · [Environment Systems and Decisions 38, abstract](core-review/sources.md#as-0157) · `AS-0157`

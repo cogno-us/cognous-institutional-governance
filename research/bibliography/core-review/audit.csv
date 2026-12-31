@@ -1,0 +1,92 @@
+source_id,disposition,initial_http,initial_url,selected_or_repaired_url,scope
+AS-0001,Selected,200,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf,See scoped reading note
+AS-0003,Selected,403,https://www.oecd.org/en/topics/ai-principles.html,https://oecd.ai/en/dashboards/ai-principles/P7,See scoped reading note
+AS-0012,Historical link only,200,https://arxiv.org/abs/2604.07007v1,,Outside selected bibliography. Locator screen only.
+AS-0014,Historical link only,200,https://doi.org/10.1017/9781009738347,,Outside selected bibliography. Locator screen only.
+AS-0020,Historical link only,200,https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/,,Outside selected bibliography. Locator screen only.
+AS-0021,Historical link only,200,https://metr.org/blog/2026-11-20-q4-2026-capability-update/,,Outside selected bibliography. Locator screen only.
+AS-0024,Selected,200,https://alignment.anthropic.com/training/interventions/,https://alignment.anthropic.com/training/interventions/,See scoped reading note
+AS-0026,Selected,200,https://metr.org/blog/2026-12-22-anthropic-control-assessment/,https://metr.org/blog/2026-12-22-anthropic-control-assessment/,See scoped reading note
+AS-0032,Selected,200,https://arxiv.org/abs/2611.05417,https://arxiv.org/abs/2611.05417,See scoped reading note
+AS-0037,Historical link only,200,https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026,,Outside selected bibliography. Locator screen only.
+AS-0040,Historical link only,403,https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report,,Outside selected bibliography. Locator screen only.
+AS-0042,Historical link only,200,https://arxiv.org/abs/2607.14782,,Outside selected bibliography. Locator screen only.
+AS-0051,Selected,200,https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf,https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf,See scoped reading note
+AS-0054,Selected,403,https://doi.org/10.1073/pnas.2422633122,https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/,Publisher fetch restricted. Checked the article through PubMed and PMC.
+AS-0060,Historical link only,429,https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot,,Outside selected bibliography. Locator screen only.
+AS-0064,Historical link only,200,https://www.iowapublicradio.org/news-from-npr/2023-06-08/an-eating-disorders-chatbot-offered-dieting-advice-raising-fears-about-ai-in-health,,Outside selected bibliography. Locator screen only.
+AS-0066,Historical link only,200,https://www.theregister.com/software/2025/07/21/vibe-coding-service-replit-deleted-production-database/719783,,Outside selected bibliography. Locator screen only.
+AS-0070,Historical link only,200,https://www.courthousenews.com/wp-content/uploads/2025/02/UHG-judge-dissmisses-counts-opinion.pdf,,Outside selected bibliography. Locator screen only.
+AS-0071,Historical link only,200,https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-delivers-state-art-air-traffic-control,,Outside selected bibliography. Locator screen only.
+AS-0074,Historical link only,200,https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf,,Outside selected bibliography. Locator screen only.
+AS-0077,Historical link only,403,https://www.theglobeandmail.com/business/technology/article-wsib-employees-allege-internal-ai-tool-generating-errors-complicating/,,Original text or recording not independently confirmed in this review. Exclude from public claims.
+AS-0079,Historical link only,200,https://github.com/anthropics/rattle,,Outside selected bibliography. Locator screen only.
+AS-0082,Historical link only,200,https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf,,Outside selected bibliography. Locator screen only.
+AS-0090,Historical link only,200,https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf,,Outside selected bibliography. Locator screen only.
+AS-0094,Historical link only,200,https://www.aclu.org/cases/dillon-v-city-of-jacksonville-beach,,Outside selected bibliography. Locator screen only.
+AS-0098,Historical link only,200,https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854,,Outside selected bibliography. Locator screen only.
+AS-0119,Selected,403,https://doi.org/10.1002/aiv2.70018,https://doi.org/10.1002/aiv2.70018,Wiley record or abstract available in indexed results. Automated fetch restricted.
+AS-0126,Selected,200,https://link.springer.com/article/10.1007/s11023-022-09611-z,https://link.springer.com/article/10.1007/s11023-022-09611-z,See scoped reading note
+AS-0128,Selected,200,https://arxiv.org/abs/2103.02381,https://arxiv.org/abs/2103.02381,See scoped reading note
+AS-0135,Selected,429,https://zenodo.org/records/22282649,https://doi.org/10.47760/OAJMR.2026.v02i09.001,See scoped reading note
+AS-0141,Selected,200,https://arxiv.org/abs/2608.30091,https://arxiv.org/abs/2608.30091,See scoped reading note
+AS-0142,Selected,200,https://arxiv.org/abs/2607.14166,https://arxiv.org/abs/2607.14166,See scoped reading note
+AS-0143,Selected,200,https://arxiv.org/abs/2601.20245,https://arxiv.org/abs/2601.20245,See scoped reading note
+AS-0147,Selected,405,https://dash.harvard.edu/entities/publication/73120378-825e-6bd4-e053-0100007fdf3b,https://ideas.repec.org/a/ucp/jpolec/v105y1997i1p1-29.html,See scoped reading note
+AS-0148,Selected,403,https://www.sciencedirect.com/science/article/pii/0005109883900468,https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf,See scoped reading note
+AS-0149,Selected,200,https://digitaleconomy.stanford.edu/publication/shadow-learning-building-robotic-surgical-skill-when-approved-means-fail/,https://digitaleconomy.stanford.edu/publication/shadow-learning-building-robotic-surgical-skill-when-approved-means-fail/,See scoped reading note
+AS-0153,Selected,200,https://psas.scripts.mit.edu/home/get_file1.php?name=STPA_Handbook.pdf,https://psas.scripts.mit.edu/home/get_file1.php?name=STPA_Handbook.pdf,See scoped reading note
+AS-0157,Selected,200,https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html,https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html,See scoped reading note
+AS-0162,Historical link only,200,https://arxiv.org/abs/2608.18122,,Outside selected bibliography. Locator screen only.
+AS-0164,Historical link only,200,https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_AI-Attitudes_REPORT.pdf,,Outside selected bibliography. Locator screen only.
+AS-0165,Historical link only,200,https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf,,Outside selected bibliography. Locator screen only.
+AS-0166,Historical link only,404,https://dpo-india.com/Resources/AI_Governance/AI-Governance-Framework-Responsible-Compliant-AI.pdf,https://www.skslegal.pl/en/post/ai-governance-a-framework-for-responsible-and-compliant-artificial-intelligence,Replaced broken mirror with SK&S publisher entry.
+AS-0183,Historical link only,No URL,,,No public copy identified. Preserve as provenance only.
+AS-0202,Historical link only,200,https://arxiv.org/abs/2503.14540,,Outside selected bibliography. Locator screen only.
+AS-0233,Selected,200,https://eur-lex.europa.eu/eli/reg/2024/1689/oj,https://eur-lex.europa.eu/eli/reg/2024/1689/oj,See scoped reading note
+AS-0266,Historical link only,200,https://www.youtube.com/watch?v=Gd4mV0J5ODM,,Original text or recording not independently confirmed in this review. Exclude from public claims.
+AS-0300,Historical link only,403,https://www.ft.com/content/c845e6a2-76a1-488b-8cdc-89dddb9a5213,,Original text or recording not independently confirmed in this review. Exclude from public claims.
+AS-0308,Selected,403,https://www.sciencedirect.com/science/article/pii/S0925753597000520,https://maritimesafetyinnovationlab.org/wp-content/uploads/2021/07/Risk-Management-in-a-Dynamic-Society-a-modelling-problem-Rasmussen.pdf,See scoped reading note
+AS-0312,Selected,200,https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/full,https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/full,See scoped reading note
+AS-0318,Selected,200,https://plato.stanford.edu/entries/domination/,https://plato.stanford.edu/entries/domination/,See scoped reading note
+AS-0325,Selected,200,https://proceedings.mlr.press/v235/mitelut24a.html,https://proceedings.mlr.press/v235/mitelut24a.html,See scoped reading note
+AS-0326,Selected,200,https://repub.eur.nl/pub/99495/,https://repub.eur.nl/pub/99495/,See scoped reading note
+AS-0330,Selected,200,https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-705/html/GAOREPORTS-GAO-02-705.htm,https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-705/html/GAOREPORTS-GAO-02-705.htm,See scoped reading note
+AS-0331,Selected,200,https://link.springer.com/book/10.1007/978-94-007-1356-7,https://link.springer.com/book/10.1007/978-94-007-1356-7,See scoped reading note
+AS-0332,Selected,403,https://onlinelibrary.wiley.com/doi/full/10.1111/emre.12615,https://onlinelibrary.wiley.com/doi/full/10.1111/emre.12615,Wiley record or abstract available in indexed results. Automated fetch restricted.
+AS-0333,Historical link only,200,https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr/30,,Outside selected bibliography. Locator screen only.
+AS-0335,Selected,200,https://www.iaea.org/sites/default/files/usa_ml12003a114.pdf,https://www.iaea.org/sites/default/files/usa_ml12003a114.pdf,See scoped reading note
+AS-0336,Selected,200,https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf,https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf,See scoped reading note
+AS-0338,Selected,200,https://assets.publishing.service.gov.uk/media/6634988fcf3b5081b14f30cd/IQ8.10.J_Document_9_Health_and_Safety_Executive__Reducing_risks__protecting_people__HSE_s_decision-making_process__2001.pdf,https://assets.publishing.service.gov.uk/media/6634988fcf3b5081b14f30cd/IQ8.10.J_Document_9_Health_and_Safety_Executive__Reducing_risks__protecting_people__HSE_s_decision-making_process__2001.pdf,See scoped reading note
+AS-0343,Historical link only,403,https://doi.org/10.1111/risa.70306,,Outside selected bibliography. Locator screen only.
+AS-0344,Historical link only,200,https://iris.who.int/bitstream/handle/10665/69797/WHO-EIP-SPO-QPS-05.3-eng.pdf,,Outside selected bibliography. Locator screen only.
+AS-0345,Selected,200,https://www.nasa.gov/wp-content/uploads/2023/08/nasa-risk-mgmt-handbook.pdf,https://www.nasa.gov/wp-content/uploads/2023/08/nasa-risk-mgmt-handbook.pdf,See scoped reading note
+AS-0367,Selected,200,https://intelligence.org/2014/10/18/new-report-corrigibility/,https://intelligence.org/2014/10/18/new-report-corrigibility/,See scoped reading note
+AS-0396,Selected,200,https://arxiv.org/abs/2605.09793,https://arxiv.org/abs/2605.09793,See scoped reading note
+AS-0398,Selected,200,https://arxiv.org/abs/2601.20727,https://arxiv.org/abs/2601.20727,See scoped reading note
+AS-0402,Selected,200,https://arxiv.org/abs/2604.25031,https://arxiv.org/abs/2604.25031,See scoped reading note
+AS-0405,Selected,200,https://www.nasa.gov/reference/6-2-requirements-management/,https://www.nasa.gov/reference/6-2-requirements-management/,See scoped reading note
+AS-0407,Selected,200,https://www.who.int/publications/i/item/9789240010338,https://www.who.int/publications/i/item/9789240010338,See scoped reading note
+AS-0429,Selected,200,https://www.fca.org.uk/publication/policy/ps21-3-operational-resilience.pdf,https://www.fca.org.uk/publication/policy/ps21-3-operational-resilience.pdf,See scoped reading note
+AS-0431,Historical link only,200,https://grafana.com/blog/breakpoint-testing/,,Outside selected bibliography. Locator screen only.
+AS-0432,Selected,200,https://arxiv.org/abs/2610.16838,https://arxiv.org/abs/2610.16838,See scoped reading note
+AS-0435,Selected,200,https://people.cs.vt.edu/~kafura/cs6204/Readings/RBAC/SanduNextGenerationAccessControlFullPaper.pdf,https://people.cs.vt.edu/~kafura/cs6204/Readings/RBAC/SanduNextGenerationAccessControlFullPaper.pdf,See scoped reading note
+AS-0438,Selected,200,https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf,https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf,See scoped reading note
+AS-0443,Selected,200,https://arxiv.org/abs/2112.01298,https://arxiv.org/abs/2112.01298,See scoped reading note
+AS-0454,Selected,200,https://arxiv.org/abs/2403.10462,https://arxiv.org/abs/2403.10462,See scoped reading note
+AS-0459,Historical link only,200,https://digitallibrary.un.org/record/4068913/files/HR_PUB_24_1-EN.pdf,,Outside selected bibliography. Locator screen only.
+AS-0466,Historical link only,200,https://assets.publishing.service.gov.uk/media/653a4b0780884d0013f71bb0/JDP_2_00_Ed_4_web.pdf,,Outside selected bibliography. Locator screen only.
+AS-0467,Historical link only,202,https://escholarship.org/content/qt8tr4083g/qt8tr4083g_noSplash_029e8466ee573f2471ee54eac08992c8.pdf,,Outside selected bibliography. Locator screen only.
+AS-0469,Historical link only,200,https://arxiv.org/abs/2612.13974,,Outside selected bibliography. Locator screen only.
+AS-0470,Selected,200,https://arxiv.org/abs/2609.22512,https://arxiv.org/abs/2609.22512,See scoped reading note
+AS-0474,Historical link only,200,https://arxiv.org/abs/2606.09692,,Outside selected bibliography. Locator screen only.
+AS-0475,Historical link only,200,https://arxiv.org/abs/2612.08592,,Outside selected bibliography. Locator screen only.
+AS-0476,Historical link only,403,https://www.sciencedirect.com/science/article/pii/S0308596126001527,,Outside selected bibliography. Locator screen only.
+AS-0480,Historical link only,200,https://research.madeby.re/measuring-reversibility/,,Outside selected bibliography. Locator screen only.
+AS-0481,Historical link only,200,https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315,,Outside selected bibliography. Locator screen only.
+AS-0495,Historical link only,200,https://www.scielo.br/j/pope/a/SFRHgwNNzn5HPvkJxx84QTh/?lang=en,,Outside selected bibliography. Locator screen only.
+AS-0502,Selected,403,https://onlinelibrary.wiley.com/doi/10.3982/ECTA11573,https://ideas.repec.org/a/wly/emetrp/v82y2014ip2005-2039.html,See scoped reading note
+AS-0513,Historical link only,200,https://waps.ohchr.org/sites/default/files/documents/issues/HRIndicators/AGuideMeasurementImplementationChapterIV_en.pdf,,Outside selected bibliography. Locator screen only.
+AS-0526,Historical link only,200,https://assets.publishing.service.gov.uk/media/67aca2f7e400ae62338324bd/AI_Playbook_for_the_UK_Government__12_02_.pdf,,Outside selected bibliography. Locator screen only.
+AS-0534,Historical link only,200,https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction,,Outside selected bibliography. Locator screen only.
+AS-0535,Historical link only,200,https://www.wired.com/story/opioid-drug-addiction-algorithm-chronic-pain/,,Outside selected bibliography. Locator screen only.

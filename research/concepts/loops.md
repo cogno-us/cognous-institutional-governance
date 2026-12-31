@@ -50,6 +50,23 @@ Reconstruct the earliest reliable signal and the last effective intervention. As
 
 [Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Governance transmission mechanism](governance-transmission-mechanism.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Concept index](README.md)
 
+## Research foundations
+
+Incident reporting, audit follow-up and organizational learning research distinguish recognizing a problem from changing the conditions that produced it.
+
+Alvorada connects detection, investigation, judgment, intervention, verification and learning. It follows both the remedy for the person affected and the risk of recurrence.
+
+**Synthesis of established practices.** The six activities organize an inquiry. Their completion alone cannot establish that a remedy worked or that recurrence fell.
+
+### Selected references
+
+- [World Health Organization (2020). Patient Safety Incident Reporting and Learning Systems](https://www.who.int/publications/i/item/9789240010338) · Technical report, overview · [`AS-0407`](../bibliography/core-review/sources.md#as-0407)
+- [Auqui-Caceres and Furlan (2023). Revitalizing Double-Loop Learning in Organizational Contexts](https://onlinelibrary.wiley.com/doi/full/10.1111/emre.12615) · Systematic review, online edition · [`AS-0332`](../bibliography/core-review/sources.md#as-0332)
+- [US Government Accountability Office (2002). Single Audit](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-705/html/GAOREPORTS-GAO-02-705.htm) · GAO-02-705, findings · [`AS-0330`](../bibliography/core-review/sources.md#as-0330)
+- [NIST (2023). Artificial Intelligence Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) · MANAGE 4.1 · [`AS-0001`](../bibliography/core-review/sources.md#as-0001)
+
+**Related case.** [Deloitte’s AI citation errors in a university merger report](https://alvorada-ai.org/AC-0030.html) What did the refund resolve, and what evidence would establish a change in review practice?
+
 <!-- reading path -->
 [Public introduction · 3 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f12) · Foundation
 

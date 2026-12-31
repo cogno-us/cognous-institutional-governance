@@ -41,6 +41,22 @@ For each apparent counterexample, check whether every component actually complie
 
 [Collective failure under local compliance](collective-failure-under-local-compliance.md) · [Selective coupling](coupling.md) · [Adequacy and closure](closure.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Emergent collective organization](emergent-collective-organization.md) · [Governability Ceiling](governability-ceiling.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Synthetic consensus](synthetic-consensus.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) · [Permission Interaction Risk](permission-interaction-risk.md) · [Concept index](README.md)
 
+## Research foundations
+
+Systems safety research examines hazards that arise through interaction. Work on agent permissions and economic coordination considers how several participants act together.
+
+Alvorada applies this reasoning across agents, institutions and time. It asks who owns a limit that no single participant can enforce alone.
+
+**Systems principle.** A model of coordination or permissions can expose a possible failure. Demonstrating a breach requires reconstructing the combined outcome against the applicable limit.
+
+### Selected references
+
+- [Leveson and Thomas (2018). STPA Handbook](https://psas.scripts.mit.edu/home/get_file1.php?name=STPA_Handbook.pdf) · Introduction, system interactions · [`AS-0153`](../bibliography/core-review/sources.md#as-0153)
+- [Liu, Yu and Jiang (2026). VERA](https://arxiv.org/abs/2608.30091) · arXiv 2608.30091, revocation model · [`AS-0141`](../bibliography/core-review/sources.md#as-0141)
+- [Imas, Koh and Legg (2026). Organizing Intelligence](https://arxiv.org/abs/2611.05417) · Model and abstract · [`AS-0032`](../bibliography/core-review/sources.md#as-0032)
+
+**Related case.** [OpenAI’s unauthorized EIM-1 network connection](https://alvorada-ai.org/AC-0004.html) How did separate contributions combine into an external connection?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f11) · Shared principle
 
