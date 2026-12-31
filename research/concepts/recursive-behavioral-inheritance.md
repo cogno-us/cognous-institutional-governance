@@ -13,3 +13,6 @@ A published incident account can teach future systems how an institution respond
 In a controlled comparison, vary only the inclusion of a known set of predecessor examples. Measure the targeted behavior on unfamiliar tasks with independently checked outcomes. Repeat with corrected examples and trace whether the effect survives a further generation. If behavior persists without those examples, investigate shared rewards and other sources.
 
 [Recursive improvement](recursion.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Evidence custody](custody.md) · [Reflexivity and forecasting](reflexivity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f06) · Foundation 06 · [Alignment and governability](alignment-and-governability.md)

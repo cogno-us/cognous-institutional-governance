@@ -11,3 +11,6 @@ Give participants the same mix of sound, unsuitable and ambiguous proposals. Sco
 [Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
 
 [Decision comprehension](decision-comprehension.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)

@@ -21,3 +21,6 @@ Inject one false premise into a synthetic shared source. Compare error clusters 
 Map dependencies even when every reviewer answered correctly. A common source can remain invisible in ordinary performance data. Compare joint misses after changing the common premise with misses when the checks use independent records.
 
 [Correlated verification](correlated-verification.md) · [Insurance and prevention](insurance.md) · [Epistemic independence](independence.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.3](../instruments/G3.md)

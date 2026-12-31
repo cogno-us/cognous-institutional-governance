@@ -13,3 +13,6 @@ Trace a consequential commitment through shared records, queues and external rec
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
 [Compositional governability](composition.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)

@@ -21,3 +21,6 @@ A warning after a payment clears may still enable recovery but cannot prevent re
 **Research basis** — [Yang et al., *Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents*](https://arxiv.org/abs/2612.21511v1), § 6 on measurement limits (2026 preprint).
 
 [Disclosure authority](disclosure-authority.md) · [Disclosure fidelity](disclosure-fidelity.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Test G5.2](../instruments/G5.md)

@@ -15,3 +15,6 @@ Select a random sample of decisions, including unchallenged ones. Independently 
 Related evidence for this proposed concept — [Stanford AI Index 2026, responsible ai](https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai).
 
 [Governability Gradient and relative containment degradation](gradient.md) · [Governance transmission mechanism](governance-transmission-mechanism.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Test G5.3](../instruments/G5.md)

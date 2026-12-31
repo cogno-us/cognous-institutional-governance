@@ -15,3 +15,6 @@ Identify which rights impose a minimum condition for the decision at hand and wh
 Start from one affected person. Trace access, notice, challenge, response deadline, binding remedy and the route for challenging the reviewer. Record who bears the cost of a mistaken intervention.
 
 [Legitimacy and dissent](legitimacy.md) · [Adequacy and closure](closure.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f05) · Foundation 05 · Who holds power?

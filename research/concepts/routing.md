@@ -18,3 +18,6 @@ Evidence can disappear after capture, miss the review queue or reach only some d
 Compare delivery and acknowledgment times for equally relevant supporting and conflicting findings. If both results reached the reviewer before a warrant request, examine how the reviewer weighed them.
 
 [Selection and hidden errors](selection.md) · [Epistemic independence](independence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)

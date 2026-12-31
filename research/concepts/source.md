@@ -11,3 +11,6 @@ Write down exactly what the accepted result proves. Where the exercise evaluates
 Inject a genuine rule from another jurisdiction and a false statement attributed to a valid rule. Verify that the reviewer detects both errors for different reasons.
 
 [Authority and custody](authority.md) · [Levels of correctness](correctness.md) · [Accomplishment–evidence divergence](accomplishment-evidence-divergence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md) · [Test G1.1](../instruments/G1.md)

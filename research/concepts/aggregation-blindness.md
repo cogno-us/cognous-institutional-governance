@@ -13,3 +13,6 @@ If every critical path has a tested intervention point, low human participation 
 **Research basis** — [Pistillo et al., *Handoff at Frontier AI Companies*](https://arxiv.org/abs/2611.30711v1), §2.2.1 and footnote 35. The numerical example is illustrative.
 
 [Closed-loop exposure](closed-loop-exposure.md) · [Compositional governability](composition.md) · [Selection and hidden errors](selection.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)

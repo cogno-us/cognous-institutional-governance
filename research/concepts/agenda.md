@@ -20,3 +20,6 @@ A system proposing most policy changes can shape which problems reach approval. 
 Compare unconstrained proposals with a preselected menu. Invite an independent group to frame the task first. Record valuable omitted alternatives and whether an outsider can reopen the objective.
 
 [Improving inquiry](inquiry.md) · [Influence before approval](influence.md) · [Constitutive participation](constitutive-participation.md) · [Regulatory Forum Competition](regulatory-forum-competition.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md)

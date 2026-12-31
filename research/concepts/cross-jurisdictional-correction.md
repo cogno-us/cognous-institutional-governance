@@ -9,3 +9,6 @@ Trace a withdrawal to every consequential use. Verify that a competent local aut
 [Incident notification context — SIPRI](https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai)
 
 [Compositional governability](composition.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f05) · Foundation 05 · [Rights and remedies](rights.md) · [Test G5.2](../instruments/G5.md)

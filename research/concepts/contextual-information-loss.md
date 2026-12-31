@@ -11,3 +11,6 @@ Have local reviewers decide from the original account and the encoded version. R
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
 [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md) · [Test G2.1](../instruments/G2.md)

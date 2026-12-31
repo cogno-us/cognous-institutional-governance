@@ -13,3 +13,6 @@ A recurring rule can delay when a new model contributes to developing its succes
 Compare equal delays with and without funded readiness milestones. Count displaced benefits and migration to less visible channels. Test what the institution can actually do when the pause ends.
 
 [Intervention margin](timing.md) · [Competing clocks of capture](capture.md) · [Control displacement](control-displacement.md) · [Capability overhang](capability-overhang.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Intervention amplification](intervention-amplification.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f13) · Foundation 13 · [Intervention margin](timing.md) · [Test G9.2](../instruments/G9.md)

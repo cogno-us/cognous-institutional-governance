@@ -9,3 +9,6 @@ Replay a sequence with timestamps and no hindsight. Compare separate and combine
 [Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
 
 [Governance transmission mechanism](governance-transmission-mechanism.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Test G5.1](../instruments/G5.md)

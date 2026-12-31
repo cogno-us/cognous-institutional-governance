@@ -11,3 +11,6 @@ Introduce the same credible correction early and late in otherwise matched exerc
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
 [Recursive reinforcement](recursive-reinforcement.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)

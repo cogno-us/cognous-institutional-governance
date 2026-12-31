@@ -9,3 +9,6 @@ Name the protected outcome and mandatory obligations. Compare original and subst
 [Related practice — Financial Stability Board, October 2026, PDF page 44](https://www.fsb.org/uploads/P151026-1.pdf#page=44)
 
 [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f22) · Foundation 22 · [Non-compensable governance conditions](non-compensable-governance-conditions.md)

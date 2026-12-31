@@ -11,3 +11,6 @@ An account of an incident can change how later participants behave. If staff inf
 Match horizons, baselines, scoring and data vintages. Record exposure to each forecast and subsequent intervention. Compare learning, obsolescence and changing complexity separately. Within a domain, compare similar groups with different exposure to a forecast. Across domains, check whether differences in measurement quality or observability explain the apparent pattern.
 
 [Collective self-understanding](understanding.md) · [Diverging capabilities](divergence.md) · [Evidentiary endogeneity](evidentiary-endogeneity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)

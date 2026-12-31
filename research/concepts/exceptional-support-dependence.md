@@ -9,3 +9,6 @@ Inventory unbudgeted interventions. Replay cases with ordinary resources in a sa
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
 [Assistance withdrawal test](assistance-withdrawal-test.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)

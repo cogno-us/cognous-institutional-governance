@@ -9,3 +9,6 @@ Hold quality, rights and remedy standards fixed. Compare equipment, expertise an
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
 [Assurance affordability gap](assurance-affordability-gap.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f23) · Foundation 23 · [Governance by construction](placement.md)

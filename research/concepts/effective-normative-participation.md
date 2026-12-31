@@ -9,3 +9,6 @@ Trace one accepted proposal and one rejected proposal from submission through de
 [Policy context — Bridgetown Call to Action on AI Safety for Humanity, 23 November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
 
 [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)

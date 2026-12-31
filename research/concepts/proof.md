@@ -7,3 +7,6 @@ A proof can be costly to discover and cheap to replay. Reusable lemmas can sprea
 Compare independent replay with reconstruction of the contract. Change one shared assumption and ask a successor to find every affected use. Reward justified stronger guarantees without mistaking them for complete correctness.
 
 [Abstraction capital and debt](abstraction.md) · [Verification migration](migration.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f23) · Foundation 23 · [Governance by construction](placement.md)

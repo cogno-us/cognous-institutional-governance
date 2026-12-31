@@ -9,3 +9,6 @@ Follow cohorts from entry through independent practice. Look for replacement pat
 [Development context — World Development Report 2026](https://www.worldbank.org/en/publication/wdr2026)
 
 [Apprenticeship paradox](apprenticeship.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md) · [Test G7.1](../instruments/G7.md)

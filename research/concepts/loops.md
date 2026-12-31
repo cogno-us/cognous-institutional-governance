@@ -26,3 +26,6 @@ Follow a repair through the next restart. Can the person authorizing resumption 
 Reconstruct the earliest reliable signal and the last effective intervention. Ask who could revise a factual premise, retire an obsolete rule or halt an action. Evaluate regeneration across episodes and closure at the endpoint.
 
 [Adequacy and closure](closure.md) · [Regeneration of competence](regeneration.md) · [Governance signal attrition](governance-signal-attrition.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Governance transmission mechanism](governance-transmission-mechanism.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Public introduction · 3 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f12) · Foundation 12 · Can correction reach the outcome?

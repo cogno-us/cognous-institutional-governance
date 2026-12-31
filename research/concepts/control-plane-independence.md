@@ -15,3 +15,6 @@ Place the permission check outside the proposing agent. Test that a changed inst
 In a rehearsal, assume the operating team is unavailable. Ask a designated reviewer to obtain an independently preserved record, apply the current rule, suspend a pending decision and verify the effect. Record which steps depend on the same administrator or service. Check who can challenge an erroneous suspension and restore legitimate operations. Separation that prevents timely remedies carries its own cost.
 
 [Epistemic independence](independence.md) · [Evidence custody](custody.md) · [Bindingness](bindingness.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Authority Attribution](authority-attribution.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G4.2](../instruments/G4.md)

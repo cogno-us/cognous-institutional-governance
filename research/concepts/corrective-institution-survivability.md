@@ -13,3 +13,6 @@ Follow a contested finding through the next budget and appointment cycles. Check
 [Onur Bakiner, *Governing AI: A Primer*](https://doi.org/10.1017/9781009738347) (2026, pp. 106, 166) discusses discontinued ethics teams and the conditions for autonomous oversight. Dissolution alone cannot establish retaliation.
 
 [Control-plane independence](control-plane-independence.md) · [Third-order paradox](oversight.md) · [Evidence custody](custody.md) · [Oversight–remedy divergence](oversight-remedy-divergence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md) · [Test G9.3](../instruments/G9.md)

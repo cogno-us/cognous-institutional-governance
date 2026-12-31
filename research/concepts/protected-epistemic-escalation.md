@@ -9,3 +9,6 @@ Use a synthetic report. Check confidential routing, conflict screening, authorit
 [Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
 
 [Epistemic escape capacity](epistemic-escape-capacity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)

@@ -11,3 +11,6 @@ Withhold the supplier’s interpretation during an authorized exercise. Ask the 
 Related evidence for this proposed concept — [Stanford AI Index 2026, policy and governance](https://hai.stanford.edu/ai-index/2026-ai-index-report/policy-and-governance).
 
 [Governance measurement recursion](governance-measurement-recursion.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)

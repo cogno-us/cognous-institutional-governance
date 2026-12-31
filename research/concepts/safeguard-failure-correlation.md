@@ -11,3 +11,6 @@ Replay the same independently adjudicated cases through each control in isolatio
 Related evidence for this proposed governance test — [*International AI Safety Report 2026*, §3.3](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
 [Epistemic independence](independence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.3](../instruments/G3.md)

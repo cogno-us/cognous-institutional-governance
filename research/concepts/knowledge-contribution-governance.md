@@ -11,3 +11,6 @@ Trace a contribution through collection, adaptation and reuse. Verify applicable
 [Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
 
 [Continuity of obligations](succession.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)

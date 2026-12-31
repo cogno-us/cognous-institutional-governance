@@ -18,3 +18,6 @@ For an essential imported service, distinguish interruption risk from power over
 Remove the supplier while retaining the capability through a substitute. Then test withdrawal of the capability itself. Different outcomes separate supplier lock-in from deeper dependence.
 
 [Human agency](agency.md) · [Recovery margin](recovery.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f21) · Foundation 21 · Should delegation continue?

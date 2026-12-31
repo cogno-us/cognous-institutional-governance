@@ -9,3 +9,6 @@ Receiving a notice, updating a copy and changing behavior are separate events. H
 Inventory dependencies before withdrawal, including queued work and reusable instructions. Replay an affected request and one still subject to a valid restriction. Record which paths apply the new scope, which still enforce the old one and which remain unobserved. Repeat after a restart and a new handoff.
 
 [Withdrawal latency](withdrawal.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md) · [Test G4.2](../instruments/G4.md)

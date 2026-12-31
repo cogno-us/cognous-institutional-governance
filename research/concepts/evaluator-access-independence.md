@@ -9,3 +9,6 @@ Request a material configuration outside the standard demonstration. Record dela
 [Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
 
 [Investigative dependence](investigative-dependence.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.1](../instruments/G3.md)

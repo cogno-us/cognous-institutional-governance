@@ -20,3 +20,6 @@ Distinguish who understands a result today, how widely that understanding is dis
 Compare raw artifacts with compact guarantees, assumptions and independent replay. Ask successors to recognize a novel failure, including cases where a concise explanation omits a decisive exception.
 
 [Proof reuse and abstraction](proof.md) · [Abstraction capital and debt](abstraction.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md) · [Test G7.2](../instruments/G7.md)

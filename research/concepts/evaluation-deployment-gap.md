@@ -17,3 +17,6 @@ Preserve the version, task definition and scoring rule. Compare like cases in a 
 Source — [*International AI Safety Report 2026*, §3.1](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
 [Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Assurance expiration](assurance-expiration.md) · [Population-specific assurance](population-specific-assurance.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)

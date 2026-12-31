@@ -13,3 +13,6 @@ Test symmetry by reversing roles. Would a government agency accept the disclosur
 Compare matched shifts before and after deployment. Count required staffing changes completed on time and independently identified safety concerns that staff could obtain a ruling on before the shift. Include people unable to file an objection. Check staffing levels and workload before attributing either change to the system. Report the two directions separately.
 
 [Relational governability](relational.md) · [Governability Gradient](gradient.md) · [Asymmetric reversibility](asymmetry.md) · [Countervailing intelligence](countervailing-intelligence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)

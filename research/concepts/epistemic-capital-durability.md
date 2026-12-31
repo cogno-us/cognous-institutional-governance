@@ -11,3 +11,6 @@ Replace the model or supplier. Reconstruct disputed claims from original evidenc
 [Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
 
 [Cognitive Public Goods](cognitive-public-goods.md) · [Abstraction capital](capital.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md) · [Test G8.3](../instruments/G8.md)

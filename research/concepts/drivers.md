@@ -22,3 +22,6 @@ A doubling of production need not double corrective work. Scope, coupling, retai
 Estimate which drivers changed before attributing a trend to AI. If protection scales at least as fast as comparable demand, the predicted loss of coverage does not follow.
 
 [Governability Gradient](gradient.md) · [Selective coupling](coupling.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)

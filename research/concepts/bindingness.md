@@ -9,3 +9,6 @@ Test what the finding can require. An acknowledgment, a mandatory reconsideratio
 Present a substantiated objection against a senior sponsor. Trace whether it changes the operative decision and then assess the adequacy of that change separately.
 
 [Adequacy and closure](closure.md) · [Authority and custody](authority.md) · [Loop Intelligence](loops.md) · [Fidelity](fidelity.md) · [Intervention Compellability](intervention-compellability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)

@@ -25,3 +25,6 @@ Audit the institution’s ability to establish the effects of its own controls. 
 Draw a separate random sample from the original intake before screening. Include rejected and unflagged items. Have reviewers who cannot see the system’s decisions adjudicate the sample against original evidence. Compare missed harms, false alarms and timely remedies with the automated audit at equal cost. Repeat after model changes. Record disputes that neither method can resolve.
 
 [Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Investigative dependence](investigative-dependence.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)

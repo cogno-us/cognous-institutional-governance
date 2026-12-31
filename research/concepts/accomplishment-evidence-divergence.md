@@ -11,3 +11,6 @@ Present two identical results, one supported by the required independent check a
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
 [Correctness Source Problem](source.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)

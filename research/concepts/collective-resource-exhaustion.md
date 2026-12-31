@@ -11,3 +11,6 @@ Compare a collision that clears before every deadline with one that costs someon
 Replay the same demand with a shared pool, individual allowances and a reserve for urgent work. Compare the time critical work was blocked, missed deadlines, routine errors and unused capacity. Check whether an apparent improvement came from moving the backlog to another team.
 
 [Shared resources](commons.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

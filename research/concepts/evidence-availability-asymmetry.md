@@ -17,3 +17,6 @@ Use the same sampling plan and observation period across sites. For each claim r
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
 [Incident visibility bias](incident-visibility-bias.md) · [Epistemic readiness](epistemic-readiness.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)

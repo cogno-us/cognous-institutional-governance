@@ -11,3 +11,6 @@ Give representative users a decision notice and the ordinary support channels. A
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
 [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f05) · Foundation 05 · [Rights and remedies](rights.md)

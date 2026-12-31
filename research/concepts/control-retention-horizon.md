@@ -11,3 +11,6 @@ Map each distribution route, responsible actor and last tested opportunity to in
 [Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
 
 [Withdrawal latency](withdrawal.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f13) · Foundation 13 · [Intervention margin](timing.md) · [Test G4.1](../instruments/G4.md)

@@ -9,3 +9,6 @@ A payment owner can disappear before submitting an instruction or after a bank a
 Interrupt the owner at both points. Verify the successor’s mandate, the original owner’s remaining access and the external record of settlement. Report on-time single completions, duplicates, omissions and unresolved outcomes separately. Preserve the duty to escalate an uncertain payment.
 
 [Fallback authority](mandate.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md)

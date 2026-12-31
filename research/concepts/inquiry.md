@@ -9,3 +9,6 @@ Replay a failed investigation with the original question fixed, then allow the i
 Give two groups identical conclusions. Give only one the discarded hypotheses, failures and reasons for selecting the original question. Test whether it frames a better next inquiry at comparable cost.
 
 [Recursive improvement](recursion.md) · [Agenda-setting power](agenda.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)

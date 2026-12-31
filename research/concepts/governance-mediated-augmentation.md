@@ -11,3 +11,6 @@ Vary review support while holding the task and assistance constant. Compare inde
 [Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
 
 [Capability conversion efficiency](capability-conversion-efficiency.md) · [Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)

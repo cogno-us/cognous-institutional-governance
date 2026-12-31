@@ -11,3 +11,6 @@ Keep the model and a set of representative tasks fixed. Compare successive versi
 If only ordinary changes become faster, the evidence supports a productivity gain. To demonstrate feedback, trace how an earlier tool improvement helped produce a later one and repeat the later task without that improvement.
 
 [Recursive improvement](recursion.md) · [Epistemic independence](independence.md) · [Governance rebound](rebound.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

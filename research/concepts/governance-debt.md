@@ -9,3 +9,6 @@ An active rule that is current and maintained creates routine operating costs. D
 For each overdue obligation, record who owes the work, affected decisions, age, estimated effort to resolve and the consequence of delay. Count shared repairs once. Compare estimated effort with actual closure work. Track protected outcomes so deleting useful safeguards never counts automatically as improvement.
 
 [Automation debts](debt.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

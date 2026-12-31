@@ -9,3 +9,6 @@ Before acceptance, require the buyer to demonstrate a rule change, a defined sto
 [Policy context — Bridgetown Call to Action on AI Safety for Humanity, 23 November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
 
 [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md) · [Test G8.1](../instruments/G8.md)

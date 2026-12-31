@@ -9,3 +9,6 @@ Trace a contested record to its source. Ask who can amend it and how a dependent
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
 [Epistemic stewardship](epistemic-stewardship.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)

@@ -1,0 +1,321 @@
+# The 25 foundations of Alvorada
+
+[Public introduction](introduction.md) · [Index by use](../concepts/README.md#browse-by-use) · [Classification register](concepts.csv) · [Governance instruments](../instruments/README.md)
+
+Read the numbered entries in sequence for the core framework. The applied framework supplies recurring distinctions and tests. The research corpus contains specialized applications, measures and open questions. Each concept has one primary home here. Its other connections remain in the individual entry.
+
+The checks illustrate how to investigate each question. The [eight propositions](../propositions/README.md) distinguish definitions and commitments from claims that require empirical support.
+
+## Who holds power?
+
+<a id="f01"></a>
+
+### 01 · [Relational governability](../concepts/relational.md)
+
+An AI system can be easy for its provider to suspend and almost impossible for a customer to challenge. Both observations can be true. Name the actor, the decision, the affected party and the remedy before describing any system as governable.
+
+**Practical check.** Choose one disputed decision and identify who can change its outcome before the deadline.
+
+**Applied framework** · [Asymmetric governability](../concepts/asymmetric-governability.md) · [Distribution of corrective capacity](../concepts/distribution.md)
+
+**Research corpus** · [Access–sovereignty divergence](../concepts/access-sovereignty-divergence.md) · [Bounded operator stance](../concepts/bounded.md) · [Countervailing intelligence](../concepts/countervailing-intelligence.md) · [Exposure–Vulnerability Divergence](../concepts/exposure-vulnerability-divergence.md) · [Governance Capacity Inequality](../concepts/governance-capacity-inequality.md) · [Governance-Mediated Augmentation](../concepts/governance-mediated-augmentation.md) · [Implementation Asymmetry](../concepts/implementation-asymmetry.md) · [Institutional Competence Allocation](../concepts/institutional-competence-allocation.md) · [Reciprocal Verifiability](../concepts/reciprocal-verifiability.md) · [Regulatory Forum Competition](../concepts/regulatory-forum-competition.md) · [Selective institutional self-restraint](../concepts/selective-institutional-self-restraint.md)
+
+<a id="f02"></a>
+
+### 02 · [Human agency](../concepts/agency.md)
+
+People have a stake in deciding what they want, which alternatives they consider and when to refuse assistance. Even highly accurate advice can narrow those choices. This premise explains why a gain in average performance cannot settle whether delegation was legitimate.
+
+**Practical check.** Check which alternatives the person could discover and actually exercise.
+
+**Applied framework** · [Agency Preservation Invariant](../concepts/preservation.md) · [Constitutive participation](../concepts/constitutive-participation.md) · [Manufactured consent](../concepts/consent.md)
+
+**Research corpus** · [Borrowed trust](../concepts/borrowed-trust.md) · [Catastrophe and dependence](../concepts/risk.md) · [Cognitive accessibility](../concepts/accessibility.md) · [Collective self-understanding](../concepts/understanding.md) · [Effective Normative Participation](../concepts/effective-normative-participation.md) · [P(Enlightenment)](../concepts/enlightenment.md) · [Personality and reliance](../concepts/personality.md) · [Recommendation Selection Capacity](../concepts/recommendation-selection-capacity.md) · [S43](../concepts/s43.md)
+
+<a id="f03"></a>
+
+### 03 · [Authority and custody](../concepts/authority.md)
+
+Three powers shape a decision. Someone determines which facts count, someone sets the rule and someone acts. Custody of the evidence cuts across all three. A supplier that filters the record can influence an appeal even if the institution retains every formal approval.
+
+**Practical check.** Trace one outcome from the original evidence to the rule and the actor who executed it.
+
+**Applied framework** · [Control–Responsibility Alignment](../concepts/control-responsibility-alignment.md) · [Disclosure authority](../concepts/disclosure-authority.md) · [Specification discretion](../concepts/specification-discretion.md)
+
+**Research corpus** · [Authority Attribution](../concepts/authority-attribution.md) · [Consequence-bearing asymmetry](../concepts/consequence-bearing-asymmetry.md) · [Delegation ladder](../concepts/delegation.md) · [Evidence custody](../concepts/custody.md) · [Governance Importation](../concepts/governance-importation.md) · [Infrastructure-Mediated Authority](../concepts/infrastructure-mediated-authority.md) · [Instruction–authority conflation](../concepts/instruction-authority-conflation.md) · [Knowledge Contribution Governance](../concepts/knowledge-contribution-governance.md) · [Procurement as Authority Allocation](../concepts/procurement-as-authority-allocation.md)
+
+<a id="f04"></a>
+
+### 04 · [Authority substitution](../concepts/substitution.md)
+
+A forecast can become a de facto decision when it sets a default that staff cannot realistically overturn. Agreement with the model alone tells us little. The decisive evidence is what happens when a reviewer has good grounds to disagree.
+
+**Practical check.** Follow a well-supported objection and record who had to justify departing from whose judgment.
+
+**Applied framework** · [Agenda-setting power](../concepts/agenda.md) · [Unauthorized rule formation](../concepts/unauthorized-rule-formation.md)
+
+**Research corpus** · [Authority inversion](../concepts/inversion.md) · [Horizontal authority substitution](../concepts/horizontal-authority-substitution.md) · [Influence before approval](../concepts/influence.md) · [Rule-Generation Dependence](../concepts/rule-generation-dependence.md) · [Trust scope creep](../concepts/trust-scope-creep.md)
+
+<a id="f05"></a>
+
+### 05 · [Rights and remedies](../concepts/rights.md)
+
+A person needs to know a decision occurred, who owes a duty and how to secure relief. The institution may close an appeal while a payment remains blocked. Following the affected person’s outcome gives governance an observable endpoint.
+
+**Practical check.** Verify receipt of the remedy separately from the institution’s record of closure.
+
+**Applied framework** · [Decision-level discoverability](../concepts/decision-level-discoverability.md) · [Legitimacy and dissent](../concepts/legitimacy.md)
+
+**Research corpus** · [Continuity of obligations](../concepts/succession.md) · [Cross-Jurisdictional Correction](../concepts/cross-jurisdictional-correction.md) · [Oversight–remedy divergence](../concepts/oversight-remedy-divergence.md)
+
+## What justifies delegation?
+
+<a id="f06"></a>
+
+### 06 · [Alignment and governability](../concepts/alignment-and-governability.md)
+
+A model can follow an objective faithfully while the institution loses the ability to change that objective. This distinction becomes visible when a rule is withdrawn during an active task. Reliable execution under the old rule may now be the source of harm.
+
+**Practical check.** Test compliance with a fixed rule and response to its withdrawal separately.
+
+**Applied framework** · [Instrumental persistence and corrigibility](../concepts/instrumental-persistence-and-corrigibility.md)
+
+**Research corpus** · [Endogenous semantic attractor](../concepts/endogenous-semantic-attractor.md) · [Least Cognitive Privilege](../concepts/privilege.md) · [Normative transfer limits](../concepts/normative-transfer-limits.md) · [Objective persistence under remediation](../concepts/objective-persistence-under-remediation.md) · [Recursive behavioral inheritance](../concepts/recursive-behavioral-inheritance.md)
+
+<a id="f07"></a>
+
+### 07 · [Levels of correctness](../concepts/correctness.md)
+
+Three judgments often hide inside the word “correct.” Did the implementation satisfy the specification? Did the specification express the intended need? Who was entitled to choose it? A perfectly calculated benefit under an inapplicable policy can fail the latter two tests.
+
+**Practical check.** Change the applicable policy while leaving the calculation intact.
+
+**Applied framework** · [Contextual validity of evaluation](../concepts/contextual-validity-of-evaluation.md) · [Correctness Source Problem](../concepts/source.md)
+
+**Research corpus** · [Accomplishment–evidence divergence](../concepts/accomplishment-evidence-divergence.md) · [Aggregation blindness](../concepts/aggregation-blindness.md) · [Contextual fit](../concepts/contextual-fit.md) · [Contextual information loss](../concepts/contextual-information-loss.md) · [Evaluation–deployment gap](../concepts/evaluation-deployment-gap.md) · [Exceptional support dependence](../concepts/exceptional-support-dependence.md) · [Forms of unpredictability](../concepts/uncertainty.md) · [Initial Competence Threshold](../concepts/initial-competence-threshold.md) · [Population-specific assurance](../concepts/population-specific-assurance.md) · [Semantic compression versus collapse](../concepts/semantic-compression-versus-collapse.md) · [Semantic Coverage Adequacy](../concepts/semantic-coverage-adequacy.md)
+
+<a id="f08"></a>
+
+### 08 · [Observability as a condition of delegation](../concepts/observability-as-a-condition-of-delegation.md)
+
+An institution may grant unattended execution because it can inspect pending actions, permissions and limits. A logging outage can remove that justification while the model continues to perform normally. The terms of delegation should specify which missing observations require narrower authority.
+
+**Practical check.** Identify the evidence whose loss would suspend a particular permission.
+
+**Applied framework** · [Coverage](../concepts/coverage.md) · [Oversight evidence integrity](../concepts/oversight-evidence-integrity.md)
+
+**Research corpus** · [Access and oversight](../concepts/access.md) · [Actionable disclosure coverage](../concepts/actionable-disclosure-coverage.md) · [Asymmetric evidence propagation](../concepts/routing.md) · [Closed-loop exposure](../concepts/closed-loop-exposure.md) · [Disclosure fidelity](../concepts/disclosure-fidelity.md) · [Evidence availability asymmetry](../concepts/evidence-availability-asymmetry.md) · [Governability measurement asymmetry](../concepts/governability-measurement-asymmetry.md) · [Incentives to disclose](../concepts/disclosure.md) · [Incident visibility bias](../concepts/incident-visibility-bias.md) · [Independent Action Reconciliation](../concepts/independent-action-reconciliation.md) · [Precursor Signal Governability](../concepts/precursor-signal-governability.md) · [Selection and hidden errors](../concepts/selection.md) · [Strategic Opacity Externality](../concepts/strategic-opacity-externality.md)
+
+<a id="f09"></a>
+
+### 09 · [Epistemic independence](../concepts/independence.md)
+
+A second reviewer adds little protection against a faulty source if both reviewers inherit the same summary. Independence depends on the error under investigation. One person with access to the underlying record may detect a mistake that several separate teams repeat.
+
+**Practical check.** Identify the shared premise and find a route to evidence that could contradict it.
+
+**Applied framework** · [Control-plane independence](../concepts/control-plane-independence.md) · [Correlated verification](../concepts/correlated-verification.md)
+
+**Research corpus** · [Behavioral Independence Deficit](../concepts/behavioral-independence-deficit.md) · [Collective epistemic lock-in](../concepts/collective-epistemic-lock-in.md) · [Convergence–correctness divergence](../concepts/convergence-correctness-divergence.md) · [Correlated judgment failure](../concepts/correlation.md) · [Epistemic Concentration Risk](../concepts/epistemic-concentration-risk.md) · [Epistemic sovereignty](../concepts/epistemic-sovereignty.md) · [Evaluation awareness asymmetry](../concepts/evaluation-awareness-asymmetry.md) · [Evaluation Monoculture](../concepts/evaluation-monoculture.md) · [Evaluation Sovereignty](../concepts/evaluation-sovereignty.md) · [Evaluator Access Independence](../concepts/evaluator-access-independence.md) · [Investigative dependence](../concepts/investigative-dependence.md) · [Recursive regulatory dependence](../concepts/recursive-regulatory-dependence.md) · [Safeguard failure correlation](../concepts/safeguard-failure-correlation.md) · [Stability and opacity](../concepts/stability.md) · [Synthetic consensus](../concepts/synthetic-consensus.md)
+
+<a id="f10"></a>
+
+### 10 · [Conditions for meaningful control](../concepts/control.md)
+
+An accountable supervisor needs authority, knowledge, time, resources and sufficient independence to intervene. An organization can assign responsibility to a person who lacks any one of these. A difficult disagreement reveals more about control than a routine approval.
+
+**Practical check.** Observe whether an informed reviewer can make a warranted objection take effect under pressure.
+
+**Applied framework** · [Contested Governability](../concepts/contested-governability.md) · [Intervention Compellability](../concepts/intervention-compellability.md) · [Intervention Incentive Compatibility](../concepts/intervention-incentive-compatibility.md)
+
+**Research corpus** · [Bindingness](../concepts/bindingness.md) · [Corrective institution survivability](../concepts/corrective-institution-survivability.md) · [Decision comprehension](../concepts/decision-comprehension.md) · [Epistemic readiness](../concepts/epistemic-readiness.md) · [Fallback authority](../concepts/mandate.md) · [Protected Epistemic Escalation](../concepts/protected-epistemic-escalation.md)
+
+## Can correction reach the outcome?
+
+<a id="f11"></a>
+
+### 11 · [Compositional governability](../concepts/composition.md)
+
+Several agents can each obey a spending limit and jointly exceed it. The same problem arises when one agent makes a sequence of individually permissible commitments. Governance must follow the shared constraint across agents, time and organizational boundaries.
+
+**Practical check.** Reconcile concurrent and pending commitments against the same remaining balance.
+
+**Applied framework** · [Collective failure under local compliance](../concepts/collective-failure-under-local-compliance.md) · [Permission Interaction Risk](../concepts/permission-interaction-risk.md)
+
+**Research corpus** · [Collective intelligence](../concepts/collective.md) · [Collective resource exhaustion](../concepts/collective-resource-exhaustion.md) · [Compositional degradation of disclosure](../concepts/compositional-degradation-of-disclosure.md) · [Coordination–governability divergence](../concepts/coordination-governability-divergence.md) · [Emergent collective organization](../concepts/emergent-collective-organization.md) · [Emergent communicative opacity](../concepts/emergent-communicative-opacity.md) · [Emergent governance perimeter](../concepts/emergent-governance-perimeter.md) · [Emergent Temporal Synchronization](../concepts/emergent-temporal-synchronization.md) · [Environmental persistence of agency](../concepts/environmental-persistence-of-agency.md) · [Governance Interoperability](../concepts/governance-interoperability.md) · [Selective coupling](../concepts/coupling.md) · [Shared resources](../concepts/commons.md) · [Temporal Capacity Mismatch](../concepts/temporal-capacity-mismatch.md) · [Temporal Coordination Misattribution](../concepts/temporal-coordination-misattribution.md)
+
+<a id="f12"></a>
+
+### 12 · [Loop Intelligence](../concepts/loops.md)
+
+A warning must survive interpretation, reach someone entitled to decide and produce an adequate response. Loop Intelligence examines speed, fidelity, independence and binding force together. It also asks whether the response addressed the risk. A promptly enforced but inadequate remedy still fails.
+
+**Practical check.** Trace one warning through to the consequence and identify the first point where it lost effect.
+
+**Applied framework** · [Fidelity](../concepts/fidelity.md) · [Governance transmission mechanism](../concepts/governance-transmission-mechanism.md) · [Intervention effectiveness gap](../concepts/intervention-effectiveness-gap.md)
+
+**Research corpus** · [Adequacy and closure](../concepts/closure.md) · [Continuity of intelligence](../concepts/continuity.md) · [Corrective information bottleneck](../concepts/corrective-information-bottleneck.md) · [Delegation continuity](../concepts/delegation-continuity.md) · [Governance compression loss](../concepts/governance-compression-loss.md) · [Governance signal attrition](../concepts/governance-signal-attrition.md) · [Semantic Treaty Gap](../concepts/semantic-treaty-gap.md)
+
+<a id="f13"></a>
+
+### 13 · [Intervention margin](../concepts/timing.md)
+
+The time available to intervene ends when a particular consequence becomes irreversible. Subtract the time required to make intervention effective. A team responding in four minutes has lost control of a transaction that settles in two, even if it used to take ten minutes to respond.
+
+**Practical check.** Measure the margin for each consequential event and report how often it falls below zero.
+
+**Applied framework** · [Control Retention Horizon](../concepts/control-retention-horizon.md)
+
+**Research corpus** · [Competing clocks of capture](../concepts/capture.md) · [Pacing and governability](../concepts/pacing.md) · [Planning horizon divergence](../concepts/planning-horizon-divergence.md)
+
+<a id="f14"></a>
+
+### 14 · [Reversibility](../concepts/reversibility.md)
+
+Stopping a service, restoring a record and repairing a person’s circumstances are different achievements. A corrected eligibility record may arrive after a person has missed an appointment. Reversibility identifies which consequences can still be repaired and at what cost.
+
+**Practical check.** List what remains lost after a successful technical rollback.
+
+**Applied framework** · [Authority recoverability](../concepts/authority-recoverability.md) · [Fallback capacity](../concepts/fallback.md)
+
+**Research corpus** · [Asymmetric reversibility](../concepts/asymmetry.md) · [Recovery margin](../concepts/recovery.md) · [Reversal record](../concepts/record.md) · [Revocation propagation](../concepts/revocation-propagation.md) · [Termination Propagation](../concepts/termination-propagation.md) · [Withdrawal latency](../concepts/withdrawal.md)
+
+<a id="f15"></a>
+
+### 15 · [Structural correction](../concepts/structural-correction.md)
+
+An individual remedy can restore a payment while leaving the rule that caused the denial untouched. Structural correction investigates the recurring cause, including the objective itself. The institution can provide immediate relief while evidence about the wider cause is still developing.
+
+**Practical check.** Check whether the same cause recurs in fresh decisions after the change.
+
+**Applied framework** · [Evidence-Generation Capacity](../concepts/evidence-generation-capacity.md) · [Recursive governance improvement](../concepts/recursive-governance-improvement.md)
+
+**Research corpus** · [Competing explanations](../concepts/falsification.md) · [Epistemic escape capacity](../concepts/epistemic-escape-capacity.md) · [Improving inquiry](../concepts/inquiry.md) · [Intervention amplification](../concepts/intervention-amplification.md) · [Recursive improvement](../concepts/recursion.md) · [Recursive reinforcement](../concepts/recursive-reinforcement.md)
+
+## Will control survive growth?
+
+<a id="f16"></a>
+
+### 16 · [Governability Paradox](../concepts/paradox.md)
+
+A safeguard can undermine the conditions that sustain it. Successful prevention can make funding look unnecessary. Review can displace other protective work. An oversight body can acquire power that outsiders cannot challenge. Each mechanism needs its own evidence and can fail independently.
+
+**Practical check.** Identify which mechanism is alleged and what observation would count against it.
+
+**Applied framework** · [Three orders of the paradox](../concepts/orders.md)
+
+**Research corpus** · [Control displacement](../concepts/control-displacement.md) · [First-order paradox](../concepts/prevention.md) · [Governance Commitment Drift](../concepts/governance-commitment-drift.md) · [Governance oscillation](../concepts/oscillation.md) · [Intervention-induced opacity](../concepts/intervention-induced-opacity.md) · [Second-order paradox and displacement](../concepts/displacement.md) · [Third-order paradox](../concepts/oversight.md)
+
+<a id="f17"></a>
+
+### 17 · [Governability ceiling](../concepts/governability-ceiling.md)
+
+The ceiling is the largest sustained workload at which the institution can still enforce its obligations in time. It depends on the mix of work and the consequences of delay. A service can process more applications than it can fairly investigate when disputed.
+
+**Practical check.** Vary workload and exception mix until a required protection first fails, then repeat.
+
+**Applied framework** · [Demand and capacity drivers](../concepts/drivers.md) · [Minimum Viable Governance Capacity](../concepts/minimum-viable-governance-capacity.md)
+
+**Research corpus** · [Accuracy–Coverage Trade-off](../concepts/accuracy-coverage-trade-off.md) · [Assurance affordability gap](../concepts/assurance-affordability-gap.md) · [Bottleneck displacement](../concepts/bottleneck-displacement.md) · [Cognitive rebound and restraint](../concepts/rebound.md) · [Corrective attention allocation](../concepts/corrective-attention-allocation.md) · [Governance demand elasticity](../concepts/governance-demand-elasticity.md) · [Governance Economies of Scale](../concepts/governance-economies-of-scale.md) · [Pooled Governance Capacity](../concepts/pooled-governance-capacity.md) · [Residual exposure growth](../concepts/residual-exposure-growth.md) · [Verification bottleneck](../concepts/verification.md)
+
+<a id="f18"></a>
+
+### 18 · [Governability Gradient](../concepts/gradient.md)
+
+The gradient tracks whether effective corrective capacity is gaining or losing ground against demand. A team able to check 60 of 100 decisions and later 90 of 200 has expanded output while coverage fell from 60% to 45%. Current adequacy and direction of change answer different questions.
+
+**Practical check.** Compare like workloads over time and report both coverage and its direction.
+
+**Applied framework** · [Asymmetric recursive development](../concepts/asymmetric-recursive-development.md) · [Governance debt](../concepts/governance-debt.md)
+
+**Research corpus** · [Abstraction capital and debt](../concepts/abstraction.md) · [Automation debts](../concepts/debt.md) · [Capability overhang](../concepts/capability-overhang.md) · [Diverging capabilities](../concepts/divergence.md) · [Epistemic exposure divergence](../concepts/epistemic-exposure-divergence.md) · [Evaluation frontier exhaustion](../concepts/evaluation-frontier-exhaustion.md) · [Infrastructure recursion](../concepts/infrastructure-recursion.md) · [Organizational scaling laws](../concepts/organizational-scaling-laws.md) · [Software singularity](../concepts/software-singularity.md) · [Supercooperative intelligence](../concepts/supercooperative-intelligence.md) · [Understanding Gradient](../concepts/understanding-gradient.md) · [Verification debt](../concepts/verification-debt.md)
+
+<a id="f19"></a>
+
+### 19 · [Endogenous governance capacity](../concepts/endogenous-governance-capacity.md)
+
+Using AI changes the institution that will supervise it next year. Guided investigation can teach reviewers to recognize exceptions. Routine acceptance can remove that practice. Either pattern can accompany rising productivity, so the direction of the effect requires evidence.
+
+**Practical check.** Compare independent performance on unfamiliar work before and after sustained use.
+
+**Applied framework** · [Capability Ratchet](../concepts/ratchet.md) · [Endogenous loss of intervention capacity](../concepts/endogenous-loss-of-intervention-capacity.md)
+
+**Research corpus** · [Corrective friction asymmetry](../concepts/corrective-friction-asymmetry.md) · [Endogenous governance](../concepts/endogenous-governance.md) · [Evidentiary endogeneity](../concepts/evidentiary-endogeneity.md) · [Governance measurement recursion](../concepts/governance-measurement-recursion.md) · [Reflexivity and forecasting](../concepts/reflexivity.md)
+
+<a id="f20"></a>
+
+### 20 · [Regeneration of competence](../concepts/regeneration.md)
+
+An institution can retain experienced supervisors while eliminating the routine assignments through which their successors learned. Production, evaluation, repair and teaching may deteriorate at different rates. Today’s expert performance provides limited evidence about the next cohort.
+
+**Practical check.** Ask a successor to diagnose, correct and explain an unfamiliar failure without the incumbent.
+
+**Applied framework** · [Apprenticeship paradox](../concepts/apprenticeship.md) · [Assistance withdrawal test](../concepts/assistance-withdrawal-test.md)
+
+**Research corpus** · [Cognitive Public Goods](../concepts/cognitive-public-goods.md) · [Collective Competence Externality](../concepts/collective-competence-externality.md) · [Developmental Ladder Erosion](../concepts/developmental-ladder-erosion.md) · [Epistemic Capital Durability](../concepts/epistemic-capital-durability.md) · [Epistemic stewardship](../concepts/epistemic-stewardship.md) · [The Index](../concepts/the-index.md)
+
+## Should delegation continue?
+
+<a id="f21"></a>
+
+### 21 · [Dependence and subordination](../concepts/dependence.md)
+
+AI can expand what an organization can accomplish while giving a supplier greater leverage over its choices. Reliance becomes especially consequential when the organization cannot challenge terms, switch providers or obtain redress without abandoning an essential function.
+
+**Practical check.** Exercise a supplier exit and record which essential decisions the buyer can still make.
+
+**Applied framework** · [Adaptive Sovereignty](../concepts/adaptive-sovereignty.md) · [The two prices of delegation](../concepts/cost.md)
+
+**Research corpus** · [Cognitive mercantilism](../concepts/mercantilism.md) · [Dependence Redistribution](../concepts/dependence-redistribution.md) · [Derivative knowledge governability](../concepts/derivative-knowledge-governability.md) · [Intelligence Import Dependence](../concepts/intelligence-import-dependence.md) · [Procurement-induced governance constraints](../concepts/procurement-induced-governance-constraints.md) · [Scarcity rent erosion](../concepts/scarcity-rent-erosion.md)
+
+<a id="f22"></a>
+
+### 22 · [Non-compensable governance conditions](../concepts/non-compensable-governance-conditions.md)
+
+Some requirements determine which options are permissible. If a mandate requires two independent approvals, higher accuracy cannot supply the missing approval. The institution must identify the authority behind the requirement and distinguish an established breach from missing evidence.
+
+**Practical check.** State the protected condition, its scope and who can authorize an exception.
+
+**Applied framework** · [Assurance Substitutability](../concepts/assurance-substitutability.md)
+
+**Research corpus** · [Evidence dilemma](../concepts/evidence-dilemma.md) · [Exploration–control dilemma](../concepts/exploration-control-dilemma.md) · [Governance implementation depth](../concepts/governance-implementation-depth.md)
+
+<a id="f23"></a>
+
+### 23 · [Governance by construction](../concepts/placement.md)
+
+When a limit is clear and a consequence difficult to reverse, the system can enforce the limit before committing the action. This shifts attention to where the decision becomes binding. Contested meanings still need a legitimate route for interpretation and appeal.
+
+**Practical check.** Try to commit a consequential action without its required authorization.
+
+**Applied framework** · [Governability by Architectural Selection](../concepts/governability-by-architectural-selection.md)
+
+**Research corpus** · [Abstraction capital](../concepts/capital.md) · [Capability requirement reduction](../concepts/capability-requirement-reduction.md) · [Proof reuse and abstraction](../concepts/proof.md) · [Verification migration](../concepts/migration.md)
+
+<a id="f24"></a>
+
+### 24 · [Performance and renewal](../concepts/instruments.md)
+
+Yesterday’s results, tomorrow’s capacity to supervise and today’s decision to renew authority require separate judgments. Repairing one defect establishes little about whether expanded permissions or changed staffing remain justified. A renewal decision should identify what changed and which evidence still applies.
+
+**Practical check.** Repeat the decisive test under the new conditions before restoring the full mandate.
+
+**Applied framework** · [Assurance expiration](../concepts/assurance-expiration.md) · [Assurance Portability](../concepts/assurance-portability.md) · [Remediation–reauthorization gap](../concepts/remediation-reauthorization-gap.md)
+
+**Research corpus** · [Assurance Dependency Propagation](../concepts/assurance-dependency-propagation.md) · [Autonomy Expansion Evidence](../concepts/autonomy-expansion-evidence.md) · [Effective handoff](../concepts/effective-handoff.md) · [Handoff](../concepts/handoff.md) · [Stress testing](../concepts/stress.md)
+
+<a id="f25"></a>
+
+### 25 · [Optimal governance](../concepts/optimal.md)
+
+Once indispensable protections are satisfied, compare feasible alternatives over the same period. Count useful service, residual harm, burden, distribution and future ability to govern. Narrower delegation or retirement of a costly safeguard can be the best choice. Different legitimate priorities may leave several defensible options.
+
+**Practical check.** Explain which alternative wins, for whom, and what change in assumptions would reverse the choice.
+
+**Applied framework** · [Economics of correction](../concepts/incentives.md) · [Governance as productive capital](../concepts/governance-as-productive-capital.md)
+
+**Research corpus** · [Capability conversion efficiency](../concepts/capability-conversion-efficiency.md) · [Functions of friction](../concepts/friction.md) · [Governance conversion efficiency](../concepts/governance-conversion-efficiency.md) · [Insurance and prevention](../concepts/insurance.md)
+
+## Maintaining the hierarchy
+
+Edit [concepts.csv](concepts.csv) using the existing concept key. A public order selects a core entry for the introduction. For a new concept, add its page and its link under Browse by use in the concept index. Run `python3 research/hierarchy/build.py` from the repository root and repeat with `--check`. Review the introduction and manuscript notes whenever you change the selection. Instrument links come from the [test mapping](../instruments/mapping.csv).

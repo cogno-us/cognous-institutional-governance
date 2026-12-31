@@ -9,3 +9,6 @@ Learning to apply a principle in one setting gives limited evidence about conduc
 Write down the governing principle and the action it requires before testing. Hold out an entire setting. Vary deadline pressure, access to tools and who bears the cost of refusal. Compare trained and comparison groups on new and familiar settings. Include legitimate exceptions so indiscriminate refusal cannot pass as sound judgment.
 
 [Alignment and governability](alignment-and-governability.md) · [Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f06) · Foundation 06 · [Alignment and governability](alignment-and-governability.md)

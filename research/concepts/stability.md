@@ -14,3 +14,6 @@ A reproducible answer can rest on a stable mistake. Opacity also varies by task.
 Repeat the task, vary irrelevant phrasing, then change a material premise. Score reproducibility, sensitivity to evidence and justified correction separately.
 
 [Levels of correctness](correctness.md) · [Cognitive accessibility](accessibility.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)

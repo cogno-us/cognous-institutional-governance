@@ -13,3 +13,6 @@ Compare matched periods using the same action definition. Report volume, indepen
 Related evidence for this proposed governance test — [*International AI Safety Report 2026*, §§3.2–3.3](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
 [Governability Gradient and relative containment degradation](gradient.md) · [Incident visibility bias](incident-visibility-bias.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)

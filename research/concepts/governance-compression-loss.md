@@ -11,3 +11,6 @@ Sample records reduced to a common category and reconstruct the local reasons fo
 Identify in advance which facts change the response, such as whether an action was proposed, completed or reversed. Give matched reviewers either the source records or the summary with access to those records. Compare decisions, missed exceptions, retrieval time and unnecessary stops. Test a version that preserves exception status and links each exception to its source. Retain compression when it improves timely decisions without losing critical distinctions.
 
 [Fidelity](fidelity.md) · [Governance signal attrition](governance-signal-attrition.md) · [Corrective information bottleneck](corrective-information-bottleneck.md) · [Contextual information loss](contextual-information-loss.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md)

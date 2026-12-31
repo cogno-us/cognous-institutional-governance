@@ -9,3 +9,6 @@ Score the source and delivered message separately for severity, uncertainty, sco
 Compare original observations with summaries at each handoff. Record lost uncertainty, qualifications, contrary evidence and changes to the recommended action.
 
 [Asymmetric evidence propagation](routing.md) · [Evidence custody](custody.md) · [Governance compression loss](governance-compression-loss.md) · [Loop Intelligence](loops.md) · [Bindingness](bindingness.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md)

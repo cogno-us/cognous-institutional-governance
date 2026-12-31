@@ -15,3 +15,6 @@ This is an application of normative authority. The executing agent can identify 
 **Research basis** — [Yang et al., *Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents*](https://arxiv.org/abs/2612.21511v1), §§ 3–4 (2026 preprint).
 
 [Disclosure fidelity](disclosure-fidelity.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)

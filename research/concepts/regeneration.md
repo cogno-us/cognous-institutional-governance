@@ -24,3 +24,6 @@ Follow qualified trainees into posts that use their skills. Track retention, ind
 Remove the original expert in an exercise. Can a successor identify a novel exception, correct it and teach another person? Score this across cohorts, outside the four dimensions of a single loop.
 
 [Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Collective Competence Externality](collective-competence-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f20) · Foundation 20 · Will control survive growth? · [Test G7.2](../instruments/G7.md)

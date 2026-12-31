@@ -11,3 +11,6 @@ Simulate refusal. Trace the lawful order, appeal, interim protection, substitute
 [Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
 
 [Termination Propagation](termination-propagation.md) · [Bindingness](bindingness.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md) · [Test G4.2](../instruments/G4.md)

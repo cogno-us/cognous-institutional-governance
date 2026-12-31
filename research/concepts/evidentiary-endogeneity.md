@@ -15,3 +15,6 @@ An endorsement can influence who participates and who feels able to complain. Co
 Before changing incentives, reserve an independent measure such as time from actual arrival to treatment. Compare it with the rewarded record before and after the change. Investigate divergence and check whether the independent measure also changed its definition or coverage. A gap alone cannot establish deliberate manipulation.
 
 [Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Incident-reporting reflexivity](reflexivity.md#incident-reporting-reflexivity) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Trust scope creep](trust-scope-creep.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)

@@ -17,3 +17,6 @@ Remove one required record in a simulation. Verify that affected actions pause o
 Related evidence for this proposed governance test — [*International AI Safety Report 2026*, §3.3](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
 [Authority recoverability](authority-recoverability.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f08) · Foundation 08 · What justifies delegation? · [Test G2.3](../instruments/G2.md)

@@ -15,3 +15,6 @@ Change a local eligibility rule in a rehearsal. Verify that the institution can 
 [Development context — World Development Report 2026](https://www.worldbank.org/en/publication/wdr2026)
 
 [Epistemic sovereignty](epistemic-sovereignty.md) · [Governance Importation](governance-importation.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md) · [Test G8.1](../instruments/G8.md)

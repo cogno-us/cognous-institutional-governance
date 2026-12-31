@@ -11,3 +11,6 @@ Compare full costs at several volumes while holding protection and case mix cons
 [Development context — World Development Report 2026](https://www.worldbank.org/en/publication/wdr2026)
 
 [Governance as productive capital](governance-as-productive-capital.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md) · [Test G6.3](../instruments/G6.md)

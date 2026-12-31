@@ -13,3 +13,6 @@ Identify who can reuse the resource, who keeps it current and who can contest mi
 [Development context — World Development Report 2026](https://www.worldbank.org/en/publication/wdr2026)
 
 [The Index](the-index.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)

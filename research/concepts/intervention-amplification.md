@@ -9,3 +9,6 @@ In a simulation by [Jones and colleagues](https://www.anthropic.com/research/wor
 Fix the milestone and comparison path before intervening. Compare no wait, a single delay and a recurring rule. Record how often the rule binds, which substitutes teams use and how much delay survives later catch-up. If the milestone remains unreached, report the observation window. Check the intended protective outcome independently.
 
 [Pacing and governability](pacing.md) · [Capability overhang](capability-overhang.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md) · [Test G9.2](../instruments/G9.md)

@@ -17,3 +17,6 @@ Give reviewers the same explicit request under a valid grant, a narrower grant a
 A valid request for a single exception can later circulate as a permanent requirement. Check both the original requester’s authority and the separate grant needed to extend a decision to future cases.
 
 [Unauthorized rule formation](unauthorized-rule-formation.md) · [Authority and custody](authority.md) · [Control-plane independence](control-plane-independence.md) · [Delegation ladder](delegation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)

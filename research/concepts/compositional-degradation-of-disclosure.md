@@ -15,3 +15,6 @@ Check whether recipients can identify and correct the consequential exceptions w
 **Research basis** — [Yang et al., *Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents*](https://arxiv.org/abs/2612.21511v1), § 5.3, Table 4 (2026 preprint).
 
 [Disclosure authority](disclosure-authority.md) · [Disclosure fidelity](disclosure-fidelity.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md) · [Test G5.1](../instruments/G5.md)

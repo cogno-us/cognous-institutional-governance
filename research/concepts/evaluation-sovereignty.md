@@ -11,3 +11,6 @@ Ask local reviewers to introduce an unfamiliar case, inspect the result and reje
 [Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
 
 [Epistemic sovereignty](epistemic-sovereignty.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.1](../instruments/G3.md)

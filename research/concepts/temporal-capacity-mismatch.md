@@ -9,3 +9,6 @@ A service has enough capacity over the planning period but cannot complete requi
 Keep total effort, staffing, case mix and deadlines fixed. Replay spread and clustered arrivals. For each deadline compare the remaining work due, including carry-in, with the qualified capacity still usable before expiry. Count each obligation once even if retried. Check actual completion times and harms by group. If slack absorbs the peak, report transient congestion. If both schedules fail, investigate chronic shortage before blaming timing.
 
 [Emergent Temporal Synchronization](emergent-temporal-synchronization.md) · [Governability ceiling](governability-ceiling.md) · [Timing tests](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

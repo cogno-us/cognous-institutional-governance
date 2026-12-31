@@ -11,3 +11,6 @@ For each direction, identify a material breach, evidence that would reveal it, a
 [International governance context — Collins and Mehta, CSIS](https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit)
 
 [Epistemic independence](independence.md) · [Contested Governability](contested-governability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)

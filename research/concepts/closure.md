@@ -9,3 +9,6 @@ Close the individual dispute and the inquiry into recurrence separately. Record 
 Reconstruct what reviewers knew at each decision point. Separate thresholds for specialist review and external disclosure. Record owner, lawful basis, receipt, residual risk and reopening criteria. No inference of preventability follows from hindsight.
 
 [Loop Intelligence](loops.md) · [Compositional governability](composition.md) · [Structural correction](structural-correction.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md) · [Test G5.3](../instruments/G5.md)

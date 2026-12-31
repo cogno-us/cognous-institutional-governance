@@ -22,7 +22,8 @@ The [foundational propositions](propositions/README.md) distinguish definitions 
 
 For multi-agent systems, follow [Case 13](ALVORADA_AUTHORITY_CASES.md#c13) from copied instructions to [collective failures](ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules), [practical tests](ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) and [revision implications](propositions/optimal-governance.md#governing-rules-made-during-work).
 
-Use the [concept index](concepts/README.md) for individual definitions, proposed checks and related ideas.
+Start with the [seven-concept public introduction](hierarchy/introduction.md). The [core framework](hierarchy/README.md) connects 25 foundations to 50 supporting concepts in the applied framework and 185 specialized entries in the research corpus. The seven are drawn from the core. Use the [concept index](concepts/README.md) to browse all 260 by purpose or [filter the register](hierarchy/concepts.csv).
+
 Start with the [research synthesis](ALVORADA_RESEARCH_SYNTHESIS.md) for the
 development of the framework, the incident sample that challenges a simple
 growth claim, and a proposed test separating verification from incentives.

@@ -15,3 +15,6 @@ Compare realized benefits with a credible alternative within each starting compe
 Name the intended beneficiary and outcome before deployment. Compare matched shifts with similar staffing and patient needs. Record gross savings, added work, who receives the gain and any change in service quality. If the gain and outcome use different units, report both with the conversion assumptions. Avoid ratios when the gain is zero or unmeasured.
 
 [Diverging capabilities](divergence.md) · [Optimal governance](optimal.md) · [Contextual fit](contextual-fit.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal governance](optimal.md)

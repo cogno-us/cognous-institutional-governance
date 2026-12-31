@@ -9,3 +9,6 @@ International reporting can reveal commercially or strategically sensitive facts
 Compare independent samples with voluntary reports. Vary recognition for justified challenges. Look for both improved detection and strategically inflated complaints.
 
 [Selection and hidden errors](selection.md) · [Economics of correction](incentives.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Test G5.1](../instruments/G5.md)

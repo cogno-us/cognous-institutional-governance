@@ -9,3 +9,6 @@ Compare negotiation and ratification time with changes in deployment. Identify i
 Place funding milestones, training, alternative procurement and exit deadlines on one timeline. Look for feasible alternatives lost before review. A fast release by itself establishes no capture.
 
 [Capability Ratchet](ratchet.md) · [Legitimacy and dissent](legitimacy.md) · [Governance Interoperability](governance-interoperability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f13) · Foundation 13 · [Intervention margin](timing.md) · [Test G8.3](../instruments/G8.md)

@@ -18,3 +18,6 @@ At each transformation, establish which conditions follow the derived material. 
 Give reviewers a mixture of direct copies, paraphrases, combined results and independent discoveries with known histories. Score origin and permission decisions separately. Count missed restrictions and wrongful exclusions. Test whether a later correction reaches every affected dataset before use and whether an authorized release lifts obsolete restrictions.
 
 [Evidence custody](custody.md) · [Withdrawal latency](withdrawal.md) · [Compositional governability](composition.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md) · [Test G2.2](../instruments/G2.md)

@@ -19,3 +19,6 @@ Record the exit rights available before the first delegation. Distinguish restri
 Compare matched deployments of different ages, controlling for scale. Measure switching time and independent performance. Stable exit costs and preserved expertise weaken the ratchet hypothesis.
 
 [Dependence and subordination](dependence.md) · [Recovery margin](recovery.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)

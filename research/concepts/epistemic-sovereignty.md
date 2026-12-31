@@ -25,3 +25,6 @@ One test of epistemic sovereignty is the ability to set a local acceptance crite
 Rehearse loss of the primary supplier. Ask an authorized successor to recover the relevant version, explain its limits, test an alternative assumption and publish a correction through a permitted route. Record elapsed time, cost, unavailable evidence and which steps still require the supplier. Compare with the actual decision deadline.
 
 [Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Assurance Portability](assurance-portability.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G8.3](../instruments/G8.md)

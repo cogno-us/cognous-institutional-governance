@@ -13,3 +13,6 @@ Weak recall alongside accurate and timely reconstruction can still support effec
 **Research basis** — [OpenAI, *Staying in the Loop*](https://openai.com/index/human-oversight-of-ai-research/), 18 December 2026.
 
 [Disclosure fidelity](disclosure-fidelity.md) · [Effective handoff](effective-handoff.md) · [Cognitive accessibility](accessibility.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)

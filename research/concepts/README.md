@@ -1,8 +1,31 @@
 # Alvorada concept index
 
-These 260 concepts address one question. As institutions delegate work, can affected people still discover mistakes, challenge decisions and obtain an effective remedy?
+Who can still discover an error, challenge a decision and obtain a remedy in time as institutions delegate more work to AI?
 
-Start with a decision and a deadline. Identify the governing principle, propose a mechanism, look for its observable failure, choose an intervention and specify a test that could change the decision. Each entry appears once under its primary use. The categories organize inquiry and do not imply that a hypothesis has been validated.
+## Four ways to read the framework
+
+| Reading level | Concepts | Where to begin |
+|---|---:|---|
+| [Public introduction](../hierarchy/introduction.md) | 7 | Follow one decision through seven concepts selected from the core. |
+| [Core framework](../hierarchy/README.md) | 25 | Follow the five questions below through the foundational concepts. |
+| [Applied framework](../hierarchy/README.md#f01) | 50 | Use the supporting concepts under each foundation to investigate a mechanism or design a check. |
+| [Research corpus](../hierarchy/concepts.csv) | 185 | Filter by Peripheral for specialist applications and research questions, also grouped under each foundation. |
+
+The [register](../hierarchy/concepts.csv) contains 260 distinct concepts. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
+
+## Core framework
+
+| Governance question | Foundations in reading order |
+|---|---|
+| [Who holds power?](../hierarchy/README.md#f01) | [Relational governability](relational.md) · [Human agency](agency.md) · [Authority and custody](authority.md) · [Authority substitution](substitution.md) · [Rights and remedies](rights.md) |
+| [What justifies delegation?](../hierarchy/README.md#f06) | [Alignment and governability](alignment-and-governability.md) · [Levels of correctness](correctness.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Epistemic independence](independence.md) · [Conditions for meaningful control](control.md) |
+| [Can correction reach the outcome?](../hierarchy/README.md#f11) | [Compositional governability](composition.md) · [Loop Intelligence](loops.md) · [Intervention margin](timing.md) · [Reversibility](reversibility.md) · [Structural correction](structural-correction.md) |
+| [Will control survive growth?](../hierarchy/README.md#f16) | [Governability Paradox](paradox.md) · [Governability ceiling](governability-ceiling.md) · [Governability Gradient](gradient.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Regeneration of competence](regeneration.md) |
+| [Should delegation continue?](../hierarchy/README.md#f21) | [Dependence and subordination](dependence.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Governance by construction](placement.md) · [Performance and renewal](instruments.md) · [Optimal governance](optimal.md) |
+
+## Browse by use
+
+Each concept appears once in the subject guide below. Its original Foundations section groups principles by topic. Use the [numbered hierarchy](../hierarchy/README.md) for the 25 core selections.
 
 [1. Foundations](#foundations) · [2. Mechanisms](#mechanisms) · [3. Failure modes](#failure-modes) · [4. Institutional design](#institutional-design) · [5. Measurement and tests](#measurement-and-tests)
 

@@ -19,3 +19,6 @@ When a team proposes an objective during execution, distinguish permission to in
 Name which rung changed and who can reclaim it. Check whether the person refusing a recommendation can generate a viable alternative without the same system.
 
 [Agenda-setting power](agenda.md) · [Authority substitution](substitution.md) · [Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)

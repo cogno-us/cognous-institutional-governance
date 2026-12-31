@@ -13,3 +13,6 @@ Distinguish a path that *can* bypass review from an observed bypass. Neither alo
 **Research basis** — Proposed operational measure inspired by [Pistillo et al., *Handoff at Frontier AI Companies*](https://arxiv.org/abs/2611.30711v1), footnote 35.
 
 [Aggregation blindness](aggregation-blindness.md) · [Epistemic independence](independence.md) · [Intervention margin](timing.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)

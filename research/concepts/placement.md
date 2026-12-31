@@ -11,3 +11,6 @@ Separate the suggested time from the permitted execution window. Compare a sched
 Compare instructions, review and enforceable limits on the same workload. Include valid exceptions and a stale rule. Measure both prevented violations and harms from erroneous blocking.
 
 [Authority and custody](authority.md) · [Compositional governability](composition.md) · [Governability by Architectural Selection](governability-by-architectural-selection.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f23) · Foundation 23 · Should delegation continue? · [Test G6.1](../instruments/G6.md)

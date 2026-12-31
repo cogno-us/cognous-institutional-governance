@@ -11,3 +11,6 @@ A regional evaluation body can pool expertise for small jurisdictions. Check who
 Give matched advocates ordinary records, the institution’s automated explanation or an independent reconstruction tool. Include valid decisions and known errors. Measure time, cost, false objections, defects discovered and remedies secured before the deadline. If discovery improves but remedies do not, investigate who has power to reopen the decision.
 
 [Asymmetric governability](asymmetric-governability.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Rights and remedies](rights.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)

@@ -7,3 +7,6 @@ Proposal, evaluation and retention provide a functional analogy across individua
 Identify what generates alternatives, what rejects errors and where lessons persist. Look for systems that learn despite lacking one of these functions as defined.
 
 [Collective intelligence](collective.md) · [Improving inquiry](inquiry.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md)

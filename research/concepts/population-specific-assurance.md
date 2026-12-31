@@ -15,3 +15,6 @@ Specify the affected groups and consequences before testing. Recruit competent l
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §3.6](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
 [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Assurance Portability](assurance-portability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)

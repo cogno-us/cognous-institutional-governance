@@ -9,3 +9,6 @@ Dependence is a property of the checks. A shared wrong outcome is a separate obs
 Collect first judgments before discussion. Trace each material claim to its earliest available observation. Vary one shared premise in a controlled replay and measure joint misses against separately sourced reviews. Repeat with a correct premise to measure the benefit of sharing.
 
 [Correlated judgment failure](correlation.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.3](../instruments/G3.md)

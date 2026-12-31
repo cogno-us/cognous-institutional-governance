@@ -13,3 +13,6 @@ Separate current outcomes, future ability to govern and the decision to renew a 
 Pair throughput with unflagged errors, independent reconstruction, withdrawal latency and restoration under load. A renewal decision should identify what changed and when the authority expires.
 
 [Governability Gradient](gradient.md) · [Stress testing](stress.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f24) · Foundation 24 · Should delegation continue?

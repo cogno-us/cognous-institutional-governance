@@ -9,3 +9,6 @@ Compare reachable outcomes with each permission alone and together. Include dele
 [Related practice — Financial Stability Board, October 2026, PDF page 37](https://www.fsb.org/uploads/P151026-1.pdf#page=37)
 
 [Least Cognitive Privilege](privilege.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

@@ -20,3 +20,6 @@ Identify who bears training and verification costs and who captures the benefit.
 Separate cumulative depletion from a brief collision at peak demand. A review desk may have enough hours per week yet be unavailable throughout the window in which a settlement can be stopped.
 
 [Collective resource exhaustion](collective-resource-exhaustion.md) · [Regeneration of competence](regeneration.md) · [Distribution of corrective capacity](distribution.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

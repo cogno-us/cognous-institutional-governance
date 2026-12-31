@@ -21,3 +21,6 @@ Separate entrants who never acquired foundational skills from experienced staff 
 Compare novice and experienced cohorts under unaided, unrestricted and guided conditions. Test delayed transfer to unfamiliar cases, separating failure to acquire a skill from erosion of an existing one.
 
 [Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md) · [Test G7.1](../instruments/G7.md)

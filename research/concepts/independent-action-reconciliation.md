@@ -9,3 +9,6 @@ Sample both from the activity log and from external outcomes. Match attempts, au
 [Related practice — Financial Stability Board, October 2026, PDF page 59](https://www.fsb.org/uploads/P151026-1.pdf#page=59)
 
 [Oversight evidence integrity](oversight-evidence-integrity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)

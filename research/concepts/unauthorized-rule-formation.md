@@ -9,3 +9,6 @@ A reviewer may defer one flagged item. A later instruction to defer every simila
 Reconstruct the first instance in which someone treated the practice as compulsory. Check the applicable grant and approved exceptions at that time. Classify a missing record as unresolved until the search can distinguish lost documentation from absent authority.
 
 [Instruction–authority conflation](instruction-authority-conflation.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md)

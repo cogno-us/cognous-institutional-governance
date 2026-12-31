@@ -8,7 +8,30 @@
 
 Delegation can improve current output while changing who can discover, contest and repair future errors. The direction is an empirical question. A useful design preserves indispensable rights and selects among feasible arrangements using current service, future independent capacity and the distribution of both. The strongest challenge would be sustained improvement on all three under pressure and turnover at lower total cost.
 
-## Proposed order of the argument
+## Four reading levels for the next edition
+
+Use the [concept hierarchy](../hierarchy/README.md) to decide where an idea belongs. Keep the [eight propositions](README.md) as the grounds for the argument and the [twelve hypotheses](hypotheses.md) as claims open to challenge. The 25 foundations organize exposition. They do not create 25 new premises.
+
+| Reading level | Editorial use |
+|---|---|
+| [Public introduction](../hierarchy/introduction.md) · 7 | Open with a disputed forecast. Follow the Paradox, Gradient, Loop Intelligence, authority substitution, endogenous governance capacity, ceiling and optimal governance through one decision. Label the illustration and distinguish it from documented cases. These seven recur in the core. |
+| [Core framework](../hierarchy/README.md#f01) · 25 | Build five parts around the questions below. Introduce each foundation when the reader needs it to decide what to do. Return to the same decision at the end of each part. |
+| [Applied framework](../hierarchy/README.md#f06) · 50 | Place supporting distinctions in worked examples, short diagnostics and practitioner notes. Include a test when its result could change the decision. Draw selectively from the [nine instruments](../instruments/README.md), which draw on all tiers. |
+| [Research corpus](../hierarchy/concepts.csv) · 185 | Keep specialized extensions, competing mechanisms and further applications in the companion register. Bring one into the main text when it changes a conclusion or exposes a boundary. Cite evidence where a claim is made regardless of reading level. |
+
+### Five questions for the main text
+
+1. **Who holds power?** [01–05](../hierarchy/README.md#f01) Follow the formal grant, decisive premise, record and remedy separately. Show when a prediction acquires practical authority. Ask what a person with credible contrary evidence can still change.
+2. **What justifies delegation?** [06–10](../hierarchy/README.md#f06) Separate accurate execution from a valid mandate. Specify what evidence must remain visible and which source of error an independent reviewer can detect. Name the permission that lapses if a prerequisite fails.
+3. **Can correction reach the outcome?** [11–15](../hierarchy/README.md#f11) Trace the same cohort through interacting decisions, detection, intervention and restoration. Show a reversal that comes too late, then ask whether changing the rule prevents recurrence.
+4. **Will control survive growth?** [16–20](../hierarchy/README.md#f16) Distinguish the present workload ceiling from the direction of the Gradient. Test separately whether deployment erodes or develops the next cohort’s ability to investigate. Give a successful counterexample enough space to narrow the claim.
+5. **Should delegation continue?** [21–25](../hierarchy/README.md#f21) Compare withdrawal, narrower scope and continued use. Establish mandatory protections first. Price supplier exit and retained competence. Identify who can renew the mandate, what evidence would change that choice and when review is due.
+
+Use the evidence table below across these five parts. For example, use T01–T03 to examine the Paradox in part four and return to T03 when evaluating the independence of the decision maker in part two. Keep the [classification register](../hierarchy/concepts.csv) as the single directory. A concept’s prominence says nothing about its originality or the strength of its evidence.
+
+<a id="proposed-order-of-the-argument"></a>
+
+## Evidence and revision decisions
 
 | Part | Retain as a premise | Expose to evidence | Revision if the prediction fails |
 |---|---|---|---|

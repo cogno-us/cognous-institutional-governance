@@ -9,3 +9,6 @@ Run an exercise in both directions after hours. Separate failures of interpretat
 [Incident notification context — SIPRI](https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai)
 
 [Governance transmission mechanism](governance-transmission-mechanism.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)

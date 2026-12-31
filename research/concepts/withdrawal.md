@@ -11,3 +11,6 @@ Track the time until the last observed operative use and the share of known copi
 Two withdrawals can have the same last observed use and very different coverage. Report the fraction of affected pathways tested, unresolved copies and any later reappearance alongside elapsed time.
 
 [Revocation propagation](revocation-propagation.md) · [Evidence custody](custody.md) · [Authority and custody](authority.md) · [Termination Propagation](termination-propagation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md)

@@ -9,3 +9,6 @@ Hold benefit size and rights fixed. Vary budget per household screened. Count co
 [Evidence on targeting costs — Mobarak et al., Figure 6](https://www.nber.org/papers/w33919)
 
 [Distribution of corrective capacity](distribution.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)

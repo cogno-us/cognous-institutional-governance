@@ -13,3 +13,6 @@ Ask which decisions the benchmark still supports. A test that can no longer rank
 Choose a fixed set of consequential decisions. At each release, count how many still have a representative test that distinguishes plausible alternatives and an independent way to verify the outcome. Record when each test ceased to discriminate and when a validated replacement became available. If replacements arrive before decisions are due and preserve coverage, a saturated suite alone gives little reason to infer exhaustion.
 
 [Verification bottleneck](verification.md) · [Governability Gradient](gradient.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Assurance expiration](assurance-expiration.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

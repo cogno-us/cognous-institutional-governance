@@ -15,3 +15,6 @@ During a formal pause, measure related work moving to other models or partners. 
 Identify projects before the restriction. Follow the same deliverables across all routes and distinguish work stopped, deferred, transferred and unchanged. Compare completion times and quality with similar unaffected projects. Count a transferred project once. A rise in activity elsewhere matters only if the restriction caused it.
 
 [Second-order paradox](displacement.md) · [Compositional governability](composition.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Infrastructure-Mediated Authority](infrastructure-mediated-authority.md) · [Control Retention Horizon](control-retention-horizon.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)

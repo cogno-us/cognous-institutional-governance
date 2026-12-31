@@ -9,3 +9,6 @@ Compare justified interventions and missed errors under ordinary targets and pro
 [Related practice — Financial Stability Board, October 2026, PDF page 54](https://www.fsb.org/uploads/P151026-1.pdf#page=54)
 
 [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)
