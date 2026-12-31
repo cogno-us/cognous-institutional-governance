@@ -37,6 +37,18 @@ require(sum(r['tier']=='Supporting' for r in rows)<=50, 'Review applied framewor
 def link(r, prefix='../concepts/'):
     return f"[{r['title']}]({prefix}{r['concept_key']}.md)"
 
+children = read(here/'subordinate.csv')
+public_keys = {r['concept_key'] for r in public}
+require(len({r['anchor'] for r in children}) == len(children), 'Duplicate subordinate anchor')
+for child in children:
+    key = child['parent_key']
+    require(key in public_keys and child['definition'].strip(), key)
+    body = (concepts/(key+'.md')).read_text(encoding='utf-8')
+    require('## '+child['title']+'\n' in body and child['anchor']==child['title'].lower().replace(' ','-'), key)
+
+def subordinate(child, prefix='../concepts/'):
+    return f"[{child['title']}]({prefix}{child['parent_key']}.md#{child['anchor']})"
+
 out = {}
 for r in rows:
     k, tier = r['concept_key'], r['tier']
@@ -65,13 +77,20 @@ for n,f in sorted(core.items()):
         guide.append('## '+f['question'])
     require(f['discussion'] and f['practical_check'], f['title'])
     guide.extend([f'<a id="f{n:02}"></a>',f'### {n:02} · '+link(f),f['discussion'],'**Practical check.** '+f['practical_check']])
+    for child in children:
+        if child['parent_key']==f['concept_key']:
+            guide.append('**Subordinate concept** · '+subordinate(child)+' — '+child['definition'])
     for tier in ('Supporting','Peripheral'):
         items = [link(r) for r in rows if r['tier']==tier and int(r['foundation_number'])==n]
         guide.append('**'+levels[tier]+'** · '+' · '.join(items))
 guide.extend(['## Maintaining the hierarchy',
+              'The [subordinate register](subordinate.csv) links a term to a section of its parent entry. These terms share their parent’s key and do not increase tier totals. Preserve existing file keys when a title changes.',
               'Edit [concepts.csv](concepts.csv) using the existing concept key. A public order selects a core entry for the introduction. For a new concept, add its page and its link under Browse by use in the concept index. Run `python3 research/hierarchy/build.py` from the repository root and repeat with `--check`. Review the introduction and manuscript notes whenever you change the selection. Instrument links come from the [test mapping](../instruments/mapping.csv).'])
 out[here/'README.md']='\n\n'.join(guide)+'\n'
 intro = (here/'introduction.md').read_text(encoding='utf-8')
+for r in public:
+    require(f"[{int(r['public_order']):02} · {r['title']}](../concepts/{r['concept_key']}.md)" in intro, r['title'])
+    require(out[concepts/(r['concept_key']+'.md')].startswith('# '+r['title']+'\n\n'+r['discussion']+'\n'),r['title'])
 require(re.findall(r'\]\(\.\./concepts/([\w-]+)\.md\)', intro.split("[Continue to")[0])==[r['concept_key'] for r in public], 'Update introduction order')
 counts = [sum(r['tier']==t for r in rows) for t in levels]
 groups = [f"| [{core[n]['question']}](../hierarchy/README.md#f{n:02}) | "+' · '.join(link(core[i],'') for i in range(n,n+5))+' |' for n in range(1,26,5)]
@@ -83,7 +102,7 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 
 | Reading level | Concepts | Where to begin |
 |---|---:|---|
-| [Public introduction](../hierarchy/introduction.md) | 7 | Follow one decision through seven concepts selected from the core. |
+| [Public introduction](../hierarchy/introduction.md) | 7 | Read the seven central questions about AI and institutional control. |
 | [Core framework](../hierarchy/README.md) | {counts[0]} | Follow the five questions below through the foundational concepts. |
 | [Applied framework](../hierarchy/README.md#f01) | {counts[1]} | Use the supporting concepts under each foundation to investigate a mechanism or design a check. |
 | [Research corpus](../hierarchy/concepts.csv) | {counts[2]} | Filter by Peripheral for specialist applications and research questions, also grouped under each foundation. |
@@ -95,6 +114,12 @@ The [register](../hierarchy/concepts.csv) contains {len(rows)} distinct concepts
 | Governance question | Foundations in reading order |
 |---|---|
 {chr(10).join(groups)}
+
+## Subordinate concepts
+
+{chr(10).join('- '+link(next(r for r in public if r['concept_key']==c['parent_key']),'')+' → '+subordinate(c,'') for c in children)}
+
+These distinctions are developed within their parent entries. The [register](../hierarchy/subordinate.csv) records each relationship.
 
 ## Browse by use
 

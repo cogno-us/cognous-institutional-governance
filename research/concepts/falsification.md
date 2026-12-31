@@ -6,7 +6,7 @@ Frameworks organize inquiry. A mechanism needs a prediction that can fail. A mea
 
 Compare against established explanations and ordinary practice under equal resources. Use withheld cases, independent scoring and prior criteria for simplifying the framework. Keep adverse findings and failed replications visible.
 
-[Economics of correction](incentives.md) · [Optimal governance](optimal.md) · [Concept index](README.md)
+[Economics of correction](incentives.md) · [Optimal Governance](optimal.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Research corpus](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)

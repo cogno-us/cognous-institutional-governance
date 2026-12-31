@@ -12,7 +12,7 @@ Reliable challenge and correction under realistic pressure would weigh against e
 
 **Research basis** — This interpretation extends the distinction between formal approval and human judgment in [Pistillo et al., *Handoff at Frontier AI Companies*](https://arxiv.org/abs/2611.30711v1), §2.2.2.
 
-[Handoff](handoff.md) · [Authority substitution](substitution.md) · [Authority recoverability](authority-recoverability.md) · [Concept index](README.md)
+[Handoff](handoff.md) · [Authority Drift](substitution.md) · [Authority recoverability](authority-recoverability.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Research corpus](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md)

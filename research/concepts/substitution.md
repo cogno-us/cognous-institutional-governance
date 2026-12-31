@@ -1,6 +1,18 @@
-# Authority substitution
+# Authority Drift
 
-The signer may retain formal authority after someone else settles the decisive premise or rule. Sound advice can exert strong influence without displacing independent judgment.
+Authority Drift is a gradual shift in who effectively determines a decision while formal authority remains unchanged. It can begin with the selection of evidence, the framing of alternatives or a change in who must justify disagreement.
+
+A shift in the burden of justification can precede any loss of control. Distinguish the process of drift from evidence that authority has already moved.
+
+## Authority Substitution
+
+Authority substitution occurs when an AI-generated prediction, assessment or recommendation effectively becomes the decision, even though formal decision-making authority remains elsewhere.
+
+An authorized policy may deliberately make a prediction binding. Assess the mandate and exceptions directly. Substitution concerns a gap between the discretion formally granted and the choice that actually takes effect.
+
+## Evidence of effective authority
+
+Sound advice can exert strong influence without displacing independent judgment.
 
 | Level | Requirement | Evidence that would show it |
 | --- | --- | --- |

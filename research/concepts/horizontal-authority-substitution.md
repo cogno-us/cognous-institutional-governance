@@ -13,4 +13,4 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Instruction–authority conflation](instruction-authority-conflation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md) · [Test G1.2](../instruments/G1.md)
+[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority Drift](substitution.md) · [Test G1.2](../instruments/G1.md)

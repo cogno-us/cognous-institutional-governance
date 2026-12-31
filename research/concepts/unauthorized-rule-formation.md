@@ -11,4 +11,4 @@ Reconstruct the first instance in which someone treated the practice as compulso
 [Instruction–authority conflation](instruction-authority-conflation.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md)
+[Applied framework](../hierarchy/README.md#f04) · Foundation 04 · [Authority Drift](substitution.md)

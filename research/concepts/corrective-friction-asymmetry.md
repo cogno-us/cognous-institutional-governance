@@ -13,4 +13,4 @@ Related evidence for this proposed governance test — [*International AI Safety
 [Functions of friction and functional displacement](friction.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)
+[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Delegation Slope](endogenous-governance-capacity.md)

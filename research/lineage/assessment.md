@@ -2,6 +2,8 @@
 
 30 December 2026 · Revision 8 · [All 256 assessments](provenance.csv) · [Concept index](concepts.csv) · [Prior and parallel literature](../bibliography/prior-literature.md)
 
+**Reading historical names.** The assessments below retain the names in use at the time of review. The current framework uses [Institutional Self-Correction](../concepts/loops.md) for the entry formerly called Loop Intelligence. Its four-part diagnostic retains the original assessment. [Authority Drift](../concepts/substitution.md) now distinguishes the process from the previously assessed condition of [Authority Substitution](../concepts/substitution.md#authority-substitution). [Delegation Slope](../concepts/endogenous-governance-capacity.md) develops the earlier Endogenous governance capacity entry. The S5 assessment concerns the specific transfer-to-successors hypothesis. These editorial changes make no new claim of originality.
+
 Alvorada developed 37 formulations within the project. Comparison with 48 works identified close precedents for 13 and specific adaptations for 16. Eight appear distinctive in how they combine ideas or define a test. The review establishes no claim of first invention.
 
 The other 219 entries retain their development classifications. A separate assessment below examines what the 136 syntheses contribute. The totals below count entries, including related aspects of the same framework.

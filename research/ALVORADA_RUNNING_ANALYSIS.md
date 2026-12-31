@@ -51,7 +51,13 @@ When every transition preserves the same global constraint under the actual conc
 
 ## How the framework fits together
 
+Start with the [seven concepts](hierarchy/introduction.md). A change in the cost of oversight, a shift in decision authority and a loss of corrective capacity are different findings. Each needs its own evidence.
+
 ### Three forms of the Governability Paradox
+
+The [Governability Paradox](concepts/paradox.md) begins with the economics of adoption. Greater capability, autonomy and interdependence let one error reach more people. As more work depends on the same systems, the cost of honoring a warning rises too. The same expansion can therefore make oversight more necessary and give managers stronger reasons to shorten or waive it.
+
+Track which reviews disappear as the cost of delay grows. Compare the time saved with intercepted errors, missed remedies and lost opportunities for staff to learn. A replacement that preserves those functions weakens the claim that streamlining caused erosion. Examine three mechanisms separately.
 
 1. **Preservation.** Successful prevention can make a safeguard look dispensable because its operating cost is visible while the losses it prevents remain hidden.
 2. **Displacement.** An additional control can divert reviewers from more consequential work. Establish what it prevented and what went unattended before judging the net effect.
@@ -59,7 +65,7 @@ When every transition preserves the same global constraint under the actual conc
 
 ### Authority and agency
 
-**Authority substitution** is the hypothesis that a formal decision-maker can retain the signature while another actor supplies the decisive facts or rules. Map the recognized holder and practical influence separately for epistemic authority (accepted evidence), normative authority (rules and objectives) and executive authority (action and remedy). Track custody across all three. Who can preserve, amend, exclude or reconstruct the record? Control of the record affects all three forms of authority.
+[Authority Drift](concepts/substitution.md) describes a change over time in who effectively determines an outcome. Compare who selects the evidence, sets defaults and has to justify disagreement before and after delegation. [Authority Substitution](concepts/substitution.md#authority-substitution) is the condition in which advisory output effectively settles the choice. An observed substitution can establish the present arrangement without dating its emergence. A formally adopted rule calls for direct scrutiny of the mandate. Map the recognized holder and practical influence separately for epistemic authority (accepted evidence), normative authority (rules and objectives) and executive authority (action and remedy). Track custody across all three. Who can preserve, amend, exclude or reconstruct the record? Control of the record affects all three forms of authority.
 
 Distinguish concentration from fragmentation. One actor can control the standard, evidence and release. Alternatively, one institution sees a warning while another has power to respond. An accountable handoff requires a lawful basis, a recipient, a deadline and evidence of receipt where appropriate. Receipt alone cannot establish risk reduction.
 
@@ -67,9 +73,13 @@ Distinguish concentration from fragmentation. One actor can control the standard
 
 Agency has practical and intrinsic value. A person can reasonably prefer meaningful choice even when delegation improves measured output. Examine authority, competence, information, opportunity, effective remedy and succession. Preserve the ability to delegate voluntarily. Assess legitimacy through representation, reason-giving, distribution of burdens and effective contest, alongside public acceptance. Public sentiment alone cannot establish a legitimacy trend.
 
-### Loop Intelligence and closure
+<a id="loop-intelligence-and-closure"></a>
 
-Loop Intelligence examines how quickly a warning travels, how faithfully its meaning survives, whether someone can check it independently and whether a finding can change the outcome. These properties are called speed, fidelity, independence and bindingness. Apply each question to evidence, rules and action. The resulting twelve questions are a diagnostic menu. Use only those capable of changing the decision.
+### Institutional Self-Correction and closure
+
+[Institutional Self-Correction](concepts/loops.md) covers the ability to correct consequences and revise the conditions that produced them. The [correction cycle](concepts/loops.md#correction-cycle) distinguishes detection, investigation, judgment, intervention, verification and learning. Follow the same warning through these activities, including challenges initiated by outsiders. Verify what reached the affected person. Separately establish what the institution changed or decided to retain and whether the same cause recurs.
+
+The four quality checks examine how quickly a warning travels, how faithfully its meaning survives, whether someone can check it independently and whether a finding can change the outcome. These properties are called speed, fidelity, independence and bindingness. Apply each question to evidence, rules and action. The resulting twelve questions are a diagnostic menu. Use only those capable of changing the decision.
 
 | Authority | Speed | Fidelity | Independence | Bindingness |
 |---|---|---|---|---|
@@ -81,11 +91,21 @@ Keep **adequacy** (fit to the original risk), **proportionality** (benefit again
 
 ### Change over time and optimal governance
 
-For comparable, positive exposure D and effective corrective capacity C, coverage is C/D. The Governability Gradient is the change in log coverage between dates. A positive gradient can coexist with inadequate coverage. If an input is zero, unknown or incommensurable, report the underlying values or a qualitative finding. Do not infer a trend from one incident.
+Three questions require different comparisons.
+
+| Concept | Comparison | What remains open |
+|---|---|---|
+| [Governability Gradient](concepts/gradient.md) | Compare capacity relative to governance demand over matched periods. | A positive trend does not establish present adequacy. |
+| [Delegation Slope](concepts/endogenous-governance-capacity.md) | Compare how different delegation practices change independent ability on unfamiliar work and after handover. | Observed changes may reflect hiring, selection or workload. |
+| [Governability Ceiling](concepts/governability-ceiling.md) | Find the highest sustained workload that preserves required protections and the first tested load that fails. | A tested limit applies only to that mix of tasks, resources and deadlines. |
+
+A team can learn to investigate exceptions while demand grows even faster. A positive slope can therefore coexist with a negative gradient. Conversely, hiring can improve coverage while masking deteriorating skills. Trace [institutional learning and decay](concepts/endogenous-governance-capacity.md#institutional-learning-and-decay) through practice, feedback and succession.
+
+For comparable, positive governance demand D and effective corrective capacity C, the capacity-to-demand ratio is C/D. The Governability Gradient is the change in the log of that ratio between dates. A positive gradient can coexist with inadequate coverage. If an input is zero, unknown or incommensurable, report the underlying values or a qualitative finding. Do not infer a trend from one incident.
 
 Separate internal and external correction, and disaggregate by authority where feasible. **Governability divergence** describes improvement for one actor alongside deterioration for another. Demonstrating that the governance design caused divergence requires a comparison. Never add overlapping losses across the views.
 
-Treat authority allocation as a design variable. Establish nonnegotiable rights and feasibility first. Compare keeping, adding, moving and retiring controls against competent ordinary practice under normal load, shocks and turnover. Track benefits, residual harm, delay, displaced work, distribution, human competence, reversibility and future options. Avoid charging the same loss twice. Prefer controls that remain workable under several plausible assumptions. Record whose judgment sets the tradeoffs, who dissents and what would reverse the choice.
+[Optimal Governance](concepts/optimal.md) treats authority allocation as a design variable. Establish nonnegotiable rights and feasibility first. Compare keeping, adding, moving and retiring controls against competent ordinary practice under normal load, shocks and turnover. Track benefits, residual harm, delay, displaced work, distribution, human competence, reversibility and future options. Avoid charging the same loss twice. Prefer controls that remain workable under several plausible assumptions. Record whose judgment sets the tradeoffs, who dissents and what would reverse the choice.
 
 ## When agents omit material deviations
 
@@ -557,7 +577,7 @@ The [Independent International Scientific Panel on AI, *Preliminary Report*](htt
 
 ### The institution changes too
 
-The panel treats capacity as an outcome of deployment as well as an input. [Endogenous governance capacity](concepts/endogenous-governance-capacity.md) can rise through guided practice or fall when users lose opportunities to diagnose exceptions. The same technology can contribute to both effects.
+The panel treats capacity as an outcome of deployment as well as an input. The [Delegation Slope](concepts/endogenous-governance-capacity.md) asks whether guided practice strengthens independent diagnosis or routine acceptance displaces it. The same technology can contribute to both effects.
 
 [Case 32](ALVORADA_AUTHORITY_CASES.md#c32--ai-tutoring-and-independent-mathematics-performance) provides a controlled comparison. In [Bastani et al.](https://doi.org/10.1073/pnas.2422633122), assisted practice improved under both designs. The unrestricted chat group then scored 17% below controls on an immediate unaided exam. Guided tutoring largely mitigated that loss. It would be premature to infer durable superiority or permanent decline. A professional [assistance withdrawal test](concepts/assistance-withdrawal-test.md) would add delayed transfer to unfamiliar cases and measure independent detection of errors introduced by a plausible recommendation.
 
@@ -744,7 +764,7 @@ Separate weak judgment at entry, deterioration after delegation and an inability
 
 ## When a prediction becomes a de facto decision
 
-A forecast estimates what is likely. Someone must still decide which consequences should follow. [Authority substitution](concepts/substitution.md#prediction-as-a-de-facto-decision) can occur in the design of the review process. If accepting a projected end date is automatic and challenging it takes longer than the remaining coverage period, the schedule can settle the decision before a reviewer does.
+A forecast estimates what is likely. Someone must still decide which consequences should follow. [Authority Substitution](concepts/substitution.md#prediction-as-a-de-facto-decision) can occur in the design of the review process. If accepting a projected end date is automatic and challenging it takes longer than the remaining coverage period, the schedule can settle the decision before a reviewer does.
 
 [Dhruv Khullar’s account](https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction) illustrates two different evidentiary limits. In [C43, NarxCare](ALVORADA_AUTHORITY_CASES.md#c43), the practice’s letter identifies the report. It leaves open whether a correction could have changed the decision. In [C10, UnitedHealthcare](ALVORADA_AUTHORITY_CASES.md#c10), whether the forecast determined coverage is itself disputed. Reconstruct exposure, reliance and effective control separately. A high agreement rate can also arise when independent reviewers and the model see the same persuasive facts.
 
@@ -814,7 +834,7 @@ The [Optimal Governance revision notes](propositions/optimal-governance.md) pres
 
 These are proposed comparisons. No scores, causal effects or independent replication are claimed here.
 
-- **Authority substitution.** Compare standard approval, loop assessment and authority mapping under equal time budgets. Include correct recommendations, false evidence, inapplicable rules and unauthorized actions. If mapping adds delay without improving decisions, simplify it.
+- **Authority Drift and substitution.** Compare standard approval, assessment of the correction cycle and authority mapping under equal time budgets. Include correct recommendations, false evidence, inapplicable rules and unauthorized actions. If mapping adds delay without improving decisions, simplify it.
 - **Least Cognitive Privilege.** Distinguish knowledge, behavior, adoption of goals and permission to act. Compare broadly capable and specialized agents under identical external limits. Measure useful transfer and creativity as well as drift. Whether these behaviors share a training cause remains uncertain.
 - **Verification bottleneck and migration.** Compare work arriving with the capacity to check and authorize it under fixed standards. As implementation checks improve, track absolute errors and severity by layer. A rising share of specification errors alone could reflect fewer implementation errors. Elapsed time between a prototype and deployment includes work beyond manual review.
 - **Cognitive accessibility.** Compare raw proofs with compact statements of the guarantee, assumptions and independent replay. Can a successor recognize an expired guarantee? Proof reuse can reduce effort while concentrating shared assumptions. Test the ability to trace and reassess downstream dependencies.

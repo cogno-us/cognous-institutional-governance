@@ -8,7 +8,7 @@ Compare waiting times, unfinished cases and work hours at every stage before and
 
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
-[Governability ceiling](governability-ceiling.md) · [Concept index](README.md)
+[Governability Ceiling](governability-ceiling.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability Ceiling](governability-ceiling.md)

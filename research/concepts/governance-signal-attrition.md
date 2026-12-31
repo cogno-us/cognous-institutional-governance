@@ -8,7 +8,7 @@ In [METR’s assessment of Anthropic](https://metr.org/blog/2026-12-22-anthropic
 
 Start with independently identified events that require review. Trace each event through detection, selection, presentation and action. Report how many survived each transition and how many reached an authorized reviewer before the deadline. Separate missed detections, legitimate closures and unresolved losses. Count repeated warnings about one event only once.
 
-[Asymmetric evidence propagation](routing.md) · [Governance compression loss](governance-compression-loss.md) · [Loop Intelligence](loops.md) · [Concept index](README.md)
+[Asymmetric evidence propagation](routing.md) · [Governance compression loss](governance-compression-loss.md) · [Institutional Self-Correction](loops.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md)
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Institutional Self-Correction](loops.md)

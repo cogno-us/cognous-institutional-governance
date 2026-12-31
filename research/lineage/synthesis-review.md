@@ -90,7 +90,11 @@ Olsen and colleagues model how many robots one person can supervise. Lindner and
 
 [AS-0348 · Lindner et al. · Practical challenges of control monitoring in frontier AI deployments (2025)](https://arxiv.org/abs/2512.22154) · [AS-0349 · Olsen, Wood and Turner · Metrics for Human Driving of Multiple Robots](https://scholarsarchive.byu.edu/facpub/1286/) · [AS-0365 · Park et al. · The Work Behind Delegation (2026)](https://arxiv.org/abs/2609.24234)
 
-## [Endogenous governance capacity](../concepts/endogenous-governance-capacity.md)
+<a id="endogenous-governance-capacity"></a>
+
+## [Delegation Slope](../concepts/endogenous-governance-capacity.md)
+
+Reviewed under the name **Endogenous governance capacity**. The evidence below concerns [institutional learning and decay](../concepts/endogenous-governance-capacity.md#institutional-learning-and-decay), specifically whether capability transfers across personnel.
 
 **S5 → S5 · Theoretical extension**
 

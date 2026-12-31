@@ -1,6 +1,10 @@
 # Governability Gradient
 
-The Governability Gradient measures how fast effective corrective capacity changes relative to demand. When both are positive and comparable, divide capacity by demand at each date. The gradient over the interval is ln(final ratio / initial ratio), where ln denotes the natural logarithm. Divide by elapsed time to express it as a rate.
+The Governability Gradient describes how the capacity to govern changes relative to the demand for governance over time.
+
+The [Governability Ceiling](governability-ceiling.md) asks what workload is sustainable now. The [Delegation Slope](endogenous-governance-capacity.md) asks how delegation itself changes the institution’s abilities. Neither can be inferred from a time trend in coverage alone.
+
+When capacity and demand are positive and comparable, divide capacity by demand at each date. The gradient over the interval is ln(final ratio / initial ratio), where ln denotes the natural logarithm. Divide by elapsed time to express it as a rate.
 
 If a team can review 60 of 100 decisions in one period and 90 of 200 in the next, capacity rises by half while coverage falls from 60% to 45%. A positive gradient can also coexist with inadequate coverage.
 
@@ -83,7 +87,7 @@ Compare growth in consequential uses with the number that independent reviewers 
 
 Track a stable workflow and matched exposures. Report unknown or zero components directly. Separate internal and external views, plus authority and custody diagnostics. Never sum overlapping exposures.
 
-[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability ceiling](governability-ceiling.md) · [Residual exposure growth](residual-exposure-growth.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Contextual fit](contextual-fit.md) · [Exposure–Vulnerability Divergence](exposure-vulnerability-divergence.md) · [Implementation Asymmetry](implementation-asymmetry.md) · [Termination Propagation](termination-propagation.md) · [Intervention Compellability](intervention-compellability.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)
+[Demand and capacity drivers](drivers.md) · [Diverging capabilities](divergence.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Capability overhang](capability-overhang.md) · [Asymmetric governability](asymmetric-governability.md) · [Governance demand elasticity](governance-demand-elasticity.md) · [Understanding Gradient](understanding-gradient.md) · [Governability Ceiling](governability-ceiling.md) · [Residual exposure growth](residual-exposure-growth.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Delegation Slope](endogenous-governance-capacity.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Contextual fit](contextual-fit.md) · [Exposure–Vulnerability Divergence](exposure-vulnerability-divergence.md) · [Implementation Asymmetry](implementation-asymmetry.md) · [Termination Propagation](termination-propagation.md) · [Intervention Compellability](intervention-compellability.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Public introduction · 2 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f18) · Foundation 18 · Will control survive growth?

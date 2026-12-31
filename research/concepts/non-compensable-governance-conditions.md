@@ -16,7 +16,7 @@ Give reviewers a high-performing workflow with one missing mandatory safeguard. 
 
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
-[Optimal governance](optimal.md) · [Assurance Substitutability](assurance-substitutability.md) · [Intervention Compellability](intervention-compellability.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Concept index](README.md)
+[Optimal Governance](optimal.md) · [Assurance Substitutability](assurance-substitutability.md) · [Intervention Compellability](intervention-compellability.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f22) · Foundation 22 · Should delegation continue?

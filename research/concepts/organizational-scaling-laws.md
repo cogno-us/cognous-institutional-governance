@@ -10,7 +10,7 @@ Vary team size on matched workloads. Hold resources per worker constant to estim
 
 Economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
-[Collective intelligence](collective.md) · [Governability ceiling](governability-ceiling.md) · [Concept index](README.md)
+[Collective intelligence](collective.md) · [Governability Ceiling](governability-ceiling.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

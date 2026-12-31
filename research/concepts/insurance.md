@@ -11,4 +11,4 @@ Compare matched exposure, retention of safeguards, claim severity and joint loss
 [Correlated judgment failure](correlation.md) · [Economics of correction](incentives.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal governance](optimal.md)
+[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal Governance](optimal.md)

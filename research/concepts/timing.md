@@ -15,7 +15,7 @@ The intervention margin is time to the last reversible moment less time to effec
 
 Compare the complete detection, decision and action delay with the last reversible moment case by case. Include tail delays and false stops. Move a check earlier only where the benefit survives those costs.
 
-[Reversibility](reversibility.md) · [Loop Intelligence](loops.md) · [Concept index](README.md)
+[Reversibility](reversibility.md) · [Institutional Self-Correction](loops.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f13) · Foundation 13 · Can correction reach the outcome?

@@ -1,4 +1,20 @@
-# Optimal governance
+# Optimal Governance
+
+Optimal Governance is the pursuit of governing arrangements that deliver the greatest sustainable benefits while preserving essential protections, human agency and the institution's future capacity to govern.
+
+Specify whose objectives count, who can challenge them and which protections constrain every feasible design. Compare narrowing the grant, moving a check earlier, preserving useful friction or removing a redundant control. Include the burden transferred to affected people and the competence needed to change course later.
+
+| Objective | Central question |
+| --- | --- |
+| Productivity | What additional benefits does delegation make possible? |
+| Risk reduction | What mistakes and harmful consequences can be prevented? |
+| Efficiency | What resources does governance consume? |
+| Human agency | What meaningful choices do people retain? |
+| Accountability | Who remains responsible and capable of intervening? |
+| Adaptability | Can the institution respond effectively to changing circumstances? |
+| Sustainability | Can the institution maintain its governing capabilities over time? |
+
+## Comparing feasible arrangements
 
 Compare keeping, adding, moving and retiring controls. Establish rights and feasibility first. Seek a region of acceptable choices across defensible assumptions. Identify whose values determine contested tradeoffs.
 

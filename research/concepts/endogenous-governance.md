@@ -8,7 +8,7 @@ The critical transition is from proposing a practice to making it binding on oth
 
 Trace a changed requirement from the decision it affected back to the act that gave it force. Compare locally authored and centrally authored requirements on correction time, valid exceptions and successful challenges. Record which affected parties could contest each rule.
 
-[Endogenous governance capacity](endogenous-governance-capacity.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
+[Delegation Slope](endogenous-governance-capacity.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)
+[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Delegation Slope](endogenous-governance-capacity.md)

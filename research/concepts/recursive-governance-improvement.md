@@ -14,7 +14,7 @@ When one system drafts a rule and generates its tests, commission separate cases
 
 Trace two successive corrections. Give matched teams the same unfamiliar cases with and without the first improvement in a rehearsal. Hold staffing, deadlines and rights constant. Measure time to a verified remedy, wrongful interventions and detection of errors absent from the original examples. Retain an independent outcome check. Faster processing of familiar cases alone provides weak evidence of feedback.
 
-[Recursive improvement](recursion.md) · [Loop Intelligence](loops.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)
+[Recursive improvement](recursion.md) · [Institutional Self-Correction](loops.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)

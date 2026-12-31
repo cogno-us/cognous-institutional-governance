@@ -1,4 +1,27 @@
-# Loop Intelligence
+# Institutional Self-Correction
+
+Institutional Self-Correction is the capacity of an institution to identify errors and deficiencies, correct their consequences and revise the conditions that produced them.
+
+## Correction cycle
+
+Institutional self-correction involves six interconnected activities.
+
+| Activity | Purpose |
+| --- | --- |
+| Detection | Recognize that something may be wrong. |
+| Investigation | Establish what happened, why it happened and who was affected. |
+| Judgment | Determine whether intervention is warranted and what form it should take. |
+| Intervention | Implement the appropriate corrective action. |
+| Verification | Establish whether the intervention achieved its intended purpose. |
+| Learning | Revise the assumptions, rules and practices that contributed to the problem. |
+
+A failure at any stage can compromise the effectiveness of the entire cycle.
+
+An institution can become exceptionally proficient at detecting mistakes while remaining unable to correct them. It can also correct individual mistakes repeatedly without addressing their underlying causes.
+
+An affected person or independent institution may initiate or compel correction. Urgent containment can precede a complete investigation. Record what the institution learned even when a decision to retain the rule is justified.
+
+## Quality of the response
 
 Follow one warning through evidence, rules and action. Check speed, fidelity, independence and bindingness. Ask separately whether the intervention fit the risk. A binding response can still be inadequate.
 
