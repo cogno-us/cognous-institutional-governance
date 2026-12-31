@@ -1,6 +1,16 @@
-# Governability ceiling
+# Governability Ceiling
 
-For a specified activity, the governability ceiling is the largest sustained workload at which an institution can still establish the applicable rule, observe consequential actions, enforce authority limits and deliver remedies in time. It depends on the consequences, workload mix and correction deadlines.
+The Governability Ceiling is the maximum level of activity an institution can sustain while maintaining its ability to understand, supervise, direct and correct that activity within acceptable limits.
+
+The limit is conditional on complexity, autonomy, timing, interdependence, reversibility and the seriousness of the consequences. A system may continue processing above the ceiling. A backlog is a reason to investigate. Establish which obligation failed under what conditions.
+
+| Concept | Central question |
+| --- | --- |
+| Governability Ceiling | How much activity can we currently govern? |
+| Governability Gradient | Is our capacity to govern keeping pace with demand? |
+| Delegation Slope | How is delegation changing our future capacity to govern? |
+
+## Testing a workload boundary
 
 A payment office might process twice as many claims while its ability to stop erroneous transfers before settlement stays fixed. The ceiling concerns the volume it can safely undertake. The office can continue operating above it.
 

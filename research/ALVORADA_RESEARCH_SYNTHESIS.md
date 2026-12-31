@@ -21,9 +21,12 @@ Meaningful control requires legitimate authority, knowledge, practical capacity 
 
 | Tool | Question | Evidence needed |
 |---|---|---|
-| Governability Paradox | Does prevention conceal its own value, does added control displace better protection, or does concentrated control weaken independent correction? | For each proposed mechanism, trace a change in incentives or authority to a change in protection. Compare alternative causes. |
-| Governability Gradient | Is effective corrective capacity keeping pace with consequential exposure? | Compare the change in log capacity-to-exposure ratios using comparable positive quantities. Report levels too. Improving coverage can still be inadequate. |
-| Loop Intelligence | Can a warning result in timely correction? | Check how quickly a warning arrived, what information survived, who could verify it independently and whether the finding could change the outcome. Check whether the response addressed the original risk. |
+| Governability Paradox | Does the growing cost of interruption lead institutions to drop protective checks as the stakes rise? | For each proposed mechanism, trace a change in incentives or authority to a change in protection. Compare alternative causes. |
+| Governability Gradient | Is effective corrective capacity keeping pace with governance demand? | Compare the change in log capacity-to-demand ratios using comparable positive quantities. Report levels too. Improving coverage can still be inadequate. |
+| Institutional Self-Correction | Can the institution correct the consequence and learn from it? | Check how quickly a warning arrived, what information survived, who could verify it independently and whether the finding could change the outcome. Verify the remedy and investigate recurrence. |
+| Authority Drift | Who can actually decide when the recommendation is disputed? | Compare the burden of disagreement over time. Establish substitution only where advisory output settles the outcome in practice. |
+| Delegation Slope | How does delegating work change independent competence? | Compare learning, decay and transfer to successors on unfamiliar work under different review arrangements. |
+| Governability Ceiling | What sustained load preserves every required protection? | Hold deadlines and task mix explicit. Bracket the boundary with a passing and failing load. |
 | Authority mapping | Who determines accepted facts, applicable rules and authorized action? | Compare formal grants with practical influence. Identify who controls the record and who can compel a remedy. |
 | Optimal Governance | Which controls should be kept, moved, added or retired? | Protect rights first. Compare outcomes, displaced work, competence and reversibility against competent ordinary practice. |
 | Implementation | Can a workflow enforce a specified condition before an action takes effect? | Exercise the boundary, exceptions and recovery. An implementation test cannot establish the legitimacy of the rule or the benefit of the full institution. |

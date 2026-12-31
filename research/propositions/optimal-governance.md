@@ -14,10 +14,28 @@ Use the [concept hierarchy](../hierarchy/README.md) to decide where an idea belo
 
 | Reading level | Editorial use |
 |---|---|
-| [Public introduction](../hierarchy/introduction.md) · 7 | Open with a disputed forecast. Follow the Paradox, Gradient, Loop Intelligence, authority substitution, endogenous governance capacity, ceiling and optimal governance through one decision. Label the illustration and distinguish it from documented cases. These seven recur in the core. |
-| [Core framework](../hierarchy/README.md#f01) · 25 | Build five parts around the questions below. Introduce each foundation when the reader needs it to decide what to do. Return to the same decision at the end of each part. |
+| [Public introduction](../hierarchy/introduction.md) · 7 | Open with the widening scope of AI and the institutional capacity to govern it. Use the seven questions in the approved order below. Keep the introduction industry-free. All seven belong to the core. |
+| [Core framework](../hierarchy/README.md#f01) · 25 | Build five parts around the questions below. Introduce each foundation when the reader needs it to decide what to do. End each part by showing how the evidence changes a delegation decision. |
 | [Applied framework](../hierarchy/README.md#f06) · 50 | Place supporting distinctions in worked examples, short diagnostics and practitioner notes. Include a test when its result could change the decision. Draw selectively from the [nine instruments](../instruments/README.md), which draw on all tiers. |
 | [Research corpus](../hierarchy/concepts.csv) · 185 | Keep specialized extensions, competing mechanisms and further applications in the companion register. Bring one into the main text when it changes a conclusion or exposes a boundary. Cite evidence where a claim is made regardless of reading level. |
+
+### The seven concepts in publication order
+
+Use these names consistently in chapter titles, figure captions, definitions, cross-references, the glossary and the index. The numbers here give the public reading order. The linked foundation numbers identify the same ideas in the longer argument.
+
+| Concept | Revision to preserve | Evidence or limit |
+|---|---|---|
+| 01 · [Governability Paradox](../hierarchy/README.md#f16) | Lead with the common cause. More capability, autonomy and interdependence raise the stakes of failure. Wider adoption raises the cost of a pause and the incentive to remove friction. Then distinguish useful checks from waste and examine the three orders. | Compare controls removed, work saved and protections retained. Avoid inferring that every reduction in friction weakens governance. |
+| 02 · [Governability Gradient](../hierarchy/README.md#f18) | Compare the change in effective capacity relative to demand. Put the illustrative coverage calculation in the main text and the log ratio in a methods note. | Report present adequacy separately. Keep case mix, obligations and deadlines comparable. |
+| 03 · [Institutional Self-Correction](../hierarchy/README.md#f12) | Introduce the [correction cycle](../concepts/loops.md#correction-cycle) as six activities. Apply speed, fidelity, independence and bindingness across them. Include evidence supplied by outsiders. | Separate administrative closure, verified restoration and learning. A successful remedy does not establish that a recurring cause changed. |
+| 04 · [Authority Drift](../hierarchy/README.md#f04) | Show how the burden of disagreement can move over time. Use [Authority Substitution](../concepts/substitution.md#authority-substitution) for the condition in which a forecast becomes the decision. Use the three roles of forecasts table. | Document who may depart, how long it takes and what actually happens. A binding policy and a high agreement rate each require distinct interpretation. |
+| 05 · [Delegation Slope](../hierarchy/README.md#f19) | Ask how delegation itself changes the ability to understand, perform, supervise and correct work. Develop [institutional learning and decay](../concepts/endogenous-governance-capacity.md#institutional-learning-and-decay) through practice, transfer and succession. | Compare independent performance on unfamiliar work with a credible alternative design. Account for selection and turnover. |
+| 06 · [Governability Ceiling](../hierarchy/README.md#f17) | Define the largest sustainable workload under specified obligations. Show how processing can continue after the first required protection fails. | Report the range between passing and failing loads. Retest after a change in deadlines, dependencies or task mix. |
+| 07 · [Optimal Governance](../hierarchy/README.md#f25) | Protect human agency and mandatory conditions first. Compare sustainable benefits, costs and the distribution of burdens across feasible alternatives. | Give reasons for the choice, preserve routes for challenge and name the conditions for reconsideration. |
+
+**Keep the three capacity questions separate.** A team can develop stronger independent judgment through assisted practice while the volume of decisions grows faster than its capacity to investigate. The Delegation Slope can be positive while the Governability Gradient is negative. Whether the team has crossed its Governability Ceiling remains a separate question about obligations under load. Do not turn the three into a composite score.
+
+**Terminology and attribution.** Keep the [three subordinate concepts](../hierarchy/subordinate.csv) within their parent discussions. Retain earlier terminology only for historical source tracing. Preserve the original scope of the prior-art review. Distinctiveness of the four diagnostic dimensions together does not establish originality of institutional self-correction in general. Use the approved tables to show distinctions and reserve documented case evidence for the analytical chapters.
 
 ### Five questions for the main text
 

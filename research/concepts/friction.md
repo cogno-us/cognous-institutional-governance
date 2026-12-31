@@ -1,6 +1,6 @@
 # Functions of friction
 
-The same task can waste time, catch errors, generate alternatives and train a successor. Its removal may eliminate several functions at once.
+The [Governability Paradox](paradox.md) predicts pressure to remove costly steps as dependence grows. The [Delegation Slope](endogenous-governance-capacity.md) asks how removing those steps affects future competence. The same task can waste time, catch errors, generate alternatives and train a successor. Its removal may eliminate several functions at once.
 
 | Friction | Function | Action |
 | --- | --- | --- |
@@ -22,4 +22,4 @@ Remove one step while replacing its valuable functions in another group. Compare
 [Second-order paradox and displacement](displacement.md) · [Automation debts](debt.md) · [Apprenticeship paradox](apprenticeship.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal governance](optimal.md)
+[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal Governance](optimal.md)

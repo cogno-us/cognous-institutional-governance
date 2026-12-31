@@ -10,7 +10,7 @@ Test a concern implicating the normal approval chain. Verify that an independent
 
 After agreement forms, introduce decisive evidence, ambiguous evidence or irrelevant dissent in matched trials. Include initially correct and incorrect groups. Report justified revisions, wrongful reversals, time to correction and downstream changes separately. Repeat after longer deliberation to test whether commitment becomes harder to reverse.
 
-[Loop Intelligence](loops.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md) · [Concept index](README.md)
+[Institutional Self-Correction](loops.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Research corpus](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)

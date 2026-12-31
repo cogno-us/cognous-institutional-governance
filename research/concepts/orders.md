@@ -1,6 +1,6 @@
 # Three orders of the paradox
 
-The Governability Paradox describes how useful safeguards can create pressures that undermine the ability to correct mistakes. Ask who maintains protection, what else waits while it operates and who can correct the protector. These are separate hypotheses. The first concerns preservation, the second displacement and the third independent correction.
+As adoption spreads, more consequential work depends on the same controls and interruptions become more expensive. These three mechanisms explain how protective capacity can erode under that pressure. Ask who maintains protection, what else waits while it operates and who can correct the protector. These are separate hypotheses. The first concerns preservation, the second displacement and the third independent correction.
 
 ## Practical check
 

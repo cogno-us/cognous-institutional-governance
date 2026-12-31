@@ -15,4 +15,4 @@ Related evidence for this proposed governance test — [*International AI Safety
 [Governability Gradient and relative containment degradation](gradient.md) · [Incident visibility bias](incident-visibility-bias.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability Ceiling](governability-ceiling.md)

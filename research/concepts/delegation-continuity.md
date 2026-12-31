@@ -11,4 +11,4 @@ Interrupt the owner at both points. Verify the successor’s mandate, the origin
 [Fallback authority](mandate.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md)
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Institutional Self-Correction](loops.md)

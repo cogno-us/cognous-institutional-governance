@@ -10,6 +10,16 @@ The [Global Index on Responsible AI](https://www.global-index.ai/methodology) su
 
 Use the [hypothesis register](propositions/hypotheses.md) to specify what should change and the [study protocol](propositions/design.md) to choose a comparison independent of the score. For example, T05 calibrates capacity on separate work and tests later correction. Computing capacity from the same timely corrections used as the outcome would make the prediction circular. Record descriptive indicators without a credible comparison as observations only.
 
+## Reading the seven concepts
+
+Record [Authority Drift](concepts/substitution.md) as a change in effective discretion over time. For [Authority Substitution](concepts/substitution.md#authority-substitution), document a justified alternative that could not take effect because an advisory output controlled the action. Distinguish missing evidence from confirmed loss of authority.
+
+For [Institutional Self-Correction](concepts/loops.md), trace the six activities of the correction cycle on the same cases. Check speed, fidelity, independence and bindingness across them. Report restoration and learning separately. A completed investigation cannot substitute for either.
+
+Keep three results separate. The [Gradient](concepts/gradient.md) reports relative change in capacity and demand. The [Ceiling](concepts/governability-ceiling.md) reports a workload boundary under specified conditions. The [Delegation Slope](concepts/endogenous-governance-capacity.md) requires a comparison that can distinguish the effects of practice and skill decay from turnover and selection. Leave causal direction unresolved where only current throughput is available.
+
+Use the [Paradox](concepts/paradox.md) to investigate why a protection was removed. Use [Optimal Governance](concepts/optimal.md) to compare admissible alternatives and identify who can renew or withdraw authority. These are questions for interpretation, not additional points in a score.
+
 ## Selecting measures
 
 Apply the four core layers to a specified decision and deadline. Add a module only where its failure could change the decision. Record scope and exclusions before inspecting results.

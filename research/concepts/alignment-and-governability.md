@@ -10,7 +10,7 @@ Training materials can teach a whole population the same mistaken exception. Aud
 
 Run two exercises. First, hold the rule fixed and test compliance in familiar and unfamiliar situations. Then withdraw the rule while a decision is pending. Can an authorized reviewer stop the decision, identify earlier affected claims and secure remedies before the deadline? Report initial errors, successful interventions and unresolved harms separately.
 
-[Normative transfer limits](normative-transfer-limits.md) · [Conditions for meaningful control](control.md) · [Optimal governance](optimal.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Recursive behavioral inheritance](recursive-behavioral-inheritance.md) · [Concept index](README.md)
+[Normative transfer limits](normative-transfer-limits.md) · [Conditions for meaningful control](control.md) · [Optimal Governance](optimal.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Recursive behavioral inheritance](recursive-behavioral-inheritance.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f06) · Foundation 06 · What justifies delegation? · [Test G1.3](../instruments/G1.md)

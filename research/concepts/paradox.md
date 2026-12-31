@@ -1,5 +1,11 @@
 # Governability Paradox
 
+The Governability Paradox arises because the forces increasing the need for governance can simultaneously undermine the institution's willingness and ability to maintain it.
+
+As AI handles more work across connected systems, a mistake can travel further and a pause can interrupt more activity. Time saved by removing a check is easy to count. Errors that would have occurred without it are harder to establish. Distinguish [protective friction](friction.md) from unnecessary delay. Test whether the safeguard can be moved or replaced without losing its protective function.
+
+The [three orders](orders.md) identify pressures on preservation, resource allocation and independent oversight. They can operate separately. A faster review that preserves timely challenge is evidence against erosion in that setting.
+
 Productivity can raise the stakes of error while making every pause more expensive. A safeguard that works also hides the failures it prevents. These pressures may coexist with rising protective investment.
 
 When a single pause interrupts many coordinated teams, the cost of honoring a warning rises with their reach. Track whether managers narrow the scope of review or waive holds as that cost grows, even when detection improves.
@@ -30,7 +36,7 @@ Establish competence before delegation. Poor selection at first use, later deter
 
 Make prevented losses visible to one group of decision-makers. Compare renewal decisions under equivalent exposure. Stable investment under pressure weakens the erosion account.
 
-[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Contested Governability](contested-governability.md) · [Governance Capacity Inequality](governance-capacity-inequality.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Authority inversion](inversion.md) · [Catastrophe and dependence](risk.md) · [Concept index](README.md)
+[Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Delegation Slope](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Contested Governability](contested-governability.md) · [Governance Capacity Inequality](governance-capacity-inequality.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Authority inversion](inversion.md) · [Catastrophe and dependence](risk.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Public introduction · 1 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f16) · Foundation 16 · Will control survive growth?

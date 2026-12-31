@@ -8,7 +8,7 @@ In [OpenAI’s EIM-1 account](https://openai.com/index/surprising-agent-behavior
 
 Compare a fixed plan with a discretionary exploration budget under the same safety conditions. Record what the decision maker knew when each excursion began, its opportunity cost and what required renewed approval. Have independent reviewers assess useful discoveries, missed deadlines and reversibility. Evaluate permission at the time of action separately from eventual success.
 
-[Specification discretion](specification-discretion.md) · [Optimal governance](optimal.md) · [Concept index](README.md)
+[Specification discretion](specification-discretion.md) · [Optimal Governance](optimal.md) · [Concept index](README.md)
 
 <!-- reading path -->
 [Research corpus](../hierarchy/README.md#f22) · Foundation 22 · [Non-compensable governance conditions](non-compensable-governance-conditions.md)

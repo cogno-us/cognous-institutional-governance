@@ -54,7 +54,7 @@ These are proposed premises for a theory of institutional governability. Each st
 
 **Definition and conditional implication.** Measure present correction separately from capacity to repeat it after change. Where every stage is indispensable, success on the same cohort cannot exceed the success rate of any required stage. This bound assumes no independence. Count valid alternative routes before declaring a stage indispensable.
 
-[Loop Intelligence](../concepts/loops.md) · [Governability Gradient](../concepts/gradient.md) · [Minimum Viable Governance Capacity](../concepts/minimum-viable-governance-capacity.md)
+[Institutional Self-Correction](../concepts/loops.md) · [Governability Gradient](../concepts/gradient.md) · [Minimum Viable Governance Capacity](../concepts/minimum-viable-governance-capacity.md)
 
 <a id="p07"></a>
 
@@ -70,7 +70,7 @@ These are proposed premises for a theory of institutional governability. Each st
 
 **Decision principle.** Among feasible arrangements satisfying P07, compare useful outcomes, burdens, residual harms and retained capacity over a common horizon. Include narrower delegation, investment, ordinary practice and withdrawal. Where rankings depend on disputed values, disclose switching conditions and who may decide. A unique optimum need not exist.
 
-[Optimal governance](../concepts/optimal.md)
+[Optimal Governance](../concepts/optimal.md)
 
 ## Where the remaining foundational entries fit
 

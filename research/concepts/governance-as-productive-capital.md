@@ -24,7 +24,7 @@ Compare ordinary practice with the proposed control at several loads. Keep right
 
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
-[Optimal governance](optimal.md) · [Governability ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Concept index](README.md)
+[Optimal Governance](optimal.md) · [Governability Ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f25) · Foundation 25 · [Optimal governance](optimal.md)
+[Applied framework](../hierarchy/README.md#f25) · Foundation 25 · [Optimal Governance](optimal.md)

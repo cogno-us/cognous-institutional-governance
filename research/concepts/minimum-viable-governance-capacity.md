@@ -13,4 +13,4 @@ Specify the activity, exposed groups and deadline. Demonstrate each indispensabl
 [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)
+[Applied framework](../hierarchy/README.md#f17) · Foundation 17 · [Governability Ceiling](governability-ceiling.md)

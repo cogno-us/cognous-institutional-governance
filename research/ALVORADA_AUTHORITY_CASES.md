@@ -31,7 +31,7 @@ This is a purposively selected collection, not a prevalence sample. Read the evi
 | First-order Governability Paradox | When a check appears redundant, which independent ability to discover facts, contest a rule or stop an effect will disappear with it? |
 | Second-order Governability Paradox | Does a new approval give anyone new evidence, discretion or power to act? Compare harm prevented with work displaced, including missed deadlines. |
 | Governability Gradient | Which change is outrunning correction — new claims to verify, rules to validate or actions to reverse? Track comparable exposure and capacity over time within each function. Do not add raw counts across functions. |
-| Loop Intelligence | For one warning, test speed, fidelity, independence and bindingness at each handoff. A fast, binding response to a false premise can amplify harm. |
+| Institutional Self-Correction | For one warning, test speed, fidelity, independence and bindingness at each handoff. A fast, binding response to a false premise can amplify harm. |
 
 **Do not automatically separate all three roles.** For a low-consequence reversible action, one person with reliable sources and a working undo option may suffice. Where a decision is hard to reverse, first add an independent challenge at the weakest handoff. Retain it only if the benefit justifies the delay and additional work, subject to mandatory protections.
 
@@ -507,7 +507,7 @@ C20 asks who designs the process. C21 shows why the process needs a signal indep
 
 **Procedural and substantive closure.** A ban records a completed action. It answers whether access through that account ended. A separate assessment asks what risk the action addressed, what uncertainty remains, and whether further action is warranted and lawful. Record an accountable owner, a review or expiry condition and any necessary confirmation of receipt. Where further action is unjustified, document that decision and close proportionately. Residual uncertainty alone cannot justify indefinite surveillance.
 
-**Loop Intelligence.** Retain speed, fidelity, independence and bindingness. Evaluate the adequacy of the chosen action against the original concern and the evidence of closure separately. A binding act can have narrow reach. An appropriate decision under uncertainty can still precede a terrible outcome. Do not score adequacy from the outcome alone.
+**Institutional Self-Correction.** Retain speed, fidelity, independence and bindingness. Evaluate the adequacy of the chosen action against the original concern and the evidence of closure separately. A binding act can have narrow reach. An appropriate decision under uncertainty can still precede a terrible outcome. Do not score adequacy from the outcome alone.
 
 [OpenAI · February 26 letter, pp. 1–3](https://cdn.openai.com/pdf/8e938d69-0b67-4994-b9ff-683733ed587e/openai-letter-minister-solomon.pdf) · [Wall Street Journal · December 8 record review](https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f) · [British Columbia · litigation announcement](https://news.gov.bc.ca/releases/2026AG0067-001105) · [Canadian Press · December 18 venue reporting](https://cfjctoday.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/)
 

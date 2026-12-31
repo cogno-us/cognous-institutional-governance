@@ -17,4 +17,4 @@ Before changing incentives, reserve an independent measure such as time from act
 [Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Incident-reporting reflexivity](reflexivity.md#incident-reporting-reflexivity) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Trust scope creep](trust-scope-creep.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)
+[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Delegation Slope](endogenous-governance-capacity.md)

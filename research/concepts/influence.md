@@ -22,4 +22,4 @@ Ask reviewers to state objectives before recommendations appear. Randomize defen
 [Agenda-setting power](agenda.md) · [Manufactured consent](consent.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md)
+[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority Drift](substitution.md)

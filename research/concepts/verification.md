@@ -13,4 +13,4 @@ Hold acceptance standards fixed and trace actual queues. For a software migratio
 [Verification migration](migration.md) · [Levels of correctness](correctness.md) · [Corrective information bottleneck](corrective-information-bottleneck.md) · [Asymmetric recursive development](asymmetric-recursive-development.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability Ceiling](governability-ceiling.md)

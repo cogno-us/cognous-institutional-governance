@@ -11,4 +11,4 @@ Withhold proposed rules in a rehearsal. Ask specialists to discover a new patter
 [Agenda-setting power](agenda.md) · [Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md) · [Test G7.2](../instruments/G7.md)
+[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority Drift](substitution.md) · [Test G7.2](../instruments/G7.md)

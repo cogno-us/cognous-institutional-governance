@@ -16,7 +16,7 @@ Past performance can become the reason to stop questioning continued authority. 
 
 At renewal obtain an assessment independent of the incumbent. Ask who could narrow the mandate even if the historical record looks excellent.
 
-[Capability Ratchet](ratchet.md) · [Authority substitution](substitution.md) · [S43](s43.md) · [Concept index](README.md)
+[Capability Ratchet](ratchet.md) · [Authority Drift](substitution.md) · [S43](s43.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md)
+[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority Drift](substitution.md)

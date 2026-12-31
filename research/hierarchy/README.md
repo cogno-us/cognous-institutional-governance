@@ -46,11 +46,13 @@ Three powers shape a decision. Someone determines which facts count, someone set
 
 <a id="f04"></a>
 
-### 04 · [Authority substitution](../concepts/substitution.md)
+### 04 · [Authority Drift](../concepts/substitution.md)
 
-A forecast can become a de facto decision when it sets a default that staff cannot realistically overturn. Agreement with the model alone tells us little. The decisive evidence is what happens when a reviewer has good grounds to disagree.
+Authority Drift is a gradual shift in who effectively determines a decision while formal authority remains unchanged. It can begin with the selection of evidence, the framing of alternatives or a change in who must justify disagreement.
 
-**Practical check.** Follow a well-supported objection and record who had to justify departing from whose judgment.
+**Practical check.** Reconstruct a warranted objection. Compare the steps, evidence and time required to agree and disagree, then check which instruction took effect.
+
+**Subordinate concept** · [Authority Substitution](../concepts/substitution.md#authority-substitution) — The condition in which ostensibly advisory output effectively determines a decision reserved for someone else.
 
 **Applied framework** · [Agenda-setting power](../concepts/agenda.md) · [Unauthorized rule formation](../concepts/unauthorized-rule-formation.md)
 
@@ -146,11 +148,13 @@ Several agents can each obey a spending limit and jointly exceed it. The same pr
 
 <a id="f12"></a>
 
-### 12 · [Loop Intelligence](../concepts/loops.md)
+### 12 · [Institutional Self-Correction](../concepts/loops.md)
 
-A warning must survive interpretation, reach someone entitled to decide and produce an adequate response. Loop Intelligence examines speed, fidelity, independence and binding force together. It also asks whether the response addressed the risk. A promptly enforced but inadequate remedy still fails.
+Institutional Self-Correction is the capacity of an institution to identify errors and deficiencies, correct their consequences and revise the conditions that produced them.
 
-**Practical check.** Trace one warning through to the consequence and identify the first point where it lost effect.
+**Practical check.** Trace one warning through all six activities. Verify the remedy independently and check whether the cause recurs.
+
+**Subordinate concept** · [Correction cycle](../concepts/loops.md#correction-cycle) — The six activities through which an institution detects a problem, investigates it, judges what to do, intervenes, verifies the result and learns from it.
 
 **Applied framework** · [Fidelity](../concepts/fidelity.md) · [Governance transmission mechanism](../concepts/governance-transmission-mechanism.md) · [Intervention effectiveness gap](../concepts/intervention-effectiveness-gap.md)
 
@@ -198,9 +202,9 @@ An individual remedy can restore a payment while leaving the rule that caused th
 
 ### 16 · [Governability Paradox](../concepts/paradox.md)
 
-A safeguard can undermine the conditions that sustain it. Successful prevention can make funding look unnecessary. Review can displace other protective work. An oversight body can acquire power that outsiders cannot challenge. Each mechanism needs its own evidence and can fail independently.
+The Governability Paradox arises because the forces increasing the need for governance can simultaneously undermine the institution's willingness and ability to maintain it.
 
-**Practical check.** Identify which mechanism is alleged and what observation would count against it.
+**Practical check.** Compare the time a check consumes with the mistakes it intercepted. Test whether a faster replacement still protects the same people before the deadline.
 
 **Applied framework** · [Three orders of the paradox](../concepts/orders.md)
 
@@ -208,11 +212,11 @@ A safeguard can undermine the conditions that sustain it. Successful prevention 
 
 <a id="f17"></a>
 
-### 17 · [Governability ceiling](../concepts/governability-ceiling.md)
+### 17 · [Governability Ceiling](../concepts/governability-ceiling.md)
 
-The ceiling is the largest sustained workload at which the institution can still enforce its obligations in time. It depends on the mix of work and the consequences of delay. A service can process more applications than it can fairly investigate when disputed.
+The Governability Ceiling is the maximum level of activity an institution can sustain while maintaining its ability to understand, supervise, direct and correct that activity within acceptable limits.
 
-**Practical check.** Vary workload and exception mix until a required protection first fails, then repeat.
+**Practical check.** Vary workload, case mix and timing. Report the highest sustained load that passed and the first that failed under the stated conditions.
 
 **Applied framework** · [Demand and capacity drivers](../concepts/drivers.md) · [Minimum Viable Governance Capacity](../concepts/minimum-viable-governance-capacity.md)
 
@@ -222,9 +226,9 @@ The ceiling is the largest sustained workload at which the institution can still
 
 ### 18 · [Governability Gradient](../concepts/gradient.md)
 
-The gradient tracks whether effective corrective capacity is gaining or losing ground against demand. A team able to check 60 of 100 decisions and later 90 of 200 has expanded output while coverage fell from 60% to 45%. Current adequacy and direction of change answer different questions.
+The Governability Gradient describes how the capacity to govern changes relative to the demand for governance over time.
 
-**Practical check.** Compare like workloads over time and report both coverage and its direction.
+**Practical check.** Compare capacity and demand across matched periods. Report the current level, the direction of change and any groups losing timely protection.
 
 **Applied framework** · [Asymmetric recursive development](../concepts/asymmetric-recursive-development.md) · [Governance debt](../concepts/governance-debt.md)
 
@@ -232,11 +236,13 @@ The gradient tracks whether effective corrective capacity is gaining or losing g
 
 <a id="f19"></a>
 
-### 19 · [Endogenous governance capacity](../concepts/endogenous-governance-capacity.md)
+### 19 · [Delegation Slope](../concepts/endogenous-governance-capacity.md)
 
-Using AI changes the institution that will supervise it next year. Guided investigation can teach reviewers to recognize exceptions. Routine acceptance can remove that practice. Either pattern can accompany rising productivity, so the direction of the effect requires evidence.
+The Delegation Slope describes the direction in which delegation changes an institution's own capacity to understand, perform, supervise and correct the activities it delegates.
 
-**Practical check.** Compare independent performance on unfamiliar work before and after sustained use.
+**Practical check.** Compare independent performance on unfamiliar work under different delegation arrangements. Repeat with successors and account for turnover.
+
+**Subordinate concept** · [Institutional learning and decay](../concepts/endogenous-governance-capacity.md#institutional-learning-and-decay) — The acquisition, transfer or loss of the expertise needed to perform, supervise and correct delegated work.
 
 **Applied framework** · [Capability Ratchet](../concepts/ratchet.md) · [Endogenous loss of intervention capacity](../concepts/endogenous-loss-of-intervention-capacity.md)
 
@@ -306,16 +312,18 @@ Yesterday’s results, tomorrow’s capacity to supervise and today’s decision
 
 <a id="f25"></a>
 
-### 25 · [Optimal governance](../concepts/optimal.md)
+### 25 · [Optimal Governance](../concepts/optimal.md)
 
-Once indispensable protections are satisfied, compare feasible alternatives over the same period. Count useful service, residual harm, burden, distribution and future ability to govern. Narrower delegation or retirement of a costly safeguard can be the best choice. Different legitimate priorities may leave several defensible options.
+Optimal Governance is the pursuit of governing arrangements that deliver the greatest sustainable benefits while preserving essential protections, human agency and the institution's future capacity to govern.
 
-**Practical check.** Explain which alternative wins, for whom, and what change in assumptions would reverse the choice.
+**Practical check.** Identify indispensable protections, compare feasible alternatives over the same period and state who can revisit the decision.
 
 **Applied framework** · [Economics of correction](../concepts/incentives.md) · [Governance as productive capital](../concepts/governance-as-productive-capital.md)
 
 **Research corpus** · [Capability conversion efficiency](../concepts/capability-conversion-efficiency.md) · [Functions of friction](../concepts/friction.md) · [Governance conversion efficiency](../concepts/governance-conversion-efficiency.md) · [Insurance and prevention](../concepts/insurance.md)
 
 ## Maintaining the hierarchy
+
+The [subordinate register](subordinate.csv) links a term to a section of its parent entry. These terms share their parent’s key and do not increase tier totals. Preserve existing file keys when a title changes.
 
 Edit [concepts.csv](concepts.csv) using the existing concept key. A public order selects a core entry for the introduction. For a new concept, add its page and its link under Browse by use in the concept index. Run `python3 research/hierarchy/build.py` from the repository root and repeat with `--check`. Review the introduction and manuscript notes whenever you change the selection. Instrument links come from the [test mapping](../instruments/mapping.csv).

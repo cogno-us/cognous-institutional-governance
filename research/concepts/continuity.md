@@ -9,4 +9,4 @@ Identify what generates alternatives, what rejects errors and where lessons pers
 [Collective intelligence](collective.md) · [Improving inquiry](inquiry.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md)
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Institutional Self-Correction](loops.md)
