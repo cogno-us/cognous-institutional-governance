@@ -12,6 +12,10 @@ Use this index to follow an external work into a case, see how a concept is appl
 | Which cases use the same evidence? | [Case index](cases.csv) · [Source index](sources.csv) |
 | What is the evidence for a connection? | [Typed relationships](relationships.csv) · [Case interpretations](applications.csv) · [Other comparisons](comparisons.csv) · [Revision records](changes.csv) |
 
+## Additions after the 256-concept review
+
+The [Firefly analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once) adds two research-derived entries and two applications. The live register now contains 260 concepts and 138 syntheses. Temporal Capacity Mismatch and Behavioral Independence Deficit have an initial S2 classification pending separate adversarial comparison. The historical review covers 136 syntheses and its 72 operationalizations retain their original mapping.
+
 ## Synthesis contributions
 
 [Nine practical instruments](../instruments/README.md) combine the 72 S3 entries into 27 tests. Use the [mapping](../instruments/mapping.csv) to trace each test back to its concepts and source IDs.

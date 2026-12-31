@@ -8,6 +8,8 @@ Measure the warnings that never enter the queue. Give reviewers a way to record 
 
 Track unresolved validation work alongside incoming alerts. A warning queue can shrink when staff close tickets while leaving the contested premise in circulation. Sample closed cases and check whether downstream decisions still rely on it.
 
+Hold the warning content and daily count fixed. Vary arrival spacing and check whether urgent cases remain distinguishable in time. Compare ingestion delays with interpretation delays. See [Temporal Capacity Mismatch](temporal-capacity-mismatch.md).
+
 ## Practical check
 
 Use comparable batches with known urgent cases. Hold the deadlines and reviewer hours fixed while varying the number of routine alerts. Measure correct decisions before the deadline, unnecessary escalation and time spent reconstructing context. Repeat with more review capacity. If decisions remain poor at low volume, examine the evidence and decision rules before attributing the loss to overload.

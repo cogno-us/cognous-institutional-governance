@@ -12,6 +12,8 @@ Test whether apparently diversified suppliers share a risk taxonomy, label sourc
 
 Repeat international comparisons with independently designed challenge cases. Distinguish convergence from genuinely different methods and apparent agreement inherited from a common benchmark.
 
+Two reviewers can reach different conclusions yet both report too late. Measure joint lateness alongside joint error before giving credit for redundancy. See [Behavioral Independence Deficit](behavioral-independence-deficit.md).
+
 ## Practical check
 
 Inject one false premise into a synthetic shared source. Compare error clusters with independently sourced reviews and check whether recovery depends on the same provider.

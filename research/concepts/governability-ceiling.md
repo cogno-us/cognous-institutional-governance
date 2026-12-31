@@ -14,6 +14,8 @@ Stress the same workload twice, first with isolated queues and then with a share
 
 Find the first workload at which a downstream service misses its deadline. Faster intake can lower the fraction of people receiving timely relief.
 
+Publish the arrival pattern alongside the volume ceiling. Compare dispersed work with synchronized bursts at the same daily total. Set separate operating conditions if the first missed remedy moves. See [Temporal Capacity Mismatch](temporal-capacity-mismatch.md).
+
 ## Practical check
 
 Set remedy deadlines, rights and acceptable error limits before testing. Increase load in steps, including bursts and staff absence. Report the highest passing and first failing levels for each affected group. If every level passes, report a lower bound. If performance varies irregularly, report the tested ranges separately.

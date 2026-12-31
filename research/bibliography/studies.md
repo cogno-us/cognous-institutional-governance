@@ -25,6 +25,8 @@ Each entry links the source to its treatment. **Analyzed** means the linked disc
 
 ## Delegation and research oversight
 
+- [Sagi Shaier and Orit Peleg · The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs (2026, arXiv:2612.46851v1)](https://arxiv.org/html/2612.46851v1) — Analyzed · [Timing, capacity and attribution](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once) · [Code](https://github.com/Shaier/multi_agent_synchronization) · `AS-0538`
+
 - [Hall, Wang, Zou, McCain and Ganguli · The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance) · [Appendices A–D](https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf) · [Experimental code](https://github.com/anthropics/multi-agent-political-economy) — Analyzed · [Collective failures, communication and rule withdrawal](../ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules) · `AS-0015`
 
 - [Yang et al. · Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents](https://arxiv.org/abs/2612.21511v1) — Analyzed · [Omissions in reports of deviations](../ALVORADA_RUNNING_ANALYSIS.md#when-agents-omit-material-deviations) · `AS-0016`

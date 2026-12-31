@@ -12,6 +12,8 @@ Coordinate shared constraints, isolate independent failure paths and make handof
 
 Choose the smallest shared obligation that permits timely action. Two states may keep separate approval rules while agreeing on incident thresholds, acknowledgment deadlines and a route to correct a mistaken warning.
 
+A common clock can couple workloads without connecting the actors directly. Shift start times while preserving deadlines to distinguish clock effects from dependence on shared messages. See [Emergent Temporal Synchronization](emergent-temporal-synchronization.md).
+
 ## Practical check
 
 Disable one shared dependency in a simulation. Identify which decisions and recovery paths fail together. Check whether greater separation creates a new coordination failure.

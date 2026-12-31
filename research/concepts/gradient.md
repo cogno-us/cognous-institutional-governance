@@ -17,6 +17,8 @@ For evaluation renewal, count consequential decisions needing a current test and
 
 During a pause, report realized demand and potential demand at restart separately. For example, six pending changes may need six individual checks plus a combined test. Estimate how many checks would fall due in the same window under staged and simultaneous adoption. Label these as scenarios. Keep speculative demand out of the observed gradient and avoid counting the same checks again once they occur.
 
+Keep the original growth measure. Alongside it report the least remaining capacity before binding deadlines over matched periods. An unchanged daily ratio can conceal a deteriorating ability to intervene within minutes. See [Temporal Capacity Mismatch](temporal-capacity-mismatch.md).
+
 ## Relative containment degradation
 
 Containment can improve against a fixed challenge while covering a smaller share of the consequential situations an institution now faces. For example, a review team may stop 95 of 100 familiar errors, up from 90, yet stop only 10 of 50 newly encountered errors. Its success on the familiar set improved while overall coverage fell from 90% to 70%, assuming equal stakes and deadlines.

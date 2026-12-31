@@ -1414,8 +1414,10 @@ AS-0352,tested_against,endogenous-loss-of-intervention-capacity
 AS-0352,tested_against,risk
 AS-0353,tested_against,capture
 AS-0353,tested_against,endogenous-loss-of-intervention-capacity
+AS-0354,informed_formulation,behavioral-independence-deficit
 AS-0354,tested_against,epistemic-concentration-risk
 AS-0354,tested_against,insurance
+AS-0355,informed_formulation,behavioral-independence-deficit
 AS-0355,tested_against,correlated-verification
 AS-0355,tested_against,correlation
 AS-0355,tested_against,epistemic-concentration-risk
@@ -1684,6 +1686,10 @@ AS-0532,tested_against,legitimacy
 AS-0535,interpreted_through,contextual-information-loss
 AS-0535,interpreted_through,decision-level-discoverability
 AS-0535,interpreted_through,substitution
+AS-0538,informed_formulation,behavioral-independence-deficit
+AS-0538,informed_formulation,emergent-temporal-synchronization
+AS-0538,informed_formulation,temporal-capacity-mismatch
+AS-0538,informed_formulation,temporal-coordination-misattribution
 C01,applies,authority
 C01,applies,contextual-fit
 C01,bibliography,AS-0060
@@ -2199,6 +2205,12 @@ When does capability become a useful service?,links_concept,borrowed-trust
 When does capability become a useful service?,links_concept,bottleneck-displacement
 When does capability become a useful service?,links_concept,capability-requirement-reduction
 When does capability become a useful service?,links_concept,epistemic-readiness
+When independent agents act at once,cites,AS-0538
+When independent agents act at once,links_concept,behavioral-independence-deficit
+When independent agents act at once,links_concept,collective-failure-under-local-compliance
+When independent agents act at once,links_concept,emergent-temporal-synchronization
+When independent agents act at once,links_concept,temporal-capacity-mismatch
+When independent agents act at once,links_concept,temporal-coordination-misattribution
 Who benefits when discovery accelerates?,cites,AS-0052
 Who benefits when discovery accelerates?,links_concept,capability-conversion-efficiency
 Who benefits when discovery accelerates?,links_concept,consequence-bearing-asymmetry
@@ -2263,6 +2275,9 @@ asymmetry,cites,AS-0021
 authority-attribution,cites,AS-0046
 authority-recoverability,cites,AS-0017
 autonomy-expansion-evidence,cites,AS-0046
+behavioral-independence-deficit,cites,AS-0354
+behavioral-independence-deficit,cites,AS-0355
+behavioral-independence-deficit,cites,AS-0538
 borrowed-trust,cites,AS-0043
 bottleneck-displacement,cites,AS-0043
 capability-conversion-efficiency,cites,AS-0052
@@ -2298,6 +2313,7 @@ distribution,cites,AS-0295
 effective-handoff,cites,AS-0017
 effective-normative-participation,cites,AS-0048
 emergent-governance-perimeter,cites,AS-0041
+emergent-temporal-synchronization,cites,AS-0538
 endogenous-governance-capacity,cites,AS-0040
 environmental-persistence-of-agency,cites,AS-0041
 epistemic-capital-durability,cites,AS-0049
@@ -2392,6 +2408,8 @@ substitution,cites,AS-0534
 succession,cites,AS-0294
 supercooperative-intelligence,cites,AS-0032
 synthetic-consensus,cites,AS-0040
+temporal-capacity-mismatch,cites,AS-0538
+temporal-coordination-misattribution,cites,AS-0538
 termination-propagation,cites,AS-0046
 trust-scope-creep,cites,AS-0043
 understanding-gradient,cites,AS-0052

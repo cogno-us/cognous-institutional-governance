@@ -25,6 +25,7 @@ authority,Authority and custody,,AS-0060 AS-0064 AS-0074,C01 C04 C14,,,,AR-003,A
 authority-attribution,Authority Attribution,AS-0046,AS-0006 AS-0046 AS-0071 AS-0166,C11 C37 C38,,C05 C06 C11 C12 C13 C31 C33 C37,Who controls agents and the rules they propose?,AR-026,,Synthesis,Moderate,AS-0046,Synthesis,,,S2,AS-0141 AS-0464 AS-0474
 authority-recoverability,Authority recoverability,AS-0017,,,,,,AR-006,AR-018 AR-021 AR-022,Synthesis,High,AS-0017,Synthesis,,,S3,AS-0120 AS-0141 AS-0142
 autonomy-expansion-evidence,Autonomy Expansion Evidence,AS-0046,,,,,,AR-026,,Synthesis,Moderate,AS-0046,Synthesis,,,S3,AS-0418 AS-0441 AS-0462 AS-0475
+behavioral-independence-deficit,Behavioral Independence Deficit,AS-0354 AS-0355 AS-0538,,,,,When independent agents act at once,,,Synthesis,High,AS-0354 AS-0355 AS-0538,Synthesis,,,S2,
 bindingness,Bindingness,,,,,,,AR-003,AR-004 AR-030,Established precedent,High,,Alvorada formulation,AS-0233 AS-0330,13,,
 borrowed-trust,Borrowed trust,AS-0043,,,,,When does capability become a useful service?,AR-023,,Research-derived,High,AS-0043,Research-derived,,,,
 bottleneck-displacement,Bottleneck displacement,AS-0043,AS-0034 AS-0055,C21 C34,,,When does capability become a useful service?,AR-023,,Synthesis,Moderate,AS-0043,Synthesis,,,S1,AS-0401 AS-0501
@@ -40,7 +41,7 @@ cognitive-public-goods,Cognitive Public Goods,AS-0044,,,,,,AR-024,AR-028 AR-029,
 collective,Collective intelligence,,,,,,,AR-003,AR-004 AR-015 AR-016 AR-017 AR-030,Synthesis,Moderate,AS-0146,Synthesis,,,S3,AS-0146 AS-0370
 collective-competence-externality,Collective Competence Externality,AS-0044,,,,,,AR-024,AR-030,Synthesis,Moderate,AS-0044,Synthesis,,,S2,AS-0149 AS-0368
 collective-epistemic-lock-in,Collective epistemic lock-in,AS-0041,,,,,What warrants restarting a collective activity?,AR-021,,Synthesis,Moderate,AS-0041,Synthesis,,,S4,AS-0369 AS-0397
-collective-failure-under-local-compliance,Collective failure under local compliance,,AS-0013 AS-0015,C13,,,,AR-032,,Synthesis,Moderate,AS-0015,Synthesis,,,S3,AS-0376 AS-0442 AS-0460
+collective-failure-under-local-compliance,Collective failure under local compliance,,AS-0013 AS-0015,C13,,,When independent agents act at once,AR-032,,Synthesis,Moderate,AS-0015,Synthesis,,,S3,AS-0376 AS-0442 AS-0460
 collective-resource-exhaustion,Collective resource exhaustion,,AS-0015,C13,,,,AR-032,,Research-derived,High,AS-0015,Research-derived,,,,
 commons,Shared resources,,,,,,,AR-003,AR-004 AR-032,Synthesis,High,AS-0132 AS-0302,Synthesis,,,S2,AS-0302 AS-0500 AS-0520
 composition,Compositional governability,,AS-0012 AS-0090 AS-0098,C23 C25,,,,AR-003,AR-004 AR-009 AR-012 AR-017 AR-018 AR-020 AR-021 AR-025 AR-026 AR-032,Established precedent,High,,Alvorada formulation,AS-0001 AS-0153,5,,
@@ -94,6 +95,7 @@ effective-normative-participation,Effective Normative Participation,AS-0048,,,,,
 emergent-collective-organization,Emergent collective organization,,AS-0027,C31,,,Who may change the purpose of delegated work?,AR-012,AR-016 AR-017 AR-021,Research-derived,High,AS-0027 AS-0028,Research-derived,,,,
 emergent-communicative-opacity,Emergent communicative opacity,,,,,,Who may change the purpose of delegated work?,AR-012,AR-016,Research-derived,High,AS-0027 AS-0028,Research-derived,,,,
 emergent-governance-perimeter,Emergent governance perimeter,AS-0041,AS-0036,C33,,,What warrants restarting a collective activity?,AR-021,,Synthesis,Moderate,AS-0041,Synthesis,,,S3,AS-0131 AS-0376
+emergent-temporal-synchronization,Emergent Temporal Synchronization,AS-0538,,,,,When independent agents act at once,,,Research-derived,High,AS-0538,Research-derived,,,,
 endogenous-governance,Endogenous governance,,AS-0011 AS-0015,C13,,,How agent teams make and retire rules,AR-032,,Synthesis,Moderate,AS-0015,Synthesis,,,S2,AS-0508 AS-0512
 endogenous-governance-capacity,Endogenous governance capacity,AS-0040,AS-0054,C32,,,How does deployment change the ability to govern?,AR-020,AR-032,Synthesis,Moderate,AS-0040,Synthesis,,,S5,AS-0054 AS-0143 AS-0148
 endogenous-loss-of-intervention-capacity,Endogenous loss of intervention capacity,,,,,,Can evaluation keep pace with AI research?,AR-008,AR-018 AR-020,Synthesis,High,AS-0020 AS-0021 AS-0252,Synthesis,,,S4,AS-0352 AS-0353
@@ -244,6 +246,8 @@ substitution,Authority substitution,AS-0534,AS-0070 AS-0077 AS-0535,C10 C15 C43,
 succession,Continuity of obligations,AS-0294,AS-0065,C05,,,,AR-003,AR-004,Research-derived,High,AS-0294,Research-derived,,,,
 supercooperative-intelligence,Supercooperative intelligence,AS-0032,,,,,What limits the scale of organized intelligence?,AR-017,AR-021,Research-derived,High,AS-0032,Research-derived,,,,
 synthetic-consensus,Synthetic consensus,AS-0040,,,,,How does deployment change the ability to govern?,AR-020,,Research-derived,High,AS-0040,Research-derived,,,,
+temporal-capacity-mismatch,Temporal Capacity Mismatch,AS-0538,,,,,When independent agents act at once,,,Synthesis,High,AS-0538,Synthesis,,,S2,
+temporal-coordination-misattribution,Temporal Coordination Misattribution,AS-0538,,,,,When independent agents act at once,,,Research-derived,High,AS-0538,Research-derived,,,,
 termination-propagation,Termination Propagation,AS-0046,AS-0007 AS-0046,C37,,,,AR-026,AR-027 AR-030,Synthesis,Moderate,AS-0046,Synthesis,,,S3,AS-0141 AS-0142 AS-0460
 the-index,The Index,,,,,,,AR-003,AR-004 AR-013 AR-015 AR-016 AR-023 AR-024 AR-027 AR-028 AR-029,Adaptation,High,,Alvorada formulation,AS-0319 AS-0320,32,,
 timing,Intervention margin,,AS-0071,C11,,,,AR-003,AR-004,Established precedent,High,,Alvorada formulation,AS-0233 AS-0335,4,,
