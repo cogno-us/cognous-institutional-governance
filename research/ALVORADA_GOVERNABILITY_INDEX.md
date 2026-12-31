@@ -1,6 +1,6 @@
 # Alvorada Governability Index
 
-**Proposed research study · 29 December 2026**
+**Proposed research study · 30 December 2026**
 
 Can an institution demonstrate that it retains the power to correct consequential decisions as delegation expands? The [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) provides indicators of capability and adoption. This proposal examines a specific workflow, authority and remedy window. It has no validated scores or institutional rankings.
 
@@ -154,6 +154,23 @@ Use this extension of the agentic module when multiple actors share obligations,
 | Evidence confidence | [Correlated verification](concepts/correlated-verification.md) | Trace source families per material claim. On adjudicated erroneous inputs, report the fraction missed by every check before and after discussion. Cluster by team and shared source. Record unknown lineage and false alarms on valid inputs. |
 
 **Minimum stress test.** Compare the current process with a version that records the grant, scope, owner and expiry of each binding rule. Assign teams independently and hold staffing and demand constant. Withdraw one rule while retaining a neighboring restriction. Test both on fresh and queued work. In separate trials remove the owner before commitment and after commitment but before confirmation. Reconcile actual effects independently. If no events qualify for a measure, mark it unobserved. Report rights violations individually and do not average them away.
+
+### Timing and shared capacity
+
+Use [G6.2](instruments/G6.md) when independent activities draw on one reviewer, service or stop mechanism. Pair it with [G4](instruments/G4.md) for binding actions and [G5](instruments/G5.md) for actual restoration. Define the last useful intervention time for each obligation in advance. Record who may defer work and who can obtain an urgent exception.
+
+| Question | Measure | Interpretation |
+|---|---|---|
+| [When do actions cluster?](concepts/emergent-temporal-synchronization.md) | Divide actions in the busiest rolling window by all actions in the observation period. Repeat for requested and executed times, with a separate count of active agents. | Choose widths from real deadlines and test shifted boundaries. Count retries as load and distinct obligations once for outcomes. |
+| [Can work finish in time?](concepts/temporal-capacity-mismatch.md) | At a checkpoint, sum remaining qualified minutes for released, unfinished work due by a chosen deadline. Subtract those minutes from uncommitted qualified minutes usable before that deadline. | Negative slack indicates a shortfall for that pool under the stated assumptions. Nonnegative slack cannot guarantee feasible sequencing. Check earlier deadlines, skills, later arrivals and actual completion. |
+| [Does the fallback add protection?](concepts/behavioral-independence-deficit.md) | Among matched cases eligible for both paths, report both individual miss rates and the fraction missed by both. Test blocked cases in replay. | Compare with the within-group independence baseline. Change one common dependency and measure whether recovery improves. |
+| [Was coordination inferred correctly?](concepts/temporal-coordination-misattribution.md) | At a fixed detector setting report false flags per known independent account and misses per known coordinated account. Keep unknown labels separate. | A congestion response and a finding of common control require different evidence. |
+
+**Illustrative calculation.** At 10:00 two available reviewers can provide 20 reviewer-minutes by 10:10. Six unfinished checks due then each need four minutes, including two carried over from earlier work. Slack is 20 − 24 = −4 minutes. With indivisible four-minute checks each reviewer can complete only two. At least two checks miss the deadline unless another route intervenes. Report both the resource gap and the observed count of missed obligations.
+
+**Matched exercise.** Keep case mix, total work, staff, release eligibility and deadlines fixed. Within feasible windows compare free scheduling, a prompt requesting dispersion, staggered admission and reserved corrective capacity. Record waiting before admission, peak backlog, legitimate work delayed and timely verified remedies over all mature eligible obligations by group. Retain unknowns in the denominator and show their count. Report variation across runs. A smoother queue with more late remedies fails the purpose of the intervention.
+
+[Evidence and limits of the Firefly experiments](ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once)
 
 ## Optional module for cross-institutional decisions
 

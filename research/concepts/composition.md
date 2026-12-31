@@ -31,6 +31,8 @@ Where a response requires several jurisdictions, list indispensable steps and al
 
 Compare the reach of two permissions held separately with their reach through a common parent or shared queue. Test whether dividing work across agents preserves separation of duties in practice.
 
+Hold the set of actions fixed and change only their spacing. Record which combinations compete for the same remedy window, even when agents exchange no messages. See [Emergent Temporal Synchronization](emergent-temporal-synchronization.md).
+
 ## Practical check
 
 Compare simultaneous reservations with later reconciliation. For a personalized video feed, distinguish accepting the next item from being able to stop at an intended limit. Use the least intrusive evidence that resolves the risk.

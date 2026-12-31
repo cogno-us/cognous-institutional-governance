@@ -1,6 +1,6 @@
 # Alvorada running analysis
 
-**Institutional control of AI-assisted decisions · 29 December 2026**
+**Institutional control of AI-assisted decisions · 30 December 2026**
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
@@ -16,7 +16,7 @@ An institution can follow every required procedure and still leave a serious ris
 
 [Financial agents](#who-controls-agents-and-the-rules-they-propose) · [Disputed findings](#what-happens-when-a-developer-disputes-a-finding) · [Regional capacity](#who-can-exercise-a-shared-right) · [Learning](#who-can-select-and-evaluate-advice)
 
-[Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+[Firefly and timing](#when-independent-agents-act-at-once) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
 
 ## What a failed safeguard can tell us
 
@@ -749,6 +749,22 @@ A forecast estimates what is likely. Someone must still decide which consequence
 [Dhruv Khullar’s account](https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction) illustrates two different evidentiary limits. In [C43, NarxCare](ALVORADA_AUTHORITY_CASES.md#c43), the practice’s letter identifies the report. It leaves open whether a correction could have changed the decision. In [C10, UnitedHealthcare](ALVORADA_AUTHORITY_CASES.md#c10), whether the forecast determined coverage is itself disputed. Reconstruct exposure, reliance and effective control separately. A high agreement rate can also arise when independent reviewers and the model see the same persuasive facts.
 
 Combine [G1](instruments/G1.md) and [G5](instruments/G5.md). Identify who authorized the link between score and action. For cases independently judged to warrant departure, measure how many departures took effect before the deadline, including those never escalated. Record missing evidence separately. Compare with cases where following the forecast was warranted to detect needless reversals. A later successful appeal counts as repair, never as timely exercise of the original choice.
+
+## When independent agents act at once
+
+A service can lose the ability to correct decisions without any increase in daily activity. The proposed mechanism is concentration of work inside the last interval in which someone can still intervene. [Shaier and Peleg, *The Firefly Effect* (v1)](https://arxiv.org/html/2612.46851v1) supplies experimental evidence for concentrated arrivals. Whether those arrivals defeat an institutional obligation requires a further test.
+
+**How timing converged.** The authors report synchronization across 21 tested models. In the main board experiment, 50 agents selected times over 60 simulated days. For eight of the 14 open models, the average number choosing the busiest minute reached at least 20 over days 11–60. Scrambling peers’ timestamps left strong clustering in some populations. Real timestamps added at least five agents to the peak for four models and reduced it for some others (§§4.3–4.4). [Emergent Temporal Synchronization](concepts/emergent-temporal-synchronization.md) can therefore reflect common preferences, responses to peers or both.
+
+**What can fail.** The simulated service admitted five requests per fixed ten-minute interval. Ten of 14 model populations generated volumes that could fit across the day. Nine of those ten experienced refusal rates of 19–81% (§8.4). This illustrates [Temporal Capacity Mismatch](concepts/temporal-capacity-mismatch.md). A refusal may protect the service. Establish [collective failure under local compliance](concepts/collective-failure-under-local-compliance.md) only after checking each local grant and the collective obligation that went unmet.
+
+**Two opposite errors.** A buyer may overestimate redundancy because agents have separate identities. Test for a [Behavioral Independence Deficit](concepts/behavioral-independence-deficit.md) by measuring joint failures after changing a shared condition. An investigator may also infer a common plan from coincidence. Even with scrambled peer times, at least one detector flagged half or more of the agents for seven of 14 models (§8.5). This is [Temporal Coordination Misattribution](concepts/temporal-coordination-misattribution.md). Timing warrants investigation. Attribution needs independent evidence.
+
+**Control and observation.** Varying the current times presented to agents reduced peak concentration in all 14 open models in the intervention comparison. Persona changes and scheduling instructions were less consistent (§6). Distinguish the times agents request from the times a scheduler releases the work. In §7.1, agents rarely credited peers in elicited explanations, even where changing visible timestamps affected choices. Compare behavior under changed conditions with what agents report.
+
+**Limits.** The archive of 2.6 million Moltbook posts showed weaker clustering and signs of external scheduling (§8.2). Simulated trades did not move prices (§8.3). Neither exercise establishes a production outage, market loss or universal tendency. [Authors’ code](https://github.com/Shaier/multi_agent_synchronization) accompanies the preprint. The results here are reported findings.
+
+**Test for Alvorada.** Use the [Index timing exercise](ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) to compare verified remedies at equal workload. If deadlines hold under concentrated arrivals, timing has not impaired that service under the tested conditions. If both patterns fail equally, examine staffing, task duration and shared dependencies. Count costs displaced to other groups before crediting a scheduling change.
 
 ## Cross-case comparisons
 

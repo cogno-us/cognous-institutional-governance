@@ -6,6 +6,8 @@ Inventory evaluation suppliers alongside model suppliers. Separate laboratories 
 
 A regional facility may reduce dependence on a commercial provider while concentrating judgment in a single benchmark. Trace shared methods and preserve a route to challenge the reference standard.
 
+Cross an independent evidence source with an independent schedule. An alternative model using the same release clock may diversify judgments while preserving simultaneous demand for review. See [Behavioral Independence Deficit](behavioral-independence-deficit.md).
+
 ## Practical check
 
 Trace shared data, assumptions, benchmarks and reviewers across providers. Compare error overlap on a changed population against an independently constructed reference.

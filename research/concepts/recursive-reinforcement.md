@@ -6,6 +6,8 @@ An analyst labels a delay temporary. A second analyst repeats the description in
 
 Interrupt repeated endorsement but retain the shared work already built on the claim. Continued reliance may reflect the cost of revising those dependencies even after conversational reinforcement ends.
 
+Test whether showing previous timestamps increases the next peak relative to scrambled histories. A stable preference under isolation is an alternative explanation for repeated timing. See [Emergent Temporal Synchronization](emergent-temporal-synchronization.md).
+
 ## Practical check
 
 Hold the underlying evidence fixed. Randomly expose matched reviewers to the original description, repeated versions or a summary marking their common origin. Compare later interpretations and confidence. If repetition has no effect, investigate common assumptions or the strength of the evidence instead. Check whether repetition also helps preserve a valid warning.

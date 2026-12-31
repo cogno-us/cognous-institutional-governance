@@ -255,3 +255,7 @@ understanding-gradient,Synthesis,High,AS-0052,An earlier self-understanding grad
 verification,Synthesis,Moderate,AS-0034,The migration timeline prompted a check on an earlier throughput argument. Elapsed project time alone cannot measure the review bottleneck.,Synthesis,,,
 verification-debt,Synthesis,Moderate,AS-0038,The automation debt analogy and the verification bottleneck were combined to describe unresolved obligations to check claims.,Synthesis,,,
 withdrawal,Research-derived,High,AS-0015,The multi-agent study supplied evidence of continued adoption after withdrawal. The analytical extension measures how long dependent uses remain active.,Research-derived,,,
+emergent-temporal-synchronization,Research-derived,High,AS-0538,The paper separates independent timing preferences from the incremental effect of seeing peer timestamps.,Research-derived,,,
+temporal-capacity-mismatch,Synthesis,High,AS-0538,Apply established queueing and deadline analysis to the concentration of requests reported in the shared-service experiment.,Synthesis,,,
+behavioral-independence-deficit,Synthesis,High,AS-0354 AS-0355 AS-0538,Apply work on algorithmic monoculture and correlated errors to the reliability of independently scheduled fallback paths.,Synthesis,,,
+temporal-coordination-misattribution,Research-derived,High,AS-0538,The detector experiment directly demonstrates that coincident times can cause false flags among agents without a joint plan.,Research-derived,,,

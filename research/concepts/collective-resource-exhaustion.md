@@ -4,6 +4,8 @@ Collective resource exhaustion occurs when individually permitted demands use up
 
 A fully used resource alone establishes neither waste nor harm. The question is which obligations lost access, for how long and with what effect.
 
+Compare a collision that clears before every deadline with one that costs someone an intervention. Replenishment can resolve a shortage while leaving an expired opportunity permanently lost. See [Temporal Capacity Mismatch](temporal-capacity-mismatch.md).
+
 ## Practical check
 
 Replay the same demand with a shared pool, individual allowances and a reserve for urgent work. Compare the time critical work was blocked, missed deadlines, routine errors and unused capacity. Check whether an apparent improvement came from moving the backlog to another team.

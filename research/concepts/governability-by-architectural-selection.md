@@ -2,6 +2,8 @@
 
 An institution can select a design partly because it makes supervision, interruption and repair feasible. A claims service might restrict the number of delegated tasks because reviewers cannot reconstruct a larger network in time.
 
+Test whether supposedly independent fallback paths share dispatch, retry or batch schedules. Compare staggered and common release under the same staff budget and count delays imposed on legitimate work. See [Behavioral Independence Deficit](behavioral-independence-deficit.md).
+
 ## Practical check
 
 Run the same cases through a simple workflow and a more autonomous alternative. Compare benefit, missed errors, time to interrupt and recovery cost under identical staffing.

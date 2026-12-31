@@ -4,6 +4,8 @@ The scope of oversight changes when previously separate participants acquire the
 
 Collective organization describes how participants coordinate. The perimeter identifies which relationships and downstream effects a specific control must cover.
 
+Trace independent services to a common reviewer pool or settlement window. Include outside actors in the capacity exercise when their simultaneous demand removes a required fallback. See [Temporal Capacity Mismatch](temporal-capacity-mismatch.md).
+
 ## Practical check
 
 Trace a consequential commitment through shared records, queues and external recipients. Withdraw authority in a simulation. Find every route that still accepts the old permission and name the owner responsible for closing each gap.

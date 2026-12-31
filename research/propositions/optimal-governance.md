@@ -49,6 +49,16 @@ Compare [NarxCare](../ALVORADA_AUTHORITY_CASES.md#c43) and [UnitedHealthcare](..
 
 **Design implication.** Compare default acceptance with an independent first judgment followed by disclosure of the forecast. Hold workload, available evidence and deadlines constant. Require a usable route for warranted exceptions in both designs. Track correct timely departures, unwarranted overrides, delay, burden on affected people and verified restoration after error. If independent review adds delay without protecting justified departures, reconsider the added step. Preserve the right to challenge regardless of which design performs better.
 
+## Timing as a condition of delegation
+
+In the delegation argument, add the permitted execution window, shared resource, priority rule and authority to defer or override to the grant. A payment can be individually authorized yet join a batch that leaves too little review time before settlement. Assign responsibility for aggregate admission to someone who can see competing demands across the relevant services.
+
+In the Gradient discussion, keep the long-run measure and report deadline-specific slack beside it. Compare schedules at equal daily volume, staffing, case mix and remedy deadlines. Vary access to peer timestamps separately from the release schedule. Test whether a second provider actually reduces joint misses before treating it as independent protection.
+
+In the design comparison, weigh timely remedies against delayed legitimate work, unused reserves and burdens shifted to smaller participants. Prefer the least costly arrangement that preserves mandatory protections across groups. Withdraw the argument for staggering where slack absorbs peaks or delayed admission makes more remedies expire. Preserve a route to challenge any inference of deliberate coordination based on timing.
+
+Use [Firefly](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once) as experimental motivation and the [Index exercise](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) as a proposed test. Keep the simulation results distinct from observed institutional harms.
+
 ## Claims to withhold
 
 The incident sample cannot establish a historical law of decline. A favorable assisted score cannot establish learning. A formal mandate cannot establish an effective remedy. The case register cannot supply a prevalence estimate, and the proposed Index has no validated universal cutoff. Preserve these limits even when an illustrative case fits the argument closely.

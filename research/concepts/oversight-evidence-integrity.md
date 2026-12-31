@@ -6,6 +6,8 @@ For a payment, compare the requesting service’s account with authorization rec
 
 Sample from independent settlement records as well as logs. A review starting exclusively from reported actions cannot detect an entire missing event.
 
+Preserve original timestamps, clock offsets, scheduler settings and message provenance. Compare declared reasons with changes under controlled replay. An omitted influence alone establishes neither deception nor common intent. See [Temporal Coordination Misattribution](temporal-coordination-misattribution.md).
+
 ## Practical check
 
 Introduce an omitted event, a late record and a legitimate reversal in a simulation. Ask independent reviewers to reconstruct the sequence, mark unresolved gaps and withhold only conclusions that depend on missing evidence.
