@@ -11,3 +11,6 @@ Independently identify erroneous denials, including unchallenged cases. For that
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
 [Rights and remedies](rights.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f05) · Foundation 05 · [Rights and remedies](rights.md) · [Test G5.3](../instruments/G5.md)

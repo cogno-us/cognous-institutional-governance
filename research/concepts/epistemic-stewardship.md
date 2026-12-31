@@ -13,3 +13,6 @@ Assign a custodian for contributor permissions, contested interpretations and pr
 Assign responsibility for keeping an example, a counterexample and a correction history usable. After turnover, ask a new team to explain the claim, apply it to a new setting and identify when to withdraw it. Repeat with a non-specialist audience using a task appropriate to its decisions. Track the work required to repair failed handovers.
 
 [The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Cognitive accessibility](accessibility.md) · [Epistemic readiness](epistemic-readiness.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)

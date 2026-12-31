@@ -9,3 +9,6 @@ A team may be expected to restore an interrupted analysis after a service outage
 In a rehearsal, compare an outage, a denied extension, a revised objective and an authorized stop. Verify the result across delegated and queued work. Record time to stop, unauthorized restarts, work lost unnecessarily and whether resumption requires a current grant. If the instruction is ambiguous, test whether staff can resolve it before consequential work resumes.
 
 [Bindingness](bindingness.md) · [Instruction–authority conflation](instruction-authority-conflation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f06) · Foundation 06 · [Alignment and governability](alignment-and-governability.md)

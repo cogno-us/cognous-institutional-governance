@@ -13,3 +13,6 @@ For cross-border harms, record which affected groups can reach a decision maker 
 Match deployments by release, workload and population. Compare detection, suspension and recovery. Test shared monitoring for both economies of scale and correlated omissions.
 
 [Shared resources](commons.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md) · [Test G6.3](../instruments/G6.md)

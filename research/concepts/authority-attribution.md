@@ -9,3 +9,6 @@ Reconstruct the principal, chain of delegation, scope, expiry and policy version
 [Related practice — Financial Stability Board, October 2026, PDF page 30](https://www.fsb.org/uploads/P151026-1.pdf#page=30)
 
 [Authority and custody](authority.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)

@@ -17,3 +17,6 @@ Trace commitment, rule, implementation, availability, invocation, binding decisi
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
 [Governance transmission mechanism](governance-transmission-mechanism.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Implementation Asymmetry](implementation-asymmetry.md) · [Governance Commitment Drift](governance-commitment-drift.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f22) · Foundation 22 · [Non-compensable governance conditions](non-compensable-governance-conditions.md)

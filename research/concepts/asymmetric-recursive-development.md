@@ -9,3 +9,6 @@ For example, a new software tool helps developers improve the next version withi
 For each loop, identify a change that enabled a later improvement and measure the time until that improvement was used. Compare several cycles at matched levels of risk. Check staffing, funding and workload changes as rival explanations. If the two rates differ but no feedback path can be traced, report divergent trends and leave the mechanism open.
 
 [Recursive governance improvement](recursive-governance-improvement.md) · [Diverging capabilities](divergence.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

@@ -19,3 +19,6 @@ A common clock can couple workloads without connecting the actors directly. Shif
 Disable one shared dependency in a simulation. Identify which decisions and recovery paths fail together. Check whether greater separation creates a new coordination failure.
 
 [Compositional governability](composition.md) · [Correlated judgment failure](correlation.md) · [Governance Interoperability](governance-interoperability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

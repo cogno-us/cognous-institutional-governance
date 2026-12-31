@@ -22,3 +22,6 @@ A team of complementary specialists can outperform copies of a more capable gene
 Measure performance on unfamiliar work, who can use it and who can revise the objective. Compare assisted results with delayed transfer. Avoid retrospective numerical rankings of entire civilizations.
 
 [Collective self-understanding](understanding.md) · [Human agency](agency.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Continuity of intelligence](continuity.md) · [Bounded operator stance](bounded.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md) · [Test G7.3](../instruments/G7.md)

@@ -9,3 +9,6 @@ Remove the usual approver from a drill. Identify the successor, activation thres
 An authorized successor still needs to know whether the original action took effect. Test a handoff after external commitment but before acknowledgment. Reconcile that state before allowing another attempt.
 
 [Delegation continuity](delegation-continuity.md) · [Fallback capacity](fallback.md) · [Continuity of obligations](succession.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)

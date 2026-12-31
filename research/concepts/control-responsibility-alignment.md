@@ -9,3 +9,6 @@ For a disputed outcome, trace prevention, investigation, restoration and compens
 [Policy context — Bridgetown Call to Action on AI Safety for Humanity, 23 November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
 
 [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)

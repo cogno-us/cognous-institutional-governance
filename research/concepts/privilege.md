@@ -11,3 +11,6 @@ Before granting a tool, identify the outcomes it unlocks together with existing 
 Compare general and specialized assistants under identical action limits. Measure useful transfer, creativity, role drift and unauthorized effects. Over-specialization may remove the knowledge needed to recognize a hazard.
 
 [Delegation ladder](delegation.md) · [Compositional governability](composition.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Permission Interaction Risk](permission-interaction-risk.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f06) · Foundation 06 · [Alignment and governability](alignment-and-governability.md)

@@ -13,3 +13,6 @@ At two dates, compare the largest workload meeting production targets with the l
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
 [Governability ceiling](governability-ceiling.md) · [Diverging capabilities](divergence.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

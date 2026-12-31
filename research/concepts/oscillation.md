@@ -13,3 +13,6 @@ Delayed feedback can cause repeated tightening and relaxation. Accumulated emerg
 Track the sequence of signals, interventions, delays and retirements. Compare explicit review dates and separate escalation and relaxation thresholds with ordinary practice.
 
 [Capability Ratchet](ratchet.md) · [Intervention margin](timing.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)

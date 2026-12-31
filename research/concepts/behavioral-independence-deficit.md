@@ -9,3 +9,6 @@ An institution counts nominally separate actors as independent protections even 
 State the protection expected from a second route. Compare observed joint misses with the product of marginal miss rates within matched difficulty and deadline groups. Replace a shared clock, model or input one at a time. Report uncertainty across independent runs. Excess misses alone cannot identify the cause. If synchronization leaves timely recovery intact, the timing evidence alone cannot justify discounting redundancy.
 
 [Temporal Coordination Misattribution](temporal-coordination-misattribution.md) · [Correlated judgment failure](correlation.md) · [Timing tests](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)

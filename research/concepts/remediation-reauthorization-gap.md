@@ -15,3 +15,6 @@ List the failed assumption, affected permissions and unresolved commitments. Reh
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
 [Assurance expiration](assurance-expiration.md) · [Autonomy Expansion Evidence](autonomy-expansion-evidence.md) · [Contested Governability](contested-governability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md) · [Test G4.3](../instruments/G4.md)

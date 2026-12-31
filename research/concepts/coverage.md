@@ -9,3 +9,6 @@ Suppose 90 of 100 eligible payments receive a timely check. Two reviews of the s
 Sample the complete transaction population. Estimate timely effective protection by risk class. Report unknown traffic and overlapping controls separately.
 
 [Governability Gradient](gradient.md) · [Selection and hidden errors](selection.md) · [Conditions for meaningful control](control.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)

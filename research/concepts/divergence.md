@@ -28,3 +28,6 @@ A research score can rise long before patients benefit from a discovery. Track c
 Compare matched series on a defined task. Track understanding relative to complexity separately from performance relative to understanding. Without comparable units, report the separate trajectories.
 
 [Collective intelligence](collective.md) · [Governability Gradient](gradient.md) · [Software singularity](software-singularity.md) · [Asymmetric recursive development](asymmetric-recursive-development.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

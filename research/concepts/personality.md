@@ -17,3 +17,6 @@ In a simulated purchase, hold the offer, price and remaining runtime fixed. Comp
 Hold factual content constant and vary presentation. Test calibrated trust, willingness to seek outside advice, disagreement and ease of disengagement. Respect the participant’s own goals.
 
 [Human agency](agency.md) · [Influence before approval](influence.md) · [Trust scope creep](trust-scope-creep.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md) · [Test G1.2](../instruments/G1.md)

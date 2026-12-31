@@ -11,3 +11,6 @@ Establish the permission for each action and a shared service obligation indepen
 Specify the collective obligation in advance. Reconstruct each actor’s applicable rules and permissions at the time of commitment. Replay the same permitted actions with different timing or a shared constraint. Report uncertain local compliance separately from verified cases.
 
 [Compositional governability](composition.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)

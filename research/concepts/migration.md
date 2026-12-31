@@ -16,3 +16,6 @@ As one checking task becomes cheap, selecting the right specification or validat
 Compare absolute frequency, severity and time spent by layer before and after automation. A shift in percentages alone cannot show a new bottleneck.
 
 [Proof reuse and abstraction](proof.md) · [Levels of correctness](correctness.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f23) · Foundation 23 · [Governance by construction](placement.md) · [Test G9.1](../instruments/G9.md)

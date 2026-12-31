@@ -13,3 +13,6 @@ Test whether showing previous timestamps increases the next peak relative to scr
 Hold the underlying evidence fixed. Randomly expose matched reviewers to the original description, repeated versions or a summary marking their common origin. Compare later interpretations and confidence. If repetition has no effect, investigate common assumptions or the strength of the evidence instead. Check whether repetition also helps preserve a valid warning.
 
 [Correlated judgment failure](correlation.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)

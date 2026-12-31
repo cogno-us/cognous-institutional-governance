@@ -9,3 +9,6 @@ Trace one disputed rule across forums. Compare drafting rights, objections, adop
 [International governance context — Collins and Mehta, CSIS](https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit)
 
 [Agenda-setting power](agenda.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)

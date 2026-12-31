@@ -9,3 +9,6 @@ Identify a decision the customer could make against the supplier’s wishes. Reh
 [International governance context — Collins and Mehta, CSIS](https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit)
 
 [Dependence and subordination](dependence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)

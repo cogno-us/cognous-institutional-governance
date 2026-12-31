@@ -11,3 +11,6 @@ Ask the original participants and a successor to recover the same distinction. I
 Ask a participant and an independent successor to reconstruct the same consequential exchange. Compare their accounts of the objective, authority, next action and deadline against observed events. Repeat with a dated explanation of the convention. Preserve material decisions in accessible form while allowing harmless informal exchanges.
 
 [Fidelity](fidelity.md) · [Governance compression loss](governance-compression-loss.md) · [Emergent collective organization](emergent-collective-organization.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

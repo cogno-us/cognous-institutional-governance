@@ -22,3 +22,6 @@ For an international standard, compare access to the drafting agenda, technical 
 Trace a proposal from a group bearing the costs. Could it introduce an alternative before procurement, obtain the evidence needed to defend it and require a reasoned disposition? Identify who could amend the rule, how dissent was preserved and who could reopen the choice. A rejected proposal can receive fair consideration. Attendance alone shows little about influence.
 
 [Agenda-setting power](agenda.md) · [Legitimacy and dissent](legitimacy.md) · [Optimal governance](optimal.md) · [Synthetic consensus](synthetic-consensus.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Effective Normative Participation](effective-normative-participation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)

@@ -13,3 +13,6 @@ Issue a controlled stop at different stages. Observe workers, queues, retries an
 [Related practice — Financial Stability Board, October 2026, PDF page 59](https://www.fsb.org/uploads/P151026-1.pdf#page=59)
 
 [Withdrawal latency](withdrawal.md) · [Control Retention Horizon](control-retention-horizon.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md) · [Test G4.2](../instruments/G4.md)

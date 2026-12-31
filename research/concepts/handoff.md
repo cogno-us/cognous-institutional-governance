@@ -18,3 +18,6 @@ Trace one experiment from proposal to release. For each function record the form
 **Research basis** — [Pistillo et al., *Handoff at Frontier AI Companies*](https://arxiv.org/abs/2611.30711v1), §§1.2 and 2.2.
 
 [Effective handoff](effective-handoff.md) · [Delegation ladder](delegation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md)

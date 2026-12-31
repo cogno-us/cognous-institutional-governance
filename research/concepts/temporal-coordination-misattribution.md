@@ -9,3 +9,6 @@ In [Shaier and Peleg, *The Firefly Effect* (v1)](https://arxiv.org/html/2612.468
 Use labeled populations with independent schedules, a shared deadline, peer observation and explicit coordination. Match activity and population size. Report false flags among independent accounts and misses among coordinated accounts. Require separate evidence of control before attributing intent. A service can temporarily manage congestion while preserving review and appeal of any sanction.
 
 [Emergent Temporal Synchronization](emergent-temporal-synchronization.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Timing tests](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

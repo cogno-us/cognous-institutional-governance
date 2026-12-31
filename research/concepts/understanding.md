@@ -11,3 +11,6 @@ A community may become more confident as its own forecasts circulate. Trace what
 Record a prediction, its audience, a proposed mechanism, the action taken and the outcome. Can independent participants explain a surprise and improve a later intervention? Compare against a record of forecasts alone.
 
 [Reflexivity and forecasting](reflexivity.md) · [The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)

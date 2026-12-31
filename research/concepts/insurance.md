@@ -9,3 +9,6 @@ Trace a disputed cross-border loss from detection to remedy. Check whether the i
 Compare matched exposure, retention of safeguards, claim severity and joint losses. Separate coverage changes, selection and market pricing. Premium volume alone cannot estimate a Gradient.
 
 [Correlated judgment failure](correlation.md) · [Economics of correction](incentives.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal governance](optimal.md)

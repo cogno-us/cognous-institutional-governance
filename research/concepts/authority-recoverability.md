@@ -19,3 +19,6 @@ Score decision rights separately from fallback throughput. Reclaiming authority 
 **Research basis** — Proposed extension of the authorization tests in [Pistillo et al., *Handoff at Frontier AI Companies*](https://arxiv.org/abs/2611.30711v1), §2.2.2.
 
 [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Withdrawal latency](withdrawal.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md) · [Test G4.3](../instruments/G4.md)

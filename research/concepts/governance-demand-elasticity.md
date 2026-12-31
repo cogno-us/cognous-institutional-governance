@@ -17,3 +17,6 @@ Separate two effects of cheaper review. The organization may choose to process m
 Estimate required work from independently sampled cases, including unresolved obligations and missed reviews. Track utilization, severity, automation and policy changes. Compare matched periods and report sensitivity to the workload assumptions. A change in a benchmark score needs a defensible conversion to productive units before its ratio has this interpretation.
 
 [Governability Gradient](gradient.md) · [Demand and capacity drivers](drivers.md) · [Cognitive rebound](rebound.md) · [Residual exposure growth](residual-exposure-growth.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)

@@ -11,3 +11,6 @@ Select a recent intervention. Reconstruct the comparison, dropouts, subgroup out
 [Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
 
 [Governance measurement recursion](governance-measurement-recursion.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)

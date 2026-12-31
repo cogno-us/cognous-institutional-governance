@@ -7,3 +7,6 @@ Distinguish commercial use, research, evaluation and corrective access. Limiting
 Test whether an eligible outsider can inspect evidence, contest a refusal and secure a remedy over objection. Weigh disclosure hazards and conflicts of interest in the oversight body itself.
 
 [Three orders of the paradox](orders.md) · [Relational governability](relational.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)

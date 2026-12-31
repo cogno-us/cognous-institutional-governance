@@ -13,3 +13,6 @@ In a test environment, compare fresh sessions with and without inherited work re
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
 [Authority recoverability](authority-recoverability.md) · [Termination Propagation](termination-propagation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

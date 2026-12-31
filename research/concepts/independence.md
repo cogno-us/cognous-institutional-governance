@@ -39,3 +39,6 @@ Separate organizational and financial independence from freedom to choose method
 Map reviewers to sources, methods, incentives and powers. Ask which single error could make all agree. Compare a second summary with independent retrieval from original decisions.
 
 [Correlated judgment failure](correlation.md) · [Asymmetric evidence propagation](routing.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Control-plane independence](control-plane-independence.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Organizational scaling laws](organizational-scaling-laws.md) · [Safeguard failure correlation](safeguard-failure-correlation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Synthetic consensus](synthetic-consensus.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f09) · Foundation 09 · What justifies delegation? · [Test G3.1](../instruments/G3.md)

@@ -9,3 +9,6 @@ For example, the [Character.AI sale agreement announced by Minnesota](https://ag
 Rehearse transfer of open decisions, consent boundaries, restrictions, evidence, deletion deadlines and appeal rights. Require proof that excluded records stayed excluded and retained duties have owners.
 
 [Evidence custody](custody.md) · [Regeneration of competence](regeneration.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f05) · Foundation 05 · [Rights and remedies](rights.md)

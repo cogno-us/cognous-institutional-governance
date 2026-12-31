@@ -29,3 +29,6 @@ Look for a shift in the burden of justification. Accepting the estimate may take
 Give reviewers a credible rival premise and a genuine but inapplicable rule. Compare ordinary approval with independent retrieval under equal time budgets. Reasoned agreement is a valid outcome.
 
 [Authority and custody](authority.md) · [Agenda-setting power](agenda.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Public introduction · 4 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f04) · Foundation 04 · Who holds power?

@@ -13,3 +13,6 @@ These figures illustrate a possibility. To test it, establish whether lower cost
 Include no action, deferral and further inquiry among admissible choices. Compare realized benefit after verification, downstream costs and unnecessary intervention. Check whether rewarding abstention encourages obstruction.
 
 [Economics of correction](incentives.md) · [Verification bottleneck](verification.md) · [Infrastructure recursion](infrastructure-recursion.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)

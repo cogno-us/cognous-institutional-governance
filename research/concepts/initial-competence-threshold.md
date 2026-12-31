@@ -11,3 +11,6 @@ Assess judgment before exposure. Compare guided and direct assistance across the
 [Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
 
 [Assistance withdrawal test](assistance-withdrawal-test.md) · [Apprenticeship paradox](apprenticeship.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)

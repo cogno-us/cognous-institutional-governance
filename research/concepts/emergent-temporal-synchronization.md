@@ -9,3 +9,6 @@ Agents that choose their own schedules can concentrate actions in the same inter
 Record chosen, queued and executed times separately. Compare isolated schedules with scrambled and real peer histories under the same clock and task mix. Repeat with staggered starts. Report peak counts and shares at several window widths. A peak appearing only after execution points to the scheduler. A peak without missed obligations establishes concentration alone.
 
 [Temporal Capacity Mismatch](temporal-capacity-mismatch.md) · [Selective coupling](coupling.md) · [Timing tests](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)

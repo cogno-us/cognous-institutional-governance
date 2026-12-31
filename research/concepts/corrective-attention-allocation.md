@@ -11,3 +11,6 @@ At equal staffing, compare routine review with targeted review plus random check
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §2.6](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
 [Optimal governance](optimal.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)

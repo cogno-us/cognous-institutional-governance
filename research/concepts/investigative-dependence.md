@@ -13,3 +13,6 @@ Preserve original records and trace findings to specific events. Independently s
 Related evidence — [METR, independent investigation and limitations (2026)](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/).
 
 [Governance measurement recursion](governance-measurement-recursion.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)

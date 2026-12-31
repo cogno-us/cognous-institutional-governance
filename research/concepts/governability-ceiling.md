@@ -23,3 +23,6 @@ Set remedy deadlines, rights and acceptable error limits before testing. Increas
 Proposed governance extension to the economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
 [Governability Gradient](gradient.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Assurance expiration](assurance-expiration.md) · [Assurance affordability gap](assurance-affordability-gap.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Public introduction · 6 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f17) · Foundation 17 · Will control survive growth? · [Test G6.2](../instruments/G6.md)

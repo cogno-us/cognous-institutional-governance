@@ -9,3 +9,6 @@ Ask parties separately which incidents trigger notice, by when and with what evi
 [Incident notification context — SIPRI](https://www.sipri.org/commentary/essay/2026/building-progress-china-usa-talks-ai)
 
 [Governance implementation depth](governance-implementation-depth.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md)

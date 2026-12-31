@@ -9,3 +9,6 @@ Rehearse a disputed finding. Name who hears the objection, who can order proport
 [Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
 
 [Authority and custody](authority.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md)

@@ -9,3 +9,6 @@ Map providers, underlying dependencies and decision rights before and after the 
 [Policy context — Bridgetown Call to Action on AI Safety for Humanity, 23 November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
 
 [Dependence and subordination](dependence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md) · [Test G8.2](../instruments/G8.md)

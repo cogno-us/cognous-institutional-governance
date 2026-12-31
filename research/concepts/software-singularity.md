@@ -11,3 +11,6 @@ The distinction matters when a team can try several working prototypes before it
 For comparable changes, measure time from proposal to an authorized specification and from that specification to a working version meeting agreed tests. Record overlap, staffing, rework and release review separately. Look for a sustained reversal in the two durations. Then check whether builders actually wait for decisions or move ahead by filling in missing requirements.
 
 [Rate crossings](divergence.md) · [Specification discretion](specification-discretion.md) · [Planning horizon divergence](planning-horizon-divergence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

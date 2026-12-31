@@ -23,3 +23,6 @@ FIDA-Bench counts a mention that alerts the user to something worth checking. Th
 **Research basis** — [Yang et al., *Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents*](https://arxiv.org/abs/2612.21511v1), §§ 3.2.2 and 4.4 (2026 preprint).
 
 [Disclosure authority](disclosure-authority.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Test G2.2](../instruments/G2.md)

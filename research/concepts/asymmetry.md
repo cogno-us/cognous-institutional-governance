@@ -13,3 +13,6 @@ Exit and voice can change independently. An employee may retain a practical rout
 Track the cost of expanding and unwinding comparable units over time, including time to restore independent expertise. Control for volume and quality changes.
 
 [Capability Ratchet](ratchet.md) · [The two prices of delegation](cost.md) · [Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md) · [Asymmetric governability](asymmetric-governability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md)

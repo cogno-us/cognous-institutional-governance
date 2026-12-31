@@ -7,3 +7,6 @@ P(Enlightenment) asks how likely it is that greater collective intelligence expa
 Test whether a broader set of people can reconstruct an argument, propose alternatives and secure justified revisions after assistance ends. Keep distribution visible alongside mean performance.
 
 [Collective intelligence](collective.md) · [Distribution of corrective capacity](distribution.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)

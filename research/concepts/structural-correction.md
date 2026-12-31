@@ -15,3 +15,6 @@ An accurate calculation can still serve a disputed objective. Different authorit
 Track recurrence per comparable eligible decision, including people who never appeal. Check whether fewer errors in one group conceal a transfer of harm to another. Record the change, responsible authority, effective date and evidence of sustained improvement. Keep individual remedies available throughout. A policy announcement alone establishes no reduction in recurrence.
 
 [Adequacy and closure](closure.md) · [Loop Intelligence](loops.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f15) · Foundation 15 · Can correction reach the outcome?

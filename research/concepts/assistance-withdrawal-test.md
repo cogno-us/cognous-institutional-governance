@@ -17,3 +17,6 @@ Compare baseline ability, assisted output and unaided performance against a matc
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §3.2](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report) · [Bastani et al. (2025)](https://doi.org/10.1073/pnas.2422633122).
 
 [Regeneration of competence](regeneration.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)

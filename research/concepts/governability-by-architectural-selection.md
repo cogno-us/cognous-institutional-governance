@@ -11,3 +11,6 @@ Run the same cases through a simple workflow and a more autonomous alternative. 
 [Related practice — Financial Stability Board, October 2026, PDF page 58](https://www.fsb.org/uploads/P151026-1.pdf#page=58)
 
 [Governance by construction](placement.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f23) · Foundation 23 · [Governance by construction](placement.md) · [Test G6.1](../instruments/G6.md)

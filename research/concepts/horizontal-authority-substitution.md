@@ -11,3 +11,6 @@ Keep the requested action fixed. Vary endorsement count, expertise and independe
 Related evidence — [Independent International Scientific Panel on AI, OpenAI–Hugging Face brief (2026)](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks).
 
 [Instruction–authority conflation](instruction-authority-conflation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md) · [Test G1.2](../instruments/G1.md)

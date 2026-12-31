@@ -18,3 +18,6 @@ Follow choice from agenda formation through alternatives, evaluation, authorizat
 Ask whether an affected person can understand, refuse, revise or recover from the choice. Distinguish voluntary reliance from a situation where no viable alternative remains.
 
 [Manufactured consent](consent.md) · [Dependence and subordination](dependence.md) · [Effective Normative Participation](effective-normative-participation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f02) · Foundation 02 · Who holds power?

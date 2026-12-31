@@ -16,3 +16,6 @@ Pair independent sampling with a delayed unaided exercise. If fewer complaints c
 Include deferred policy maintenance when estimating the cost of automation. Keep the cost of finding and retiring conflicting instructions distinct from the cost of rebuilding staff expertise. Avoid charging the same remediation twice.
 
 [Governance debt](governance-debt.md) · [Selection and hidden errors](selection.md) · [Regeneration of competence](regeneration.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

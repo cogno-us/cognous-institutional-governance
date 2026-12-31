@@ -9,3 +9,6 @@ List the conditions for a valid decision. Observe a routine shift and identify w
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
 [Capability conversion efficiency](capability-conversion-efficiency.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)

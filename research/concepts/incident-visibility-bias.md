@@ -13,3 +13,6 @@ Freeze the incident definition and deduplicate by event. Compare audited failure
 Related evidence for this proposed concept — [Stanford AI Index 2026, responsible ai](https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai).
 
 [Residual exposure growth](residual-exposure-growth.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)

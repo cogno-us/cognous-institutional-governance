@@ -11,3 +11,6 @@ Compare pay, hours, prices, output and staffing across similar specialties with 
 Economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https://arxiv.org/abs/2611.05417).
 
 [Cognitive mercantilism](mercantilism.md) · [Distribution of corrective capacity](distribution.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md)

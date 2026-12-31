@@ -11,3 +11,6 @@ Compare a standard suite with independently authored local challenges. Trace sha
 [Policy context — Paris Call for AI Safety and Security, 9 November 2026](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security)
 
 [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.2](../instruments/G3.md)

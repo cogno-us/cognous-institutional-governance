@@ -15,3 +15,6 @@ Across borders, identify who can prevent an error, secure evidence and restore t
 Trace who selected the objective, who could stop the decision, who captured the gain and who paid before and after remedy. Include nonusers and losses that cannot be repaired. Test whether representatives of exposed groups can obtain timely review and whether someone has both authority and resources to make good on a remedy. A difference in exposure alone does not prove unfairness.
 
 [Distribution of corrective capacity](distribution.md) · [Constitutive participation](constitutive-participation.md) · [Incident visibility bias](incident-visibility-bias.md) · [Oversight–remedy divergence](oversight-remedy-divergence.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)

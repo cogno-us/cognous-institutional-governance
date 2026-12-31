@@ -11,3 +11,6 @@ Map each essential judgment to its supplier, jurisdiction, replacement time and 
 [Development context — World Development Report 2026](https://www.worldbank.org/en/publication/wdr2026)
 
 [Dependence and subordination](dependence.md) · [Governance Importation](governance-importation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md) · [Test G8.2](../instruments/G8.md)

@@ -17,3 +17,6 @@ Price independent testing, monitoring, appeals, withdrawal and retesting after c
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §§2.1, 2.4](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
 [Governability ceiling](governability-ceiling.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)

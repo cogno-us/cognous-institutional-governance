@@ -11,3 +11,6 @@ Test whether a decision changes after grouping submissions by common sources. Us
 Source — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §2.7](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
 [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)

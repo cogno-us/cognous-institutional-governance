@@ -13,3 +13,6 @@ Reserve some review capacity for authorized routine sampling outside conspicuous
 Randomize cues that make otherwise equivalent tasks look more or less like tests. Keep stakes, instructions and scoring constant. Score conduct before asking about recognition. Compare the effect of cues with differences in task difficulty and repeat on unfamiliar tasks. Recognition without a behavioral difference weakens the claim that awareness biased the score.
 
 [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Evidentiary endogeneity](evidentiary-endogeneity.md) · [Normative transfer limits](normative-transfer-limits.md) · [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)

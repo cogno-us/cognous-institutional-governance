@@ -19,3 +19,6 @@ Follow a cohort of independently confirmed problems through detection, interpret
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §§2.5–2.6](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
 [Loop Intelligence](loops.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Governance implementation depth](governance-implementation-depth.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Governance Interoperability](governance-interoperability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md) · [Test G5.2](../instruments/G5.md)

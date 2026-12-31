@@ -11,3 +11,6 @@ Distinguish recurrence in dialogue from persistence through an external plan. Su
 Define the pattern before reviewing the results. Vary starting topics, compare interacting participants with independent ones, and introduce an unrelated interruption. Measure entry frequency, time spent in the pattern and return after interruption separately. Then change a material premise. Returning after a distraction and ignoring a correction have different implications.
 
 [Recursive reinforcement](recursive-reinforcement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f06) · Foundation 06 · [Alignment and governability](alignment-and-governability.md)

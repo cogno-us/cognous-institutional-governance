@@ -13,3 +13,6 @@ Compare translated items with locally authored tasks under routine conditions. E
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
 [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Assurance Portability](assurance-portability.md) · [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)

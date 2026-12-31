@@ -15,3 +15,6 @@ Test whether the same adoption also creates new intervention skills. Compare an 
 Before expansion, define minimum service, the maximum tolerable interruption and who can order a pause. Repeat a withdrawal exercise after each expansion at matched volume and case complexity. Compare with a unit that retained an alternative channel. Trace which resource disappeared and test whether restoring it makes the intervention feasible again.
 
 [Asymmetric reversibility](asymmetry.md) · [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Evidence dilemma](evidence-dilemma.md) · [Endogenous governance capacity](endogenous-governance-capacity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)

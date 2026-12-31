@@ -11,3 +11,6 @@ For example, two teams develop a faster training method and a better dataset whi
 Inventory candidates by evidence of readiness. In a bounded evaluation, compare the previous system with each change separately and with a combined version under equal resources. Record interaction effects, new failure modes and the time needed to evaluate them. Compare staged and simultaneous adoption. Retire the estimate when measured results become available.
 
 [Recursive improvement](recursion.md) · [Pacing and governability](pacing.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)

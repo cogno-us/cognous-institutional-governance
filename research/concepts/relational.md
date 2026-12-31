@@ -11,3 +11,6 @@ Identify whose reputation supports reliance. Ask whether the institution lending
 Trace a disputed decision from both sides. If inspection and correction improve for both, the predicted divergence is absent. For example, a researcher may be able to use a model yet lack permission to inspect a disputed decision.
 
 [Access and oversight](access.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Borrowed trust](borrowed-trust.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Core framework](../hierarchy/README.md#f01) · Foundation 01 · Who holds power?

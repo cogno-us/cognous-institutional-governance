@@ -17,3 +17,6 @@ Before award, rehearse a disputed decision, a material supplier update and a sup
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
 [Capability Ratchet](ratchet.md) · [Contextual fit](contextual-fit.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md)

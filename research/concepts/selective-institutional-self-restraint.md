@@ -11,3 +11,6 @@ Pair proposals with similar costs, statutory authority and maturity. Compare fun
 Context for this proposed test — [Global Index on Responsible AI, second edition (2026)](https://arxiv.org/abs/2607.14782).
 
 [Asymmetric governability](asymmetric-governability.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)

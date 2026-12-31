@@ -33,3 +33,6 @@ For each contribution, preserve permitted purposes and transformations alongside
 Give a successor a disputed forecast. Compare document search with a record of claims, assumptions, audiences, actions, outcomes and corrections. Measure changed judgment and effort. Test the ability to challenge the indexer too.
 
 [Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Contextual information loss](contextual-information-loss.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Effective Normative Participation](effective-normative-participation.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)

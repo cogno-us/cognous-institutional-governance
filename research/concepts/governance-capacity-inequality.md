@@ -11,3 +11,6 @@ Compare matched disputes across groups. Record entry barriers, access to evidenc
 [Policy context — Bridgetown Call to Action on AI Safety for Humanity, 23 November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
 
 [Distribution of corrective capacity](distribution.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)

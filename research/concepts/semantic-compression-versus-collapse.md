@@ -11,3 +11,6 @@ A representation can preserve the answer to one question and erase evidence need
 Construct paired records differing in one fact that changes the required action. Give matched readers the originals or the condensed versions with the context normally available. Test reconstruction, decision accuracy, response to a changed premise and time saved. Repeat with a successor. A convention can preserve meaning within the original team while remaining opaque outside it.
 
 [Governance compression loss](governance-compression-loss.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Contextual information loss](contextual-information-loss.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md) · [Test G2.1](../instruments/G2.md)

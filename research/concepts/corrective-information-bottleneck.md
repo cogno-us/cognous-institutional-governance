@@ -15,3 +15,6 @@ Hold the warning content and daily count fixed. Vary arrival spacing and check w
 Use comparable batches with known urgent cases. Hold the deadlines and reviewer hours fixed while varying the number of routine alerts. Measure correct decisions before the deadline, unnecessary escalation and time spent reconstructing context. Repeat with more review capacity. If decisions remain poor at low volume, examine the evidence and decision rules before attributing the loss to overload.
 
 [Verification bottleneck](verification.md) · [Selection and hidden errors](selection.md) · [Governance signal attrition](governance-signal-attrition.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Verification debt](verification-debt.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Loop Intelligence](loops.md) · [Test G6.2](../instruments/G6.md)

@@ -17,3 +17,6 @@ Before distributing a specification across teams, identify who can resolve omiss
 Ask two implementers to produce materially different outcomes that satisfy the same instructions and tests. For each difference affecting rights, cost or reversibility, identify the rule or person authorized to resolve it. If authority is unclear, keep the alternatives reversible and obtain a decision before either affects users. Agreement between implementers may reflect a shared default.
 
 [Authority and custody](authority.md) · [Decision comprehension](decision-comprehension.md) · [Governable abstraction](abstraction.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md) · [Test G1.1](../instruments/G1.md)

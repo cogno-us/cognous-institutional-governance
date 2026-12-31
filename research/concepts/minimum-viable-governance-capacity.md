@@ -11,3 +11,6 @@ Specify the activity, exposed groups and deadline. Demonstrate each indispensabl
 [Policy context — Bridgetown Call to Action on AI Safety for Humanity, 23 November 2026](https://bridgetownaisummit.bb/wp-content/uploads/2026/11/Bridgetown-Call-to-Action-on-AI-Safety-for-Humanity.pdf)
 
 [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Applied framework](../hierarchy/README.md#f17) · Foundation 17 · [Governability ceiling](governability-ceiling.md)

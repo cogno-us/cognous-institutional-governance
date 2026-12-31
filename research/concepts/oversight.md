@@ -15,3 +15,6 @@ A regional oversight body can control the evidence used to judge its own perform
 Compare access to records and binding remedies before and after centralization. Include difficult disputes against the administrator and ordinary resource constraints.
 
 [Access and oversight](access.md) · [Relational governability](relational.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)

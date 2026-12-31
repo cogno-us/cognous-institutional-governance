@@ -15,3 +15,6 @@ If annual discoveries rise from 100 to 200 while the number understood rises fro
 Define eligibility, audience and the comprehension test before sampling. Match difficulty and follow-up. Compare specialists, successors and people affected by the findings separately. Report counts directly for zero rates and mark missing observations as unknown. Track work on older findings separately to avoid mistaking backlog clearance for comprehension of new work.
 
 [Collective self-understanding](understanding.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md) · [Test G7.3](../instruments/G7.md)

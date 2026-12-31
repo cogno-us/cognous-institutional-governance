@@ -15,3 +15,6 @@ Compare coverage before and after expansion. Exercise a locally justified except
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §2.4](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
 
 [Epistemic sovereignty](epistemic-sovereignty.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md) · [Test G8.1](../instruments/G8.md)

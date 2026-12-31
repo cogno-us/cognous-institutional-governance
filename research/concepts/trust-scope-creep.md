@@ -9,3 +9,6 @@ Compare the purposes users expect with tested functions and actual data protecti
 [Research context — New America, Closing the Adoption Gap](https://www.newamerica.org/insights/closing-the-adoption-gap/)
 
 [Personality and reliance](personality.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f04) · Foundation 04 · [Authority substitution](substitution.md)

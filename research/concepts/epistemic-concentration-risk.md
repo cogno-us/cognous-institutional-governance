@@ -15,3 +15,6 @@ Trace shared data, assumptions, benchmarks and reviewers across providers. Compa
 [Related practice — Financial Stability Board, October 2026, PDF page 67](https://www.fsb.org/uploads/P151026-1.pdf#page=67)
 
 [Correlated judgment failure](correlation.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Dependence Redistribution](dependence-redistribution.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G3.2](../instruments/G3.md)

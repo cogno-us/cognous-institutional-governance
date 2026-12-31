@@ -11,3 +11,6 @@ Randomly assign comparable cases to immediate flagging or mandatory replacement.
 Related evidence for this proposed governance test — [*International AI Safety Report 2026*, §2.3 and §3.3](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026).
 
 [Functions of friction and functional displacement](friction.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Endogenous governance capacity](endogenous-governance-capacity.md)

@@ -20,3 +20,6 @@ Test the secondary function directly. Give newcomers an unfamiliar defect to dia
 Remove one step while replacing its valuable functions in another group. Compare time, quality, diversity of inquiry and delayed learning. Retire the step if the benefits persist without it.
 
 [Second-order paradox and displacement](displacement.md) · [Automation debts](debt.md) · [Apprenticeship paradox](apprenticeship.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal governance](optimal.md)

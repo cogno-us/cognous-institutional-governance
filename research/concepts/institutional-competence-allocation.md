@@ -11,3 +11,6 @@ Map critical functions to qualified personnel, conflicts, workload and response 
 [Research context — UN Scientific Panel, AI Capacity-Building, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
 
 [Regeneration of competence](regeneration.md) · [Collective Competence Externality](collective-competence-externality.md) · [Concept index](README.md)
+
+<!-- reading path -->
+[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
