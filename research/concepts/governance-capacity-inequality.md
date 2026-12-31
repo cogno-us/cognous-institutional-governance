@@ -13,4 +13,4 @@ Compare matched disputes across groups. Record entry barriers, access to evidenc
 [Distribution of corrective capacity](distribution.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
+[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)

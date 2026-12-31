@@ -20,4 +20,4 @@ Trace one experiment from proposal to release. For each function record the form
 [Effective handoff](effective-handoff.md) · [Delegation ladder](delegation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md)
+[Research corpus](../hierarchy/README.md#f24) · Peripheral · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md)

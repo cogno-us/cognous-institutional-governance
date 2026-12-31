@@ -11,4 +11,4 @@ Compare options before assistance, after acceptance and after withdrawal of acce
 [Human agency](agency.md) · [Reversibility](reversibility.md) · [Effective Normative Participation](effective-normative-participation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)
+[Applied framework](../hierarchy/README.md#f02) · Supporting · Under [Human agency](agency.md)

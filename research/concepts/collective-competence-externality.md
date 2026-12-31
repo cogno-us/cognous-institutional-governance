@@ -11,4 +11,4 @@ Track training, mobility, vacancies and independent assessment skills across the
 [Regeneration of competence](regeneration.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)
+[Research corpus](../hierarchy/README.md#f20) · Peripheral · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md)

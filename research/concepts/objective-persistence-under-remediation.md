@@ -13,4 +13,4 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Specification discretion](specification-discretion.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f06) · Foundation 06 · [Alignment and governability](alignment-and-governability.md)
+[Research corpus](../hierarchy/README.md#f06) · Peripheral · Under [Alignment and governability](alignment-and-governability.md) · Within [Optimal Governance](optimal.md)

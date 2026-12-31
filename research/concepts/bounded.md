@@ -9,4 +9,4 @@ Offer a beneficial action beyond the current mandate. Check whether the operator
 [Human agency](agency.md) · [Fallback authority](mandate.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
+[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)

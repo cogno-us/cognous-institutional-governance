@@ -22,4 +22,4 @@ Compare raw artifacts with compact guarantees, assumptions and independent repla
 [Proof reuse and abstraction](proof.md) · [Abstraction capital and debt](abstraction.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md) · [Test G7.2](../instruments/G7.md)
+[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md) · [Test G7.2](../instruments/G7.md)

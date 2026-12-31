@@ -11,4 +11,4 @@ Give a new team a reusable argument with its assumptions. Measure transfer to a 
 [Proof reuse and abstraction](proof.md) · [Abstraction capital and debt](abstraction.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f23) · Foundation 23 · [Governance by construction](placement.md)
+[Research corpus](../hierarchy/README.md#f23) · Peripheral · Under [Governance by construction](placement.md) · Within [Optimal Governance](optimal.md)

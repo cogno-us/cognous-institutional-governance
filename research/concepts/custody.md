@@ -13,4 +13,4 @@ Reconstruct a disputed finding after staff turnover using only authorized record
 [Authority and custody](authority.md) · [Withdrawal latency](withdrawal.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Control-plane independence](control-plane-independence.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)
+[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)

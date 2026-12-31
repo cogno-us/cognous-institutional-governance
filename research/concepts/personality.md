@@ -19,4 +19,4 @@ Hold factual content constant and vary presentation. Test calibrated trust, will
 [Human agency](agency.md) · [Influence before approval](influence.md) · [Trust scope creep](trust-scope-creep.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md) · [Test G1.2](../instruments/G1.md)
+[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md) · [Test G1.2](../instruments/G1.md)

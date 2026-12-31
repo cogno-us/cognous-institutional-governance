@@ -27,4 +27,4 @@ Rehearse loss of the primary supplier. Ask an authorized successor to recover th
 [Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Assurance Portability](assurance-portability.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G8.3](../instruments/G8.md)
+[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G8.3](../instruments/G8.md)

@@ -13,4 +13,4 @@ Inventory candidates by evidence of readiness. In a bounded evaluation, compare 
 [Recursive improvement](recursion.md) · [Pacing and governability](pacing.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)
+[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

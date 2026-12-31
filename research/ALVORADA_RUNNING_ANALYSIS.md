@@ -53,6 +53,8 @@ When every transition preserves the same global constraint under the actual conc
 
 Start with the [seven concepts](hierarchy/introduction.md). A change in the cost of oversight, a shift in decision authority and a loss of corrective capacity are different findings. Each needs its own evidence.
 
+Apply the [three shared principles](hierarchy/README.md#shared-principles) to every finding. **Relational governability** asks who has practical control over which outcome. **Human agency** asks whose choice or consent must be preserved even if automation improves performance. **Compositional governability** asks what repeated actions, interacting agents or downstream decisions produce together. A provider’s ability to stop a service tells us little about a person’s ability to contest a completed decision. Check both and trace the effects across handoffs.
+
 ### Three forms of the Governability Paradox
 
 The [Governability Paradox](concepts/paradox.md) begins with the economics of adoption. Greater capability, autonomy and interdependence let one error reach more people. As more work depends on the same systems, the cost of honoring a warning rises too. The same expansion can therefore make oversight more necessary and give managers stronger reasons to shorten or waive it.
@@ -106,6 +108,14 @@ For comparable, positive governance demand D and effective corrective capacity C
 Separate internal and external correction, and disaggregate by authority where feasible. **Governability divergence** describes improvement for one actor alongside deterioration for another. Demonstrating that the governance design caused divergence requires a comparison. Never add overlapping losses across the views.
 
 [Optimal Governance](concepts/optimal.md) treats authority allocation as a design variable. Establish nonnegotiable rights and feasibility first. Compare keeping, adding, moving and retiring controls against competent ordinary practice under normal load, shocks and turnover. Track benefits, residual harm, delay, displaced work, distribution, human competence, reversibility and future options. Avoid charging the same loss twice. Prefer controls that remain workable under several plausible assumptions. Record whose judgment sets the tradeoffs, who dissents and what would reverse the choice.
+
+### From a corrected outcome to a renewed mandate
+
+A remedy can restore one person’s position while the rule that generated the error remains in force. [Structural correction](concepts/structural-correction.md) requires a separate inquiry into that rule and evidence of what changed for later, comparable decisions. A fall in reported errors carries little weight if the route for reporting them also narrowed.
+
+A second distinction concerns timing. The [intervention margin](concepts/timing.md) measures the time left when intervention takes effect. Compare margins for similar decisions across periods, including those that missed their deadline. Falling margins can expose losses among urgent cases even as overall coverage improves. A single missed deadline cannot establish the direction of the Gradient.
+
+Before [renewal](concepts/instruments.md), identify the [conditions that cannot be traded away](concepts/non-compensable-governance-conditions.md). If required evidence disappears, narrow the authorized scope to work that can still be supervised. Then compare the feasible alternatives. Can successors investigate an unfamiliar failure independently? Can the institution withdraw on workable terms? Record who can renew the mandate, the limits that still apply and the evidence that would reopen the decision. The team verifying a repair supplies evidence for this judgment. Its sign-off alone confers no authority to continue.
 
 ## When agents omit material deviations
 

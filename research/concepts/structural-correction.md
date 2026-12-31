@@ -17,4 +17,6 @@ Track recurrence per comparable eligible decision, including people who never ap
 [Adequacy and closure](closure.md) · [Institutional Self-Correction](loops.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f15) · Foundation 15 · Can correction reach the outcome?
+[Core framework](../hierarchy/README.md#f15) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
+
+Change the rule, objective or process that caused repeated errors. Verify a remedy for the individual separately from any reduction in recurrence.

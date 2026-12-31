@@ -20,4 +20,6 @@ Ask whether an affected person can understand, refuse, revise or recover from th
 [Manufactured consent](consent.md) · [Dependence and subordination](dependence.md) · [Effective Normative Participation](effective-normative-participation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f02) · Foundation 02 · Who holds power?
+[Core framework](../hierarchy/README.md#f02) · Shared principle
+
+Which choices should people retain? Faster processing and fewer errors cannot determine whose consent is required or who may choose the objective.

@@ -21,4 +21,4 @@ Disable one shared dependency in a simulation. Identify which decisions and reco
 [Compositional governability](composition.md) · [Correlated judgment failure](correlation.md) · [Governance Interoperability](governance-interoperability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

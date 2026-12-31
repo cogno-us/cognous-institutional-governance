@@ -11,4 +11,4 @@ Ask parties separately which incidents trigger notice, by when and with what evi
 [Governance implementation depth](governance-implementation-depth.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Institutional Self-Correction](loops.md)
+[Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md)

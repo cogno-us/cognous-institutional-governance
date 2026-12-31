@@ -11,4 +11,4 @@ Ask what the intermediary verified, what users believe was verified and who will
 [Relational governability](relational.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)
+[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md)

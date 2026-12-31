@@ -11,4 +11,4 @@ Use labeled populations with independent schedules, a shared deadline, peer obse
 [Emergent Temporal Synchronization](emergent-temporal-synchronization.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Timing tests](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

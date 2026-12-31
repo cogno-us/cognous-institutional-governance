@@ -11,4 +11,4 @@ Run an exercise in both directions after hours. Separate failures of interpretat
 [Governance transmission mechanism](governance-transmission-mechanism.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
+[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)

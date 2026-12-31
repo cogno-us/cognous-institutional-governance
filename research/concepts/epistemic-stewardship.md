@@ -15,4 +15,4 @@ Assign responsibility for keeping an example, a counterexample and a correction 
 [The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Cognitive accessibility](accessibility.md) · [Epistemic readiness](epistemic-readiness.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)
+[Research corpus](../hierarchy/README.md#f20) · Peripheral · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md)

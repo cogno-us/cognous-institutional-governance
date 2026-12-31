@@ -17,4 +17,4 @@ Before expansion, define minimum service, the maximum tolerable interruption and
 [Asymmetric reversibility](asymmetry.md) · [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Evidence dilemma](evidence-dilemma.md) · [Delegation Slope](endogenous-governance-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f19) · Foundation 19 · [Delegation Slope](endogenous-governance-capacity.md)
+[Applied framework](../hierarchy/README.md#f19) · Supporting · Under [Delegation Slope](endogenous-governance-capacity.md)

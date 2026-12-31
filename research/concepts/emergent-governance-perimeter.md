@@ -15,4 +15,4 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Compositional governability](composition.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)

@@ -18,4 +18,4 @@ Include deferred policy maintenance when estimating the cost of automation. Keep
 [Governance debt](governance-debt.md) · [Selection and hidden errors](selection.md) · [Regeneration of competence](regeneration.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)
+[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

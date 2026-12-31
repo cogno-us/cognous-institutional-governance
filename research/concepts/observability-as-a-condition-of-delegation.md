@@ -19,4 +19,6 @@ Related evidence for this proposed governance test — [*International AI Safety
 [Authority recoverability](authority-recoverability.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f08) · Foundation 08 · What justifies delegation? · [Test G2.3](../instruments/G2.md)
+[Core framework](../hierarchy/README.md#f08) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G2.3](../instruments/G2.md)
+
+Specify which permissions must narrow when critical evidence disappears. The safe workload can fall even if staffing stays constant.

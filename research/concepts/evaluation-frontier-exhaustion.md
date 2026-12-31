@@ -15,4 +15,4 @@ Choose a fixed set of consequential decisions. At each release, count how many s
 [Verification bottleneck](verification.md) · [Governability Gradient](gradient.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Assurance expiration](assurance-expiration.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)
+[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

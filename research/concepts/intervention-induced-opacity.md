@@ -15,4 +15,4 @@ Give independent reviewers matched examples with and without the intervention. M
 [Stability and opacity](stability.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)
+[Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)

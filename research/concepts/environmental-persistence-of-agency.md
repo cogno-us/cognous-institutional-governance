@@ -15,4 +15,4 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Authority recoverability](authority-recoverability.md) · [Termination Propagation](termination-propagation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

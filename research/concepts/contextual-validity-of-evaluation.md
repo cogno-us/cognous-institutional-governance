@@ -15,4 +15,4 @@ Compare translated items with locally authored tasks under routine conditions. E
 [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Assurance Portability](assurance-portability.md) · [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)
+[Applied framework](../hierarchy/README.md#f07) · Supporting · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md)

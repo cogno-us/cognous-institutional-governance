@@ -17,4 +17,4 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 [Epistemic sovereignty](epistemic-sovereignty.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md) · [Test G8.1](../instruments/G8.md)
+[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md) · [Test G8.1](../instruments/G8.md)

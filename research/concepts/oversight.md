@@ -17,4 +17,4 @@ Compare access to records and binding remedies before and after centralization. 
 [Access and oversight](access.md) · [Relational governability](relational.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)
+[Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)

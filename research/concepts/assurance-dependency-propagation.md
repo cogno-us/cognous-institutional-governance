@@ -11,4 +11,4 @@ Withdraw one finding in a rehearsal. Trace direct and indirect reliance, separat
 [Derivative knowledge governability](derivative-knowledge-governability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md) · [Test G9.1](../instruments/G9.md)
+[Research corpus](../hierarchy/README.md#f24) · Peripheral · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md) · [Test G9.1](../instruments/G9.md)

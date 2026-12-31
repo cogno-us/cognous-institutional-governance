@@ -18,4 +18,4 @@ Price a credible migration and compare it with continued service under changed t
 [Capability Ratchet](ratchet.md) · [Economics of correction](incentives.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md)
+[Applied framework](../hierarchy/README.md#f21) · Supporting · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md)

@@ -19,4 +19,4 @@ Ask two implementers to produce materially different outcomes that satisfy the s
 [Authority and custody](authority.md) · [Decision comprehension](decision-comprehension.md) · [Governable abstraction](abstraction.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md) · [Test G1.1](../instruments/G1.md)
+[Applied framework](../hierarchy/README.md#f03) · Supporting · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md) · [Test G1.1](../instruments/G1.md)

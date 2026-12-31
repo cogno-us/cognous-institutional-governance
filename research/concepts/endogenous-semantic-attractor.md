@@ -13,4 +13,4 @@ Define the pattern before reviewing the results. Vary starting topics, compare i
 [Recursive reinforcement](recursive-reinforcement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f06) · Foundation 06 · [Alignment and governability](alignment-and-governability.md)
+[Research corpus](../hierarchy/README.md#f06) · Peripheral · Under [Alignment and governability](alignment-and-governability.md) · Within [Optimal Governance](optimal.md)

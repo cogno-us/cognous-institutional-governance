@@ -27,4 +27,4 @@ Draw a separate random sample from the original intake before screening. Include
 [Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Investigative dependence](investigative-dependence.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Delegation Slope](endogenous-governance-capacity.md)
+[Research corpus](../hierarchy/README.md#f19) · Peripheral · Under [Delegation Slope](endogenous-governance-capacity.md)

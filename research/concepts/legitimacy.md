@@ -11,4 +11,4 @@ Trace representation, reasons, burdens and routes to remedy. Check whether an af
 [Rights and remedies](rights.md) · [Access and oversight](access.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f05) · Foundation 05 · [Rights and remedies](rights.md)
+[Applied framework](../hierarchy/README.md#f05) · Supporting · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md)

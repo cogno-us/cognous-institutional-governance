@@ -22,4 +22,4 @@ Use bounded simulations with known outcomes, clean controls and predeclared stop
 [Optimal Governance](optimal.md) · [Competing explanations](falsification.md) · [Forms of unpredictability](uncertainty.md) · [Governance oscillation](oscillation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md)
+[Research corpus](../hierarchy/README.md#f24) · Peripheral · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md)

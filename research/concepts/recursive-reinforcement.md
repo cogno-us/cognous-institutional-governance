@@ -15,4 +15,4 @@ Hold the underlying evidence fixed. Randomly expose matched reviewers to the ori
 [Correlated judgment failure](correlation.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f15) · Foundation 15 · [Structural correction](structural-correction.md)
+[Research corpus](../hierarchy/README.md#f15) · Peripheral · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)

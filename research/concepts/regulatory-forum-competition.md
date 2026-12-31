@@ -11,4 +11,4 @@ Trace one disputed rule across forums. Compare drafting rights, objections, adop
 [Agenda-setting power](agenda.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
+[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)

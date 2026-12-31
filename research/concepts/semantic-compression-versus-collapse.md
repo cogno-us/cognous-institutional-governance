@@ -13,4 +13,4 @@ Construct paired records differing in one fact that changes the required action.
 [Governance compression loss](governance-compression-loss.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Contextual information loss](contextual-information-loss.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md) · [Test G2.1](../instruments/G2.md)
+[Research corpus](../hierarchy/README.md#f07) · Peripheral · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md) · [Test G2.1](../instruments/G2.md)

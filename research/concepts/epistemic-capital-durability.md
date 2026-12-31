@@ -13,4 +13,4 @@ Replace the model or supplier. Reconstruct disputed claims from original evidenc
 [Cognitive Public Goods](cognitive-public-goods.md) · [Abstraction capital](capital.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md) · [Test G8.3](../instruments/G8.md)
+[Research corpus](../hierarchy/README.md#f20) · Peripheral · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md) · [Test G8.3](../instruments/G8.md)

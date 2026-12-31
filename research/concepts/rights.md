@@ -17,4 +17,6 @@ Start from one affected person. Trace access, notice, challenge, response deadli
 [Legitimacy and dissent](legitimacy.md) · [Adequacy and closure](closure.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f05) · Foundation 05 · Who holds power?
+[Core framework](../hierarchy/README.md#f05) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
+
+Trace each right to a duty holder and an enforceable remedy. The underlying right also constrains which arrangements may be chosen.

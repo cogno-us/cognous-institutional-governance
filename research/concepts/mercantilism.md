@@ -17,4 +17,4 @@ Measure switching costs, evaluator access and the diversity of independently pro
 [Access and oversight](access.md) · [Distribution of corrective capacity](distribution.md) · [Scarcity rent erosion](scarcity-rent-erosion.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Regulatory Forum Competition](regulatory-forum-competition.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md)
+[Research corpus](../hierarchy/README.md#f21) · Peripheral · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md)

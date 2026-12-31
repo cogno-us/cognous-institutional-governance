@@ -19,4 +19,4 @@ Source — [*International AI Safety Report 2026*, §3.1](https://internationala
 [Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Assurance expiration](assurance-expiration.md) · [Population-specific assurance](population-specific-assurance.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f07) · Foundation 07 · [Levels of correctness](correctness.md)
+[Research corpus](../hierarchy/README.md#f07) · Peripheral · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md)

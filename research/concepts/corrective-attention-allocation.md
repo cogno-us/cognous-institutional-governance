@@ -13,4 +13,4 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 [Optimal Governance](optimal.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Foundation 17 · [Governability Ceiling](governability-ceiling.md)
+[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md)

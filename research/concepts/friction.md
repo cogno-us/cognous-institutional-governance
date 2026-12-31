@@ -22,4 +22,4 @@ Remove one step while replacing its valuable functions in another group. Compare
 [Second-order paradox and displacement](displacement.md) · [Automation debts](debt.md) · [Apprenticeship paradox](apprenticeship.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal Governance](optimal.md)
+[Research corpus](../hierarchy/README.md#f25) · Peripheral · Under [Optimal Governance](optimal.md)

@@ -35,4 +35,8 @@ Proposed governance extension to the economic model in [Imas, Koh and Legg, *Org
 [Governability Gradient](gradient.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Assurance expiration](assurance-expiration.md) · [Assurance affordability gap](assurance-affordability-gap.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Public introduction · 6 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f17) · Foundation 17 · Will control survive growth? · [Test G6.2](../instruments/G6.md)
+[Public introduction · 6 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f17) · Foundation · [Test G6.2](../instruments/G6.md)
+
+**Subordinate concepts** · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md)
+
+**Related concepts** · [Reversibility](reversibility.md) · [Governance by construction](placement.md)

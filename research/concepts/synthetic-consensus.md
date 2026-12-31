@@ -13,4 +13,4 @@ Source — [Independent International Scientific Panel on AI, *Preliminary Repor
 [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)
+[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)

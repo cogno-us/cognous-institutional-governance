@@ -11,4 +11,4 @@ Map providers, underlying dependencies and decision rights before and after the 
 [Dependence and subordination](dependence.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f21) · Foundation 21 · [Dependence and subordination](dependence.md) · [Test G8.2](../instruments/G8.md)
+[Research corpus](../hierarchy/README.md#f21) · Peripheral · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md) · [Test G8.2](../instruments/G8.md)

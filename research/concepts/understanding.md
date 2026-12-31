@@ -13,4 +13,4 @@ Record a prediction, its audience, a proposed mechanism, the action taken and th
 [Reflexivity and forecasting](reflexivity.md) · [The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Foundation 02 · [Human agency](agency.md)
+[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md)

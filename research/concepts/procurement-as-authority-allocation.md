@@ -11,4 +11,4 @@ Before acceptance, require the buyer to demonstrate a rule change, a defined sto
 [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md) · [Test G8.1](../instruments/G8.md)
+[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md) · [Test G8.1](../instruments/G8.md)

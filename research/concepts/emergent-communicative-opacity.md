@@ -13,4 +13,4 @@ Ask a participant and an independent successor to reconstruct the same consequen
 [Fidelity](fidelity.md) · [Governance compression loss](governance-compression-loss.md) · [Emergent collective organization](emergent-collective-organization.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Foundation 11 · [Compositional governability](composition.md)
+[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

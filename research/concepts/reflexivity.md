@@ -13,4 +13,4 @@ Match horizons, baselines, scoring and data vintages. Record exposure to each fo
 [Collective self-understanding](understanding.md) · [Diverging capabilities](divergence.md) · [Evidentiary endogeneity](evidentiary-endogeneity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f19) · Foundation 19 · [Delegation Slope](endogenous-governance-capacity.md)
+[Research corpus](../hierarchy/README.md#f19) · Peripheral · Under [Delegation Slope](endogenous-governance-capacity.md)

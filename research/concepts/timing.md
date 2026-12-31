@@ -18,4 +18,6 @@ Compare the complete detection, decision and action delay with the last reversib
 [Reversibility](reversibility.md) · [Institutional Self-Correction](loops.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f13) · Foundation 13 · Can correction reach the outcome?
+[Core framework](../hierarchy/README.md#f13) · Subordinate concept · Under [Governability Gradient](gradient.md) · Also informs [Institutional Self-Correction](loops.md)
+
+Track how much time remains when intervention takes effect. A shrinking margin warns of trouble even when daily coverage improves. A single margin describes one event.

@@ -11,4 +11,4 @@ List newly reachable outcomes, affected parties and remedy deadlines. Test refus
 [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f24) · Foundation 24 · [Performance and renewal](instruments.md) · [Test G1.3](../instruments/G1.md)
+[Research corpus](../hierarchy/README.md#f24) · Peripheral · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md) · [Test G1.3](../instruments/G1.md)

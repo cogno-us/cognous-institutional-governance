@@ -23,4 +23,4 @@ Related evidence for this proposed concept — [Stanford AI Index 2026, responsi
 [Governance as productive capital](governance-as-productive-capital.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Governance implementation depth](governance-implementation-depth.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f25) · Foundation 25 · [Optimal Governance](optimal.md) · [Test G6.3](../instruments/G6.md)
+[Research corpus](../hierarchy/README.md#f25) · Peripheral · Under [Optimal Governance](optimal.md) · [Test G6.3](../instruments/G6.md)

@@ -11,4 +11,4 @@ Reconstruct what reviewers knew at each decision point. Separate thresholds for 
 [Institutional Self-Correction](loops.md) · [Compositional governability](composition.md) · [Structural correction](structural-correction.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f12) · Foundation 12 · [Institutional Self-Correction](loops.md) · [Test G5.3](../instruments/G5.md)
+[Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md) · [Test G5.3](../instruments/G5.md)

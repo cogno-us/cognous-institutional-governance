@@ -11,4 +11,4 @@ In a rehearsal, compare an outage, a denied extension, a revised objective and a
 [Bindingness](bindingness.md) · [Instruction–authority conflation](instruction-authority-conflation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f06) · Foundation 06 · [Alignment and governability](alignment-and-governability.md)
+[Applied framework](../hierarchy/README.md#f06) · Supporting · Under [Alignment and governability](alignment-and-governability.md) · Within [Optimal Governance](optimal.md)

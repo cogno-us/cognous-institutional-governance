@@ -15,4 +15,4 @@ Record private judgments before discussion and at fixed intervals. Compare the s
 [Stability and opacity](stability.md) · [Collective intelligence](collective.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Synthetic consensus](synthetic-consensus.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md)
+[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)

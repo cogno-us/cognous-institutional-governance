@@ -13,4 +13,4 @@ Compare successive plans with what actually shipped to estimate how far ahead th
 [Software singularity](software-singularity.md) · [Continuity of obligations](succession.md) · [Reversibility](reversibility.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f13) · Foundation 13 · [Intervention margin](timing.md)
+[Research corpus](../hierarchy/README.md#f13) · Peripheral · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md)

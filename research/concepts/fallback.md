@@ -9,4 +9,4 @@ Exercise the backup during a simulated common outage and verify service quality 
 [Recovery margin](recovery.md) · [Correlated judgment failure](correlation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f14) · Foundation 14 · [Reversibility](reversibility.md)
+[Applied framework](../hierarchy/README.md#f14) · Supporting · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md)

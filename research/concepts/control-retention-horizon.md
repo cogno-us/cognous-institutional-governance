@@ -13,4 +13,4 @@ Map each distribution route, responsible actor and last tested opportunity to in
 [Withdrawal latency](withdrawal.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f13) · Foundation 13 · [Intervention margin](timing.md) · [Test G4.1](../instruments/G4.md)
+[Applied framework](../hierarchy/README.md#f13) · Supporting · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md) · [Test G4.1](../instruments/G4.md)

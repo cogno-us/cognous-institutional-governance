@@ -15,4 +15,4 @@ Compare equal delays with and without funded readiness milestones. Count displac
 [Intervention margin](timing.md) · [Competing clocks of capture](capture.md) · [Control displacement](control-displacement.md) · [Capability overhang](capability-overhang.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Intervention amplification](intervention-amplification.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f13) · Foundation 13 · [Intervention margin](timing.md) · [Test G9.2](../instruments/G9.md)
+[Research corpus](../hierarchy/README.md#f13) · Peripheral · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md) · [Test G9.2](../instruments/G9.md)

@@ -13,4 +13,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 [Asymmetric governability](asymmetric-governability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Foundation 01 · [Relational governability](relational.md)
+[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)

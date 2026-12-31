@@ -9,4 +9,4 @@ Show matched teams evidence of intercepted failures while holding control costs 
 [Governability Paradox](paradox.md) · [Economics of correction](incentives.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f16) · Foundation 16 · [Governability Paradox](paradox.md)
+[Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)

@@ -15,4 +15,6 @@ Pair throughput with unflagged errors, independent reconstruction, withdrawal la
 [Governability Gradient](gradient.md) · [Stress testing](stress.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f24) · Foundation 24 · Should delegation continue?
+[Core framework](../hierarchy/README.md#f24) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
+
+A verified repair informs the decision to renew. Continuing authority also requires current evidence of legitimacy, competence and the ability to withdraw.

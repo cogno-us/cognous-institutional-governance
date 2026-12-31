@@ -17,4 +17,4 @@ In a rehearsal, assume the operating team is unavailable. Ask a designated revie
 [Epistemic independence](independence.md) · [Evidence custody](custody.md) · [Bindingness](bindingness.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Authority Attribution](authority-attribution.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f09) · Foundation 09 · [Epistemic independence](independence.md) · [Test G4.2](../instruments/G4.md)
+[Applied framework](../hierarchy/README.md#f09) · Supporting · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G4.2](../instruments/G4.md)

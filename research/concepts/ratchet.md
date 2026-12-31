@@ -21,4 +21,4 @@ Compare matched deployments of different ages, controlling for scale. Measure sw
 [Dependence and subordination](dependence.md) · [Recovery margin](recovery.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f19) · Foundation 19 · [Delegation Slope](endogenous-governance-capacity.md)
+[Applied framework](../hierarchy/README.md#f19) · Supporting · Under [Delegation Slope](endogenous-governance-capacity.md)

@@ -11,4 +11,4 @@ Compare a fixed plan with a discretionary exploration budget under the same safe
 [Specification discretion](specification-discretion.md) · [Optimal Governance](optimal.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f22) · Foundation 22 · [Non-compensable governance conditions](non-compensable-governance-conditions.md)
+[Research corpus](../hierarchy/README.md#f22) · Peripheral · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)

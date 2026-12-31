@@ -15,4 +15,4 @@ Follow a contested finding through the next budget and appointment cycles. Check
 [Control-plane independence](control-plane-independence.md) · [Third-order paradox](oversight.md) · [Evidence custody](custody.md) · [Oversight–remedy divergence](oversight-remedy-divergence.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f10) · Foundation 10 · [Conditions for meaningful control](control.md) · [Test G9.3](../instruments/G9.md)
+[Research corpus](../hierarchy/README.md#f10) · Peripheral · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md) · [Test G9.3](../instruments/G9.md)

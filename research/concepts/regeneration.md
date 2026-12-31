@@ -26,4 +26,6 @@ Remove the original expert in an exercise. Can a successor identify a novel exce
 [Apprenticeship paradox](apprenticeship.md) · [Continuity of obligations](succession.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Collective Competence Externality](collective-competence-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Core framework](../hierarchy/README.md#f20) · Foundation 20 · Will control survive growth? · [Test G7.2](../instruments/G7.md)
+[Core framework](../hierarchy/README.md#f20) · Subordinate concept · Under [Delegation Slope](endogenous-governance-capacity.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G7.2](../instruments/G7.md)
+
+Test whether the next generation can investigate, repair and teach unfamiliar work independently. Present expertise can outlast the training that produced it.

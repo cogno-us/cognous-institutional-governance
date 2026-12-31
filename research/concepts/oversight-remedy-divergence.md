@@ -13,4 +13,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 [Rights and remedies](rights.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f05) · Foundation 05 · [Rights and remedies](rights.md) · [Test G5.3](../instruments/G5.md)
+[Research corpus](../hierarchy/README.md#f05) · Peripheral · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md) · [Test G5.3](../instruments/G5.md)

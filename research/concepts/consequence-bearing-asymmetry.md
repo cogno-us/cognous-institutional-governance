@@ -17,4 +17,4 @@ Trace who selected the objective, who could stop the decision, who captured the 
 [Distribution of corrective capacity](distribution.md) · [Constitutive participation](constitutive-participation.md) · [Incident visibility bias](incident-visibility-bias.md) · [Oversight–remedy divergence](oversight-remedy-divergence.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Foundation 03 · [Authority and custody](authority.md)
+[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)

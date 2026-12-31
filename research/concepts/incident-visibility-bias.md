@@ -15,4 +15,4 @@ Related evidence for this proposed concept — [Stanford AI Index 2026, responsi
 [Residual exposure growth](residual-exposure-growth.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Foundation 08 · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)
+[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md)

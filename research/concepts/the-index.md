@@ -35,4 +35,4 @@ Give a successor a disputed forecast. Compare document search with a record of c
 [Abstraction capital and debt](abstraction.md) · [Improving inquiry](inquiry.md) · [Constitutive participation](constitutive-participation.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Contextual information loss](contextual-information-loss.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Assurance Dependency Propagation](assurance-dependency-propagation.md) · [Effective Normative Participation](effective-normative-participation.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f20) · Foundation 20 · [Regeneration of competence](regeneration.md)
+[Research corpus](../hierarchy/README.md#f20) · Peripheral · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md)

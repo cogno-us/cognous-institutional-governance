@@ -25,4 +25,4 @@ Retire an upstream claim. Measure the time to find affected decisions, reconstru
 [Cognitive accessibility](accessibility.md) · [The Index](the-index.md) · [Specification discretion](specification-discretion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Abstraction capital](capital.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md)
+[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

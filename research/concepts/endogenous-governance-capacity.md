@@ -33,4 +33,6 @@ Ask two questions separately. Who made the rule, and did using the system streng
 [Endogenous governance](endogenous-governance.md) · [Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Public introduction · 5 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f19) · Foundation 19 · Will control survive growth?
+[Public introduction · 5 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f19) · Foundation
+
+**Subordinate concepts** · [Institutional learning and decay](endogenous-governance-capacity.md#institutional-learning-and-decay) · [Regeneration of competence](regeneration.md) · [Dependence and subordination](dependence.md)

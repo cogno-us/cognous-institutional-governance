@@ -21,4 +21,4 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 [Institutional Self-Correction](loops.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Governance implementation depth](governance-implementation-depth.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Governance Interoperability](governance-interoperability.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f12) · Foundation 12 · [Institutional Self-Correction](loops.md) · [Test G5.2](../instruments/G5.md)
+[Applied framework](../hierarchy/README.md#f12) · Supporting · Under [Institutional Self-Correction](loops.md) · [Test G5.2](../instruments/G5.md)

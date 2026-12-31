@@ -24,4 +24,4 @@ Estimate which drivers changed before attributing a trend to AI. If protection s
 [Governability Gradient](gradient.md) · [Selective coupling](coupling.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Applied framework](../hierarchy/README.md#f17) · Foundation 17 · [Governability Ceiling](governability-ceiling.md)
+[Applied framework](../hierarchy/README.md#f17) · Supporting · Under [Governability Ceiling](governability-ceiling.md)

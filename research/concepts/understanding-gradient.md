@@ -17,4 +17,4 @@ Define eligibility, audience and the comprehension test before sampling. Match d
 [Collective self-understanding](understanding.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
 
 <!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Foundation 18 · [Governability Gradient](gradient.md) · [Test G7.3](../instruments/G7.md)
+[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md) · [Test G7.3](../instruments/G7.md)
