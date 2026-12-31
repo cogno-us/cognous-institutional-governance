@@ -24,6 +24,22 @@ Give the reviewer a credible challenge just before the deadline. Record what the
 
 [Authority and custody](authority.md) · [Institutional Self-Correction](loops.md) · [Coverage](coverage.md) · [Concept index](README.md)
 
+## Research foundations
+
+Work on meaningful human control connects machine behavior with relevant human reasons and identifiable responsibility. Later research translates these ideas into design properties.
+
+Alvorada separates four prerequisites for control from four tests of its exercise. A reviewer can possess authority and still reach too few decisions in time.
+
+**Proposed diagnostic.** The distinction draws on established work. The eight questions have no validated combined score or universal threshold.
+
+### Selected references
+
+- [Santoni de Sio and van den Hoven (2018). Meaningful Human Control over Autonomous Systems](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/full) · Tracking and tracing · [`AS-0312`](../bibliography/core-review/sources.md#as-0312)
+- [Cavalcante Siebert et al. (2022 version). Meaningful Human Control](https://arxiv.org/abs/2112.01298) · arXiv 2112.01298v2, actionable properties · [`AS-0443`](../bibliography/core-review/sources.md#as-0443)
+- [European Union (2024). Artificial Intelligence Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · Regulation 2024/1689, Article 14 · [`AS-0233`](../bibliography/core-review/sources.md#as-0233)
+
+**Related case.** [New South Wales court rules on AI drafting](https://alvorada-ai.org/AC-0005.html) What would a person responsible for a filing have to verify independently?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f10) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 

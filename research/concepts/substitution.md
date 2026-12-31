@@ -42,6 +42,22 @@ Give reviewers a credible rival premise and a genuine but inapplicable rule. Com
 
 [Authority and custody](authority.md) · [Agenda-setting power](agenda.md) · [Concept index](README.md)
 
+## Research foundations
+
+Aghion and Tirole distinguish formal authority from effective control. Experiments on algorithmic advice distinguish overreliance from selective acceptance.
+
+Alvorada traces how the burden of justifying a departure shifts. Authority Substitution describes the point at which a forecast effectively settles the decision.
+
+**Established distinction applied to AI.** Agreement alone cannot show a transfer of authority. Examine what happened when someone presented credible contrary evidence and whether that changed over time.
+
+### Selected references
+
+- [Aghion and Tirole (1997). Formal and Real Authority in Organizations](https://ideas.repec.org/a/ucp/jpolec/v105y1997i1p1-29.html) · Journal of Political Economy, abstract · [`AS-0147`](../bibliography/core-review/sources.md#as-0147)
+- [Alon-Barkat and Busuioc (2022). Human–AI Interactions in Public Sector Decision Making](https://arxiv.org/abs/2103.02381) · Journal article, online edition, abstract · [`AS-0128`](../bibliography/core-review/sources.md#as-0128)
+- [European Union (2024). Artificial Intelligence Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · Regulation 2024/1689, Article 14 · [`AS-0233`](../bibliography/core-review/sources.md#as-0233)
+
+**Related case.** [Rite Aid’s facial recognition alerts](https://alvorada-ai.org/AC-0002.html) How did staff act on a facial recognition alert? The allegations and the terms of the settlement are separate evidence.
+
 <!-- reading path -->
 [Public introduction · 4 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f04) · Foundation
 

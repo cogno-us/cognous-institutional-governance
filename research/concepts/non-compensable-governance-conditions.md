@@ -18,6 +18,22 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 
 [Optimal Governance](optimal.md) · [Assurance Substitutability](assurance-substitutability.md) · [Intervention Compellability](intervention-compellability.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Concept index](README.md)
 
+## Research foundations
+
+Risk policy distinguishes intolerable conditions from tradeoffs among acceptable options. Safety cases organize evidence for deciding whether a particular activity should proceed.
+
+Alvorada asks which obligations every feasible arrangement must satisfy before benefits can be compared. It distinguishes a required protection from one possible way to provide it.
+
+**Normative decision rule.** The responsible authority must establish which requirements bind and what exceptions exist. A high average score cannot settle that question.
+
+### Selected references
+
+- [UK Health and Safety Executive (2001). Reducing Risks, Protecting People](https://assets.publishing.service.gov.uk/media/6634988fcf3b5081b14f30cd/IQ8.10.J_Document_9_Health_and_Safety_Executive__Reducing_risks__protecting_people__HSE_s_decision-making_process__2001.pdf) · Tolerability of risk framework · [`AS-0338`](../bibliography/core-review/sources.md#as-0338)
+- [Clymer et al. (2024). Safety Cases](https://arxiv.org/abs/2403.10462) · arXiv 2403.10462v2, proposed arguments · [`AS-0454`](../bibliography/core-review/sources.md#as-0454)
+- [European Union (2024). Artificial Intelligence Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) · Regulation 2024/1689, Article 14 · [`AS-0233`](../bibliography/core-review/sources.md#as-0233)
+
+**Related case.** [New South Wales court rules on AI drafting](https://alvorada-ai.org/AC-0005.html) Which requirements apply regardless of how accurate the drafted material appears?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f22) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Optimal Governance](optimal.md)
 

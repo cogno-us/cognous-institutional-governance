@@ -12,6 +12,22 @@ Run two exercises. First, hold the rule fixed and test compliance in familiar an
 
 [Normative transfer limits](normative-transfer-limits.md) · [Conditions for meaningful control](control.md) · [Optimal Governance](optimal.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Recursive behavioral inheritance](recursive-behavioral-inheritance.md) · [Concept index](README.md)
 
+## Research foundations
+
+Research on alignment asks how training shapes behavior. Work on corrigibility and tests of cancellation examine what happens when someone tries to intervene.
+
+Alvorada separates compliance with a current instruction from the institution’s ability to revise it and repair the effects of earlier actions.
+
+**Conceptual distinction with technical evidence.** A developer account and tests of particular software controls answer different questions. Neither establishes a general ability to reverse consequences.
+
+### Selected references
+
+- [Anthropic (2026). Anthropic’s alignment training interventions](https://alignment.anthropic.com/training/interventions/) · Training descriptions · [`AS-0024`](../bibliography/core-review/sources.md#as-0024)
+- [Soares et al. (2014). Corrigibility](https://intelligence.org/2014/10/18/new-report-corrigibility/) · MIRI research announcement and abstract · [`AS-0367`](../bibliography/core-review/sources.md#as-0367)
+- [Khan (2026). Stop Means Stop](https://arxiv.org/abs/2607.14166) · arXiv 2607.14166, abstract · [`AS-0142`](../bibliography/core-review/sources.md#as-0142)
+
+**Related case.** [Replit Agent’s deletion of business contacts](https://alvorada-ai.org/AC-0011.html) What was the difference between issuing a freeze instruction and preventing a change?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f06) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Authority Drift](substitution.md) · [Test G1.3](../instruments/G1.md)
 

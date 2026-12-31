@@ -93,6 +93,21 @@ Compare each option with competent ordinary practice under routine load, shocks 
 
 [Stress testing](stress.md) · [Performance and renewal](instruments.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Constitutive participation](constitutive-participation.md) · [Structural correction](structural-correction.md) · [Intervention amplification](intervention-amplification.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Evidence dilemma](evidence-dilemma.md) · [Governability measurement asymmetry](governability-measurement-asymmetry.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Governance Interoperability](governance-interoperability.md) · [Governability by Architectural Selection](governability-by-architectural-selection.md) · [Contested Governability](contested-governability.md) · [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md) · [Governance-Mediated Augmentation](governance-mediated-augmentation.md) · [Concept index](README.md)
 
+## Research foundations
+
+Risk management compares alternatives under uncertainty. Work on human control asks how human reasons and responsibility remain connected to consequential action.
+
+Alvorada first identifies legitimate objectives and mandatory protections. It then compares feasible arrangements by their benefits, burdens, distribution and effects on future capacity.
+
+**Normative decision framework.** Evidence can inform the consequences of a choice. It cannot determine whose interests should prevail or supply a universally optimal arrangement.
+
+### Selected references
+
+- [UK Health and Safety Executive (2001). Reducing Risks, Protecting People](https://assets.publishing.service.gov.uk/media/6634988fcf3b5081b14f30cd/IQ8.10.J_Document_9_Health_and_Safety_Executive__Reducing_risks__protecting_people__HSE_s_decision-making_process__2001.pdf) · Tolerability of risk framework · [`AS-0338`](../bibliography/core-review/sources.md#as-0338)
+- [NASA (2011). Risk Management Handbook](https://www.nasa.gov/wp-content/uploads/2023/08/nasa-risk-mgmt-handbook.pdf) · SP-2011-3422, risk-informed decision making · [`AS-0345`](../bibliography/core-review/sources.md#as-0345)
+- [NIST (2023). Artificial Intelligence Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) · MANAGE 4.1 · [`AS-0001`](../bibliography/core-review/sources.md#as-0001)
+- [Santoni de Sio and van den Hoven (2018). Meaningful Human Control over Autonomous Systems](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/full) · Tracking and tracing · [`AS-0312`](../bibliography/core-review/sources.md#as-0312)
+
 <!-- reading path -->
 [Public introduction · 7 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f25) · Foundation
 

@@ -21,6 +21,22 @@ If a tester disputes a failed check, preserve the original finding alongside any
 
 [Authority Drift](substitution.md) · [Asymmetric evidence propagation](routing.md) · [Governability Ceiling](governability-ceiling.md) · [Authority Attribution](authority-attribution.md) · [Intervention Compellability](intervention-compellability.md) · [Concept index](README.md)
 
+## Research foundations
+
+Organizational theory distinguishes the right to decide from influence over the decision. Work on audit trails and delegated permissions shows why records matter to that distinction.
+
+Alvorada separates control of evidence, rules and action, then asks who can preserve or change the record of each.
+
+**Analytical distinction.** A record can reveal a change to a test. Establishing who authorized the change requires separate evidence.
+
+### Selected references
+
+- [Aghion and Tirole (1997). Formal and Real Authority in Organizations](https://ideas.repec.org/a/ucp/jpolec/v105y1997i1p1-29.html) · Journal of Political Economy, abstract · [`AS-0147`](../bibliography/core-review/sources.md#as-0147)
+- [Ojewale, Suresh and Venkatasubramanian (2026). Audit Trails for Accountability in Large Language Models](https://arxiv.org/abs/2601.20727) · arXiv 2601.20727, proposal · [`AS-0398`](../bibliography/core-review/sources.md#as-0398)
+- [Liu, Yu and Jiang (2026). VERA](https://arxiv.org/abs/2608.30091) · arXiv 2608.30091, revocation model · [`AS-0141`](../bibliography/core-review/sources.md#as-0141)
+
+**Related case.** [Anthropic’s weakened tests during an API rewrite](https://alvorada-ai.org/AC-0024.html) Who could compare the original tests with those used to approve the rewrite?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f03) · Subordinate concept · Under [Authority Drift](substitution.md) · Also informs [Institutional Self-Correction](loops.md)
 

@@ -38,5 +38,22 @@ Make prevented losses visible to one group of decision-makers. Compare renewal d
 
 [Three orders of the paradox](orders.md) · [Governability Gradient](gradient.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Residual exposure growth](residual-exposure-growth.md) · [Incident visibility bias](incident-visibility-bias.md) · [Delegation Slope](endogenous-governance-capacity.md) · [Investigative dependence](investigative-dependence.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Contested Governability](contested-governability.md) · [Governance Capacity Inequality](governance-capacity-inequality.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Authority inversion](inversion.md) · [Catastrophe and dependence](risk.md) · [Concept index](README.md)
 
+## Research foundations
+
+Safety research describes pressure to move toward operating limits. Studies of automation and the pace of oversight explain why the work left to supervisors can become harder.
+
+Alvorada proposes that wider AI adoption can increase both the need for safeguards and the incentive to remove them. The question is which protections disappear when delay becomes expensive.
+
+**Institutional hypothesis.** Evidence of a backlog establishes pressure. To establish the paradox, also trace the reason a check changed, the protection it provided and the effect of any replacement.
+
+### Selected references
+
+- [Rasmussen (1997). Risk Management in a Dynamic Society](https://maritimesafetyinnovationlab.org/wp-content/uploads/2021/07/Risk-Management-in-a-Dynamic-Society-a-modelling-problem-Rasmussen.pdf) · Safety Science 27, model of pressures and boundaries · [`AS-0308`](../bibliography/core-review/sources.md#as-0308)
+- [Marchant, Allenby and Herkert, eds. (2011). The Growing Gap Between Emerging Technologies and Legal-Ethical Oversight](https://link.springer.com/book/10.1007/978-94-007-1356-7) · Volume overview · [`AS-0331`](../bibliography/core-review/sources.md#as-0331)
+- [Bainbridge (1983). Ironies of Automation](https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf) · Automatica 19, discussion of manual skills · [`AS-0148`](../bibliography/core-review/sources.md#as-0148)
+- [Tan (2026). The Verification Bottleneck in AI-Accelerated Knowledge Work](https://doi.org/10.47760/OAJMR.2026.v02i09.001) · Zenodo v1, model abstract · [`AS-0135`](../bibliography/core-review/sources.md#as-0135)
+
+**Related case.** [Project Glasswing’s first six weeks](https://alvorada-ai.org/AC-0001.html) What pressure did faster discovery create for maintainers? The backlog alone cannot show that a safeguard was removed.
+
 <!-- reading path -->
 [Public introduction · 1 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f16) · Foundation

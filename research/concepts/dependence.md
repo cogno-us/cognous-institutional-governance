@@ -19,6 +19,20 @@ Remove the supplier while retaining the capability through a substitute. Then te
 
 [Human agency](agency.md) · [Recovery margin](recovery.md) · [Intelligence Import Dependence](intelligence-import-dependence.md) · [Concept index](README.md)
 
+## Research foundations
+
+Du defines a form of AI dependence through the deterioration of previously available alternatives. Theories of domination examine vulnerability to power that others can exercise without effective challenge.
+
+Alvorada asks when fewer alternatives give another party the practical ability to dictate terms. Losing a skill and losing bargaining power require different evidence.
+
+**Conceptual distinction.** Concentrated use alone establishes neither condition. Reconstruct the earlier alternative and test whether refusal, substitution or appeal remains feasible.
+
+### Selected references
+
+- [Du (2026). AI Dependence as a Longitudinal Governance Problem](https://doi.org/10.1002/aiv2.70018) · Perspective, abstract · [`AS-0119`](../bibliography/core-review/sources.md#as-0119)
+- [Stanford Encyclopedia of Philosophy (2025 revision). Domination](https://plato.stanford.edu/entries/domination/) · Accounts of uncontrolled power · [`AS-0318`](../bibliography/core-review/sources.md#as-0318)
+- [Prudential Regulation Authority (2024 edition). Outsourcing and Third Party Risk Management](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf) · SS2/21, chapter 10 · [`AS-0438`](../bibliography/core-review/sources.md#as-0438)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f21) · Subordinate concept · Under [Delegation Slope](endogenous-governance-capacity.md) · Also informs [Authority Drift](substitution.md)
 

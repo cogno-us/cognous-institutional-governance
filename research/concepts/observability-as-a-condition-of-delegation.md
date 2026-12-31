@@ -18,6 +18,23 @@ Related evidence for this proposed governance test — [*International AI Safety
 
 [Authority recoverability](authority-recoverability.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)
 
+## Research foundations
+
+Usage control research examines permissions that depend on continuing conditions. Work on audit records and revocation asks what evidence survives delegation.
+
+Alvorada asks institutions to specify which permissions narrow when they lose the evidence needed to supervise a decision.
+
+**Proposed control.** Technical studies show how permissions and records can diverge. The minimum evidence needed depends on the consequence and on other ways of checking it.
+
+### Selected references
+
+- [Park and Sandhu (2004). The UCONABC Usage Control Model](https://people.cs.vt.edu/~kafura/cs6204/Readings/RBAC/SanduNextGenerationAccessControlFullPaper.pdf) · ACM TISSEC 7, model overview · [`AS-0435`](../bibliography/core-review/sources.md#as-0435)
+- [Ojewale, Suresh and Venkatasubramanian (2026). Audit Trails for Accountability in Large Language Models](https://arxiv.org/abs/2601.20727) · arXiv 2601.20727, proposal · [`AS-0398`](../bibliography/core-review/sources.md#as-0398)
+- [Liu, Yu and Jiang (2026). VERA](https://arxiv.org/abs/2608.30091) · arXiv 2608.30091, revocation model · [`AS-0141`](../bibliography/core-review/sources.md#as-0141)
+- [METR (2026). Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · Scope and findings · [`AS-0026`](../bibliography/core-review/sources.md#as-0026)
+
+**Related case.** [OpenAI’s unauthorized EIM-1 network connection](https://alvorada-ai.org/AC-0004.html) Which record allowed investigators to reconstruct how external access occurred?
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f08) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G2.3](../instruments/G2.md)
 

@@ -34,6 +34,23 @@ Proposed governance extension to the economic model in [Imas, Koh and Legg, *Org
 
 [Governability Gradient](gradient.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Assurance expiration](assurance-expiration.md) · [Assurance affordability gap](assurance-affordability-gap.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Bottleneck displacement](bottleneck-displacement.md) · [Concept index](README.md)
 
+## Research foundations
+
+Queueing models connect workload, delay and review quality. Resilience research asks what happens when demand approaches or exceeds a system’s capacity.
+
+Alvorada defines a limit by the first required protection an institution can no longer sustain, even if production continues to rise.
+
+**Proposed operational limit.** A ceiling depends on task mix, deadlines, available resources and obligations. Estimate a range from comparable workloads that passed and failed.
+
+### Selected references
+
+- [Tan (2026). The Verification Bottleneck in AI-Accelerated Knowledge Work](https://doi.org/10.47760/OAJMR.2026.v02i09.001) · Zenodo v1, model abstract · [`AS-0135`](../bibliography/core-review/sources.md#as-0135)
+- [Financial Conduct Authority (2021). Building Operational Resilience](https://www.fca.org.uk/publication/policy/ps21-3-operational-resilience.pdf) · PS21/3, impact tolerances and testing · [`AS-0429`](../bibliography/core-review/sources.md#as-0429)
+- [Woods (2018). The Theory of Graceful Extensibility](https://ideas.repec.org/a/spr/envsyd/v38y2018i4d10.1007_s10669-018-9708-3.html) · Environment Systems and Decisions 38, abstract · [`AS-0157`](../bibliography/core-review/sources.md#as-0157)
+- [Imas, Koh and Legg (2026). Organizing Intelligence](https://arxiv.org/abs/2611.05417) · Model and abstract · [`AS-0032`](../bibliography/core-review/sources.md#as-0032)
+
+**Related case.** [Project Glasswing’s first six weeks](https://alvorada-ai.org/AC-0001.html) Which stages of repair would have to be measured before estimating a sustainable rate of discovery?
+
 <!-- reading path -->
 [Public introduction · 6 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f17) · Foundation · [Test G6.2](../instruments/G6.md)
 

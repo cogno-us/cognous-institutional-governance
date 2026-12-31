@@ -16,7 +16,7 @@ Choose a [governance instrument](instruments/README.md) for a specific AI decisi
 
 Trace [sources, concepts and cases](lineage/README.md) through the [analysis timeline](lineage/timeline.md).
 
-Browse the [Alvorada bibliography](bibliography/README.md) for [reviewed work](bibliography/studies.md), [studies awaiting analysis](bibliography/pending.md) and [case sources](bibliography/cases.md).
+Review the [evidence behind the 25 core concepts](bibliography/core-review/README.md). Browse the [Alvorada bibliography](bibliography/README.md) for [reviewed work](bibliography/studies.md), [studies awaiting analysis](bibliography/pending.md) and [case sources](bibliography/cases.md).
 
 The [foundational propositions](propositions/README.md) distinguish definitions and value judgments from [twelve hypotheses](propositions/hypotheses.md). Each prediction specifies an independent comparison, a rival explanation and a result that would weaken it. The [Optimal Governance notes](propositions/optimal-governance.md) explain which arguments would change.
 
