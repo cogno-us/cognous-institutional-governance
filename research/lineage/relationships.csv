@@ -1230,6 +1230,10 @@ AS-0126,tested_against,effective-normative-participation
 AS-0126,tested_against,oversight-remedy-divergence
 AS-0126,tested_against,relational
 AS-0127,tested_against,effective-handoff
+AS-0130,interpreted_through,agency
+AS-0130,interpreted_through,control
+AS-0130,interpreted_through,independence
+AS-0130,interpreted_through,substitution
 AS-0131,tested_against,emergent-governance-perimeter
 AS-0132,informed_formulation,commons
 AS-0132,informed_formulation,coupling
@@ -1240,6 +1244,10 @@ AS-0135,tested_against,governance-as-productive-capital
 AS-0135,tested_against,migration
 AS-0135,tested_against,rebound
 AS-0135,tested_against,verification
+AS-0136,interpreted_through,endogenous-governance-capacity
+AS-0136,interpreted_through,independence
+AS-0136,interpreted_through,optimal
+AS-0136,interpreted_through,paradox
 AS-0136,tested_against,intervention-incentive-compatibility
 AS-0141,tested_against,authority-attribution
 AS-0141,tested_against,authority-recoverability
@@ -1257,6 +1265,10 @@ AS-0143,tested_against,endogenous-governance-capacity
 AS-0143,tested_against,regeneration
 AS-0143,tested_against,rule-generation-dependence
 AS-0146,informed_formulation,collective
+AS-0146,interpreted_through,agency
+AS-0146,interpreted_through,collective
+AS-0146,interpreted_through,control
+AS-0146,interpreted_through,optimal
 AS-0146,tested_against,collective
 AS-0147,compared_with,delegation
 AS-0147,compared_with,substitution
@@ -1269,6 +1281,10 @@ AS-0149,tested_against,apprenticeship
 AS-0149,tested_against,collective-competence-externality
 AS-0149,tested_against,developmental-ladder-erosion
 AS-0149,tested_against,regeneration
+AS-0151,interpreted_through,governability-ceiling
+AS-0151,interpreted_through,gradient
+AS-0151,interpreted_through,loops
+AS-0151,interpreted_through,timing
 AS-0151,tested_against,precursor-signal-governability
 AS-0153,compared_with,composition
 AS-0155,tested_against,actionable-disclosure-coverage
@@ -1292,15 +1308,36 @@ AS-0169,interpreted_through,evidence-availability-asymmetry
 AS-0170,interpreted_through,contextual-validity-of-evaluation
 AS-0170,interpreted_through,disclosure-fidelity
 AS-0171,tested_against,instruction-authority-conflation
+AS-0178,interpreted_through,non-compensable-governance-conditions
+AS-0178,interpreted_through,paradox
+AS-0178,interpreted_through,substitution
 AS-0181,informed_formulation,stress
 AS-0183,informed_formulation,alignment-and-governability
+AS-0184,interpreted_through,control
+AS-0184,interpreted_through,placement
+AS-0184,interpreted_through,regeneration
+AS-0184,interpreted_through,relational
 AS-0190,informed_formulation,pacing
 AS-0190,informed_formulation,recursion
 AS-0190,informed_formulation,recursive-governance-improvement
 AS-0199,informed_formulation,consent
 AS-0202,informed_formulation,placement
 AS-0203,informed_formulation,semantic-compression-versus-collapse
+AS-0207,interpreted_through,endogenous-governance-capacity
+AS-0207,interpreted_through,independence
+AS-0207,interpreted_through,instruments
+AS-0207,interpreted_through,regeneration
+AS-0208,interpreted_through,authority
+AS-0208,interpreted_through,control
+AS-0208,interpreted_through,observability-as-a-condition-of-delegation
+AS-0208,interpreted_through,timing
 AS-0215,informed_formulation,disclosure
+AS-0215,interpreted_through,dependence
+AS-0215,interpreted_through,gradient
+AS-0215,interpreted_through,optimal
+AS-0221,interpreted_through,independence
+AS-0221,interpreted_through,observability-as-a-condition-of-delegation
+AS-0221,interpreted_through,relational
 AS-0223,interpreted_through,agency
 AS-0223,interpreted_through,alignment-and-governability
 AS-0223,interpreted_through,authority
@@ -1326,10 +1363,26 @@ AS-0223,interpreted_through,rights
 AS-0223,interpreted_through,structural-correction
 AS-0223,interpreted_through,substitution
 AS-0223,interpreted_through,timing
+AS-0224,interpreted_through,gradient
+AS-0224,interpreted_through,optimal
+AS-0224,interpreted_through,paradox
+AS-0224,interpreted_through,regeneration
+AS-0227,interpreted_through,correlated-verification
+AS-0227,interpreted_through,correlation
+AS-0227,interpreted_through,independence
+AS-0227,interpreted_through,optimal
 AS-0233,compared_with,bindingness
 AS-0233,compared_with,control
 AS-0233,compared_with,timing
+AS-0237,interpreted_through,correctness
+AS-0237,interpreted_through,independence
+AS-0237,interpreted_through,instruments
 AS-0246,informed_formulation,stability
+AS-0246,interpreted_through,dependence
+AS-0246,interpreted_through,governability-ceiling
+AS-0246,interpreted_through,independence
+AS-0246,interpreted_through,optimal
+AS-0246,interpreted_through,reversibility
 AS-0250,informed_formulation,source
 AS-0250,interpreted_through,source
 AS-0250,tested_against,source
@@ -1343,6 +1396,10 @@ AS-0258,informed_formulation,software-singularity
 AS-0258,informed_formulation,specification-discretion
 AS-0258,interpreted_through,planning-horizon-divergence
 AS-0258,interpreted_through,specification-discretion
+AS-0259,interpreted_through,agency
+AS-0259,interpreted_through,loops
+AS-0259,interpreted_through,relational
+AS-0259,interpreted_through,substitution
 AS-0266,informed_formulation,debt
 AS-0266,informed_formulation,regeneration
 AS-0280,informed_formulation,uncertainty
@@ -2871,6 +2928,22 @@ How the framework fits together,links_concept,paradox
 How the framework fits together,links_concept,structural-correction
 How the framework fits together,links_concept,substitution
 How the framework fits together,links_concept,timing
+Testing the weaker links,cites,AS-0130
+Testing the weaker links,cites,AS-0136
+Testing the weaker links,cites,AS-0146
+Testing the weaker links,cites,AS-0151
+Testing the weaker links,cites,AS-0178
+Testing the weaker links,cites,AS-0184
+Testing the weaker links,cites,AS-0207
+Testing the weaker links,cites,AS-0208
+Testing the weaker links,cites,AS-0215
+Testing the weaker links,cites,AS-0221
+Testing the weaker links,cites,AS-0224
+Testing the weaker links,cites,AS-0227
+Testing the weaker links,cites,AS-0237
+Testing the weaker links,cites,AS-0246
+Testing the weaker links,cites,AS-0259
+Testing the weaker links,mentions,C30
 What a failed safeguard can tell us,cites,AS-0159
 What does a research pause change?,cites,AS-0023
 What does a research pause change?,cites,AS-0104

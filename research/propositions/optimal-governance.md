@@ -122,6 +122,16 @@ Use [Firefly](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-onc
 
 **Evidence that would change the argument.** Look for successive renewals in which independent discovery improves, refusal remains practicable and switching costs fall even as assistance expands. Retain the possibility that distributed control outperforms universal human approval. Do not infer incident frequency, aggregate effectiveness or a universal preference for the proposed seventeen components.
 
+## What the fifteen comparisons change
+
+[Review notes](../bibliography/reviews/README.md) · [Evidence by proposition](../ALVORADA_RUNNING_ANALYSIS.md#testing-the-weaker-links)
+
+- **Protective friction.** Compare rule text, activation threshold, available exceptions and observed protection. Use the change in review arrangements in AS-0224 to challenge the inference from fewer formal checks to less control. Treat AS-0178 as documentary evidence only.
+- **Economics.** Give verification incentives their own explanation before invoking dependence (AS-0136). Price an independently accepted outcome and a tested switch in the same institution (AS-0215, AS-0246). Avoid inferring paired trends from separate studies.
+- **Learning and renewal.** Separate a choice to spend less time checking from inability to check. Compare performance after assistance is removed with performance after the reviewer receives time, evidence and authority to disagree.
+- **Independent judgment.** Distinguish missing records, lost signals, shared error and self-preference. Give each a separate diagnostic. A second evaluator is useful insofar as it catches consequential errors still missed by the first.
+- **Counterexample to preserve.** Fewer approvals, greater automation and faster remedies may coexist. Evaluate against the incumbent and the strongest feasible alternative while keeping requirements for legitimate authority and remedy explicit.
+
 ## Claims to withhold
 
 The incident sample cannot establish a historical law of decline. A favorable assisted score cannot establish learning. A formal mandate cannot establish an effective remedy. The case register cannot supply a prevalence estimate, and the proposed Index has no validated universal cutoff. Preserve these limits even when an illustrative case fits the argument closely.

@@ -6,7 +6,7 @@ An institution can follow every required procedure and still leave a serious ris
 
 [Concepts by role](concepts/README.md) · [Case comparisons](ALVORADA_AUTHORITY_CASES.md#find-a-comparison) · [Selecting measures](ALVORADA_GOVERNABILITY_INDEX.md#selecting-measures) · [Optimal Governance revision priorities](ALVORADA_RESEARCH_SYNTHESIS.md#optimal-governance-revision-priorities)
 
-[Delegated oversight](#when-governance-becomes-a-delegated-activity) · [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
+[Fifteen reviews](#testing-the-weaker-links) · [Delegated oversight](#when-governance-becomes-a-delegated-activity) · [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
 
 [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Agent governance](#how-agent-teams-make-and-retire-rules) · [Democratic authority](#who-can-change-the-rules)
 
@@ -856,6 +856,56 @@ The public sequence and the research hypotheses serve different purposes. These 
 The [case applications](lineage/applications.md) preserve a distinct question for each comparison. AS-0223 supplies a later analytical lens. The cases retain their own evidence and the concepts retain their formative sources. The five walkthroughs add no cases. The public page uses its own AC identifiers.
 
 Track four outcomes prospectively across successive renewals. Does a successful record displace independent reassessment? Do interruption costs selectively remove protective checks? Can independent performance decline while assisted output improves? How much does a demonstrated ability to switch, refuse or restore cost? Use fresh tasks, matched workloads, independent outcome adjudication and recorded staffing changes. Improvements in independent performance and intervention at lower total cost would weaken the deterioration hypothesis. See the [seven measures](ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight) and [book revision notes](propositions/optimal-governance.md#when-governance-becomes-a-delegated-activity).
+
+## Testing the weaker links
+
+**31 December 2026 · [Fifteen individual reviews](bibliography/reviews/README.md).** The largest change concerns what would count as evidence against the argument. An institution might remove a formal check, increase reliance and still correct more errors. Establish the protection lost or gained at a comparable level of exposure. Keep the current ratings pending stronger evidence.
+
+### What changes under pressure?
+
+For **P06**, distinguish the promise, its trigger, the authority to waive it and the result in operation. AS-0178 compares published language. AS-0224 reports firms moving review into the work, expanding it or automating it. AS-0259 shows why recorded compliance can conceal informal intervention. AS-0184 shows how controls may migrate into existing work. None establishes that competitive pressure caused a loss of protection.
+
+A useful test pairs dated rule changes with workload, decision records, review staffing and independently established outcomes. Compare unchanged units facing similar demand. Count cases that would have triggered only one version of the rule. For **P05**, separate volume, repeated signals and distinct simultaneous decisions. AS-0151 challenges a simple volume explanation. A falling alert acceptance rate alone cannot establish worsening judgment.
+
+### What would establish rising exit cost?
+
+For **P08**, AS-0215 measures which costs executives say are tracked. AS-0246 describes the conditions for credible substitution. The two samples cannot be joined to manufacture an operating and exit cost trend. Track the same service at adoption and successive renewals. Fix quality and reference volume. Calculate recurring expenditure per accepted result and the total cost and time of restoring equivalent service elsewhere. Include unsuccessful exercises, unrecoverable records and common supplier dependencies.
+
+This separates **P01** production prices, **P03** useful results and **P04** the cost of assurance. For **P12** a tested alternative is an option with a carrying cost. Record who can authorize the loss of that option and the benefit expected in return.
+
+### When does past success matter?
+
+For **P10**, distinguish four mechanisms. The reviewer may rationally economize on unpaid verification (AS-0136), acquire justified trust (AS-0207), rely on favorable self-evaluation (AS-0237) or mistake agreement for independent evidence (AS-0227). Each can reduce apparent challenge without any loss of competence. A persuasive test needs a history of successful performance, a subsequent change in independent scrutiny and a measurable reduction in the ability to identify or act on contradictory evidence.
+
+In a prospective exercise vary prior success independently of actual current quality. Hold time and decision stakes constant. Introduce fresh disagreements with known outcomes. Compare willingness to check, ability to detect unaided, authority to withhold and completion of the remedy. For **P07** repeat after staff turnover. Sustained competence with fewer checks would favor efficient delegation. Institutional renewal decisions still require separate field evidence.
+
+### Can the decision be challenged in time?
+
+For **P02** distinguish having a mandate from possessing relevant information. For **P09** distinguish events never recorded (AS-0208) from warnings lost after detection (C30). For **P11** follow the path from evidence access to independent judgment, exercised authority and downstream remedy (AS-0130). An omission from public reporting (AS-0221) establishes a limit to what outsiders can verify. It cannot show what happened internally.
+
+AS-0146 complicates any universal prescription for human review. Combined systems can improve on human performance yet fall short of the stronger participant. Compare outcomes against the incumbent process and the strongest feasible alternative. Retain separate requirements for rights and corrective authority. The review does not justify eliminating human accountability.
+
+### Source and proposition map
+
+The left column links to the publication or project record. The review identifies scope, counterevidence, relevant concepts and comparable cases. These are later interpretations. Preserve the existing historical origin classifications.
+
+| Source | Review | Public propositions |
+|---|---|---|
+| [AS-0178](https://prism-research.org/projects/2026/ai-labs-redefine-safety) | [When a firmer promise has a weaker trigger](bibliography/reviews/AS-0178.md) | 06 · 10 · 11 |
+| [AS-0136](https://cowles.yale.edu/research/cfdp-2500-delegation-and-verification-under-ai) | [Why individually rational delegation can reduce institutional quality](bibliography/reviews/AS-0136.md) | 03 · 04 · 06 · 07 · 10 |
+| [AS-0224](https://assets.claude.com/8d16eb1984611b79bd6ad10ad1de9fc5dbc76a7f.pdf) | [Where the work goes when production accelerates](bibliography/reviews/AS-0224.md) | 03 · 05 · 06 · 07 |
+| [AS-0246](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026) | [Can a financial institution actually switch AI providers?](bibliography/reviews/AS-0246.md) | 08 · 09 · 11 · 12 |
+| [AS-0130](https://www.sciencedirect.com/science/article/pii/S0001691826019487) | [What makes human oversight meaningful?](bibliography/reviews/AS-0130.md) | 02 · 07 · 10 · 11 |
+| [AS-0207](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf) | [How trust, task demands and feedback change delegation](bibliography/reviews/AS-0207.md) | 05 · 07 · 09 · 10 |
+| [AS-0259](https://doi.org/10.1108/cpoib-05-2025-0109) | [Where discretion goes under algorithmic management](bibliography/reviews/AS-0259.md) | 02 · 06 · 07 · 11 |
+| [AS-0151](https://link.springer.com/article/10.1186/s12911-017-0430-8) | [Alert complexity, repetition and the cost of attention](bibliography/reviews/AS-0151.md) | 04 · 05 · 06 · 11 |
+| [AS-0237](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f1f0218e45f5414c79c0679633e47bc-Abstract-Conference.html) | [Can an evaluator favor its own work?](bibliography/reviews/AS-0237.md) | 09 · 10 · 11 |
+| [AS-0146](https://arxiv.org/abs/2405.06087) | [Does a human–AI team beat the right comparator?](bibliography/reviews/AS-0146.md) | 03 · 05 · 07 · 11 |
+| [AS-0215](https://capgemini.com/wp-content/uploads/2026/11/AI_Economics.pdf) | [Which costs disappear from the productivity calculation?](bibliography/reviews/AS-0215.md) | 01 · 03 · 04 · 08 |
+| [AS-0221](https://arxiv.org/abs/2611.04278) | [What corporate silence can establish](bibliography/reviews/AS-0221.md) | 06 · 08 · 10 · 11 |
+| [AS-0208](https://partnershiponai.org/resource/the-observability-gap-in-ai-agents/) | [Can an outsider reconstruct an agent’s authority?](bibliography/reviews/AS-0208.md) | 02 · 05 · 09 · 11 |
+| [AS-0227](https://arxiv.org/abs/2605.29800) | [How much independent information does a panel add?](bibliography/reviews/AS-0227.md) | 04 · 09 · 10 · 11 |
+| [AS-0184](https://doi.org/10.3389/fcomp.2022.1068361) | [How governance enters an existing business process](bibliography/reviews/AS-0184.md) | 02 · 04 · 06 · 07 · 11 |
 
 ## Cross-case comparisons
 

@@ -21,7 +21,6 @@ These works cover the widest overlap with the practical problem of retaining con
 - [Parra-Orlandoni, Schnyder and Mallet · The Digital Gorilla](https://arxiv.org/abs/2602.20080) — Distinguish power over presented options from legitimate authority to set a rule. · `AS-0125`
 - [Ben Green · The Flaws of Policies Requiring Human Oversight of Government Algorithms](https://www.sciencedirect.com/science/article/pii/S0267364922000292) — When does a human review mandate improve the actual decision? · `AS-0127`
 - [Human judgment as a design variable in AI-enabled decision systems](https://doi.org/10.1080/01605682.2026.2753681) — How should scarce expertise be allocated across a workflow? · `AS-0129`
-- [Is a human in the loop all you need? A systematic review of trust, oversight, and accountability in AI-assisted decision making](https://www.sciencedirect.com/science/article/pii/S0001691826019487) — Which studies measure remedy separately from trust and agreement? · `AS-0130`
 - [Oversight Structures for Agentic AI in Public-Sector Organizations](https://arxiv.org/abs/2506.04836) — Can responsibility survive a handoff between departments? · `AS-0131`
 - [Generative AI Needs Adaptive Governance](https://arxiv.org/abs/2406.04554) — What evidence should trigger a change in the control regime? · `AS-0132`
 - [Governed Reasoning for Institutional AI](https://arxiv.org/abs/2604.10658) — Compare authority before execution with accountability reconstructed afterward. · `AS-0133`
@@ -29,7 +28,6 @@ These works cover the widest overlap with the practical problem of retaining con
 
 ## Verification, capacity and control
 
-- [Cowles Foundation · Delegation and Verification Under AI](https://cowles.yale.edu/research/cfdp-2500-delegation-and-verification-under-ai) — When do private checking costs diverge from the institution’s interests? · `AS-0136`
 - [Jun Gorai · The Verification Rate Gap](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6904238) — Does the measure predict future failures beyond observed backlog? · `AS-0137`
 - [Lohit K Lakshman · The Control-Latency Ratio](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7250822) — Compare a ratio and a time margin when the remaining window is short. · `AS-0138`
 - [Oversight Capacity Limits · The Arithmetic of “Human in the Loop”](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7603180) — Which queueing assumptions survive bursts of correlated exceptions? · `AS-0139`
@@ -39,14 +37,12 @@ These works cover the widest overlap with the practical problem of retaining con
 
 - [Kestin et al. · AI tutoring outperforms in-class active learning](https://www.nature.com/articles/s41598-025-97652-6) — Compare the learning objective, instructor preparation and follow-up horizon with [Case 32](../ALVORADA_AUTHORITY_CASES.md#c32). · `AS-0144`
 - [Instructor-designed AI improves learning in a randomized trial across 19 universities](https://arxiv.org/abs/2611.19099) — Which elements transfer across instructors and settings? · `AS-0145`
-- [Vaccaro, Almaatouq and Malone · When combinations of humans and AI are useful](https://arxiv.org/abs/2405.06087) — Compare teams with the stronger standalone performer as well as the previous workflow. · `AS-0146`
 
 ## Background studies for specific AI questions
 
 These studies cover other fields. Their relevance to AI remains a transfer question. Keep them separate from direct evidence about AI deployments.
 
 - [Healy and Malhotra · Myopic Voters and Natural Disaster Policy](https://www.cambridge.org/core/journals/american-political-science-review/article/abs/myopic-voters-and-natural-disaster-policy/039708A3223EC114365ADF56F1D26423) — Would disclosing verified prevention change control budgets? · `AS-0150`
-- [Ancker et al. · Workload, work complexity and repeated alerts](https://link.springer.com/article/10.1186/s12911-017-0430-8) — Can repetition explain missed alerts better than aggregate volume? · `AS-0151`
 - [Duflo et al. · Truth-telling by Third-party Auditors](https://www.nber.org/papers/w19259) — Which parts of an audit reform change access or incentives? · `AS-0152`
 - [AHRQ · Diagnostic safety and closing the loop](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html) — How far does the trace follow a warning beyond acknowledgment? · `AS-0154`
 - [Singh et al. · Timely Follow-up of Abnormal Diagnostic Imaging Test Results](https://pubmed.ncbi.nlm.nih.gov/19786677/) — Does a recorded acknowledgment predict action by the deadline? · `AS-0155`

@@ -6,6 +6,26 @@
 
 Each entry links the source to its treatment. **Analyzed** means the linked discussion interprets a finding, method or proposal and its implications for AI governance. **Targeted review** identifies a narrower assessment of particular sections or comparisons. A proposal, a reported incident and an experiment support different inferences.
 
+## Testing the weaker links
+
+[Read in order](reviews/README.md) · [Combined interpretation](../ALVORADA_RUNNING_ANALYSIS.md#testing-the-weaker-links)
+
+- [Mehta et al. · Analyzing the Changes of AI Safety Language Across Four Frontier Labs](https://prism-research.org/projects/2026/ai-labs-redefine-safety) — Targeted review · [When a firmer promise has a weaker trigger](reviews/AS-0178.md) · `AS-0178`
+- [Cowles Foundation · Delegation and Verification Under AI](https://cowles.yale.edu/research/cfdp-2500-delegation-and-verification-under-ai) — Analyzed · [Why individually rational delegation can reduce institutional quality](reviews/AS-0136.md) · `AS-0136`
+- [Wilmers, Massenkoff & McCrory · Working with AI (Nov 2026)](https://assets.claude.com/8d16eb1984611b79bd6ad10ad1de9fc5dbc76a7f.pdf) — Analyzed · [Where the work goes when production accelerates](reviews/AS-0224.md) · `AS-0224`
+- [Bank of England · Artificial Intelligence Consortium Report 2026](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026) — Analyzed · [Can a financial institution actually switch AI providers?](reviews/AS-0246.md) · `AS-0246`
+- [Is a human in the loop all you need? A systematic review of trust, oversight, and accountability in AI-assisted decision making](https://www.sciencedirect.com/science/article/pii/S0001691826019487) — Analyzed · [What makes human oversight meaningful?](reviews/AS-0130.md) · `AS-0130`
+- [Microsoft · New Future of Work Report 2026](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf) — Targeted review · [How trust, task demands and feedback change delegation](reviews/AS-0207.md) · `AS-0207`
+- [The Algorithm’s Middlemen — Resistance, Compliance and Managerial Contradictions in Amazon’s Warehouses in Poland](https://doi.org/10.1108/cpoib-05-2025-0109) — Targeted review · [Where discretion goes under algorithmic management](reviews/AS-0259.md) · `AS-0259`
+- [Ancker et al. · Workload, work complexity and repeated alerts](https://link.springer.com/article/10.1186/s12911-017-0430-8) — Analyzed · [Alert complexity, repetition and the cost of attention](reviews/AS-0151.md) · `AS-0151`
+- [LLM Evaluators Recognize and Favor Their Own Generations (NeurIPS 2024)](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f1f0218e45f5414c79c0679633e47bc-Abstract-Conference.html) — Analyzed · [Can an evaluator favor its own work?](reviews/AS-0237.md) · `AS-0237`
+- [Vaccaro, Almaatouq and Malone · When combinations of humans and AI are useful](https://arxiv.org/abs/2405.06087) — Analyzed · [Does a human–AI team beat the right comparator?](reviews/AS-0146.md) · `AS-0146`
+- [Capgemini · The Cost of Intelligence — Governing AI Economics in the Agentic Enterprise (2026)](https://capgemini.com/wp-content/uploads/2026/11/AI_Economics.pdf) — Analyzed · [Which costs disappear from the productivity calculation?](reviews/AS-0215.md) · `AS-0215`
+- [Saeri et al. · Unmitigated? How Are the World’s Largest Companies Responding to AI Risks?](https://arxiv.org/abs/2611.04278) — Analyzed · [What corporate silence can establish](reviews/AS-0221.md) · `AS-0221`
+- [Srikumar, Mibuari & Leibowicz · The Observability Gap in AI Agents (Partnership on AI)](https://partnershiponai.org/resource/the-observability-gap-in-ai-agents/) — Targeted review · [Can an outsider reconstruct an agent’s authority?](reviews/AS-0208.md) · `AS-0208`
+- [Guneet Kohli · Nine Judges, Two Effective Votes — Correlated Errors Undermine LLM Evaluation Panels](https://arxiv.org/abs/2605.29800) — Analyzed · [How much independent information does a panel add?](reviews/AS-0227.md) · `AS-0227`
+- [Mökander et al. · Challenges and Best Practices in Corporate AI Governance — Lessons from the Biopharmaceutical Industry](https://doi.org/10.3389/fcomp.2022.1068361) — Analyzed · [How governance enters an existing business process](reviews/AS-0184.md) · `AS-0184`
+
 ## Institutional frameworks
 
 - [NIST · AI Risk Management Framework 1.0 (2023)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) — Targeted review · [Profiles, monitoring, appeal and override](../AI_ASSISTED_GOVERNANCE_SOURCES.md) · `AS-0001`
