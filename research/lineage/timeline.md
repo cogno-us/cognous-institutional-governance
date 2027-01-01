@@ -6,6 +6,7 @@ Each row describes a selected revision. A source ID marks a link in added lines.
 
 | Change | Sources | Cases | Analytical change |
 |---|---|---|---|
+| [G-17ce4cd2d8b9](https://github.com/cogno-us/cognous-institutional-governance/commit/17ce4cd2d8b9e6edc68da9a706d8f72185828cae) | — | — | Automatic diff. See commit for scope. |
 | [G-051550dc5f85](https://github.com/cogno-us/cognous-institutional-governance/commit/051550dc5f85bbf031bede9c8fa27a9d123d719a) | — | — | Automatic diff. See commit for scope. |
 | [G-b5748228354b](https://github.com/cogno-us/cognous-institutional-governance/commit/b5748228354ba528961291f550a09eecc1b15306) | — | — | Automatic diff. See commit for scope. |
 | [G-484de9249c7d](https://github.com/cogno-us/cognous-institutional-governance/commit/484de9249c7d2d5c35a6046a223ab904a75c1510) | — | — | Automatic diff. See commit for scope. |
