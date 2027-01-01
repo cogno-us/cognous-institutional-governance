@@ -1,6 +1,6 @@
 # Governance signal attrition
 
-Application of [Governance transmission mechanism](governance-transmission-mechanism.md)
+Application of [Governance transmission mechanism](governance-transmission-mechanism.md) · Within [Institutional Self-Correction](loops.md)
 
 Locate the stage where a detected warning stopped reaching an empowered actor.
 

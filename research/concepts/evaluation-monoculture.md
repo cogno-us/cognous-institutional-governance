@@ -1,6 +1,6 @@
 # Evaluation Monoculture
 
-Application of [Correlated verification](correlated-verification.md) · [Test G3.2](../instruments/G3.md)
+Application of [Correlated verification](correlated-verification.md) · Within [Epistemic independence](independence.md) · [Test G3.2](../instruments/G3.md)
 
 Check whether separate evaluations inherit the same blind spots.
 

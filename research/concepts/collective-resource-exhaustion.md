@@ -1,6 +1,6 @@
 # Collective resource exhaustion
 
-Application of [Collective failure under local compliance](collective-failure-under-local-compliance.md)
+Application of [Collective failure under local compliance](collective-failure-under-local-compliance.md) · Within [Compositional governability](composition.md)
 
 Test simultaneous claims against the shared reserve and outstanding obligations.
 

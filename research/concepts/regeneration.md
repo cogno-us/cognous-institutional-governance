@@ -56,10 +56,12 @@ Have another team reconstruct a consequential judgment from retained evidence. C
 
 Test whether the next generation can investigate, repair and teach unfamiliar work independently. Present expertise can outlast the training that produced it.
 
-<details><summary>Applications and checks (2)</summary>
+<details><summary>Applications and checks (4)</summary>
 
 - [Epistemic Capital Durability](epistemic-capital-durability.md) — Verify that successors can interpret, lawfully reuse and update inherited evidence.
 - [Epistemic stewardship](epistemic-stewardship.md) — Assign continuing responsibility for preserving, challenging and transferring knowledge.
+- [Apprenticeship paradox](apprenticeship.md) — Compare novices with incumbents after routine practice disappears. Separate skill decay from failure to acquire skills within the regeneration analysis.
+- [Assistance withdrawal test](assistance-withdrawal-test.md) — Compare baseline, assisted output and delayed unaided transfer against a matched alternative. This measures retained competence and cannot alone establish long-term renewal.
 
 </details>
 

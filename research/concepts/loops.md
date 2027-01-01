@@ -82,8 +82,9 @@ Distinguish prevention before effect, containment after onset, detection, recove
 
 **Related concepts** · [Authority and custody](authority.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Conditions for meaningful control](control.md) · [Intervention margin](timing.md) · [Regeneration of competence](regeneration.md) · [Performance and renewal](instruments.md)
 
-<details><summary>Applications and checks (1)</summary>
+<details><summary>Applications and checks (2)</summary>
 
 - [Continuity of intelligence](continuity.md) — Trace how alternatives are proposed, evaluated and retained without assuming a universal mechanism.
+- [Governance transmission mechanism](governance-transmission-mechanism.md) — Trace confirmed errors through interpretation, authorization, action and verified relief. The correction cycle already identifies the handoff that failed.
 
 </details>

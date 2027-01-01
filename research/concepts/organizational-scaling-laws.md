@@ -1,6 +1,6 @@
 # Organizational scaling laws
 
-Application of [Demand and capacity drivers](drivers.md)
+Application of [Demand and capacity drivers](drivers.md) · Within [Governability Ceiling](governability-ceiling.md)
 
 Measure output per member across team sizes while controlling for task mix.
 

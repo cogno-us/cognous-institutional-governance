@@ -1,6 +1,6 @@
 # Cross-Jurisdictional Correction
 
-Application of [Governance transmission mechanism](governance-transmission-mechanism.md) · [Test G5.2](../instruments/G5.md)
+Application of [Governance transmission mechanism](governance-transmission-mechanism.md) · Within [Institutional Self-Correction](loops.md) · [Test G5.2](../instruments/G5.md)
 
 Trace recognition, authority and implementation across every jurisdiction involved.
 

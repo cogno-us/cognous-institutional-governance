@@ -68,6 +68,12 @@ Compare the errors prevented, work displaced and independence of review before a
 <!-- reading path -->
 [Public introduction · 1 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f16) · Foundation
 
+<details><summary>Applications and checks (1)</summary>
+
+- [Three orders of the paradox](orders.md) — Within the paradox, ask three separate questions. Who preserves the safeguard? What other work does it displace? Who can independently correct the safeguard itself?
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Governance Commitment Drift](governance-commitment-drift.md) · [Governance oscillation](oscillation.md) · [Second-order paradox and displacement](displacement.md) · [Third-order paradox](oversight.md) · [Functions of friction](friction.md) · [Insurance and prevention](insurance.md)

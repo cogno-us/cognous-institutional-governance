@@ -1,5 +1,17 @@
 # Assistance withdrawal test
 
+Application of [Regeneration of competence](regeneration.md)
+
+Compare baseline, assisted output and delayed unaided transfer against a matched alternative. This measures retained competence and cannot alone establish long-term renewal.
+
+**Further checks**
+
+- [Recommendation Selection Capacity](recommendation-selection-capacity.md) — Compare acceptance of useful advice and rejection of unsuitable advice with unaided performance.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Measure what a person or team can still do after assistance is removed. A strong assisted result may reflect tool performance, independent learning or both. Withdrawal separates immediate output from retained ability.
 
 In a classroom trial, students using a general chat interface performed better during practice but worse on the following unaided exam. A guided tutor largely mitigated that penalty. The trial measured short-term learning.
@@ -17,12 +29,5 @@ Compare baseline ability, assisted output and unaided performance against a matc
 Related evidence — [Independent International Scientific Panel on AI, *Preliminary Report* (2026), §3.2](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report) · [Bastani et al. (2025)](https://doi.org/10.1073/pnas.2422633122).
 
 [Regeneration of competence](regeneration.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Concept index](README.md)
-
-<!-- reading path -->
-[Applied framework](../hierarchy/README.md#f20) · Supporting · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md)
-
-<details><summary>Applications and checks (1)</summary>
-
-- [Recommendation Selection Capacity](recommendation-selection-capacity.md) — Compare acceptance of useful advice and rejection of unsuitable advice with unaided performance.
 
 </details>

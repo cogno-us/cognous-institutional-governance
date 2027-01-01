@@ -1,6 +1,6 @@
 # Governance demand elasticity
 
-Application of [Demand and capacity drivers](drivers.md)
+Application of [Demand and capacity drivers](drivers.md) · Within [Governability Ceiling](governability-ceiling.md)
 
 Estimate the proportional change in oversight demand for a specified change in activity.
 

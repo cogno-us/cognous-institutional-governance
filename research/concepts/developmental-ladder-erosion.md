@@ -1,6 +1,6 @@
 # Developmental Ladder Erosion
 
-Application of [Apprenticeship paradox](apprenticeship.md) · [Test G7.1](../instruments/G7.md)
+Application of [Apprenticeship paradox](apprenticeship.md) · Within [Regeneration of competence](regeneration.md) · [Test G7.1](../instruments/G7.md)
 
 Track replacement training routes when entry-level work disappears across a sector.
 

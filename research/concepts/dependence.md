@@ -46,12 +46,13 @@ A separate monitor can introduce a second supplier dependency. Demonstrate acces
 
 Track whether delegation reduces practical alternatives. Reliance becomes subordination when another party can dictate terms that cannot realistically be contested or escaped.
 
-<details><summary>Applications and checks (5)</summary>
+<details><summary>Applications and checks (6)</summary>
 
 - [Access–sovereignty divergence](access-sovereignty-divergence.md) — Compare access to better services with the power to change their terms.
 - [Catastrophe and dependence](risk.md) — Separate threats to survival, liberty and practical choice when comparing dependencies.
 - [Infrastructure-Mediated Authority](infrastructure-mediated-authority.md) — Identify dependencies whose operators can veto decisions by changing access.
 - [Dependence Redistribution](dependence-redistribution.md) — Trace shared dependencies after changing suppliers.
 - [Intelligence Import Dependence](intelligence-import-dependence.md) — Test loss of outside expertise even when infrastructure is domestic.
+- [The two prices of delegation](cost.md) — Price acquisition and credible exit separately under changed terms. This quantifies the cost of exercising the choice that dependence puts at risk.
 
 </details>

@@ -8,10 +8,10 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 |---|---:|---|
 | [Public introduction](../hierarchy/introduction.md) | 7 | Read the seven central questions about AI and institutional control. |
 | [Core framework](../hierarchy/README.md) | 25 | Seven foundations, three shared principles and 15 subordinate concepts. |
-| [Applied framework](../hierarchy/README.md#f01) | 50 | Use the supporting concepts under each core entry to investigate a mechanism or design a check. |
+| [Applied framework](../hierarchy/README.md#f01) | 34 | Use the supporting concepts under each core entry to investigate a mechanism or design a check. |
 | [Research corpus](../hierarchy/concepts.csv) | 36 | Filter by Peripheral for specialist applications and research questions, also grouped under each core entry. |
 
-The [register](../hierarchy/concepts.csv) contains 111 active concepts. Browse the [applications and exceptions](../hierarchy/review.md) or [former names](../hierarchy/merged.csv). These historical keys count separately from active concepts only in the lineage records. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
+The [register](../hierarchy/concepts.csv) contains 95 active concepts. Browse the [supporting review](../hierarchy/third-pass.md), [earlier applications](../hierarchy/review.md) or [former names](../hierarchy/merged.csv). These historical keys count separately from active concepts only in the lineage records. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
 
 ## Core framework
 
@@ -55,7 +55,7 @@ What must remain possible, and who has standing to act?
 
 **Control and purpose** · [P01](../propositions/README.md#p01)
 
-[Governability Paradox](paradox.md) · [Three orders of the paradox](orders.md) · [Conditions for meaningful control](control.md) · [Relational governability](relational.md) · [Agency Preservation Invariant](preservation.md) · [Human agency](agency.md)
+[Governability Paradox](paradox.md) · [Conditions for meaningful control](control.md) · [Relational governability](relational.md) · [Human agency](agency.md)
 
 **Authority and rights** · [P02](../propositions/README.md#p02)
 
@@ -63,7 +63,7 @@ What must remain possible, and who has standing to act?
 
 **Evidence and judgment** · [P04](../propositions/README.md#p04)
 
-[Institutional Self-Correction](loops.md) · [Correctness Source Problem](source.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md)
+[Institutional Self-Correction](loops.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md)
 
 **Capacity and scope** · [P06](../propositions/README.md#p06)
 
@@ -79,15 +79,15 @@ How could a change in one part of the system affect another?
 
 **Learning and reuse** · [T09](../propositions/capacity.md#t09)
 
-[Delegation Slope](endogenous-governance-capacity.md) · [Governance transmission mechanism](governance-transmission-mechanism.md) · [Regeneration of competence](regeneration.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Governance debt](governance-debt.md)
+[Delegation Slope](endogenous-governance-capacity.md) · [Regeneration of competence](regeneration.md) · [Recursive reinforcement](recursive-reinforcement.md) · [Governance debt](governance-debt.md)
 
 **Speed and scale** · [T05](../propositions/workflow.md#t05)
 
-[Emergent Temporal Synchronization](emergent-temporal-synchronization.md) · [Demand and capacity drivers](drivers.md) · [Emergent collective organization](emergent-collective-organization.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Scarcity rent erosion](scarcity-rent-erosion.md)
+[Emergent Temporal Synchronization](emergent-temporal-synchronization.md) · [Emergent collective organization](emergent-collective-organization.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Scarcity rent erosion](scarcity-rent-erosion.md)
 
 **Dependence and incentives** · [T03](../propositions/oversight.md#t03)
 
-[Dependence and subordination](dependence.md) · [The two prices of delegation](cost.md) · [Borrowed trust](borrowed-trust.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Governance Importation](governance-importation.md)
+[Dependence and subordination](dependence.md) · [Borrowed trust](borrowed-trust.md) · [Governance as productive capital](governance-as-productive-capital.md) · [Governance Importation](governance-importation.md)
 
 **Feedback and change** · [T01](../propositions/oversight.md#t01)
 
@@ -99,19 +99,19 @@ What could go wrong, and which competing explanation should be tested?
 
 **Loss of control** · [T03](../propositions/oversight.md#t03)
 
-[Asymmetric governability](asymmetric-governability.md) · [Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md) · [Control displacement](control-displacement.md) · [Unauthorized rule formation](unauthorized-rule-formation.md)
+[Instrumental persistence and corrigibility](instrumental-persistence-and-corrigibility.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Control displacement](control-displacement.md) · [Unauthorized rule formation](unauthorized-rule-formation.md)
 
 **Evidence loss and bias** · [T07](../propositions/workflow.md#t07)
 
-[Synthetic consensus](synthetic-consensus.md) · [Evidentiary endogeneity](evidentiary-endogeneity.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Correlated verification](correlated-verification.md)
+[Synthetic consensus](synthetic-consensus.md) · [Evidentiary endogeneity](evidentiary-endogeneity.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md)
 
 **Unequal reliance** · [T10](../propositions/capacity.md#t10)
 
-[Trust scope creep](trust-scope-creep.md) · [Apprenticeship paradox](apprenticeship.md) · [Manufactured consent](consent.md)
+[Trust scope creep](trust-scope-creep.md) · [Manufactured consent](consent.md)
 
 **Interaction and common failure** · [T06](../propositions/workflow.md#t06)
 
-[Residual exposure growth](residual-exposure-growth.md) · [Permission Interaction Risk](permission-interaction-risk.md) · [Collective failure under local compliance](collective-failure-under-local-compliance.md)
+[Residual exposure growth](residual-exposure-growth.md) · [Permission Interaction Risk](permission-interaction-risk.md)
 
 **Bottlenecks and uncertainty** · [T05](../propositions/workflow.md#t05)
 
@@ -127,7 +127,7 @@ Which arrangements could change the outcome?
 
 **Agent controls** · [T08](../propositions/workflow.md#t08)
 
-[Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Governability by Architectural Selection](governability-by-architectural-selection.md) · [Assurance Substitutability](assurance-substitutability.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Governance by construction](placement.md)
+[Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Governability by Architectural Selection](governability-by-architectural-selection.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Governance by construction](placement.md)
 
 **Information and challenge** · [T07](../propositions/workflow.md#t07)
 
@@ -139,7 +139,7 @@ Which arrangements could change the outcome?
 
 **Resources and incentives** · [T02](../propositions/oversight.md#t02)
 
-[Economics of correction](incentives.md) · [Distribution of corrective capacity](distribution.md) · [Performance and renewal](instruments.md)
+[Distribution of corrective capacity](distribution.md) · [Performance and renewal](instruments.md)
 
 ## Measurement and tests
 
@@ -147,11 +147,11 @@ Which observations would distinguish the explanations or overturn the decision?
 
 **Correction before the deadline** · [T04](../propositions/oversight.md#t04)
 
-[Coverage](coverage.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Fidelity](fidelity.md) · [Intervention margin](timing.md) · [Decision-level discoverability](decision-level-discoverability.md)
+[Coverage](coverage.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Fidelity](fidelity.md) · [Intervention margin](timing.md)
 
 **Assurance and evidence** · [T11](../propositions/capacity.md#t11)
 
-[Assurance expiration](assurance-expiration.md) · [Assurance Portability](assurance-portability.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md)
+[Assurance expiration](assurance-expiration.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md)
 
 **Delegation and recovery** · [T08](../propositions/workflow.md#t08)
 
@@ -159,4 +159,4 @@ Which observations would distinguish the explanations or overturn the decision?
 
 **Competence and outcomes** · [T09](../propositions/capacity.md#t09)
 
-[Initial Competence Threshold](initial-competence-threshold.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Alignment and governability](alignment-and-governability.md) · [Governability Ceiling](governability-ceiling.md)
+[Initial Competence Threshold](initial-competence-threshold.md) · [Alignment and governability](alignment-and-governability.md) · [Governability Ceiling](governability-ceiling.md)

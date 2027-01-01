@@ -1,5 +1,18 @@
 # Demand and capacity drivers
 
+Application of [Governability Ceiling](governability-ceiling.md)
+
+Vary workload, coupling, severity and retained expertise separately when estimating the ceiling. These are inputs to the same capacity comparison.
+
+**Further checks**
+
+- [Governance demand elasticity](governance-demand-elasticity.md) — Estimate the proportional change in oversight demand for a specified change in activity.
+- [Organizational scaling laws](organizational-scaling-laws.md) — Measure output per member across team sizes while controlling for task mix.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A doubling of production need not double corrective work. Scope, coupling, retained expertise and the severity of exposed decisions determine what additional protection is needed.
 
 | Group | Driver | What it tracks |
@@ -22,13 +35,5 @@ A doubling of production need not double corrective work. Scope, coupling, retai
 Estimate which drivers changed before attributing a trend to AI. If protection scales at least as fast as comparable demand, the predicted loss of coverage does not follow.
 
 [Governability Gradient](gradient.md) · [Selective coupling](coupling.md) · [Concept index](README.md)
-
-<!-- reading path -->
-[Applied framework](../hierarchy/README.md#f17) · Supporting · Under [Governability Ceiling](governability-ceiling.md)
-
-<details><summary>Applications and checks (2)</summary>
-
-- [Governance demand elasticity](governance-demand-elasticity.md) — Estimate the proportional change in oversight demand for a specified change in activity.
-- [Organizational scaling laws](organizational-scaling-laws.md) — Measure output per member across team sizes while controlling for task mix.
 
 </details>

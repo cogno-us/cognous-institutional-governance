@@ -45,9 +45,10 @@ Repeat an independent challenge under realistic constraints. Compare the current
 
 A verified repair informs the decision to renew. Continuing authority also requires current evidence of legitimacy, competence and the ability to withdraw.
 
-<details><summary>Applications and checks (1)</summary>
+<details><summary>Applications and checks (2)</summary>
 
 - [Autonomy Expansion Evidence](autonomy-expansion-evidence.md) — Require evidence for the additional actions enabled by an expanded mandate.
+- [Assurance Portability](assurance-portability.md) — At renewal for a new setting, list changed assumptions and retest affected claims. This applies the renewal decision to a change of scope using contextual validity.
 
 </details>
 

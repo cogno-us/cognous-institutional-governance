@@ -1,6 +1,6 @@
 # Behavioral Independence Deficit
 
-Application of [Correlated verification](correlated-verification.md)
+Application of [Correlated verification](correlated-verification.md) · Within [Epistemic independence](independence.md)
 
 Test shared inputs and operating conditions before counting reviewers as independent.
 

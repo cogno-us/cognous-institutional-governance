@@ -1,6 +1,6 @@
 # Epistemic Concentration Risk
 
-Application of [Correlated verification](correlated-verification.md) · [Test G3.2](../instruments/G3.md)
+Application of [Correlated verification](correlated-verification.md) · Within [Epistemic independence](independence.md) · [Test G3.2](../instruments/G3.md)
 
 Trace apparently different providers to common sources of judgment.
 

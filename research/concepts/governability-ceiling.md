@@ -63,3 +63,9 @@ Set authorization limits using demonstrated capacity at peak review demand. If i
 **Subordinate concepts** · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md)
 
 **Related concepts** · [Reversibility](reversibility.md) · [Governance by construction](placement.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Demand and capacity drivers](drivers.md) — Vary workload, coupling, severity and retained expertise separately when estimating the ceiling. These are inputs to the same capacity comparison.
+
+</details>

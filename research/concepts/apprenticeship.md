@@ -1,5 +1,17 @@
 # Apprenticeship paradox
 
+Application of [Regeneration of competence](regeneration.md) · [Test G7.1](../instruments/G7.md)
+
+Compare novices with incumbents after routine practice disappears. Separate skill decay from failure to acquire skills within the regeneration analysis.
+
+**Further checks**
+
+- [Developmental Ladder Erosion](developmental-ladder-erosion.md) — Track replacement training routes when entry-level work disappears across a sector.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Routine production can train the people who later supervise exceptions. Automation can improve current output while removing that practice. Guided assistance could also improve learning.
 
 | Loss | What happens | Who it affects | What might fix it |
@@ -21,12 +33,5 @@ Separate entrants who never acquired foundational skills from experienced staff 
 Compare novice and experienced cohorts under unaided, unrestricted and guided conditions. Test delayed transfer to unfamiliar cases, separating failure to acquire a skill from erosion of an existing one.
 
 [Regeneration of competence](regeneration.md) · [Functions of friction](friction.md) · [Verification debt](verification-debt.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Developmental Ladder Erosion](developmental-ladder-erosion.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Concept index](README.md)
-
-<!-- reading path -->
-[Applied framework](../hierarchy/README.md#f20) · Supporting · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md) · [Test G7.1](../instruments/G7.md)
-
-<details><summary>Applications and checks (1)</summary>
-
-- [Developmental Ladder Erosion](developmental-ladder-erosion.md) — Track replacement training routes when entry-level work disappears across a sector.
 
 </details>

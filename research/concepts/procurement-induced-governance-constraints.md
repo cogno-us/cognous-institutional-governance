@@ -1,6 +1,6 @@
 # Procurement-induced governance constraints
 
-Application of [The two prices of delegation](cost.md)
+Application of [The two prices of delegation](cost.md) · Within [Dependence and subordination](dependence.md)
 
 Identify future controls that procurement terms make costly or impossible.
 

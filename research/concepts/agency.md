@@ -48,9 +48,10 @@ Reserve decisions about the purposes and permissible scope of a successor for a 
 
 Which choices should people retain? Faster processing and fewer errors cannot determine whose consent is required or who may choose the objective.
 
-<details><summary>Applications and checks (2)</summary>
+<details><summary>Applications and checks (3)</summary>
 
 - [Collective self-understanding](understanding.md) — Compare improved prediction with the ability to explain and change collective outcomes.
 - [P(Enlightenment)](enlightenment.md) — Treat wider understanding and collective choice as a proposed outcome, without assigning an unsupported probability.
+- [Agency Preservation Invariant](preservation.md) — Trace feasible choices before assistance, after acceptance and after withdrawal. This directly tests agency while allowing informed commitments to close options.
 
 </details>

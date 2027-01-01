@@ -18,7 +18,9 @@ An AI system can be easy for its provider to suspend and almost impossible for a
 
 **Practical check.** Choose one disputed decision and identify who can change its outcome before the deadline.
 
-**Applied framework** · [Asymmetric governability](../concepts/asymmetric-governability.md) · [Distribution of corrective capacity](../concepts/distribution.md)
+**Practical applications** · [Asymmetric governability](../concepts/asymmetric-governability.md)
+
+**Applied framework** · [Distribution of corrective capacity](../concepts/distribution.md)
 
 **Research corpus** · [Reciprocal Verifiability](../concepts/reciprocal-verifiability.md)
 
@@ -30,7 +32,9 @@ People have a stake in deciding what they want, which alternatives they consider
 
 **Practical check.** Check which alternatives the person could discover and actually exercise.
 
-**Applied framework** · [Agency Preservation Invariant](../concepts/preservation.md) · [Constitutive participation](../concepts/constitutive-participation.md) · [Manufactured consent](../concepts/consent.md)
+**Practical applications** · [Agency Preservation Invariant](../concepts/preservation.md)
+
+**Applied framework** · [Constitutive participation](../concepts/constitutive-participation.md) · [Manufactured consent](../concepts/consent.md)
 
 **Research corpus** · [Borrowed trust](../concepts/borrowed-trust.md)
 
@@ -42,7 +46,9 @@ Several agents can each obey a spending limit and jointly exceed it. The same pr
 
 **Practical check.** Reconcile concurrent and pending commitments against the same remaining balance.
 
-**Applied framework** · [Collective failure under local compliance](../concepts/collective-failure-under-local-compliance.md) · [Permission Interaction Risk](../concepts/permission-interaction-risk.md)
+**Practical applications** · [Collective failure under local compliance](../concepts/collective-failure-under-local-compliance.md)
+
+**Applied framework** · [Permission Interaction Risk](../concepts/permission-interaction-risk.md)
 
 **Research corpus** · [Compositional degradation of disclosure](../concepts/compositional-degradation-of-disclosure.md) · [Emergent collective organization](../concepts/emergent-collective-organization.md) · [Emergent communicative opacity](../concepts/emergent-communicative-opacity.md) · [Emergent Temporal Synchronization](../concepts/emergent-temporal-synchronization.md) · [Environmental persistence of agency](../concepts/environmental-persistence-of-agency.md)
 
@@ -56,7 +62,7 @@ The Governability Paradox arises because the forces increasing the need for gove
 
 **Practical check.** Compare the time a check consumes with the mistakes it intercepted. Test whether a faster replacement still protects the same people before the deadline.
 
-**Applied framework** · [Three orders of the paradox](../concepts/orders.md)
+**Practical applications** · [Three orders of the paradox](../concepts/orders.md)
 
 **Research corpus** · [Control displacement](../concepts/control-displacement.md) · [Intervention-induced opacity](../concepts/intervention-induced-opacity.md)
 
@@ -96,7 +102,9 @@ Institutional Self-Correction is the capacity of an institution to identify erro
 
 **Within this entry** · [Correction cycle](../concepts/loops.md#correction-cycle) — The six activities through which an institution detects a problem, investigates it, judges what to do, intervenes, verifies the result and learns from it.
 
-**Applied framework** · [Fidelity](../concepts/fidelity.md) · [Governance transmission mechanism](../concepts/governance-transmission-mechanism.md) · [Intervention effectiveness gap](../concepts/intervention-effectiveness-gap.md)
+**Practical applications** · [Governance transmission mechanism](../concepts/governance-transmission-mechanism.md)
+
+**Applied framework** · [Fidelity](../concepts/fidelity.md) · [Intervention effectiveness gap](../concepts/intervention-effectiveness-gap.md)
 
 **Research corpus** · [Delegation continuity](../concepts/delegation-continuity.md) · [Failure-induced authorization](../concepts/failure-induced-authorization.md)
 
@@ -110,7 +118,9 @@ A person needs to know a decision occurred, who owes a duty and how to secure re
 
 Under [Institutional Self-Correction](../concepts/loops.md) · Also informs [Optimal Governance](../concepts/optimal.md)
 
-**Applied framework** · [Decision-level discoverability](../concepts/decision-level-discoverability.md) · [Legitimacy and dissent](../concepts/legitimacy.md)
+**Practical applications** · [Decision-level discoverability](../concepts/decision-level-discoverability.md)
+
+**Applied framework** · [Legitimacy and dissent](../concepts/legitimacy.md)
 
 <a id="f07"></a>
 
@@ -122,7 +132,9 @@ Three judgments often hide inside the word “correct.” Did the implementation
 
 Under [Institutional Self-Correction](../concepts/loops.md) · Also informs [Authority Drift](../concepts/substitution.md)
 
-**Applied framework** · [Contextual validity of evaluation](../concepts/contextual-validity-of-evaluation.md) · [Correctness Source Problem](../concepts/source.md)
+**Practical applications** · [Correctness Source Problem](../concepts/source.md)
+
+**Applied framework** · [Contextual validity of evaluation](../concepts/contextual-validity-of-evaluation.md)
 
 **Research corpus** · [Initial Competence Threshold](../concepts/initial-competence-threshold.md)
 
@@ -136,7 +148,9 @@ A second reviewer adds little protection against a faulty source if both reviewe
 
 Under [Institutional Self-Correction](../concepts/loops.md) · Also informs [Authority Drift](../concepts/substitution.md)
 
-**Applied framework** · [Control-plane independence](../concepts/control-plane-independence.md) · [Correlated verification](../concepts/correlated-verification.md)
+**Practical applications** · [Correlated verification](../concepts/correlated-verification.md)
+
+**Applied framework** · [Control-plane independence](../concepts/control-plane-independence.md)
 
 **Research corpus** · [Collective epistemic lock-in](../concepts/collective-epistemic-lock-in.md) · [Evaluation awareness asymmetry](../concepts/evaluation-awareness-asymmetry.md) · [Synthetic consensus](../concepts/synthetic-consensus.md)
 
@@ -204,7 +218,9 @@ The Delegation Slope describes the direction in which delegation changes an inst
 
 **Within this entry** · [Institutional learning and decay](../concepts/endogenous-governance-capacity.md#institutional-learning-and-decay) — The acquisition, transfer or loss of the expertise needed to perform, supervise and correct delegated work.
 
-**Applied framework** · [Capability Ratchet](../concepts/ratchet.md) · [Endogenous loss of intervention capacity](../concepts/endogenous-loss-of-intervention-capacity.md)
+**Practical applications** · [Endogenous loss of intervention capacity](../concepts/endogenous-loss-of-intervention-capacity.md)
+
+**Applied framework** · [Capability Ratchet](../concepts/ratchet.md)
 
 **Research corpus** · [Endogenous governance](../concepts/endogenous-governance.md) · [Evidentiary endogeneity](../concepts/evidentiary-endogeneity.md)
 
@@ -218,7 +234,7 @@ An institution can retain experienced supervisors while eliminating the routine 
 
 Under [Delegation Slope](../concepts/endogenous-governance-capacity.md) · Also informs [Institutional Self-Correction](../concepts/loops.md)
 
-**Applied framework** · [Apprenticeship paradox](../concepts/apprenticeship.md) · [Assistance withdrawal test](../concepts/assistance-withdrawal-test.md)
+**Practical applications** · [Apprenticeship paradox](../concepts/apprenticeship.md) · [Assistance withdrawal test](../concepts/assistance-withdrawal-test.md)
 
 <a id="f21"></a>
 
@@ -230,7 +246,9 @@ AI can expand what an organization can accomplish while giving a supplier greate
 
 Under [Delegation Slope](../concepts/endogenous-governance-capacity.md) · Also informs [Authority Drift](../concepts/substitution.md)
 
-**Applied framework** · [Adaptive Sovereignty](../concepts/adaptive-sovereignty.md) · [The two prices of delegation](../concepts/cost.md)
+**Practical applications** · [The two prices of delegation](../concepts/cost.md)
+
+**Applied framework** · [Adaptive Sovereignty](../concepts/adaptive-sovereignty.md)
 
 **Research corpus** · [Derivative knowledge governability](../concepts/derivative-knowledge-governability.md) · [Scarcity rent erosion](../concepts/scarcity-rent-erosion.md)
 
@@ -242,7 +260,9 @@ The Governability Ceiling is the maximum level of activity an institution can su
 
 **Practical check.** Vary workload, case mix and timing. Report the highest sustained load that passed and the first that failed under the stated conditions.
 
-**Applied framework** · [Demand and capacity drivers](../concepts/drivers.md) · [Minimum Viable Governance Capacity](../concepts/minimum-viable-governance-capacity.md)
+**Practical applications** · [Demand and capacity drivers](../concepts/drivers.md)
+
+**Applied framework** · [Minimum Viable Governance Capacity](../concepts/minimum-viable-governance-capacity.md)
 
 **Research corpus** · [Residual exposure growth](../concepts/residual-exposure-growth.md)
 
@@ -270,7 +290,7 @@ Some requirements determine which options are permissible. If a mandate requires
 
 Under [Governability Ceiling](../concepts/governability-ceiling.md) · Also informs [Optimal Governance](../concepts/optimal.md)
 
-**Applied framework** · [Assurance Substitutability](../concepts/assurance-substitutability.md)
+**Practical applications** · [Assurance Substitutability](../concepts/assurance-substitutability.md)
 
 **Research corpus** · [Evidence dilemma](../concepts/evidence-dilemma.md) · [Exploration–control dilemma](../concepts/exploration-control-dilemma.md)
 
@@ -282,7 +302,9 @@ Optimal Governance is the pursuit of governing arrangements that deliver the gre
 
 **Practical check.** Identify indispensable protections, compare feasible alternatives over the same period and state who can revisit the decision.
 
-**Applied framework** · [Economics of correction](../concepts/incentives.md) · [Governance as productive capital](../concepts/governance-as-productive-capital.md)
+**Practical applications** · [Economics of correction](../concepts/incentives.md)
+
+**Applied framework** · [Governance as productive capital](../concepts/governance-as-productive-capital.md)
 
 <a id="f06"></a>
 
@@ -334,13 +356,15 @@ Yesterday’s results, tomorrow’s capacity to supervise and today’s decision
 
 Under [Optimal Governance](../concepts/optimal.md) · Also informs [Institutional Self-Correction](../concepts/loops.md)
 
-**Applied framework** · [Assurance expiration](../concepts/assurance-expiration.md) · [Assurance Portability](../concepts/assurance-portability.md) · [Remediation–reauthorization gap](../concepts/remediation-reauthorization-gap.md)
+**Practical applications** · [Assurance Portability](../concepts/assurance-portability.md)
+
+**Applied framework** · [Assurance expiration](../concepts/assurance-expiration.md) · [Remediation–reauthorization gap](../concepts/remediation-reauthorization-gap.md)
 
 **Research corpus** · [Assurance Dependency Propagation](../concepts/assurance-dependency-propagation.md)
 
 ## Maintaining the hierarchy
 
-See the [overlap review](review.md) and [individual decisions](overlap.csv). Keep applications under their existing keys, with evidence below the application marker. The register supplies their short checks and parent links.
+See the [supporting review](third-pass.md), [50 decisions](supporting.csv) and [earlier review](review.md). Keep applications under their existing keys, with evidence below the application marker. The register supplies their short checks and parent links.
 
 Use an existing concept whenever it can express the same decision or test. The [consolidation register](merged.csv) maps former names to active entries. Each old link retains its narrower distinction and sources. Historical classifications stay with the original key.
 

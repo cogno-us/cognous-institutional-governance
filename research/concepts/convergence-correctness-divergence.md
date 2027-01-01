@@ -1,6 +1,6 @@
 # Convergence–correctness divergence
 
-Application of [Correlated verification](correlated-verification.md)
+Application of [Correlated verification](correlated-verification.md) · Within [Epistemic independence](independence.md)
 
 Compare agreement with accuracy against an independent outcome.
 

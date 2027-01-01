@@ -59,3 +59,9 @@ Delegating evaluation changes how supervisors learn. Follow experienced reviewer
 [Public introduction · 5 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f19) · Foundation
 
 **Subordinate concepts** · [Institutional learning and decay](endogenous-governance-capacity.md#institutional-learning-and-decay) · [Regeneration of competence](regeneration.md) · [Dependence and subordination](dependence.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Endogenous loss of intervention capacity](endogenous-loss-of-intervention-capacity.md) — Rehearse suspension before and after retiring staff or manual channels. This isolates a negative delegation slope for the intervention function.
+
+</details>

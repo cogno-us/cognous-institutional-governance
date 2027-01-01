@@ -72,10 +72,11 @@ Give each party the same incident. Compare their interpretation of the obligatio
 
 Which effects must be assessed together? Separate decisions can each meet a local limit while their combined effect breaks a shared constraint across agents, institutions or time.
 
-<details><summary>Applications and checks (2)</summary>
+<details><summary>Applications and checks (3)</summary>
 
 - [Collective intelligence](collective.md) — Distinguish group performance from the capabilities accessible to individual participants.
 - [Emergent governance perimeter](emergent-governance-perimeter.md) — Extend the scope of review to participants newly able to affect a common outcome.
+- [Collective failure under local compliance](collective-failure-under-local-compliance.md) — Prove compliance with each local rule and breach of a predefined shared obligation. This is the core compositional test with an explicit standard of proof.
 
 </details>
 

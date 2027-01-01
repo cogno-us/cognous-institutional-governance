@@ -1,5 +1,13 @@
 # Decision-level discoverability
 
+Application of [Rights and remedies](rights.md)
+
+Test whether recipients can identify automation’s contribution and find a challenge route from their own notice. This checks the first step in exercising a remedy.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A person can determine whether automation materially influenced their own decision, what it contributed and where to contest it. An inventory of software may be accurate while a denial notice leaves the applicant unable to identify the evidence or recommendation that mattered.
 
 Internal observability and practical access by an affected person require separate tests.
@@ -12,5 +20,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 
 [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Applied framework](../hierarchy/README.md#f05) · Supporting · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md)
+</details>

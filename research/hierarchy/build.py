@@ -26,7 +26,10 @@ by_use = original[original.index('## Foundations\n'):]
 titles = {k:t for t,k in re.findall(r'\[([^\]]+)\]\(([\w-]+)\.md\)', by_use)}
 keys = {r['concept_key'] for r in rows}
 merged = read(here/'merged.csv')
-review = read(here/'overlap.csv')
+support = read(here/'supporting.csv')
+review = read(here/'overlap.csv') + support
+promoted_checks = {x['concept_key']:x for x in support if x['decision']=='Apply'}
+require(len(support)==50, 'Incomplete supporting review')
 applications = [r for r in review if r['decision']=='Apply']
 applied = {r['concept_key'] for r in applications}
 former = {r['concept_key'] for r in merged}
@@ -39,8 +42,13 @@ levels.update(Supporting='Applied framework', Peripheral='Research corpus')
 by_key = {r['concept_key']:r for r in rows}
 for item in review:
     k, target = item['concept_key'], item['target']
-    require(target in keys and by_key[target]['tier']!='Peripheral' and item['distinction'].strip(), k)
-    require(item['target_title']==titles[target], target)
+    parent = by_key.get(target) or promoted_checks.get(target)
+    require(parent and parent.get('tier')!='Peripheral' and item['distinction'].strip(), k)
+    if item in support:
+        require(target in by_key and parent['reading_level']=='Core framework', k)
+        if item['decision']=='Retain':
+            require(by_key[k]['tier']=='Supporting' and by_key[k]['primary_parent']==target, k)
+    require(item['target_title']==parent['title'], target)
     if k not in applied:
         require(item['decision']=='Retain' and k in keys and titles[k]==item['title'], k)
 core = {int(r['core_id']):r for r in rows if r['tier'] in list(levels)[:3]}
@@ -137,12 +145,18 @@ for item in applications:
     else:
         evidence = raw[len(title):].strip()
     require(evidence and marker not in evidence, k)
-    nav = 'Application of '+link(by_key[target],'')
+    nav = 'Application of '+link(by_key.get(target) or promoted_checks[target],'')
+    if target in promoted_checks:
+        nav += ' · Within '+link(by_key[promoted_checks[target]['target']],'')
     if k in tests:
         t = tests[k]
         nav += f" · [Test {t}](../instruments/{t.split('.')[0]}.md)"
+    related = [x for x in applications if x['target']==k]
+    more = ''
+    if related:
+        more = '**Further checks**\n\n' + ''.join('- '+link(x,'')+' — '+x['distinction']+'\n' for x in related)+'\n'
     out[path] = (title+'\n\n'+nav+'\n\n'+item['distinction']+'\n\n'
-                 '<details><summary>Evidence, examples and limits</summary>\n\n'
+                 +more+'<details><summary>Evidence, examples and limits</summary>\n\n'
                  +marker+'\n\n'+evidence+'\n\n</details>\n')
 
 # Preserve citations on the original keys so a narrower source is never
@@ -175,12 +189,15 @@ for f in principles + public:
         for child in children:
             if child['parent_key']==r['concept_key']:
                 guide.append('**Within this entry** · '+subordinate(child)+' — '+child['definition'])
+        checks = [x for x in support if x['decision']=='Apply' and x['target']==r['concept_key']]
+        if checks:
+            guide.append('**Practical applications** · '+links(checks,'../concepts/'))
         for tier in ('Supporting','Peripheral'):
             items = [x for x in rows if x['tier']==tier and x['primary_parent']==r['concept_key']]
             if items:
                 guide.append('**'+levels[tier]+'** · '+links(items,'../concepts/'))
 guide.extend(['## Maintaining the hierarchy',
-              'See the [overlap review](review.md) and [individual decisions](overlap.csv). Keep applications under their existing keys, with evidence below the application marker. The register supplies their short checks and parent links.',
+              'See the [supporting review](third-pass.md), [50 decisions](supporting.csv) and [earlier review](review.md). Keep applications under their existing keys, with evidence below the application marker. The register supplies their short checks and parent links.',
               'Use an existing concept whenever it can express the same decision or test. The [consolidation register](merged.csv) maps former names to active entries. Each old link retains its narrower distinction and sources. Historical classifications stay with the original key.',
               'The December 2026 review selected peripheral entries without recorded case applications, comparison cases, case links, running analysis links or instrument assignments. Direct uses in the propositions, synthesis and Governability Index were retained. This measures recorded use only.',
               'In [concepts.csv](concepts.csv), core_id preserves the original group and its f01–f25 anchor. The question column retains the thematic grouping. Follow primary_parent for the hierarchy and secondary_link for an additional application. Only the seven foundations have public_order.',
@@ -208,7 +225,7 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 | [Applied framework](../hierarchy/README.md#f01) | {counts[1]} | Use the supporting concepts under each core entry to investigate a mechanism or design a check. |
 | [Research corpus](../hierarchy/concepts.csv) | {counts[2]} | Filter by Peripheral for specialist applications and research questions, also grouped under each core entry. |
 
-The [register](../hierarchy/concepts.csv) contains {len(rows)} active concepts. Browse the [applications and exceptions](../hierarchy/review.md) or [former names](../hierarchy/merged.csv). These historical keys count separately from active concepts only in the lineage records. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
+The [register](../hierarchy/concepts.csv) contains {len(rows)} active concepts. Browse the [supporting review](../hierarchy/third-pass.md), [earlier applications](../hierarchy/review.md) or [former names](../hierarchy/merged.csv). These historical keys count separately from active concepts only in the lineage records. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
 
 ## Core framework
 

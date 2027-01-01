@@ -88,7 +88,11 @@ def build(use_git):
         merged = list(csv.DictReader(stream))
     with (R/'hierarchy/overlap.csv').open(encoding='utf-8') as stream:
         merged.extend(row for row in csv.DictReader(stream) if row['decision']=='Apply')
-    active = set(concepts)
+    with (R/'hierarchy/supporting.csv').open(encoding='utf-8') as stream:
+        checks = [row for row in csv.DictReader(stream) if row['decision']=='Apply']
+    require(all(row['target'] in concepts for row in checks), 'Missing core parent')
+    merged.extend(checks)
+    active = set(concepts) | {row['concept_key'] for row in checks}
     for row in merged:
         slug = row['concept_key']
         require(slug not in concepts and row['target'] in active, slug)

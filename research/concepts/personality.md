@@ -1,6 +1,6 @@
 # Personality and reliance
 
-Application of [Agency Preservation Invariant](preservation.md) · [Test G1.2](../instruments/G1.md)
+Application of [Agency Preservation Invariant](preservation.md) · Within [Human agency](agency.md) · [Test G1.2](../instruments/G1.md)
 
 Check whether simulated intimacy or agreement displaces independent judgment.
 

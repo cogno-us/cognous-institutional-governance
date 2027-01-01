@@ -1,5 +1,13 @@
 # Assurance Substitutability
 
+Application of [Non-compensable governance conditions](non-compensable-governance-conditions.md)
+
+Identify each mandatory protection and compare the proposed substitute on the same cases. Apply the core constraint separately to every required function.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A substitute safeguard is adequate only for the protective function it preserves. Independent validation may establish acceptable performance while leaving a duty to give an affected person an explanation unsatisfied.
 
 ## Practical check
@@ -10,5 +18,4 @@ Name the protected outcome and mandatory obligations. Compare original and subst
 
 [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Applied framework](../hierarchy/README.md#f22) · Supporting · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)
+</details>

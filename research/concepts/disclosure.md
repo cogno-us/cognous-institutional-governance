@@ -1,6 +1,6 @@
 # Incentives to disclose
 
-Application of [Governance transmission mechanism](governance-transmission-mechanism.md) · [Test G5.1](../instruments/G5.md)
+Application of [Governance transmission mechanism](governance-transmission-mechanism.md) · Within [Institutional Self-Correction](loops.md) · [Test G5.1](../instruments/G5.md)
 
 Trace recognition, retention and reporting before interpreting incident totals.
 

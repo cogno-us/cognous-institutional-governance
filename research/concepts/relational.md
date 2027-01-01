@@ -43,6 +43,12 @@ Trace one disputed decision from the affected party to the institution able to c
 
 Who can direct or contest which decision, for whose benefit and by when? An operator can gain control while a person affected by the same system loses it.
 
+<details><summary>Applications and checks (1)</summary>
+
+- [Asymmetric governability](asymmetric-governability.md) — Compare each party’s effective power before and after the same change. The relational comparison already captures opposite movements. A static imbalance alone cannot establish divergence.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Bounded operator stance](bounded.md) · [Exposure–Vulnerability Divergence](exposure-vulnerability-divergence.md) · [Governance Capacity Inequality](governance-capacity-inequality.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Regulatory Forum Competition](regulatory-forum-competition.md)

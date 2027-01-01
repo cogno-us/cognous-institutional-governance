@@ -1,6 +1,6 @@
 # Countervailing intelligence
 
-Application of [Asymmetric governability](asymmetric-governability.md)
+Application of [Asymmetric governability](asymmetric-governability.md) · Within [Relational governability](relational.md)
 
 Test whether affected parties can independently examine and contest the institution’s claims.
 

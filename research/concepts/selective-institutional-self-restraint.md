@@ -1,6 +1,6 @@
 # Selective institutional self-restraint
 
-Application of [Asymmetric governability](asymmetric-governability.md)
+Application of [Asymmetric governability](asymmetric-governability.md) · Within [Relational governability](relational.md)
 
 Compare investment in directing others with investment in letting them challenge decisions.
 

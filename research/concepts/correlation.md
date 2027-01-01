@@ -1,6 +1,6 @@
 # Correlated judgment failure
 
-Application of [Correlated verification](correlated-verification.md) · [Test G3.3](../instruments/G3.md)
+Application of [Correlated verification](correlated-verification.md) · Within [Epistemic independence](independence.md) · [Test G3.3](../instruments/G3.md)
 
 Test whether a shared error can persist while every service remains available.
 

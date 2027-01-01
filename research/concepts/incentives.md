@@ -1,5 +1,13 @@
 # Economics of correction
 
+Application of [Optimal Governance](optimal.md)
+
+Compare operating expense, burden of compliance and foregone benefits without double counting. These are inputs to the comparison of feasible arrangements.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A control can cost little to run and a great deal to obey. Separate operating cost, compliance burden and opportunities forgone. Count the same lost benefit once.
 
 | Factor | Low | High |
@@ -14,5 +22,4 @@ Vary effectiveness, running cost and pressure to override independently in eight
 
 [Governability Paradox](paradox.md) · [Incentives to disclose](disclosure.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Applied framework](../hierarchy/README.md#f25) · Supporting · Under [Optimal Governance](optimal.md)
+</details>

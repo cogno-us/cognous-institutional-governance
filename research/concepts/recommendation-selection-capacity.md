@@ -1,6 +1,6 @@
 # Recommendation Selection Capacity
 
-Application of [Assistance withdrawal test](assistance-withdrawal-test.md)
+Application of [Assistance withdrawal test](assistance-withdrawal-test.md) · Within [Regeneration of competence](regeneration.md)
 
 Compare acceptance of useful advice and rejection of unsuitable advice with unaided performance.
 

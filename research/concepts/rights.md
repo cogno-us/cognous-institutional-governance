@@ -44,8 +44,9 @@ Trace whether affected outsiders can obtain a decision, challenge the record and
 
 Trace each right to a duty holder and an enforceable remedy. The underlying right also constrains which arrangements may be chosen.
 
-<details><summary>Applications and checks (1)</summary>
+<details><summary>Applications and checks (2)</summary>
 
 - [Oversight–remedy divergence](oversight-remedy-divergence.md) — Follow the affected party through to relief even when internal review succeeds.
+- [Decision-level discoverability](decision-level-discoverability.md) — Test whether recipients can identify automation’s contribution and find a challenge route from their own notice. This checks the first step in exercising a remedy.
 
 </details>

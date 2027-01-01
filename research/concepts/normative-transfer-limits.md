@@ -1,6 +1,6 @@
 # Normative transfer limits
 
-Application of [Assurance Portability](assurance-portability.md)
+Application of [Assurance Portability](assurance-portability.md) · Within [Performance and renewal](instruments.md)
 
 Retest a learned principle after changes in incentives, tools or duties.
 

@@ -1,5 +1,13 @@
 # Endogenous loss of intervention capacity
 
+Application of [Delegation Slope](endogenous-governance-capacity.md)
+
+Rehearse suspension before and after retiring staff or manual channels. This isolates a negative delegation slope for the intervention function.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An institution can lose the practical ability to suspend or change a system through choices made as deployment succeeds. Its formal authority may stay intact.
 
 A benefits agency automates routine renewals. As processing costs fall, it retires its manual intake channel and reassigns experienced staff. Later, an official can still suspend automation immediately, but the agency cannot deliver priority payments before the next deadline. The agency’s own earlier decisions narrowed the options available during the incident.
@@ -16,5 +24,4 @@ Before expansion, define minimum service, the maximum tolerable interruption and
 
 [Asymmetric reversibility](asymmetry.md) · [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Evidence dilemma](evidence-dilemma.md) · [Delegation Slope](endogenous-governance-capacity.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Applied framework](../hierarchy/README.md#f19) · Supporting · Under [Delegation Slope](endogenous-governance-capacity.md)
+</details>

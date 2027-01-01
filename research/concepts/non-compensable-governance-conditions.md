@@ -44,3 +44,9 @@ Specify which evidence must be collected, considered or reconciled and which con
 [Core framework](../hierarchy/README.md#f22) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Optimal Governance](optimal.md)
 
 Identify the obligations every workload must satisfy. The institution sets these requirements before calculating its ceiling. No average score can offset their violation.
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Assurance Substitutability](assurance-substitutability.md) — Identify each mandatory protection and compare the proposed substitute on the same cases. Apply the core constraint separately to every required function.
+
+</details>

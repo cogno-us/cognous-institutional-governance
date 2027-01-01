@@ -2,9 +2,9 @@
 
 **31 December 2026 · Second consolidation**
 
-Of 134 specialist entries, 98 now serve as applications of 48 existing concepts. The remaining 36 describe mechanisms or decisions that would be harder to investigate if folded into their nearest match. This leaves **111 active concepts** across the [core, applied and research levels](../concepts/README.md).
+Of 134 specialist entries, 98 now serve as applications of 48 existing concepts. The remaining 36 describe mechanisms or decisions that would be harder to investigate if folded into their nearest match. This pass left **111 active concepts** across the [core, applied and research levels](../concepts/README.md).
 
-[All 134 decisions](overlap.csv) · [Active register](concepts.csv) · [First consolidation](merged.csv)
+[All 134 decisions](overlap.csv) · [Third consolidation](third-pass.md) · [First consolidation](merged.csv)
 
 ## Decision rule
 

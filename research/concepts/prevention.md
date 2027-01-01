@@ -1,6 +1,6 @@
 # First-order paradox
 
-Application of [Three orders of the paradox](orders.md)
+Application of [Three orders of the paradox](orders.md) · Within [Governability Paradox](paradox.md)
 
 Check whether the absence of visible failures weakens support for maintaining prevention.
 

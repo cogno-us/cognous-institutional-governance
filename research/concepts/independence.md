@@ -67,11 +67,12 @@ Test independence of failure. Among independently established errors missed by t
 
 Independent challenge depends on access to evidence capable of exposing the suspected error. Several reviewers can share one blind spot.
 
-<details><summary>Applications and checks (4)</summary>
+<details><summary>Applications and checks (5)</summary>
 
 - [Evaluation Sovereignty](evaluation-sovereignty.md) — Verify who can define the task, select evidence and reach a judgment.
 - [Evaluator Access Independence](evaluator-access-independence.md) — Check whether the subject can delay or restrict access to material evidence.
 - [Investigative dependence](investigative-dependence.md) — Test whether investigators can reconstruct an event without the assistant under review.
 - [Epistemic escape capacity](epistemic-escape-capacity.md) — Test justified revision after contrary evidence while checking that sound judgments survive.
+- [Correlated verification](correlated-verification.md) — Trace separate judgments to shared inputs and vary the suspected common source. This directly tests independence relative to an error.
 
 </details>
