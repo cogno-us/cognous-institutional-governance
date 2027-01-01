@@ -6,6 +6,7 @@ Each row describes a selected revision. A source ID marks a link in added lines.
 
 | Change | Sources | Cases | Analytical change |
 |---|---|---|---|
+| [G-95d77e259fc4](https://github.com/cogno-us/cognous-institutional-governance/commit/95d77e259fc47d78224b2858511b86eb271add0a) | AS-0558 | — | Sections edited — When a security warning stops useful work |
 | [G-17ce4cd2d8b9](https://github.com/cogno-us/cognous-institutional-governance/commit/17ce4cd2d8b9e6edc68da9a706d8f72185828cae) | — | — | Automatic diff. See commit for scope. |
 | [G-051550dc5f85](https://github.com/cogno-us/cognous-institutional-governance/commit/051550dc5f85bbf031bede9c8fa27a9d123d719a) | — | — | Automatic diff. See commit for scope. |
 | [G-b5748228354b](https://github.com/cogno-us/cognous-institutional-governance/commit/b5748228354ba528961291f550a09eecc1b15306) | — | — | Automatic diff. See commit for scope. |
