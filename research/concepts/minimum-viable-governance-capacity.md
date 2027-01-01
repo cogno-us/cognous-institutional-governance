@@ -19,6 +19,8 @@ Specify the activity, exposed groups and deadline. Demonstrate each indispensabl
 
 [Applied framework](../hierarchy/README.md#f17) · Supporting · Under [Governability Ceiling](governability-ceiling.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-006](../constitutional/comparisons.md#ccr-006)
+
 <details><summary>Applications and checks (2)</summary>
 
 - [Assurance affordability gap](assurance-affordability-gap.md) — Compare the price of access with the cost of adequate assurance and repair.

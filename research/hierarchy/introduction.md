@@ -56,6 +56,8 @@ The following seven concepts provide an introduction to Alvorada's framework. Ea
 
 The seven questions leave a choice open. A service may meet its workload target while people lose the ability to appeal an error. Before comparing designs, identify whose agency matters, what remedy each person is owed and which protections cannot be exchanged for higher output. The [normative layer](layers.md#normative) develops those questions.
 
+Who should set an institution’s purpose when a supplier becomes indispensable? Alvorada’s proposed constitution reserves that judgment to legitimate human authority and limits how humans themselves may exercise power. The [constitutional research](../constitutional/README.md) examines the historical comparisons, alternatives and costs behind those choices.
+
 ## How the concepts fit together
 
 These seven questions serve different purposes. Some call for measurement, others for causal evidence or a decision about values. The [core review](fourth-pass.md) explains which conclusions follow from the starting assumptions and which require further evidence.

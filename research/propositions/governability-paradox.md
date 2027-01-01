@@ -9,6 +9,23 @@ When can the same change that makes oversight more necessary also make instituti
 
 Lead with a puzzle. A growing service can detect more mistakes, correct more cases and still leave more people without timely relief. The figures alone cannot tell us whether the cause was a change in volume, case mix, incentives or the cost of stopping work. Give the reader enough information to distinguish those accounts.
 
+## Constitutional comparisons
+
+Open the historical argument with a custodian who keeps a service running through a vacancy. Ask when continued reliance could give the custodian a practical veto over the rightful holder’s return. Treat this as a [constructed comparison](../constitutional/README.md#one-constitutional-question-across-four-layers). Determine separately whether the mandate changed, whether replacement remained feasible and whether anyone tried to exercise that option.
+
+### Where the evidence belongs
+
+| Chapter question | Historical comparison to develop | Rival explanation or result that weakens the claim |
+|---|---|---|
+| Who can change the outcome? | Use Athens to separate the eligible population, selection method and ability to challenge. Compare Britain’s written allocation with practices that acquired force over time. | Participation may broaden without redistributing agenda power. Stable acceptance may reflect repeatedly good advice. Look for effective departures and dissent. |
+| Why does oversight become harder? | Use Rome to ask when distributed offices share a dependency. Use the American checks and faction arguments to examine whether a reviewer can resist those controlling its resources. | Common funding may coexist with protected enforcement. Test an adverse decision through implementation before inferring capture. |
+| What changes through delegation? | Compare temporary emergency powers with continuing administrative dependence. Include Dutch and Swiss comparisons where coordination costs could explain delay. | An unresolved entitlement or ordinary disruption can delay return even with independent control. Separate these causes from a custodian’s veto. |
+| When does the paradox fail? | Compare gradual change and rupture using the British and Burke–France research. Look for preserved competence alongside expanded standing. | If growing demand funds independent verification and easier restoration, report the gain. Look for evidence of pressure before concluding it was countered. |
+
+For the succession example, compare matched exercises with and without transferable records and a substitute executor. Hold mandate, workload and disruption constant. Record time to restoration, missed obligations and whether return requires custodian consent. A veto alone establishes a control problem. A paradox claim also requires evidence that the same development increased both the need for continuity and pressure against independent recovery.
+
+Use the [historical source boundaries](../history/COMPARATIVE_CONSTITUTIONAL_HISTORY.md) and [decision references](../constitutional/comparisons.md#evidence-and-issues) when drafting. A design record shows that someone considered an analogy. It cannot verify an event or establish a causal effect. Leave the case for reserving human authority to [Optimal Governance](optimal-governance.md#constitutional-choices).
+
 ## Proposed sequence
 
 | Section | Argument to develop | Evidence needed |

@@ -69,6 +69,8 @@ Test independence of failure. Among independently established errors missed by t
 
 [Core framework](../hierarchy/README.md#f09) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G3.1](../instruments/G3.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-010](../constitutional/comparisons.md#ccr-010)
+
 Independent challenge depends on access to evidence capable of exposing the suspected error. Several reviewers can share one blind spot.
 
 <details><summary>Applications and checks (5)</summary>

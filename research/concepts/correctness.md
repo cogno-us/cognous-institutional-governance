@@ -46,6 +46,8 @@ Report internal scores, protected evaluations and actual outcomes separately. Wh
 
 [Core framework](../hierarchy/README.md#f07) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G1.1](../instruments/G1.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-016](../constitutional/comparisons.md#ccr-016)
+
 An investigation must distinguish faulty execution, a mistaken specification and a rule adopted without legitimate authority. Each calls for a different correction.
 
 <details><summary>Applications and checks (4)</summary>

@@ -47,6 +47,8 @@ Repeat an independent challenge under realistic constraints. Compare the current
 
 [Core framework](../hierarchy/README.md#f24) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-004](../constitutional/comparisons.md#ccr-004) · [CCR-007](../constitutional/comparisons.md#ccr-007) · [CCR-019](../constitutional/comparisons.md#ccr-019)
+
 A verified repair informs the decision to renew. Continuing authority also requires current evidence of legitimacy, competence and the ability to withdraw.
 
 <details><summary>Applications and checks (2)</summary>

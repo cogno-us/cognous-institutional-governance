@@ -16,3 +16,5 @@ Interrupt the owner at both points. Verify the successor’s mandate, the origin
 [Descriptive question](../hierarchy/layers.md#descriptive) · Which commitments have already taken effect?
 
 [Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-009](../constitutional/comparisons.md#ccr-009) · [CCR-012](../constitutional/comparisons.md#ccr-012) · [CCR-020](../constitutional/comparisons.md#ccr-020)

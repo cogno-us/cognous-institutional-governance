@@ -49,6 +49,8 @@ Specify what would disprove the proposed fix. Test it on new decisions and check
 
 [Core framework](../hierarchy/README.md#f15) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-015](../constitutional/comparisons.md#ccr-015)
+
 Change the rule, objective or process that caused repeated errors. Verify a remedy for the individual separately from any reduction in recurrence.
 
 <details><summary>Former terms and source notes</summary>

@@ -20,3 +20,5 @@ Follow a contested finding through the next budget and appointment cycles. Check
 [Explanatory question](../hierarchy/layers.md#explanatory) · How could retaliation or loss of funding impair it?
 
 [Research corpus](../hierarchy/README.md#f10) · Peripheral · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md) · [Test G9.3](../instruments/G9.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-014](../constitutional/comparisons.md#ccr-014)

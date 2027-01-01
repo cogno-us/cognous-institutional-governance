@@ -16,3 +16,5 @@ Trace representation, reasons, burdens and routes to remedy. Check whether an af
 [Descriptive question](../hierarchy/layers.md#descriptive) · Whose objections were heard and acted on?
 
 [Applied framework](../hierarchy/README.md#f05) · Supporting · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-003](../constitutional/comparisons.md#ccr-003) · [CCR-014](../constitutional/comparisons.md#ccr-014)

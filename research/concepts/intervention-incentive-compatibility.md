@@ -17,6 +17,8 @@ Compare justified interventions and missed errors under ordinary targets and pro
 
 [Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-003](../constitutional/comparisons.md#ccr-003) · [CCR-014](../constitutional/comparisons.md#ccr-014) · [CCR-015](../constitutional/comparisons.md#ccr-015)
+
 <details><summary>Applications and checks (1)</summary>
 
 - [Corrective friction asymmetry](corrective-friction-asymmetry.md) — Compare the effort required to accept a recommendation with the effort required to challenge it.

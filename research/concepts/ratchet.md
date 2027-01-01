@@ -26,3 +26,5 @@ Compare matched deployments of different ages, controlling for scale. Measure sw
 [Descriptive question](../hierarchy/layers.md#descriptive) · How have switching time and cost changed?
 
 [Applied framework](../hierarchy/README.md#f19) · Supporting · Under [Delegation Slope](endogenous-governance-capacity.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-012](../constitutional/comparisons.md#ccr-012)

@@ -16,3 +16,5 @@ Rehearse a disputed finding. Name who hears the objection, who can order proport
 [Normative question](../hierarchy/layers.md#normative) · Who has standing and what interim burden is justified?
 
 [Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-003](../constitutional/comparisons.md#ccr-003) · [CCR-008](../constitutional/comparisons.md#ccr-008) · [CCR-010](../constitutional/comparisons.md#ccr-010) · [CCR-013](../constitutional/comparisons.md#ccr-013) · [CCR-018](../constitutional/comparisons.md#ccr-018)

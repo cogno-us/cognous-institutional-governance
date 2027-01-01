@@ -41,4 +41,6 @@ Place enforceable limits before irreversible effects. Test the gateway against i
 
 [Core framework](../hierarchy/README.md#f23) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Governability Ceiling](governability-ceiling.md) · [Test G6.1](../instruments/G6.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-001](../constitutional/comparisons.md#ccr-001) · [CCR-002](../constitutional/comparisons.md#ccr-002) · [CCR-005](../constitutional/comparisons.md#ccr-005) · [CCR-011](../constitutional/comparisons.md#ccr-011) · [CCR-016](../constitutional/comparisons.md#ccr-016) · [CCR-017](../constitutional/comparisons.md#ccr-017)
+
 Where a rule is unambiguous, enforce it before commitment. Compare this design with review after the event, including effects on people seeking exceptions.

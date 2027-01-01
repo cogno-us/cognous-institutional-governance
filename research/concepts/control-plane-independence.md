@@ -23,6 +23,8 @@ In a rehearsal, assume the operating team is unavailable. Ask a designated revie
 
 [Applied framework](../hierarchy/README.md#f09) · Supporting · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G4.2](../instruments/G4.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-003](../constitutional/comparisons.md#ccr-003)
+
 <details><summary>Applications and checks (2)</summary>
 
 - [Recursive regulatory dependence](recursive-regulatory-dependence.md) — Test whether a regulator can judge a provider without relying on that provider’s own interpretation.

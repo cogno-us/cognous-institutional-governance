@@ -20,3 +20,5 @@ Source — [*International AI Safety Report 2026*, §3.1](https://internationala
 [Prescriptive question](../hierarchy/layers.md#prescriptive) · Which provisional decision can be reviewed or reversed?
 
 [Research corpus](../hierarchy/README.md#f22) · Peripheral · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-008](../constitutional/comparisons.md#ccr-008)

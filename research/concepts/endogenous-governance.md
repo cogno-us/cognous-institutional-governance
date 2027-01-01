@@ -16,3 +16,5 @@ Trace a changed requirement from the decision it affected back to the act that g
 [Normative question](../hierarchy/layers.md#normative) · Which practices may legitimately become binding?
 
 [Research corpus](../hierarchy/README.md#f19) · Peripheral · Under [Delegation Slope](endogenous-governance-capacity.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-013](../constitutional/comparisons.md#ccr-013)

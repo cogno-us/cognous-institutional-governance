@@ -20,3 +20,5 @@ Use ranges where timing is uncertain. Check for lawful alternatives and record p
 [Prescriptive question](../hierarchy/layers.md#prescriptive) · What narrower protective action could be authorized sooner?
 
 [Research corpus](../hierarchy/README.md#f13) · Peripheral · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md) · [Test G5.2](../instruments/G5.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-006](../constitutional/comparisons.md#ccr-006)

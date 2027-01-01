@@ -47,6 +47,8 @@ Specify which evidence must be collected, considered or reconciled and which con
 
 [Core framework](../hierarchy/README.md#f22) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Optimal Governance](optimal.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-002](../constitutional/comparisons.md#ccr-002) · [CCR-011](../constitutional/comparisons.md#ccr-011) · [CCR-018](../constitutional/comparisons.md#ccr-018)
+
 Identify the obligations every workload must satisfy. The institution sets these requirements before calculating its ceiling. No average score can offset their violation.
 
 <details><summary>Applications and checks (1)</summary>

@@ -22,3 +22,5 @@ Before changing incentives, reserve an independent measure such as time from act
 [Descriptive question](../hierarchy/layers.md#descriptive) · Did the reporting process or the underlying outcome change?
 
 [Research corpus](../hierarchy/README.md#f19) · Peripheral · Under [Delegation Slope](endogenous-governance-capacity.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-004](../constitutional/comparisons.md#ccr-004)

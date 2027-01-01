@@ -50,6 +50,8 @@ Reserve decisions about the purposes and permissible scope of a successor for a 
 
 [Core framework](../hierarchy/README.md#f02) · Shared principle
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-001](../constitutional/comparisons.md#ccr-001) · [CCR-009](../constitutional/comparisons.md#ccr-009) · [CCR-016](../constitutional/comparisons.md#ccr-016)
+
 Which choices should people retain? Faster processing and fewer errors cannot determine whose consent is required or who may choose the objective.
 
 <details><summary>Applications and checks (3)</summary>

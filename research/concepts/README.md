@@ -13,6 +13,8 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 | [Normative](../hierarchy/layers.md#normative) | What should be happening? | 3 | 4 | 2 | 9 |
 | [Prescriptive](../hierarchy/layers.md#prescriptive) | What should we do, and how will we know it worked? | 5 | 6 | 3 | 14 |
 
+[Constitutional research](../constitutional/README.md) connects the existing concepts to historical evidence and proposed limits on institutional power. The [twenty comparisons](../constitutional/comparisons.md) preserve the four layers for each drafting group.
+
 ## Reading levels
 
 | Reading level | Concepts | Where to begin |

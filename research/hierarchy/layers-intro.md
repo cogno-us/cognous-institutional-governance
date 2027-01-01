@@ -21,6 +21,14 @@ Authority Drift, Institutional Self-Correction, the Governability Gradient and t
 
 The seven leave a normative question implicit. Before comparing options, make [Human agency](../concepts/agency.md), [Rights and remedies](../concepts/rights.md) and [Non-compensable governance conditions](../concepts/non-compensable-governance-conditions.md) explicit. A measured ceiling depends on which protections the institution owes people.
 
+## Constitutional research across the layers
+
+The [comparative history](../constitutional/README.md#what-the-historical-comparisons-contribute) asks who participated in Athens, how power was distributed in Rome, how practice changed British institutions and how American checks could constrain one another. It also covers Dutch, Swiss and French comparisons. Historical analogies suggest explanations to test. They leave open which form of authority deserves protection.
+
+The [five human decisions](../constitutional/README.md#five-decisions-behind-the-normative-layer) address sovereignty, emergency action, succession, adjudication and constitutional change. The [twenty drafting groups](../constitutional/comparisons.md) connect each choice to present research. The proposal remains unratified. These records expand what the nine normative entries cover without adding entries to the register.
+
+Follow [a disputed succession](../constitutional/README.md#one-constitutional-question-across-four-layers) to compare the ability to keep a service running with the authority to choose its ends.
+
 ## One decision through all four layers
 
 The [payment rehearsal](../instruments/example.md) uses synthetic records. Its deadlines are assumptions of the exercise.

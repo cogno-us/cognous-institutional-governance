@@ -16,3 +16,5 @@ Reconstruct the first instance in which someone treated the practice as compulso
 [Normative question](../hierarchy/layers.md#normative) · Which authority could legitimately adopt the rule?
 
 [Applied framework](../hierarchy/README.md#f04) · Supporting · Under [Authority Drift](substitution.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-002](../constitutional/comparisons.md#ccr-002) · [CCR-017](../constitutional/comparisons.md#ccr-017)

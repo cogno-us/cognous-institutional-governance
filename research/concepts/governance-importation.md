@@ -16,3 +16,5 @@ Compare local rules with the system’s treatment of exceptions. Have the respon
 [Normative question](../hierarchy/layers.md#normative) · Which rules require local authorization?
 
 [Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-001](../constitutional/comparisons.md#ccr-001) · [CCR-018](../constitutional/comparisons.md#ccr-018)

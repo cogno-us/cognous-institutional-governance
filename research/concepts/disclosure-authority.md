@@ -22,3 +22,5 @@ This is an application of normative authority. The executing agent can identify 
 [Prescriptive question](../hierarchy/layers.md#prescriptive) · What notification and waiver process will preserve that authority?
 
 [Applied framework](../hierarchy/README.md#f03) · Supporting · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-004](../constitutional/comparisons.md#ccr-004) · [CCR-007](../constitutional/comparisons.md#ccr-007)

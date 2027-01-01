@@ -20,3 +20,5 @@ Give independent reviewers matched examples with and without the intervention. M
 [Descriptive question](../hierarchy/layers.md#descriptive) · What context became unavailable to the monitor?
 
 [Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-007](../constitutional/comparisons.md#ccr-007)

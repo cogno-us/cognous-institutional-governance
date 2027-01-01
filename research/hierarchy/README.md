@@ -9,6 +9,8 @@ Start with the [four analytical layers](layers.md). Each concept has a primary u
 | [Normative](layers.md#normative) | What should be happening? | 3 | 4 | 2 | 9 |
 | [Prescriptive](layers.md#prescriptive) | What should we do, and how will we know it worked? | 5 | 6 | 3 | 14 |
 
+The [constitutional research](../constitutional/README.md) connects historical comparisons, human design choices and proposed safeguards across all four layers. See the [twenty comparisons](../constitutional/comparisons.md).
+
 [Public introduction](introduction.md) · [Concept index](../concepts/README.md) · [Classification register](concepts.csv) · [Governance instruments](../instruments/README.md)
 
 The seven foundations organize the inquiry. Three principles apply to every foundation. Fifteen subordinate concepts explain specific mechanisms, conditions and choices. Together these form the 25 entries of the core framework.

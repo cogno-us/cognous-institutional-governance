@@ -30,6 +30,8 @@ Trace a proposal from a group bearing the costs. Could it introduce an alternati
 
 [Applied framework](../hierarchy/README.md#f02) · Supporting · Under [Human agency](agency.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-010](../constitutional/comparisons.md#ccr-010) · [CCR-017](../constitutional/comparisons.md#ccr-017) · [CCR-019](../constitutional/comparisons.md#ccr-019)
+
 <details><summary>Applications and checks (1)</summary>
 
 - [Effective Normative Participation](effective-normative-participation.md) — Trace whether affected people could change the question, alternatives or rule.

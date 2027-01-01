@@ -16,3 +16,5 @@ Compare a fixed plan with a discretionary exploration budget under the same safe
 [Prescriptive question](../hierarchy/layers.md#prescriptive) · Which stopping points preserve a meaningful choice?
 
 [Research corpus](../hierarchy/README.md#f22) · Peripheral · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-006](../constitutional/comparisons.md#ccr-006)

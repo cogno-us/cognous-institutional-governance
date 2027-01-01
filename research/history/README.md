@@ -19,6 +19,10 @@ The account here documents the repository's recorded development. It does not
 claim to reconstruct every earlier conversation or assign dates to events for
 which the repository supplies none.
 
+## From history to governance
+
+The [constitutional reading guide](../constitutional/README.md) connects historical comparisons with four distinct questions about institutional power. The [source index](../constitutional/comparisons.md#evidence-and-issues) shows where decision records considered each historical entry, including alternatives that were rejected.
+
 ## Newly reviewed historians
 
 [Vernon Bogdanor](VERNON_BOGDANOR.md) is explicitly credited for reviewed British

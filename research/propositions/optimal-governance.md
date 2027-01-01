@@ -10,6 +10,26 @@
 
 The companion volume asks what happened and which mechanisms could explain it. This volume asks which outcomes people are entitled to expect and which institutional arrangements can deliver them. Treat the diagnosis as revisable. A demonstrated failure can justify attention without settling who should receive new powers.
 
+## Constitutional choices
+
+Begin the normative argument with the difference between competence and entitlement. A custodian may be the only party able to continue essential work. That is a reason to consider a scoped operating grant. A permanent transfer of power over institutional purposes requires a separate justification. Pair this passage with [the companion volume’s restoration test](governability-paradox.md#constitutional-comparisons).
+
+Use [Alvorada’s five choices](../constitutional/README.md#five-decisions-behind-the-normative-layer) as a worked constitutional proposal. Give the strongest alternative a hearing in each chapter. The principles below are commitments of that proposal. Other institutions must justify their own constituency and mandate.
+
+| Chapter | Choice and competing value | Test the proposed mechanism |
+|---|---|---|
+| Constituent power | Human authority over ends with limits on ordinary acts. A capable incumbent may act faster. Ask who can exclude an affected group and who hears its objection. | Have the appointing authority lose a dispute. Trace whether the judgment binds it and whether the reviewer can be removed for that result. |
+| Necessity | Compare a narrow human fallback with both unconditional discretion and a rule of complete inaction. Count harm from delay as well as overreach. | Examine evidence available at the time, reachability, adequate alternatives, proportionality, expiry and independent review. Evaluate actual harm separately. |
+| Continuity | Contrast a custodian’s practical competence with a legitimate right of succession. Account for delayed foundational choices. | Continue valid work during a vacancy, block a new foundational commitment and restore the verified returning authority over the custodian’s objection. |
+| Adjudication | Human review must be able to constrain human power without becoming sovereign. A human signature can still conceal control by a shared model. | Trace adverse evidence, recusal, appeal, separate enforcement and confirmation of relief. Record the cost and delay of review. |
+| Change | Balance correction of inherited injustice against the risk of silent replacement. Explain which conditions bind ordinary acts, structural amendments and explicit refounding. | Evaluate a sequence of individually modest changes together. On discontinuity, track prior obligations, dissent and the status of old permissions. |
+
+### What transfers beyond Alvorada
+
+Distinguish the commitment, the institutional design and its measured effects. The proposal reserves foundational ends to humans. It specifies a membership-rooted college and procedures to implement that choice. The size of a college, voting thresholds and fallback arrangements require separate evaluation before reuse. No constitutional office or decision rule becomes operational through publication.
+
+Use [CR-013](../../constitutional-design/requirements/CR-013.yaml) to show why a favorable emergency outcome cannot confer prior authority. Use [CR-031](../../constitutional-design/requirements/CR-031.yaml) to explain why a protection binding ordinary governance may still be reconsidered through explicit refounding. Pair [CR-034](../../constitutional-design/requirements/CR-034.yaml) with Compositional Governability to test cumulative changes. Preserve the [twenty comparisons](../constitutional/comparisons.md) as a drafting reference.
+
 ### From a duty to a design
 
 | Editorial step | Question for the chapter | Required output |

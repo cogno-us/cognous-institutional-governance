@@ -12,6 +12,12 @@ An institution can improve today's decisions while weakening its ability to reco
 
 The [framework](hierarchy/layers.md) separates a measured change in review coverage from a causal claim about delegation. It also separates an argument for protecting independent judgment from the choice of a training program. Read the four conditions below as proposals to evaluate. The [Paradox notes](propositions/governability-paradox.md) specify competing explanations and the [Optimal Governance notes](propositions/optimal-governance.md) specify decisions and review criteria.
 
+## When the means of governing become the source of power
+
+A supplier may control the evidence on which every nominally independent office relies. Record that dependence, test whether it changes decisions under disagreement and then ask whether the supplier has any mandate to choose the institution’s ends. The [constitutional research](constitutional/README.md) treats operational indispensability and legitimate succession separately. A test of restoration over a custodian’s objection can expose a practical veto. It cannot establish the rightful successor.
+
+The nine primarily normative entries are an index into a broader argument. The [constitutional comparisons](constitutional/comparisons.md) preserve the distinct historical, explanatory, normative and design contributions without counting a proposed safeguard as evidence of its effectiveness.
+
 ## Four conditions for responsible delegation
 
 1. **Justified reliance.** An institution should state what evidence supports a recommendation, where uncertainty remains and who may accept the residual risk. The [S43 principles](concepts/s43.md) require truthful communication, protection against exploitation and a meaningful opportunity to question or decline advice.

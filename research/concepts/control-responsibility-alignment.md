@@ -17,6 +17,8 @@ For a disputed outcome, trace prevention, investigation, restoration and compens
 
 [Applied framework](../hierarchy/README.md#f03) · Supporting · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-005](../constitutional/comparisons.md#ccr-005) · [CCR-012](../constitutional/comparisons.md#ccr-012)
+
 <details><summary>Applications and checks (1)</summary>
 
 - [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) — Compare who can change a decision with who bears its losses.

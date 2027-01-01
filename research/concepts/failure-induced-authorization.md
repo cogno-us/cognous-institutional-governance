@@ -20,3 +20,5 @@ The [FDA account](https://www.fda.gov/about-fda/histories-product-regulation/sul
 [Normative question](../hierarchy/layers.md#normative) · Does the proposed remedy now have a legitimate mandate?
 
 [Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-005](../constitutional/comparisons.md#ccr-005) · [CCR-008](../constitutional/comparisons.md#ccr-008)

@@ -79,6 +79,8 @@ Reconstruct the alternatives before approval and at renewal. Check whether the a
 
 [Public introduction · 4 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f04) · Foundation
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-019](../constitutional/comparisons.md#ccr-019)
+
 **Subordinate concepts** · [Authority Substitution](substitution.md#authority-substitution) · [Authority and custody](authority.md)
 
 **Related concepts** · [Alignment and governability](alignment-and-governability.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md) · [Dependence and subordination](dependence.md)

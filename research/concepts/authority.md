@@ -54,6 +54,8 @@ Trace permissions separately for obtaining information, framing options, decidin
 
 [Core framework](../hierarchy/README.md#f03) · Subordinate concept · Under [Authority Drift](substitution.md) · Also informs [Institutional Self-Correction](loops.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-001](../constitutional/comparisons.md#ccr-001) · [CCR-005](../constitutional/comparisons.md#ccr-005) · [CCR-011](../constitutional/comparisons.md#ccr-011) · [CCR-013](../constitutional/comparisons.md#ccr-013) · [CCR-017](../constitutional/comparisons.md#ccr-017)
+
 Establish the baseline distribution of power over evidence, rules, action and records. Compare it over time to determine whether authority has shifted.
 
 <details><summary>Applications and checks (3)</summary>

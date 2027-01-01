@@ -23,6 +23,8 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 
 [Applied framework](../hierarchy/README.md#f08) · Supporting · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G2.2](../instruments/G2.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-004](../constitutional/comparisons.md#ccr-004) · [CCR-020](../constitutional/comparisons.md#ccr-020)
+
 <details><summary>Applications and checks (1)</summary>
 
 - [Evidence custody](custody.md) — Separate the power to annotate evidence from the power to erase it.

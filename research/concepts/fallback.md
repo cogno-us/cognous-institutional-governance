@@ -14,3 +14,5 @@ Exercise the backup during a simulated common outage and verify service quality 
 [Prescriptive question](../hierarchy/layers.md#prescriptive) · What reserve should be provisioned?
 
 [Applied framework](../hierarchy/README.md#f14) · Supporting · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-009](../constitutional/comparisons.md#ccr-009)

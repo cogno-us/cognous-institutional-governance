@@ -16,3 +16,5 @@ Ask what the intermediary verified, what users believe was verified and who will
 [Normative question](../hierarchy/layers.md#normative) · What responsibility follows from the endorsement?
 
 [Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-016](../constitutional/comparisons.md#ccr-016)

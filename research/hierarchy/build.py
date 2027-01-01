@@ -88,6 +88,14 @@ def links(items, prefix=''):
     return ' · '.join(link(x,prefix) for x in items)
 
 out = {}
+constitutional = {}
+for item in read(here.parent/'constitutional/mapping.csv'):
+    for layer in ('descriptive','explanatory','normative','prescriptive'):
+        key = item[layer+'_key']
+        require(by_key[key]['primary_layer'].lower()==layer, key)
+        group = item['group']
+        constitutional.setdefault(key, []).append(f'[{group}](../constitutional/comparisons.md#{group.lower()})')
+
 layer_questions = {
     'Descriptive': 'What is happening?',
     'Explanatory': 'Why is it happening, and what is likely to happen next?',
@@ -149,6 +157,8 @@ for r in rows:
     notes = [f"**[{primary}](../hierarchy/layers.md#{primary.lower()})** · {r['primary_use']}",
              f"[{secondary} question](../hierarchy/layers.md#{secondary.lower()}) · {r['secondary_question']}",
              ' · '.join(parts)]
+    if k in constitutional:
+        notes.append('[Constitutional comparisons](../constitutional/README.md) · '+' · '.join(constitutional[k]))
     if r['placement']:
         notes.append(r['placement'])
     if r in public:
@@ -210,6 +220,7 @@ for item in merged:
 guide = ['# The Alvorada framework',
          'Start with the [four analytical layers](layers.md). Each concept has a primary use and a question that requires another kind of judgment. Use the tiers below to choose how far to read.',
          layer_table('layers.md'),
+         'The [constitutional research](../constitutional/README.md) connects historical comparisons, human design choices and proposed safeguards across all four layers. See the [twenty comparisons](../constitutional/comparisons.md).',
          '[Public introduction](introduction.md) · [Concept index](../concepts/README.md) · [Classification register](concepts.csv) · [Governance instruments](../instruments/README.md)',
          'The seven foundations organize the inquiry. Three principles apply to every foundation. Fifteen subordinate concepts explain specific mechanisms, conditions and choices. Together these form the 25 entries of the core framework.',
          'The [fourth consolidation](fourth-pass.md) distinguishes the seven public questions from the premises behind them. See the [logical role and separation test for each core entry](core-review.csv).',
@@ -261,6 +272,8 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 [Browse all concepts by layer](../hierarchy/layers.md). Each entry counts once, by the question it primarily answers. A second question shows what additional reasoning a reader would need.
 
 {layer_table('../hierarchy/layers.md')}
+
+[Constitutional research](../constitutional/README.md) connects the existing concepts to historical evidence and proposed limits on institutional power. The [twenty comparisons](../constitutional/comparisons.md) preserve the four layers for each drafting group.
 
 ## Reading levels
 

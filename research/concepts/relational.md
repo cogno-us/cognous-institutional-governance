@@ -45,6 +45,8 @@ Trace one disputed decision from the affected party to the institution able to c
 
 [Core framework](../hierarchy/README.md#f01) · Shared principle
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-002](../constitutional/comparisons.md#ccr-002) · [CCR-018](../constitutional/comparisons.md#ccr-018)
+
 Who can direct or contest which decision, for whose benefit and by when? An operator can gain control while a person affected by the same system loses it.
 
 <details><summary>Applications and checks (1)</summary>

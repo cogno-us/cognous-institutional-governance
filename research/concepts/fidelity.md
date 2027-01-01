@@ -17,6 +17,8 @@ Compare original observations with summaries at each handoff. Record lost uncert
 
 [Applied framework](../hierarchy/README.md#f12) · Supporting · Under [Institutional Self-Correction](loops.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-007](../constitutional/comparisons.md#ccr-007)
+
 <details><summary>Applications and checks (4)</summary>
 
 - [Contextual information loss](contextual-information-loss.md) — Test whether standardization removes local distinctions that change decisions.

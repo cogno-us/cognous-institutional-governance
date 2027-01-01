@@ -8,6 +8,10 @@ Start with the [four-layer framework and complete concept guide](hierarchy/layer
 
 The next editions of [The Governability Paradox](propositions/governability-paradox.md) and [Optimal Governance](propositions/optimal-governance.md) examine the same decisions from different starting points. The [register](hierarchy/concepts.csv) records each concept’s primary use and a question for a second layer.
 
+### Constitutional research
+
+[Follow the constitutional argument](constitutional/README.md) from Athens, Rome, Britain and the United States through Alvorada’s five human design choices. The [twenty comparisons](constitutional/comparisons.md) show how to describe power, test its causes, justify limits and evaluate a proposed arrangement. The nine primarily normative concepts lead into this larger body of research.
+
 **Executive summary:** good governance needs more than rules on paper. People
 must be able to understand decisions, question evidence, resist improper power
 and obtain real correction. The studies collected here explain those lessons,

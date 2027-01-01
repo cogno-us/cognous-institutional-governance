@@ -22,3 +22,5 @@ Identify projects before the restriction. Follow the same deliverables across al
 [Descriptive question](../hierarchy/layers.md#descriptive) · Where did the work continue after the restriction?
 
 [Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-006](../constitutional/comparisons.md#ccr-006)

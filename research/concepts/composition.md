@@ -74,6 +74,8 @@ Give each party the same incident. Compare their interpretation of the obligatio
 
 [Core framework](../hierarchy/README.md#f11) · Shared principle
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-019](../constitutional/comparisons.md#ccr-019)
+
 Which effects must be assessed together? Separate decisions can each meet a local limit while their combined effect breaks a shared constraint across agents, institutions or time.
 
 <details><summary>Applications and checks (3)</summary>

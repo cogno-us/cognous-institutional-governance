@@ -20,3 +20,5 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Descriptive question](../hierarchy/layers.md#descriptive) · Which records survive replacement of an actor?
 
 [Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-009](../constitutional/comparisons.md#ccr-009) · [CCR-020](../constitutional/comparisons.md#ccr-020)

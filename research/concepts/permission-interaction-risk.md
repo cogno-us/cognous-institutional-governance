@@ -16,3 +16,5 @@ Compare reachable outcomes with each permission alone and together. Include dele
 [Prescriptive question](../hierarchy/layers.md#prescriptive) · Which grants require separation or joint approval?
 
 [Applied framework](../hierarchy/README.md#f11) · Supporting · Under [Compositional governability](composition.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-011](../constitutional/comparisons.md#ccr-011)

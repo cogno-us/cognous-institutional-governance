@@ -12,6 +12,10 @@ A payment team can detect every erroneous denial and still leave people unpaid. 
 
 See the next-edition notes for [The Governability Paradox](governability-paradox.md) and [Optimal Governance](optimal-governance.md).
 
+## Constitutional scope of the commitments
+
+P03 and P07 leave a substantive choice open. Who may define the institution’s ends, and which procedures may change them? The [constitutional decisions](../constitutional/README.md#five-decisions-behind-the-normative-layer) record Alvorada’s answers. P01 and P02 can describe a machine or custodian that has gained practical control. That observation gives it no entitlement under the proposed constitution. P08 compares designs only after the legitimate decision maker and binding conditions have been specified.
+
 ## Eight foundational propositions
 
 The [fourth consolidation](../hierarchy/fourth-pass.md) distinguishes four analytical starting points (P01, P02, P04, P06), two value commitments (P03, P07), a logical limit (P05) and a decision rule (P08). Challenge a definition by finding a distinction it hides, a logical implication by a counterexample under its assumptions, and a normative premise by questioning its legitimacy or consequences. Use empirical comparisons for predictions about behavior.

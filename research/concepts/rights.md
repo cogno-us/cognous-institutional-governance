@@ -46,6 +46,8 @@ Trace whether affected outsiders can obtain a decision, challenge the record and
 
 [Core framework](../hierarchy/README.md#f05) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-013](../constitutional/comparisons.md#ccr-013) · [CCR-015](../constitutional/comparisons.md#ccr-015) · [CCR-020](../constitutional/comparisons.md#ccr-020)
+
 Trace each right to a duty holder and an enforceable remedy. The underlying right also constrains which arrangements may be chosen.
 
 <details><summary>Applications and checks (2)</summary>

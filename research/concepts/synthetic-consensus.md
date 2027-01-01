@@ -18,3 +18,5 @@ Source — [Independent International Scientific Panel on AI, *Preliminary Repor
 [Descriptive question](../hierarchy/layers.md#descriptive) · How many distinct participants actually endorsed the position?
 
 [Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)
+
+[Constitutional comparisons](../constitutional/README.md) · [CCR-010](../constitutional/comparisons.md#ccr-010)

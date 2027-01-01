@@ -27,6 +27,8 @@ For each level record the population, denominator, baseline, observation period 
 
 [Applied framework](../hierarchy/README.md#f12) · Supporting · Under [Institutional Self-Correction](loops.md)
 
+[Constitutional comparisons](../constitutional/README.md) · [CCR-008](../constitutional/comparisons.md#ccr-008)
+
 <details><summary>Applications and checks (2)</summary>
 
 - [Adequacy and closure](closure.md) — Distinguish administrative closure, referral, confirmed risk reduction and unknown outcomes.
