@@ -1,12 +1,12 @@
 # Alvorada running analysis
 
-**Institutional control of AI-assisted decisions · 31 December 2026**
+**Institutional control of AI-assisted decisions · 1 January 2027**
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
 [Concepts by role](concepts/README.md) · [Case comparisons](ALVORADA_AUTHORITY_CASES.md#find-a-comparison) · [Selecting measures](ALVORADA_GOVERNABILITY_INDEX.md#selecting-measures) · [Optimal Governance revision priorities](ALVORADA_RESEARCH_SYNTHESIS.md#optimal-governance-revision-priorities)
 
-[Boundaries of the firm](#who-decides-when-the-agreement-runs-out) · [Before failure](#governing-before-failure) · [Review delays](#when-more-work-waits-for-review) · [Software delivery](#from-coding-activity-to-useful-software) · [Fifteen reviews](#testing-the-weaker-links) · [Delegated oversight](#when-governance-becomes-a-delegated-activity) · [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
+[Security and cooperation](#when-a-security-warning-stops-useful-work) · [Boundaries of the firm](#who-decides-when-the-agreement-runs-out) · [Before failure](#governing-before-failure) · [Review delays](#when-more-work-waits-for-review) · [Software delivery](#from-coding-activity-to-useful-software) · [Fifteen reviews](#testing-the-weaker-links) · [Delegated oversight](#when-governance-becomes-a-delegated-activity) · [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
 
 [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Agent governance](#how-agent-teams-make-and-retire-rules) · [Democratic authority](#who-can-change-the-rules)
 
@@ -17,6 +17,16 @@ An institution can follow every required procedure and still leave a serious ris
 [Financial agents](#who-controls-agents-and-the-rules-they-propose) · [Disputed findings](#what-happens-when-a-developer-disputes-a-finding) · [Regional capacity](#who-can-exercise-a-shared-right) · [Learning](#who-can-select-and-evaluate-advice)
 
 [Firefly and timing](#when-independent-agents-act-at-once) · [Examples](#cross-case-comparisons) · [Tests](#what-would-change-the-analysis) · [Practical implications](#practical-implications)
+
+## When a security warning stops useful work
+
+**1 January 2027** · [Kunst and Cha, v1](https://arxiv.org/abs/2612.48831v1) · [AS-0558 analysis and comparisons](bibliography/reviews/AS-0558.md)
+
+The experiment separates monitoring from intervention. A team told it was watched shared less required information in three models. An officer who sent guidance improved sharing over silence in those models. The intervention included a briefing and continuing advice. Test those contributions separately before attributing the benefit to the office itself.
+
+For propositions 4 and 9, count the lost legitimate exchange and the monitor’s own errors alongside leaks prevented. The study supports delegated advice in a specific setting. Whether a separate authority could block a prohibited disclosure in time, or improve task outcomes in deployment, remains unresolved.
+
+[Governability Paradox](concepts/paradox.md) · [Optimal Governance](concepts/optimal.md) · [Governance as productive capital](concepts/governance-as-productive-capital.md) · [Disclosure authority](concepts/disclosure-authority.md) · [Institutional Self-Correction](concepts/loops.md) · [Control-plane independence](concepts/control-plane-independence.md) · [Intervention effectiveness gap](concepts/intervention-effectiveness-gap.md) · [Contextual validity of evaluation](concepts/contextual-validity-of-evaluation.md) · [Governability by Architectural Selection](concepts/governability-by-architectural-selection.md) · [Compositional governability](concepts/composition.md)
 
 ## What a failed safeguard can tell us
 

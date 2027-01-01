@@ -16,6 +16,12 @@ In a rehearsal, assume the operating team is unavailable. Ask a designated revie
 
 [Epistemic independence](independence.md) · [Evidence custody](custody.md) · [Bindingness](bindingness.md) · [Corrective institution survivability](corrective-institution-survivability.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Authority Attribution](authority-attribution.md) · [Concept index](README.md)
 
+## Information sharing between teams
+
+An officer saw all traffic and used the same model as the participants. Neither a separate title nor access to the stream demonstrates independent control. Check who can alter its evidence, disable it or redirect its reporting channel.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Descriptive](../hierarchy/layers.md#descriptive)** · Determine whether the governed actor can disable its own oversight.
 

@@ -10,6 +10,12 @@
 
 The companion volume asks what happened and which mechanisms could explain it. This volume asks which outcomes people are entitled to expect and which institutional arrangements can deliver them. Treat the diagnosis as revisable. A demonstrated failure can justify attention without settling who should receive new powers.
 
+## Choosing a disclosure control
+
+Use the [AS-0558 comparison](../bibliography/reviews/AS-0558.md) as a decision exercise. Before showing the results, ask the reader to specify what must stay confidential, what the partner is owed, who can authorize an exception and which losses would invalidate a design. Then compare warnings, silence and active advice. A warning reduced leakage more than an officer in two models. The ranking can change when timely delivery matters. An improvement in sharing cannot override a binding duty.
+
+Require a separate test of pre-release enforcement where a disclosure cannot be repaired. Measure false refusals, escalation delays, actual task success and the monitor’s own exposure. Compare against an equally informative briefing without ongoing surveillance. Include the extra 6–10% in token use as a resource cost, not a price estimate. Require an acceptable-loss margin before claiming preserved collaboration. Retest after a model or mandate change.
+
 ## Constitutional choices
 
 Begin the normative argument with the difference between competence and entitlement. A custodian may be the only party able to continue essential work. That is a reason to consider a scoped operating grant. A permanent transfer of power over institutional purposes requires a separate justification. Pair this passage with [the companion volume’s restoration test](governability-paradox.md#constitutional-comparisons).

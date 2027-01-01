@@ -9,6 +9,12 @@ When can the same change that makes oversight more necessary also make instituti
 
 Lead with a puzzle. A growing service can detect more mistakes, correct more cases and still leave more people without timely relief. The figures alone cannot tell us whether the cause was a change in volume, case mix, incentives or the cost of stopping work. Give the reader enough information to distinguish those accounts.
 
+## When protection interferes with cooperation
+
+Use [Kunst and Cha, AS-0558](../bibliography/reviews/AS-0558.md) in the discussion of the second order. Begin with Gemma. Baseline leaks were rare, yet a warning cut required delivery from about 41% to 19%. Contrast Qwen, where an active officer reduced leakage and increased necessary delivery. These results challenge any claim of an inevitable tradeoff. The mechanism could be a reminder of permission rather than better surveillance.
+
+For the third order, follow confidential reports misdirected through the new oversight channel. This demonstrates a new failure path. It leaves recursive institutional deterioration untested. No arm measured whether successful prevention lost future funding or legitimacy. Keep the first order open. To support the full paradox, trace how the same expansion of work raises both the demand for protection and the cost of retaining it.
+
 ## Constitutional comparisons
 
 Open the historical argument with a custodian who keeps a service running through a vacancy. Ask when continued reliance could give the custodian a practical veto over the rightful holder’s return. Treat this as a [constructed comparison](../constitutional/README.md#one-constitutional-question-across-four-layers). Determine separately whether the mandate changed, whether replacement remained feasible and whether anyone tried to exercise that option.

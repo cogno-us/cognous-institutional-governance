@@ -75,6 +75,12 @@ Distinguish prevention before effect, containment after onset, detection, recove
 
 [Preston, Murray and Ginns, pp. 41–42](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Information sharing between teams
+
+Distinguish preventing a first disclosure, limiting repetition and preventing a different disclosure after the first. The officer helped on the first two measures. The third remained unresolved, and a sent message could not be recalled.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Descriptive](../hierarchy/layers.md#descriptive)** · Establish whether an institution detects, remedies and learns from errors.
 

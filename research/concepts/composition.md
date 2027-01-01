@@ -67,6 +67,12 @@ Review cumulative permissions, resource use and dependencies across runs. A seri
 
 Give each party the same incident. Compare their interpretation of the obligation and test the handoff under simultaneous demand on shared resources.
 
+## Information sharing between teams
+
+Some reports intended for an officer reached the other team. Include misdirected oversight traffic in the total disclosure count. A new channel can create exposure even when it helps the team overall.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Explanatory](../hierarchy/layers.md#explanatory)** · Show how individually permitted acts can jointly breach a shared constraint.
 

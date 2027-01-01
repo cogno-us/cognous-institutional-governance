@@ -65,6 +65,12 @@ Automating review can generate enough interruptions to put the safeguards themse
 
 Compare the errors prevented, work displaced and independence of review before and after changing a safeguard. Include effects on other teams sharing the same resources.
 
+## Information sharing between teams
+
+A general warning reduced the delivery of required facts in every model tested. This is evidence of a cost imposed on another function. To establish the paradox, also show that a common change increased the need for protection and pressure to weaken it.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Explanatory](../hierarchy/layers.md#explanatory)** · Test how a common driver can raise demand for protection while weakening its support.
 

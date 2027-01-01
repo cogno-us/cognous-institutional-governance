@@ -3,6 +3,8 @@
 **31 December 2026 · 15 reviews in reading order**  
 [Running analysis](../../ALVORADA_RUNNING_ANALYSIS.md#testing-the-weaker-links) · [Study register](../studies.md) · [Source register](../register/sources.csv)
 
+[Additional review · AS-0558 · When a warning stops useful work](AS-0558.md) · Public propositions 4 and 9 · 1 January 2027
+
 Each review separates the source finding, a competing explanation, a test that could distinguish them and the implication for Alvorada. The numbers refer to the twelve public propositions. The C identifiers link to working case comparisons, without attributing those events to the paper. A targeted review is limited to the material specified at the top of the note. Reviews are not independent replications.
 
 | Order | Review | Scope | Propositions |

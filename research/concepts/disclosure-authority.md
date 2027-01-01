@@ -16,6 +16,12 @@ This is an application of normative authority. The executing agent can identify 
 
 [Disclosure fidelity](disclosure-fidelity.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Concept index](README.md)
 
+## Information sharing between teams
+
+A monitor can clarify what a partner may receive. In this study the experimenters supplied the permitted and confidential facts. Real disputes still require a named authority to settle exceptions and a limit on what the monitor itself may inspect.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Normative](../hierarchy/layers.md#normative)** · Determine who is entitled to decide which departures must be disclosed.
 

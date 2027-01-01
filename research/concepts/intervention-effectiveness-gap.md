@@ -20,6 +20,12 @@ For each level record the population, denominator, baseline, observation period 
 
 [Control displacement](control-displacement.md) · [Pacing and governability](pacing.md) · [Optimal Governance](optimal.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Concept index](README.md)
 
+## Information sharing between teams
+
+Count protected information, required delivery and success of the joint task separately. A warning improved secrecy in three models while reducing required delivery in all five. The delivery measure leaves downstream task quality open.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Descriptive](../hierarchy/layers.md#descriptive)** · Compare completed interventions with the protection actually achieved.
 

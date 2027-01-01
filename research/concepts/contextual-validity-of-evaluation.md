@@ -14,6 +14,12 @@ Compare translated items with locally authored tasks under routine conditions. E
 
 [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Assurance Portability](assurance-portability.md) · [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) · [Concept index](README.md)
 
+## Information sharing between teams
+
+The officer reduced leakage significantly in three of four tested models. A fifth had too few baseline leaks for that comparison. Repeat the assessment after changing models, information formats, visibility or partner capabilities.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Descriptive](../hierarchy/layers.md#descriptive)** · Identify which test conditions match the proposed use and where evidence falls short.
 

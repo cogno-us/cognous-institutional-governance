@@ -30,6 +30,12 @@ Proposed governance extension to the economic model in [Imas, Koh and Legg, *Org
 
 [Optimal Governance](optimal.md) · [Governability Ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Concept index](README.md)
 
+## Information sharing between teams
+
+One model delivered 34.2 percentage points more required information with guidance while leaking fewer items. Test whether recipients actually do better work and whether the gain survives the cost of supervision before inferring a durable return.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether durable investment in controls expands sustainable productive capacity.
 

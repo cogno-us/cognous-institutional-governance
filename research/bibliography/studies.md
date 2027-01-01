@@ -6,6 +6,10 @@
 
 Each entry links the source to its treatment. **Analyzed** means the linked discussion interprets a finding, method or proposal and its implications for AI governance. **Targeted review** identifies a narrower assessment of particular sections or comparisons. A proposal, a reported incident and an experiment support different inferences.
 
+## Oversight of information sharing
+
+- [Kunst and Cha · A security officer agent, unlike forewarning, curbs information leaks without stifling collaboration in agent teams](https://arxiv.org/abs/2612.48831v1) — Analyzed · [Evidence and application](reviews/AS-0558.md) · `AS-0558`
+
 ## Delegation and the boundaries of the firm
 
 - [The Economist · AI will redraw the boundaries of companies (17 December 2026)](https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies) — Targeted review · [Evidence and application](reviews/firm-boundaries.md) · `AS-0553`

@@ -122,6 +122,12 @@ Compare layered monitoring against simpler permission limits, independent verifi
 
 [Preston, Murray and Ginns, pp. 45–47](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Information sharing between teams
+
+Compare the permitted exchange preserved as well as the disclosures prevented. A warning protected more items than an officer in two models but also inhibited useful sharing. State the binding limit and tolerable loss before ranking either option.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Prescriptive](../hierarchy/layers.md#prescriptive)** · Choose among feasible arrangements under legitimate priorities and protections.
 

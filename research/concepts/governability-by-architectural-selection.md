@@ -12,6 +12,12 @@ Run the same cases through a simple workflow and a more autonomous alternative. 
 
 [Governance by construction](placement.md) · [Concept index](README.md)
 
+## Information sharing between teams
+
+Compare silent monitoring, contextual advice and controls at release on identical work. Active messages improved necessary sharing over silence in three models. The study did not compare a release gate.
+
+[Kunst and Cha, 2026 preprint](https://arxiv.org/abs/2612.48831v1) · [AS-0558 review](../bibliography/reviews/AS-0558.md)
+
 <!-- reading path -->
 **[Prescriptive](../hierarchy/layers.md#prescriptive)** · Compare designs to reduce governance demands before committing to a system.
 

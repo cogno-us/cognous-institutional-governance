@@ -3567,6 +3567,17 @@ When a prediction becomes a de facto decision,cites,AS-0534
 When a prediction becomes a de facto decision,links_concept,substitution
 When a prediction becomes a de facto decision,mentions,C10
 When a prediction becomes a de facto decision,mentions,C43
+When a security warning stops useful work,cites,AS-0558
+When a security warning stops useful work,links_concept,composition
+When a security warning stops useful work,links_concept,contextual-validity-of-evaluation
+When a security warning stops useful work,links_concept,control-plane-independence
+When a security warning stops useful work,links_concept,disclosure-authority
+When a security warning stops useful work,links_concept,governability-by-architectural-selection
+When a security warning stops useful work,links_concept,governance-as-productive-capital
+When a security warning stops useful work,links_concept,intervention-effectiveness-gap
+When a security warning stops useful work,links_concept,loops
+When a security warning stops useful work,links_concept,optimal
+When a security warning stops useful work,links_concept,paradox
 When agents omit material deviations,cites,AS-0016
 When can rivals act on a shared warning?,cites,AS-0045
 When can rivals act on a shared warning?,cites,AS-0110
@@ -3736,6 +3747,7 @@ composition,cites,AS-0032
 composition,cites,AS-0141
 composition,cites,AS-0153
 composition,cites,AS-0223
+composition,cites,AS-0558
 composition,illustrated_by_public_case,AC-0004
 compositional-degradation-of-disclosure,cites,AS-0016
 constitutive-participation,cites,AS-0014
@@ -3743,11 +3755,13 @@ contested-governability,cites,AS-0047
 contextual-fit,cites,AS-0043
 contextual-information-loss,cites,AS-0043
 contextual-validity-of-evaluation,cites,AS-0043
+contextual-validity-of-evaluation,cites,AS-0558
 control,cites,AS-0223
 control,cites,AS-0233
 control,cites,AS-0312
 control,cites,AS-0443
 control,illustrated_by_public_case,AC-0005
+control-plane-independence,cites,AS-0558
 control-responsibility-alignment,cites,AS-0048
 control-retention-horizon,cites,AS-0047
 coordination-governability-divergence,cites,AS-0032
@@ -3774,6 +3788,7 @@ dependence-redistribution,cites,AS-0048
 derivative-knowledge-governability,cites,AS-0023
 developmental-ladder-erosion,cites,AS-0044
 disclosure-authority,cites,AS-0016
+disclosure-authority,cites,AS-0558
 disclosure-fidelity,cites,AS-0016
 distribution,cites,AS-0295
 effective-handoff,cites,AS-0017
@@ -3810,6 +3825,7 @@ failure-induced-authorization,cites,AS-0548
 failure-induced-authorization,cites,AS-0549
 failure-induced-authorization,cites,AS-0552
 governability-by-architectural-selection,cites,AS-0046
+governability-by-architectural-selection,cites,AS-0558
 governability-ceiling,cites,AS-0032
 governability-ceiling,cites,AS-0135
 governability-ceiling,cites,AS-0157
@@ -3819,6 +3835,7 @@ governability-ceiling,illustrated_by_public_case,AC-0001
 governability-measurement-asymmetry,cites,AS-0038
 governance-as-productive-capital,cites,AS-0032
 governance-as-productive-capital,cites,AS-0541
+governance-as-productive-capital,cites,AS-0558
 governance-capacity-inequality,cites,AS-0048
 governance-commitment-drift,cites,AS-0047
 governance-conversion-efficiency,cites,AS-0038
@@ -3866,6 +3883,7 @@ instruments,illustrated_by_public_case,AC-0013
 intelligence-import-dependence,cites,AS-0044
 intervention-amplification,cites,AS-0022
 intervention-compellability,cites,AS-0047
+intervention-effectiveness-gap,cites,AS-0558
 intervention-incentive-compatibility,cites,AS-0046
 intervention-induced-opacity,cites,AS-0024
 investigative-dependence,cites,AS-0036
@@ -3875,6 +3893,7 @@ loops,cites,AS-0223
 loops,cites,AS-0330
 loops,cites,AS-0332
 loops,cites,AS-0407
+loops,cites,AS-0558
 loops,illustrated_by_public_case,AC-0030
 minimum-viable-governance-capacity,cites,AS-0048
 non-compensable-governance-conditions,cites,AS-0042
@@ -3898,6 +3917,7 @@ optimal,cites,AS-0312
 optimal,cites,AS-0338
 optimal,cites,AS-0345
 optimal,cites,AS-0554
+optimal,cites,AS-0558
 organizational-scaling-laws,cites,AS-0032
 oversight-evidence-integrity,cites,AS-0041
 oversight-remedy-divergence,cites,AS-0042
@@ -3907,6 +3927,7 @@ paradox,cites,AS-0148
 paradox,cites,AS-0223
 paradox,cites,AS-0308
 paradox,cites,AS-0331
+paradox,cites,AS-0558
 paradox,illustrated_by_public_case,AC-0001
 permission-interaction-risk,cites,AS-0046
 personality,cites,AS-0533
