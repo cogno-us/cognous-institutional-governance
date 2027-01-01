@@ -1,5 +1,13 @@
 # Selective institutional self-restraint
 
+Application of [Asymmetric governability](asymmetric-governability.md)
+
+Compare investment in directing others with investment in letting them challenge decisions.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An institution can adopt measures that expand its ability to direct others more readily than measures that let others challenge its decisions. A government might require supplier transparency while leaving its own use of automated decisions undisclosed.
 
 Asymmetric governability describes who can constrain whom. Selective restraint is a hypothesis about how that imbalance arises through adoption choices.
@@ -12,5 +20,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 
 [Asymmetric governability](asymmetric-governability.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)
+</details>

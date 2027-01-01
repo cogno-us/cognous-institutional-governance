@@ -1,5 +1,13 @@
 # Governance measurement recursion
 
+Application of [Control-plane independence](control-plane-independence.md)
+
+Check whether the system being assessed also supplies the measures used to judge oversight.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Governance measurement becomes recursive when an institution relies on the system under review, or on a capability it shares, to judge whether the controls over that system work.
 
 Suppose an assistant screens complaints and a second instance chooses which complaints auditors inspect to estimate the screening error rate. Both may miss the same unfamiliar wording. Every audited decision could be correct while the audit excludes the very errors it was designed to find.
@@ -26,5 +34,4 @@ Draw a separate random sample from the original intake before screening. Include
 
 [Epistemic independence](independence.md) · [Correlated judgment failure](correlation.md) · [Recursive improvement](recursion.md) · [Recursive governance improvement](recursive-governance-improvement.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Investigative dependence](investigative-dependence.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f19) · Peripheral · Under [Delegation Slope](endogenous-governance-capacity.md)
+</details>

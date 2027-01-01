@@ -1,5 +1,13 @@
 # Governance compression loss
 
+Application of [Fidelity](fidelity.md)
+
+Compare decisions before and after grouping, summarization or deduplication.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Governance compression loss occurs when summarizing, grouping or removing duplicates erases a distinction that would change an authorized decision. A faithful description of the typical case can still omit the exception that demands intervention.
 
 A summary says that twelve duplicate payments were detected. Eleven were stopped before settlement. One requires recovery today. The total is accurate, but a reviewer who assumes all twelve were stopped may miss the deadline.
@@ -12,5 +20,4 @@ Identify in advance which facts change the response, such as whether an action w
 
 [Fidelity](fidelity.md) · [Governance signal attrition](governance-signal-attrition.md) · [Corrective information bottleneck](corrective-information-bottleneck.md) · [Contextual information loss](contextual-information-loss.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md)
+</details>

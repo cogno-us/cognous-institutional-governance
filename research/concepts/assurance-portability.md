@@ -16,3 +16,9 @@ List changes in language, rules, tools, population and recovery arrangements. Id
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f24) · Supporting · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Normative transfer limits](normative-transfer-limits.md) — Retest a learned principle after changes in incentives, tools or duties.
+
+</details>

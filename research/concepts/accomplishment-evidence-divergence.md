@@ -1,5 +1,13 @@
 # Accomplishment–evidence divergence
 
+Application of [Levels of correctness](correctness.md)
+
+Check whether the accepted evidence still establishes the underlying accomplishment.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An accepted result can cease to establish the accomplishment it was designed to certify. An invoice marked “reviewed” proves that a status changed. Whether anyone compared the invoice with the delivery record is a separate claim.
 
 This matters when the method is part of the mandate. Where any lawful method is acceptable, an unexpected shortcut may be a real improvement.
@@ -12,5 +20,4 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 
 [Correctness Source Problem](source.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f07) · Peripheral · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md)
+</details>

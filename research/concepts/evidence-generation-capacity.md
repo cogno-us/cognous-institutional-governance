@@ -14,3 +14,11 @@ Select a recent intervention. Reconstruct the comparison, dropouts, subgroup out
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f15) · Supporting · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)
+
+<details><summary>Applications and checks (3)</summary>
+
+- [Governability measurement asymmetry](governability-measurement-asymmetry.md) — Compare the precision of deployment measures with that of remedy measures.
+- [Incident visibility bias](incident-visibility-bias.md) — Allow for shifts in detection, reporting and classification when comparing incident counts.
+- [Temporal Coordination Misattribution](temporal-coordination-misattribution.md) — Test common deadlines and independent schedules before inferring deliberate coordination from timing.
+
+</details>

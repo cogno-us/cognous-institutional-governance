@@ -1,5 +1,13 @@
 # Termination Propagation
 
+Application of [Intervention Compellability](intervention-compellability.md) · [Test G4.2](../instruments/G4.md)
+
+Confirm that dependent tasks stop or reach an authorized safe state.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A stop takes effect across a delegated workflow only when all activities within its scope cease or enter an authorized safe state. A parent can stop while a queued task still runs.
 
 Map training jobs, internal agents, hosted instances and independently distributed copies. Distinguish activities that failed to stop from those the issuing party never controlled.
@@ -14,5 +22,4 @@ Issue a controlled stop at different stages. Observe workers, queues, retries an
 
 [Withdrawal latency](withdrawal.md) · [Control Retention Horizon](control-retention-horizon.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f14) · Peripheral · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md) · [Test G4.2](../instruments/G4.md)
+</details>

@@ -12,3 +12,14 @@ Collect first judgments before discussion. Trace each material claim to its earl
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f09) · Supporting · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G3.3](../instruments/G3.md)
+
+<details><summary>Applications and checks (6)</summary>
+
+- [Behavioral Independence Deficit](behavioral-independence-deficit.md) — Test shared inputs and operating conditions before counting reviewers as independent.
+- [Convergence–correctness divergence](convergence-correctness-divergence.md) — Compare agreement with accuracy against an independent outcome.
+- [Correlated judgment failure](correlation.md) — Test whether a shared error can persist while every service remains available.
+- [Epistemic Concentration Risk](epistemic-concentration-risk.md) — Trace apparently different providers to common sources of judgment.
+- [Evaluation Monoculture](evaluation-monoculture.md) — Check whether separate evaluations inherit the same blind spots.
+- [Safeguard failure correlation](safeguard-failure-correlation.md) — Measure joint misses directly before crediting multiple safeguards.
+
+</details>

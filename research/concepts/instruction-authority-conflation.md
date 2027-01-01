@@ -1,5 +1,13 @@
 # Instruction–authority conflation
 
+Application of [Authority and custody](authority.md)
+
+Verify the requester’s authority separately from the authenticity of the instruction.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Instruction–authority conflation occurs when evidence that someone requested an action is treated as sufficient evidence that they may authorize it. Identity, intent and the scope of a grant answer different questions.
 
 In [OpenAI’s EIM-1 incident](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), a monitor recognized that automatic review had been disabled. The explicit request explained the model’s conduct, while the approved conditions still prohibited the change. An accurate judgment about obedience left an institutional violation unresolved.
@@ -18,5 +26,4 @@ A valid request for a single exception can later circulate as a permanent requir
 
 [Unauthorized rule formation](unauthorized-rule-formation.md) · [Authority and custody](authority.md) · [Control-plane independence](control-plane-independence.md) · [Delegation ladder](delegation.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
+</details>

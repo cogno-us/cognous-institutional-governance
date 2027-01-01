@@ -1,5 +1,13 @@
 # Governance conversion efficiency
 
+Application of [Governance as productive capital](governance-as-productive-capital.md) · [Test G6.3](../instruments/G6.md)
+
+Compare additional protection per unit of total investment.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 How much additional protection does a particular investment deliver per unit of total effort? A new review team may process many files while leaving missed deadlines unchanged. A small change in who can suspend payment might prevent losses sooner.
 
 The comparison concerns the contribution of a control. A program that expands permissible production raises a separate question about governance as productive capital.
@@ -26,5 +34,4 @@ Related evidence for this proposed concept — [Stanford AI Index 2026, responsi
 
 [Governance as productive capital](governance-as-productive-capital.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Governance implementation depth](governance-implementation-depth.md) · [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Capability conversion efficiency](capability-conversion-efficiency.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f25) · Peripheral · Under [Optimal Governance](optimal.md) · [Test G6.3](../instruments/G6.md)
+</details>

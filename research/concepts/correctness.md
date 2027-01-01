@@ -43,3 +43,11 @@ Report internal scores, protected evaluations and actual outcomes separately. Wh
 [Core framework](../hierarchy/README.md#f07) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G1.1](../instruments/G1.md)
 
 An investigation must distinguish faulty execution, a mistaken specification and a rule adopted without legitimate authority. Each calls for a different correction.
+
+<details><summary>Applications and checks (3)</summary>
+
+- [Accomplishment–evidence divergence](accomplishment-evidence-divergence.md) — Check whether the accepted evidence still establishes the underlying accomplishment.
+- [Semantic Coverage Adequacy](semantic-coverage-adequacy.md) — Check whether the corpus represents the exceptions needed to decide and repair cases.
+- [Verification migration](migration.md) — Reassess specification and validation when mechanical checking becomes cheaper.
+
+</details>

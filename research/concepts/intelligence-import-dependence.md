@@ -1,5 +1,13 @@
 # Intelligence Import Dependence
 
+Application of [Dependence and subordination](dependence.md) · [Test G8.2](../instruments/G8.md)
+
+Test loss of outside expertise even when infrastructure is domestic.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Essential judgments depend on externally supplied expertise when losing access would leave a jurisdiction unable to perform them in time. Domestic hosting can still leave interpretation of a critical classification entirely with a foreign provider.
 
 Inventory imported judgments as well as services. A replacement provider may use the same external classification standard, preserving the dependency even after the contract changes.
@@ -12,5 +20,4 @@ Map each essential judgment to its supplier, jurisdiction, replacement time and 
 
 [Dependence and subordination](dependence.md) · [Governance Importation](governance-importation.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f21) · Peripheral · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md) · [Test G8.2](../instruments/G8.md)
+</details>

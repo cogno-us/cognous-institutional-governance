@@ -14,3 +14,10 @@ Specify the activity, exposed groups and deadline. Demonstrate each indispensabl
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f17) · Supporting · Under [Governability Ceiling](governability-ceiling.md)
+
+<details><summary>Applications and checks (2)</summary>
+
+- [Assurance affordability gap](assurance-affordability-gap.md) — Compare the price of access with the cost of adequate assurance and repair.
+- [Pooled Governance Capacity](pooled-governance-capacity.md) — Test whether shared oversight meets each participant’s obligations under simultaneous demand.
+
+</details>

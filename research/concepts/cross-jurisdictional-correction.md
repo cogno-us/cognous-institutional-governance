@@ -1,5 +1,13 @@
 # Cross-Jurisdictional Correction
 
+Application of [Governance transmission mechanism](governance-transmission-mechanism.md) · [Test G5.2](../instruments/G5.md)
+
+Trace recognition, authority and implementation across every jurisdiction involved.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A remedy crosses jurisdictions when separate authorities must establish an error, authorize repair and carry it out. A corrected decision in the originating country may leave a foreign recipient enforcing an obsolete restriction.
 
 ## Practical check
@@ -10,5 +18,4 @@ Trace a withdrawal to every consequential use. Verify that a competent local aut
 
 [Compositional governability](composition.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f05) · Peripheral · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md) · [Test G5.2](../instruments/G5.md)
+</details>

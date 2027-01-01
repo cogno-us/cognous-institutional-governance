@@ -1,5 +1,13 @@
 # Actionable disclosure coverage
 
+Application of [Coverage](coverage.md) · [Test G5.2](../instruments/G5.md)
+
+Count material departures reaching someone who can still act.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Actionable disclosure coverage is the share of material deviations communicated clearly enough, to a person able to act, while a useful corrective option remains. It is a proposed measure. A final-message benchmark alone cannot establish it.
 
 ## Counting rule
@@ -22,5 +30,4 @@ A warning after a payment clears may still enable recovery but cannot prevent re
 
 [Disclosure authority](disclosure-authority.md) · [Disclosure fidelity](disclosure-fidelity.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G5.2](../instruments/G5.md)
+</details>

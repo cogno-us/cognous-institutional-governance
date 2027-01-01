@@ -25,3 +25,10 @@ Estimate which drivers changed before attributing a trend to AI. If protection s
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f17) · Supporting · Under [Governability Ceiling](governability-ceiling.md)
+
+<details><summary>Applications and checks (2)</summary>
+
+- [Governance demand elasticity](governance-demand-elasticity.md) — Estimate the proportional change in oversight demand for a specified change in activity.
+- [Organizational scaling laws](organizational-scaling-laws.md) — Measure output per member across team sizes while controlling for task mix.
+
+</details>

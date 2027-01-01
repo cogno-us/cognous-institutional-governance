@@ -18,3 +18,10 @@ Change a local eligibility rule in a rehearsal. Verify that the institution can 
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f21) · Supporting · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md) · [Test G8.1](../instruments/G8.md)
+
+<details><summary>Applications and checks (2)</summary>
+
+- [Rule-Generation Dependence](rule-generation-dependence.md) — Test whether staff can originate and revise rules without the proposal system.
+- [Epistemic sovereignty](epistemic-sovereignty.md) — Verify the ability to reconstruct and revise essential knowledge independently.
+
+</details>

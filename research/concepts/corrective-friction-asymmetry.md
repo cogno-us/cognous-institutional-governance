@@ -1,5 +1,13 @@
 # Corrective friction asymmetry
 
+Application of [Intervention Incentive Compatibility](intervention-incentive-compatibility.md)
+
+Compare the effort required to accept a recommendation with the effort required to challenge it.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A reviewer can accept a suggestion in seconds yet need several minutes to challenge it. Requiring a complete replacement before an objection counts may discourage a reviewer who can see an error but cannot resolve it alone.
 
 [Beck et al., *Bias in the Loop*](https://arxiv.org/abs/2509.08514) found that requiring corrections increased acceptance of wrong suggestions in a randomized annotation experiment with 2,784 participants. The size of this effect in professional review remains an open question.
@@ -12,5 +20,4 @@ Related evidence for this proposed governance test — [*International AI Safety
 
 [Functions of friction and functional displacement](friction.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f19) · Peripheral · Under [Delegation Slope](endogenous-governance-capacity.md)
+</details>

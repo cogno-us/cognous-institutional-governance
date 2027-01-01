@@ -1,5 +1,13 @@
 # Oversight–remedy divergence
 
+Application of [Rights and remedies](rights.md) · [Test G5.3](../instruments/G5.md)
+
+Follow the affected party through to relief even when internal review succeeds.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An institution can expand internal supervision while leaving affected people unable to secure relief. A supervisor may review every denial, yet a successful appeal may never restore the benefit. A widening gap requires comparable evidence about both functions over time.
 
 Internal oversight can prevent harm before an appeal is needed. Low appeal volume alone cannot diagnose this failure.
@@ -12,5 +20,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 
 [Rights and remedies](rights.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f05) · Peripheral · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md) · [Test G5.3](../instruments/G5.md)
+</details>

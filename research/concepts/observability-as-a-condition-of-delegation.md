@@ -50,6 +50,13 @@ Sample actions independently of the review queue. Match records to effects and t
 
 Specify which permissions must narrow when critical evidence disappears. The safe workload can fall even if staffing stays constant.
 
+<details><summary>Applications and checks (2)</summary>
+
+- [Access and oversight](access.md) — Separate permission to use a system from permission to inspect and correct it.
+- [Evidence availability asymmetry](evidence-availability-asymmetry.md) — Compare evidence access before inferring different conduct across institutions.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Asymmetric evidence propagation](routing.md) · [Closed-loop exposure](closed-loop-exposure.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Selection and hidden errors](selection.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Stability and opacity](stability.md)

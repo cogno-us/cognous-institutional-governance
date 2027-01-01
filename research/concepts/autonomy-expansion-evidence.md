@@ -1,5 +1,13 @@
 # Autonomy Expansion Evidence
 
+Application of [Performance and renewal](instruments.md) · [Test G1.3](../instruments/G1.md)
+
+Require evidence for the additional actions enabled by an expanded mandate.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An increase in discretion requires evidence about what becomes possible under the new grant. Reliable claim intake offers little evidence about authority to settle claims.
 
 ## Practical check
@@ -10,5 +18,4 @@ List newly reachable outcomes, affected parties and remedy deadlines. Test refus
 
 [Remediation–reauthorization gap](remediation-reauthorization-gap.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f24) · Peripheral · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md) · [Test G1.3](../instruments/G1.md)
+</details>

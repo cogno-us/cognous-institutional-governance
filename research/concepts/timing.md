@@ -45,3 +45,10 @@ Use the first consequential effect as the prevention deadline. For an action sto
 [Core framework](../hierarchy/README.md#f13) · Subordinate concept · Under [Governability Gradient](gradient.md) · Also informs [Institutional Self-Correction](loops.md)
 
 Track how much time remains when intervention takes effect. A shrinking margin warns of trouble even when daily coverage improves. A single margin describes one event.
+
+<details><summary>Applications and checks (2)</summary>
+
+- [Temporal Capacity Mismatch](temporal-capacity-mismatch.md) — Compare capacity with demand inside the binding window, excluding capacity available afterward.
+- [Pacing and governability](pacing.md) — Verify what protective capacity a delay actually bought.
+
+</details>

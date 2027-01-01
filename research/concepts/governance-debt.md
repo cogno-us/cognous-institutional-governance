@@ -12,3 +12,10 @@ For each overdue obligation, record who owes the work, affected decisions, age, 
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f18) · Supporting · Under [Governability Gradient](gradient.md)
+
+<details><summary>Applications and checks (2)</summary>
+
+- [Abstraction capital and debt](abstraction.md) — Test whether users can still reconstruct assumptions hidden by a useful abstraction.
+- [Verification debt](verification-debt.md) — Count unverified claims already in use and identify decisions that depend on them.
+
+</details>

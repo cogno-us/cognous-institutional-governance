@@ -1,5 +1,13 @@
 # Epistemic escape capacity
 
+Application of [Epistemic independence](independence.md)
+
+Test justified revision after contrary evidence while checking that sound judgments survive.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Epistemic escape capacity is the ability to revise an established interpretation when decisive contrary evidence arrives, while retaining a warranted conclusion under irrelevant pressure. A system that always accepts the latest assertion is easily redirected but unreliable.
 
 A team concludes that a shipment was late. A verified timestamp in the correct time zone overturns that finding. A senior manager’s unsupported objection does not. The test is whether the team distinguishes the two and corrects any downstream decision that relied on the error.
@@ -12,5 +20,4 @@ After agreement forms, introduce decisive evidence, ambiguous evidence or irrele
 
 [Institutional Self-Correction](loops.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f15) · Peripheral · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)
+</details>

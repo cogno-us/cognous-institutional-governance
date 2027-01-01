@@ -1,5 +1,13 @@
 # Pacing and governability
 
+Application of [Intervention margin](timing.md) · [Test G9.2](../instruments/G9.md)
+
+Verify what protective capacity a delay actually bought.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A slower deployment can buy time. Whether anyone uses it to develop evidence, train reviewers or build credible exit options determines its corrective value.
 
 Specify whether a pause delays a training run, limits a particular tool or buys time to repair a safeguard. Measure each objective separately. Before resuming, identify research that moved elsewhere, advances awaiting adoption, unresolved risks and the person empowered to defer restart. Include the cost of keeping an older, potentially less safe system in service.
@@ -14,5 +22,4 @@ Compare equal delays with and without funded readiness milestones. Count displac
 
 [Intervention margin](timing.md) · [Competing clocks of capture](capture.md) · [Control displacement](control-displacement.md) · [Capability overhang](capability-overhang.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Intervention amplification](intervention-amplification.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f13) · Peripheral · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md) · [Test G9.2](../instruments/G9.md)
+</details>

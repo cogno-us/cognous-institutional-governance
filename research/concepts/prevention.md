@@ -1,5 +1,13 @@
 # First-order paradox
 
+Application of [Three orders of the paradox](orders.md)
+
+Check whether the absence of visible failures weakens support for maintaining prevention.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Effective prevention removes visible reminders of why a safeguard exists. The mechanism requires a change in perceived value that influences maintenance. Mere absence of incidents is ambiguous.
 
 ## Preventive success erosion
@@ -14,5 +22,4 @@ Show matched teams evidence of intercepted failures while holding control costs 
 
 [Governability Paradox](paradox.md) · [Economics of correction](incentives.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)
+</details>

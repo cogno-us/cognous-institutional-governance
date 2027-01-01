@@ -10,3 +10,9 @@ Compare extra staffing with protected inspection rights at equal cost. If staffi
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f16) · Supporting · Under [Governability Paradox](paradox.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [First-order paradox](prevention.md) — Check whether the absence of visible failures weakens support for maintaining prevention.
+
+</details>

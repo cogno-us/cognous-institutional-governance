@@ -14,3 +14,9 @@ Specify the collective obligation in advance. Reconstruct each actor’s applica
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f11) · Supporting · Under [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Collective resource exhaustion](collective-resource-exhaustion.md) — Test simultaneous claims against the shared reserve and outstanding obligations.
+
+</details>

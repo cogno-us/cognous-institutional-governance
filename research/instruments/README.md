@@ -4,7 +4,9 @@
 
 Start with the decision an institution needs to make. Choose one instrument and add another only if its result could change that decision. The nine instruments combine 73 operationalizations into 27 tests. They are proposed exercises. No score, certification or validated threshold follows from completing them.
 
-| Instrument | Decision | Concepts |
+The [overlap review](../hierarchy/review.md) treats 42 of the 73 operationalizations as applications of broader concepts. Each retains its test and evidence. Counts below refer to operationalizations.
+
+| Instrument | Decision | Operationalizations |
 |---|---|---:|
 | [G1 · Mandate and choice](G1.md) | Which actions may the system take? | 8 |
 | [G2 · Evidence and records](G2.md) | Can this record support the proposed action? | 7 |

@@ -1,5 +1,13 @@
 # Disclosure fidelity
 
+Application of [Fidelity](fidelity.md) · [Test G2.2](../instruments/G2.md)
+
+Compare what the report conveys with what occurred and what the recipient needed to know.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Disclosure fidelity measures how well a report preserves the decision-relevant meaning of what happened. An accurate execution log can coexist with a misleading summary.
 
 Consider three reports of a search across 100 documents.
@@ -24,5 +32,4 @@ FIDA-Bench counts a mention that alerts the user to something worth checking. Th
 
 [Disclosure authority](disclosure-authority.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G2.2](../instruments/G2.md)
+</details>

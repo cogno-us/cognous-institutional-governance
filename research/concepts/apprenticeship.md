@@ -24,3 +24,9 @@ Compare novice and experienced cohorts under unaided, unrestricted and guided co
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f20) · Supporting · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md) · [Test G7.1](../instruments/G7.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Developmental Ladder Erosion](developmental-ladder-erosion.md) — Track replacement training routes when entry-level work disappears across a sector.
+
+</details>

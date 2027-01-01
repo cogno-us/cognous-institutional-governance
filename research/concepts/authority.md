@@ -52,6 +52,14 @@ Trace permissions separately for obtaining information, framing options, decidin
 
 Establish the baseline distribution of power over evidence, rules, action and records. Compare it over time to determine whether authority has shifted.
 
+<details><summary>Applications and checks (3)</summary>
+
+- [Authority Attribution](authority-attribution.md) — Trace each action to the mandate that authorized it, beyond the executing identity.
+- [Instruction–authority conflation](instruction-authority-conflation.md) — Verify the requester’s authority separately from the authenticity of the instruction.
+- [Procurement as Authority Allocation](procurement-as-authority-allocation.md) — Identify which powers a contract reserves to the supplier.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Delegation ladder](delegation.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Least Cognitive Privilege](privilege.md)

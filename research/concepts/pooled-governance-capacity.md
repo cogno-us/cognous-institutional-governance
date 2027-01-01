@@ -1,5 +1,13 @@
 # Pooled Governance Capacity
 
+Application of [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md)
+
+Test whether shared oversight meets each participant’s obligations under simultaneous demand.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Participants can jointly sustain an oversight function that each would struggle to maintain alone. A regional laboratory can supply specialist review while each jurisdiction retains authority over local decisions.
 
 ## Practical check
@@ -10,5 +18,4 @@ Simulate simultaneous urgent requests. Measure access by member, check allocatio
 
 [Governance Economies of Scale](governance-economies-of-scale.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md)
+</details>

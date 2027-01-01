@@ -12,3 +12,12 @@ Compare original observations with summaries at each handoff. Record lost uncert
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f12) · Supporting · Under [Institutional Self-Correction](loops.md)
+
+<details><summary>Applications and checks (4)</summary>
+
+- [Contextual information loss](contextual-information-loss.md) — Test whether standardization removes local distinctions that change decisions.
+- [Semantic compression versus collapse](semantic-compression-versus-collapse.md) — Compress only when cases requiring different actions remain distinguishable.
+- [Disclosure fidelity](disclosure-fidelity.md) — Compare what the report conveys with what occurred and what the recipient needed to know.
+- [Governance compression loss](governance-compression-loss.md) — Compare decisions before and after grouping, summarization or deduplication.
+
+</details>

@@ -14,3 +14,9 @@ Map each distribution route, responsible actor and last tested opportunity to in
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f13) · Supporting · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md) · [Test G4.1](../instruments/G4.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Competing clocks of capture](capture.md) — Compare financing, release and institutional decision schedules to find when choices narrow.
+
+</details>

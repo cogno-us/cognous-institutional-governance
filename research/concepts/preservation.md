@@ -12,3 +12,10 @@ Compare options before assistance, after acceptance and after withdrawal of acce
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f02) · Supporting · Under [Human agency](agency.md)
+
+<details><summary>Applications and checks (2)</summary>
+
+- [Personality and reliance](personality.md) — Check whether simulated intimacy or agreement displaces independent judgment.
+- [S43](s43.md) — Apply S43 by disclosing uncertainty and incentives and protecting the option to decline.
+
+</details>

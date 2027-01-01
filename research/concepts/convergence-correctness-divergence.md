@@ -1,5 +1,13 @@
 # Convergence–correctness divergence
 
+Application of [Correlated verification](correlated-verification.md)
+
+Compare agreement with accuracy against an independent outcome.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Agreement and accuracy diverge when participants increasingly endorse the same answer while independent evidence shows no corresponding improvement or a decline in correctness.
 
 Five reviewers begin with three correct judgments and two incorrect ones. After discussion all five adopt the same incorrect answer. Unanimity rose while individual accuracy fell from 60% to zero. The consequential loss was the abandonment of a correct majority decision.
@@ -14,5 +22,4 @@ Record private judgments before discussion and at fixed intervals. Compare the s
 
 [Stability and opacity](stability.md) · [Collective intelligence](collective.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Synthetic consensus](synthetic-consensus.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)
+</details>

@@ -45,6 +45,12 @@ Repeat an independent challenge under realistic constraints. Compare the current
 
 A verified repair informs the decision to renew. Continuing authority also requires current evidence of legitimacy, competence and the ability to withdraw.
 
+<details><summary>Applications and checks (1)</summary>
+
+- [Autonomy Expansion Evidence](autonomy-expansion-evidence.md) — Require evidence for the additional actions enabled by an expanded mandate.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Effective handoff](effective-handoff.md) · [Handoff](handoff.md) · [Stress testing](stress.md)

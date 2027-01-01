@@ -14,3 +14,9 @@ Simulate refusal. Trace the lawful order, appeal, interim protection, substitute
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md) · [Test G4.2](../instruments/G4.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Termination Propagation](termination-propagation.md) — Confirm that dependent tasks stop or reach an authorized safe state.
+
+</details>

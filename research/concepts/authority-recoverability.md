@@ -24,3 +24,9 @@ Score decision rights separately from fallback throughput. Reclaiming authority 
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f14) · Supporting · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md) · [Test G4.3](../instruments/G4.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Continuity of obligations](succession.md) — Verify successor rights and data restrictions after a supplier change.
+
+</details>

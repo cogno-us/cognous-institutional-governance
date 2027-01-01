@@ -1,5 +1,13 @@
 # Capability requirement reduction
 
+Application of [Governability by Architectural Selection](governability-by-architectural-selection.md)
+
+Compare alternative designs that achieve the same outcome with less technical capability.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Redesigning a task can lower the resources or model capability needed to achieve an acceptable outcome. A narrow local classifier with review for exceptions may work where a general cloud service is impractical.
 
 ## Practical check
@@ -10,5 +18,4 @@ Hold quality, rights and remedy standards fixed. Compare equipment, expertise an
 
 [Assurance affordability gap](assurance-affordability-gap.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f23) · Peripheral · Under [Governance by construction](placement.md) · Within [Optimal Governance](optimal.md)
+</details>

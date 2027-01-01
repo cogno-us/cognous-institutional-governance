@@ -122,6 +122,17 @@ Compare growth in commitments with the capacity to plan, verify and repair them.
 
 **Subordinate concepts** · [Intervention margin](timing.md)
 
+<details><summary>Applications and checks (6)</summary>
+
+- [Coordination–governability divergence](coordination-governability-divergence.md) — Compare growth in coordinated work with growth in the ability to control it.
+- [Corrective information bottleneck](corrective-information-bottleneck.md) — Compare the rate of incoming warnings with the ability to distinguish different required responses.
+- [Bottleneck displacement](bottleneck-displacement.md) — Track the next queue after relieving a constraint.
+- [Verification bottleneck](verification.md) — Compare sustainable throughput across production, verification, authorization and execution.
+- [Epistemic exposure divergence](epistemic-exposure-divergence.md) — Compare growth in consequences with growth in independent knowledge available to justify them.
+- [Understanding Gradient](understanding-gradient.md) — Compare the rate of new findings with the rate of independent assimilation.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Cognitive rebound and restraint](rebound.md) · [Automation debts](debt.md) · [Diverging capabilities](divergence.md) · [Software singularity](software-singularity.md)

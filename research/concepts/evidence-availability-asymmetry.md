@@ -1,5 +1,13 @@
 # Evidence availability asymmetry
 
+Application of [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md)
+
+Compare evidence access before inferring different conduct across institutions.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Equivalent conduct can leave very different records across institutions. Public archives, reporting protections and independent access influence what can be established about both harm and successful correction. Incident visibility bias is one consequence.
 
 Distinguish no occurrence found after adequate investigation within a defined scope, no occurrence documented in available records, and evidence too limited to judge.
@@ -18,5 +26,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 
 [Incident visibility bias](incident-visibility-bias.md) · [Epistemic readiness](epistemic-readiness.md) · [Strategic Opacity Externality](strategic-opacity-externality.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md)
+</details>

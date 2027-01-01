@@ -22,3 +22,11 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f12) · Supporting · Under [Institutional Self-Correction](loops.md) · [Test G5.2](../instruments/G5.md)
+
+<details><summary>Applications and checks (3)</summary>
+
+- [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) — Trace recognition, authority and implementation across every jurisdiction involved.
+- [Incentives to disclose](disclosure.md) — Trace recognition, retention and reporting before interpreting incident totals.
+- [Governance signal attrition](governance-signal-attrition.md) — Locate the stage where a detected warning stopped reaching an empowered actor.
+
+</details>

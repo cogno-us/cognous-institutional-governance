@@ -1,5 +1,13 @@
 # Consequence-bearing asymmetry
 
+Application of [Control–Responsibility Alignment](control-responsibility-alignment.md)
+
+Compare who can change a decision with who bears its losses.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Consequence-bearing asymmetry arises when those able to shape a decision have little exposure to its adverse effects while those bearing the loss have little power to change it. This can occur even when the formal decision maker is clearly identified.
 
 A vendor receives a fee for faster processing. An agency saves staff time. A family whose application is wrongly rejected bears the immediate cost of the delay. A later correction may restore the payment while leaving the family with unrecovered expenses.
@@ -16,5 +24,4 @@ Trace who selected the objective, who could stop the decision, who captured the 
 
 [Distribution of corrective capacity](distribution.md) · [Constitutive participation](constitutive-participation.md) · [Incident visibility bias](incident-visibility-bias.md) · [Oversight–remedy divergence](oversight-remedy-divergence.md) · [Control–Responsibility Alignment](control-responsibility-alignment.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
+</details>

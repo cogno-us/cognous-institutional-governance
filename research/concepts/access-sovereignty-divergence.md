@@ -1,5 +1,13 @@
 # Access–sovereignty divergence
 
+Application of [Dependence and subordination](dependence.md) · [Test G8.1](../instruments/G8.md)
+
+Compare access to better services with the power to change their terms.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An institution can gain access to more capable services while losing practical influence over their conditions of use. Several suppliers may implement the same disputed eligibility rule and offer no local appeal. Switching among them leaves the rule beyond the institution’s control.
 
 Dependence on an outside supplier alone does not establish a loss. A binding right to inspect, adapt or withdraw may preserve effective choice.
@@ -16,5 +24,4 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 
 [Epistemic sovereignty](epistemic-sovereignty.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md) · [Test G8.1](../instruments/G8.md)
+</details>

@@ -55,6 +55,13 @@ Ask the responsible party to explain a disputed action, escalate it past a confl
 
 Screen proposed arrangements for authority, knowledge, capacity and independence before comparing their benefits. A nominal supervisor can lack any of these.
 
+<details><summary>Applications and checks (2)</summary>
+
+- [Cognitive accessibility](accessibility.md) — Ask recipients to explain scope, exceptions and consequences in their own terms.
+- [Epistemic readiness](epistemic-readiness.md) — Demonstrate that evidence can be obtained, interpreted, challenged and updated in time.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Bindingness](bindingness.md) · [Decision comprehension](decision-comprehension.md) · [Fallback authority](mandate.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md)

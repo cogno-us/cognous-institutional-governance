@@ -1,5 +1,13 @@
 # Temporal Capacity Mismatch
 
+Application of [Intervention margin](timing.md)
+
+Compare capacity with demand inside the binding window, excluding capacity available afterward.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A service has enough capacity over the planning period but cannot complete required work within a shorter binding window. Idle capacity after settlement cannot prevent a transfer that has already cleared.
 
 [Shaier and Peleg, *The Firefly Effect* (v1)](https://arxiv.org/html/2612.46851v1), §8.4, report simulated refusals under a fixed service limit. Applying this result to oversight requires a separate demonstration that delay exhausted a remedy. A retry may succeed in time.
@@ -10,5 +18,4 @@ Keep total effort, staffing, case mix and deadlines fixed. Replay spread and clu
 
 [Emergent Temporal Synchronization](emergent-temporal-synchronization.md) · [Governability Ceiling](governability-ceiling.md) · [Timing tests](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)
+</details>

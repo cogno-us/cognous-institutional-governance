@@ -12,3 +12,9 @@ For each loop, identify a change that enabled a later improvement and measure th
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f18) · Supporting · Under [Governability Gradient](gradient.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Infrastructure recursion](infrastructure-recursion.md) — Measure how improvements to development tools accelerate later improvements.
+
+</details>

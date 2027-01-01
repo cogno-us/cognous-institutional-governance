@@ -1,5 +1,13 @@
 # Assurance affordability gap
 
+Application of [Minimum Viable Governance Capacity](minimum-viable-governance-capacity.md)
+
+Compare the price of access with the cost of adequate assurance and repair.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A school may be able to rent a tutor for every student but lack the staff to validate translations, investigate disputed guidance or evaluate learning without assistance. The gap is the shortfall between the resources needed to justify a particular deployment and those the institution can actually obtain.
 
 A cheap model and an expensive evaluation alone do not establish a shortfall. A shared testing service might supply the missing capacity if its evidence transfers to local use.
@@ -18,5 +26,4 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 
 [Governability Ceiling](governability-ceiling.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Cognitive Public Goods](cognitive-public-goods.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md)
+</details>

@@ -1,5 +1,13 @@
 # Abstraction capital and debt
 
+Application of [Governance debt](governance-debt.md)
+
+Test whether users can still reconstruct assumptions hidden by a useful abstraction.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A useful abstraction compresses previous work and enables new combinations. Debt grows when users lose the ability to reconstruct, challenge or repair those dependencies. A deep, documented stack can be easier to audit than one unexplained spreadsheet.
 
 | Form of debt | What becomes hard to recover | Example |
@@ -24,5 +32,4 @@ Retire an upstream claim. Measure the time to find affected decisions, reconstru
 
 [Cognitive accessibility](accessibility.md) · [The Index](the-index.md) · [Specification discretion](specification-discretion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Abstraction capital](capital.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)
+</details>

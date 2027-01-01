@@ -20,7 +20,7 @@ An AI system can be easy for its provider to suspend and almost impossible for a
 
 **Applied framework** · [Asymmetric governability](../concepts/asymmetric-governability.md) · [Distribution of corrective capacity](../concepts/distribution.md)
 
-**Research corpus** · [Access–sovereignty divergence](../concepts/access-sovereignty-divergence.md) · [Countervailing intelligence](../concepts/countervailing-intelligence.md) · [Governance-Mediated Augmentation](../concepts/governance-mediated-augmentation.md) · [Reciprocal Verifiability](../concepts/reciprocal-verifiability.md) · [Selective institutional self-restraint](../concepts/selective-institutional-self-restraint.md)
+**Research corpus** · [Reciprocal Verifiability](../concepts/reciprocal-verifiability.md)
 
 <a id="f02"></a>
 
@@ -32,7 +32,7 @@ People have a stake in deciding what they want, which alternatives they consider
 
 **Applied framework** · [Agency Preservation Invariant](../concepts/preservation.md) · [Constitutive participation](../concepts/constitutive-participation.md) · [Manufactured consent](../concepts/consent.md)
 
-**Research corpus** · [Borrowed trust](../concepts/borrowed-trust.md) · [Catastrophe and dependence](../concepts/risk.md) · [Cognitive accessibility](../concepts/accessibility.md) · [Collective self-understanding](../concepts/understanding.md) · [Effective Normative Participation](../concepts/effective-normative-participation.md) · [P(Enlightenment)](../concepts/enlightenment.md) · [Personality and reliance](../concepts/personality.md) · [Recommendation Selection Capacity](../concepts/recommendation-selection-capacity.md) · [S43](../concepts/s43.md)
+**Research corpus** · [Borrowed trust](../concepts/borrowed-trust.md)
 
 <a id="f11"></a>
 
@@ -44,7 +44,7 @@ Several agents can each obey a spending limit and jointly exceed it. The same pr
 
 **Applied framework** · [Collective failure under local compliance](../concepts/collective-failure-under-local-compliance.md) · [Permission Interaction Risk](../concepts/permission-interaction-risk.md)
 
-**Research corpus** · [Collective intelligence](../concepts/collective.md) · [Collective resource exhaustion](../concepts/collective-resource-exhaustion.md) · [Compositional degradation of disclosure](../concepts/compositional-degradation-of-disclosure.md) · [Coordination–governability divergence](../concepts/coordination-governability-divergence.md) · [Emergent collective organization](../concepts/emergent-collective-organization.md) · [Emergent communicative opacity](../concepts/emergent-communicative-opacity.md) · [Emergent governance perimeter](../concepts/emergent-governance-perimeter.md) · [Emergent Temporal Synchronization](../concepts/emergent-temporal-synchronization.md) · [Environmental persistence of agency](../concepts/environmental-persistence-of-agency.md) · [Temporal Capacity Mismatch](../concepts/temporal-capacity-mismatch.md) · [Temporal Coordination Misattribution](../concepts/temporal-coordination-misattribution.md)
+**Research corpus** · [Compositional degradation of disclosure](../concepts/compositional-degradation-of-disclosure.md) · [Emergent collective organization](../concepts/emergent-collective-organization.md) · [Emergent communicative opacity](../concepts/emergent-communicative-opacity.md) · [Emergent Temporal Synchronization](../concepts/emergent-temporal-synchronization.md) · [Environmental persistence of agency](../concepts/environmental-persistence-of-agency.md)
 
 ## Seven foundations
 
@@ -58,7 +58,7 @@ The Governability Paradox arises because the forces increasing the need for gove
 
 **Applied framework** · [Three orders of the paradox](../concepts/orders.md)
 
-**Research corpus** · [Control displacement](../concepts/control-displacement.md) · [First-order paradox](../concepts/prevention.md) · [Intervention-induced opacity](../concepts/intervention-induced-opacity.md)
+**Research corpus** · [Control displacement](../concepts/control-displacement.md) · [Intervention-induced opacity](../concepts/intervention-induced-opacity.md)
 
 <a id="f18"></a>
 
@@ -70,7 +70,7 @@ The Governability Gradient describes how the capacity to govern changes relative
 
 **Applied framework** · [Asymmetric recursive development](../concepts/asymmetric-recursive-development.md) · [Governance debt](../concepts/governance-debt.md)
 
-**Research corpus** · [Abstraction capital and debt](../concepts/abstraction.md) · [Capability overhang](../concepts/capability-overhang.md) · [Epistemic exposure divergence](../concepts/epistemic-exposure-divergence.md) · [Evaluation frontier exhaustion](../concepts/evaluation-frontier-exhaustion.md) · [Infrastructure recursion](../concepts/infrastructure-recursion.md) · [Organizational scaling laws](../concepts/organizational-scaling-laws.md) · [Supercooperative intelligence](../concepts/supercooperative-intelligence.md) · [Understanding Gradient](../concepts/understanding-gradient.md) · [Verification debt](../concepts/verification-debt.md)
+**Research corpus** · [Capability overhang](../concepts/capability-overhang.md) · [Evaluation frontier exhaustion](../concepts/evaluation-frontier-exhaustion.md) · [Supercooperative intelligence](../concepts/supercooperative-intelligence.md)
 
 <a id="f13"></a>
 
@@ -84,7 +84,7 @@ Under [Governability Gradient](../concepts/gradient.md) · Also informs [Institu
 
 **Applied framework** · [Control Retention Horizon](../concepts/control-retention-horizon.md)
 
-**Research corpus** · [Competing clocks of capture](../concepts/capture.md) · [Pacing and governability](../concepts/pacing.md) · [Intervention threshold gap](../concepts/intervention-threshold-gap.md)
+**Research corpus** · [Intervention threshold gap](../concepts/intervention-threshold-gap.md)
 
 <a id="f12"></a>
 
@@ -98,7 +98,7 @@ Institutional Self-Correction is the capacity of an institution to identify erro
 
 **Applied framework** · [Fidelity](../concepts/fidelity.md) · [Governance transmission mechanism](../concepts/governance-transmission-mechanism.md) · [Intervention effectiveness gap](../concepts/intervention-effectiveness-gap.md)
 
-**Research corpus** · [Adequacy and closure](../concepts/closure.md) · [Continuity of intelligence](../concepts/continuity.md) · [Corrective information bottleneck](../concepts/corrective-information-bottleneck.md) · [Delegation continuity](../concepts/delegation-continuity.md) · [Governance compression loss](../concepts/governance-compression-loss.md) · [Governance signal attrition](../concepts/governance-signal-attrition.md) · [Failure-induced authorization](../concepts/failure-induced-authorization.md)
+**Research corpus** · [Delegation continuity](../concepts/delegation-continuity.md) · [Failure-induced authorization](../concepts/failure-induced-authorization.md)
 
 <a id="f05"></a>
 
@@ -112,8 +112,6 @@ Under [Institutional Self-Correction](../concepts/loops.md) · Also informs [Opt
 
 **Applied framework** · [Decision-level discoverability](../concepts/decision-level-discoverability.md) · [Legitimacy and dissent](../concepts/legitimacy.md)
 
-**Research corpus** · [Continuity of obligations](../concepts/succession.md) · [Cross-Jurisdictional Correction](../concepts/cross-jurisdictional-correction.md) · [Oversight–remedy divergence](../concepts/oversight-remedy-divergence.md)
-
 <a id="f07"></a>
 
 #### [Levels of correctness](../concepts/correctness.md)
@@ -126,7 +124,7 @@ Under [Institutional Self-Correction](../concepts/loops.md) · Also informs [Aut
 
 **Applied framework** · [Contextual validity of evaluation](../concepts/contextual-validity-of-evaluation.md) · [Correctness Source Problem](../concepts/source.md)
 
-**Research corpus** · [Accomplishment–evidence divergence](../concepts/accomplishment-evidence-divergence.md) · [Aggregation blindness](../concepts/aggregation-blindness.md) · [Contextual fit](../concepts/contextual-fit.md) · [Contextual information loss](../concepts/contextual-information-loss.md) · [Evaluation–deployment gap](../concepts/evaluation-deployment-gap.md) · [Exceptional support dependence](../concepts/exceptional-support-dependence.md) · [Initial Competence Threshold](../concepts/initial-competence-threshold.md) · [Population-specific assurance](../concepts/population-specific-assurance.md) · [Semantic compression versus collapse](../concepts/semantic-compression-versus-collapse.md) · [Semantic Coverage Adequacy](../concepts/semantic-coverage-adequacy.md)
+**Research corpus** · [Initial Competence Threshold](../concepts/initial-competence-threshold.md)
 
 <a id="f09"></a>
 
@@ -140,7 +138,7 @@ Under [Institutional Self-Correction](../concepts/loops.md) · Also informs [Aut
 
 **Applied framework** · [Control-plane independence](../concepts/control-plane-independence.md) · [Correlated verification](../concepts/correlated-verification.md)
 
-**Research corpus** · [Behavioral Independence Deficit](../concepts/behavioral-independence-deficit.md) · [Collective epistemic lock-in](../concepts/collective-epistemic-lock-in.md) · [Convergence–correctness divergence](../concepts/convergence-correctness-divergence.md) · [Correlated judgment failure](../concepts/correlation.md) · [Epistemic Concentration Risk](../concepts/epistemic-concentration-risk.md) · [Epistemic sovereignty](../concepts/epistemic-sovereignty.md) · [Evaluation awareness asymmetry](../concepts/evaluation-awareness-asymmetry.md) · [Evaluation Monoculture](../concepts/evaluation-monoculture.md) · [Evaluation Sovereignty](../concepts/evaluation-sovereignty.md) · [Evaluator Access Independence](../concepts/evaluator-access-independence.md) · [Investigative dependence](../concepts/investigative-dependence.md) · [Recursive regulatory dependence](../concepts/recursive-regulatory-dependence.md) · [Safeguard failure correlation](../concepts/safeguard-failure-correlation.md) · [Synthetic consensus](../concepts/synthetic-consensus.md)
+**Research corpus** · [Collective epistemic lock-in](../concepts/collective-epistemic-lock-in.md) · [Evaluation awareness asymmetry](../concepts/evaluation-awareness-asymmetry.md) · [Synthetic consensus](../concepts/synthetic-consensus.md)
 
 <a id="f14"></a>
 
@@ -154,8 +152,6 @@ Under [Institutional Self-Correction](../concepts/loops.md) · Also informs [Gov
 
 **Applied framework** · [Authority recoverability](../concepts/authority-recoverability.md) · [Fallback capacity](../concepts/fallback.md)
 
-**Research corpus** · [Revocation propagation](../concepts/revocation-propagation.md) · [Termination Propagation](../concepts/termination-propagation.md)
-
 <a id="f15"></a>
 
 #### [Structural correction](../concepts/structural-correction.md)
@@ -168,7 +164,7 @@ Under [Institutional Self-Correction](../concepts/loops.md) · Also informs [Opt
 
 **Applied framework** · [Evidence-Generation Capacity](../concepts/evidence-generation-capacity.md) · [Recursive governance improvement](../concepts/recursive-governance-improvement.md)
 
-**Research corpus** · [Epistemic escape capacity](../concepts/epistemic-escape-capacity.md) · [Intervention amplification](../concepts/intervention-amplification.md) · [Recursive reinforcement](../concepts/recursive-reinforcement.md)
+**Research corpus** · [Intervention amplification](../concepts/intervention-amplification.md) · [Recursive reinforcement](../concepts/recursive-reinforcement.md)
 
 <a id="f04"></a>
 
@@ -182,7 +178,7 @@ Authority Drift is a gradual shift in who effectively determines a decision whil
 
 **Applied framework** · [Agenda-setting power](../concepts/agenda.md) · [Unauthorized rule formation](../concepts/unauthorized-rule-formation.md)
 
-**Research corpus** · [Horizontal authority substitution](../concepts/horizontal-authority-substitution.md) · [Rule-Generation Dependence](../concepts/rule-generation-dependence.md) · [Trust scope creep](../concepts/trust-scope-creep.md)
+**Research corpus** · [Trust scope creep](../concepts/trust-scope-creep.md)
 
 <a id="f03"></a>
 
@@ -196,7 +192,7 @@ Under [Authority Drift](../concepts/substitution.md) · Also informs [Institutio
 
 **Applied framework** · [Control–Responsibility Alignment](../concepts/control-responsibility-alignment.md) · [Disclosure authority](../concepts/disclosure-authority.md) · [Specification discretion](../concepts/specification-discretion.md)
 
-**Research corpus** · [Authority Attribution](../concepts/authority-attribution.md) · [Consequence-bearing asymmetry](../concepts/consequence-bearing-asymmetry.md) · [Evidence custody](../concepts/custody.md) · [Governance Importation](../concepts/governance-importation.md) · [Infrastructure-Mediated Authority](../concepts/infrastructure-mediated-authority.md) · [Instruction–authority conflation](../concepts/instruction-authority-conflation.md) · [Procurement as Authority Allocation](../concepts/procurement-as-authority-allocation.md)
+**Research corpus** · [Governance Importation](../concepts/governance-importation.md)
 
 <a id="f19"></a>
 
@@ -210,7 +206,7 @@ The Delegation Slope describes the direction in which delegation changes an inst
 
 **Applied framework** · [Capability Ratchet](../concepts/ratchet.md) · [Endogenous loss of intervention capacity](../concepts/endogenous-loss-of-intervention-capacity.md)
 
-**Research corpus** · [Corrective friction asymmetry](../concepts/corrective-friction-asymmetry.md) · [Endogenous governance](../concepts/endogenous-governance.md) · [Evidentiary endogeneity](../concepts/evidentiary-endogeneity.md) · [Governance measurement recursion](../concepts/governance-measurement-recursion.md)
+**Research corpus** · [Endogenous governance](../concepts/endogenous-governance.md) · [Evidentiary endogeneity](../concepts/evidentiary-endogeneity.md)
 
 <a id="f20"></a>
 
@@ -224,8 +220,6 @@ Under [Delegation Slope](../concepts/endogenous-governance-capacity.md) · Also 
 
 **Applied framework** · [Apprenticeship paradox](../concepts/apprenticeship.md) · [Assistance withdrawal test](../concepts/assistance-withdrawal-test.md)
 
-**Research corpus** · [Developmental Ladder Erosion](../concepts/developmental-ladder-erosion.md) · [Epistemic Capital Durability](../concepts/epistemic-capital-durability.md) · [Epistemic stewardship](../concepts/epistemic-stewardship.md)
-
 <a id="f21"></a>
 
 #### [Dependence and subordination](../concepts/dependence.md)
@@ -238,7 +232,7 @@ Under [Delegation Slope](../concepts/endogenous-governance-capacity.md) · Also 
 
 **Applied framework** · [Adaptive Sovereignty](../concepts/adaptive-sovereignty.md) · [The two prices of delegation](../concepts/cost.md)
 
-**Research corpus** · [Dependence Redistribution](../concepts/dependence-redistribution.md) · [Derivative knowledge governability](../concepts/derivative-knowledge-governability.md) · [Intelligence Import Dependence](../concepts/intelligence-import-dependence.md) · [Procurement-induced governance constraints](../concepts/procurement-induced-governance-constraints.md) · [Scarcity rent erosion](../concepts/scarcity-rent-erosion.md)
+**Research corpus** · [Derivative knowledge governability](../concepts/derivative-knowledge-governability.md) · [Scarcity rent erosion](../concepts/scarcity-rent-erosion.md)
 
 <a id="f17"></a>
 
@@ -250,7 +244,7 @@ The Governability Ceiling is the maximum level of activity an institution can su
 
 **Applied framework** · [Demand and capacity drivers](../concepts/drivers.md) · [Minimum Viable Governance Capacity](../concepts/minimum-viable-governance-capacity.md)
 
-**Research corpus** · [Accuracy–Coverage Trade-off](../concepts/accuracy-coverage-trade-off.md) · [Assurance affordability gap](../concepts/assurance-affordability-gap.md) · [Bottleneck displacement](../concepts/bottleneck-displacement.md) · [Corrective attention allocation](../concepts/corrective-attention-allocation.md) · [Governance demand elasticity](../concepts/governance-demand-elasticity.md) · [Governance Economies of Scale](../concepts/governance-economies-of-scale.md) · [Pooled Governance Capacity](../concepts/pooled-governance-capacity.md) · [Residual exposure growth](../concepts/residual-exposure-growth.md) · [Verification bottleneck](../concepts/verification.md)
+**Research corpus** · [Residual exposure growth](../concepts/residual-exposure-growth.md)
 
 <a id="f08"></a>
 
@@ -264,7 +258,7 @@ Under [Governability Ceiling](../concepts/governability-ceiling.md) · Also info
 
 **Applied framework** · [Coverage](../concepts/coverage.md) · [Oversight evidence integrity](../concepts/oversight-evidence-integrity.md)
 
-**Research corpus** · [Access and oversight](../concepts/access.md) · [Actionable disclosure coverage](../concepts/actionable-disclosure-coverage.md) · [Disclosure fidelity](../concepts/disclosure-fidelity.md) · [Evidence availability asymmetry](../concepts/evidence-availability-asymmetry.md) · [Governability measurement asymmetry](../concepts/governability-measurement-asymmetry.md) · [Incentives to disclose](../concepts/disclosure.md) · [Incident visibility bias](../concepts/incident-visibility-bias.md) · [Precursor Signal Governability](../concepts/precursor-signal-governability.md)
+**Research corpus** · [Precursor Signal Governability](../concepts/precursor-signal-governability.md)
 
 <a id="f22"></a>
 
@@ -278,7 +272,7 @@ Under [Governability Ceiling](../concepts/governability-ceiling.md) · Also info
 
 **Applied framework** · [Assurance Substitutability](../concepts/assurance-substitutability.md)
 
-**Research corpus** · [Evidence dilemma](../concepts/evidence-dilemma.md) · [Exploration–control dilemma](../concepts/exploration-control-dilemma.md) · [Governance implementation depth](../concepts/governance-implementation-depth.md)
+**Research corpus** · [Evidence dilemma](../concepts/evidence-dilemma.md) · [Exploration–control dilemma](../concepts/exploration-control-dilemma.md)
 
 <a id="f25"></a>
 
@@ -289,8 +283,6 @@ Optimal Governance is the pursuit of governing arrangements that deliver the gre
 **Practical check.** Identify indispensable protections, compare feasible alternatives over the same period and state who can revisit the decision.
 
 **Applied framework** · [Economics of correction](../concepts/incentives.md) · [Governance as productive capital](../concepts/governance-as-productive-capital.md)
-
-**Research corpus** · [Capability conversion efficiency](../concepts/capability-conversion-efficiency.md) · [Governance conversion efficiency](../concepts/governance-conversion-efficiency.md)
 
 <a id="f06"></a>
 
@@ -304,7 +296,7 @@ Under [Optimal Governance](../concepts/optimal.md) · Also informs [Authority Dr
 
 **Applied framework** · [Instrumental persistence and corrigibility](../concepts/instrumental-persistence-and-corrigibility.md)
 
-**Research corpus** · [Endogenous semantic attractor](../concepts/endogenous-semantic-attractor.md) · [Normative transfer limits](../concepts/normative-transfer-limits.md) · [Objective persistence under remediation](../concepts/objective-persistence-under-remediation.md) · [Recursive behavioral inheritance](../concepts/recursive-behavioral-inheritance.md)
+**Research corpus** · [Endogenous semantic attractor](../concepts/endogenous-semantic-attractor.md) · [Objective persistence under remediation](../concepts/objective-persistence-under-remediation.md) · [Recursive behavioral inheritance](../concepts/recursive-behavioral-inheritance.md)
 
 <a id="f10"></a>
 
@@ -318,7 +310,7 @@ Under [Optimal Governance](../concepts/optimal.md) · Also informs [Institutiona
 
 **Applied framework** · [Contested Governability](../concepts/contested-governability.md) · [Intervention Compellability](../concepts/intervention-compellability.md) · [Intervention Incentive Compatibility](../concepts/intervention-incentive-compatibility.md)
 
-**Research corpus** · [Corrective institution survivability](../concepts/corrective-institution-survivability.md) · [Epistemic readiness](../concepts/epistemic-readiness.md)
+**Research corpus** · [Corrective institution survivability](../concepts/corrective-institution-survivability.md)
 
 <a id="f23"></a>
 
@@ -332,8 +324,6 @@ Under [Optimal Governance](../concepts/optimal.md) · Also informs [Governabilit
 
 **Applied framework** · [Governability by Architectural Selection](../concepts/governability-by-architectural-selection.md)
 
-**Research corpus** · [Abstraction capital](../concepts/capital.md) · [Capability requirement reduction](../concepts/capability-requirement-reduction.md) · [Verification migration](../concepts/migration.md)
-
 <a id="f24"></a>
 
 #### [Performance and renewal](../concepts/instruments.md)
@@ -346,9 +336,11 @@ Under [Optimal Governance](../concepts/optimal.md) · Also informs [Institutiona
 
 **Applied framework** · [Assurance expiration](../concepts/assurance-expiration.md) · [Assurance Portability](../concepts/assurance-portability.md) · [Remediation–reauthorization gap](../concepts/remediation-reauthorization-gap.md)
 
-**Research corpus** · [Assurance Dependency Propagation](../concepts/assurance-dependency-propagation.md) · [Autonomy Expansion Evidence](../concepts/autonomy-expansion-evidence.md)
+**Research corpus** · [Assurance Dependency Propagation](../concepts/assurance-dependency-propagation.md)
 
 ## Maintaining the hierarchy
+
+See the [overlap review](review.md) and [individual decisions](overlap.csv). Keep applications under their existing keys, with evidence below the application marker. The register supplies their short checks and parent links.
 
 Use an existing concept whenever it can express the same decision or test. The [consolidation register](merged.csv) maps former names to active entries. Each old link retains its narrower distinction and sources. Historical classifications stay with the original key.
 

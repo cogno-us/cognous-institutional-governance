@@ -20,3 +20,9 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f20) · Supporting · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Recommendation Selection Capacity](recommendation-selection-capacity.md) — Compare acceptance of useful advice and rejection of unsuitable advice with unaided performance.
+
+</details>

@@ -66,3 +66,12 @@ Test independence of failure. Among independently established errors missed by t
 [Core framework](../hierarchy/README.md#f09) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G3.1](../instruments/G3.md)
 
 Independent challenge depends on access to evidence capable of exposing the suspected error. Several reviewers can share one blind spot.
+
+<details><summary>Applications and checks (4)</summary>
+
+- [Evaluation Sovereignty](evaluation-sovereignty.md) — Verify who can define the task, select evidence and reach a judgment.
+- [Evaluator Access Independence](evaluator-access-independence.md) — Check whether the subject can delay or restrict access to material evidence.
+- [Investigative dependence](investigative-dependence.md) — Test whether investigators can reconstruct an event without the assistant under review.
+- [Epistemic escape capacity](epistemic-escape-capacity.md) — Test justified revision after contrary evidence while checking that sound judgments survive.
+
+</details>

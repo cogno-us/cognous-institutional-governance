@@ -1,5 +1,13 @@
 # Evidence custody
 
+Application of [Oversight evidence integrity](oversight-evidence-integrity.md)
+
+Separate the power to annotate evidence from the power to erase it.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A reviewer must be able to dispute an observation without silently replacing the original. The right to annotate, the power to erase and the ability to restore are distinct.
 
 For a corrected claim, preserve the original observation, the challenge, the authorized amendment and the recipients of each version. A custodian should be able to restore the sequence without deciding which interpretation wins.
@@ -12,5 +20,4 @@ Reconstruct a disputed finding after staff turnover using only authorized record
 
 [Authority and custody](authority.md) · [Withdrawal latency](withdrawal.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Control-plane independence](control-plane-independence.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
+</details>

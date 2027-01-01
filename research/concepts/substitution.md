@@ -79,6 +79,12 @@ Reconstruct the alternatives before approval and at renewal. Check whether the a
 
 **Related concepts** · [Alignment and governability](alignment-and-governability.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md) · [Dependence and subordination](dependence.md)
 
+<details><summary>Applications and checks (1)</summary>
+
+- [Horizontal authority substitution](horizontal-authority-substitution.md) — Check whether peer endorsement has taken the place of permission.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Authority inversion](inversion.md) · [Influence before approval](influence.md)

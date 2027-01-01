@@ -52,6 +52,12 @@ Rehearse withdrawal across dependent workflows. Compare independent capacity wit
 
 A stop can prevent further effects without restoring what someone lost. Identify separately what can still be undone and by when.
 
+<details><summary>Applications and checks (1)</summary>
+
+- [Revocation propagation](revocation-propagation.md) — Trace withdrawal through copies and downstream decisions still using the old rule.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Asymmetric reversibility](asymmetry.md) · [Recovery margin](recovery.md) · [Reversal record](record.md) · [Withdrawal latency](withdrawal.md) · [Planning horizon divergence](planning-horizon-divergence.md)

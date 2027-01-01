@@ -1,5 +1,13 @@
 # Understanding Gradient
 
+Application of [Governability Gradient](gradient.md) · [Test G7.3](../instruments/G7.md)
+
+Compare the rate of new findings with the rate of independent assimilation.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 The Understanding Gradient compares growth in the rate at which people assimilate consequential findings with growth in the rate at which those findings appear. It asks whether a specified population is keeping up. [Neil Lawrence’s discussion of universities and discovery](https://www.youtube.com/watch?v=mDoponmpoS4&t=708s) motivates this proposed measure.
 
 Let $D$ be new eligible findings per period and $U$ the number from each period’s cohort that a specified group can explain and apply to an unfamiliar case within a fixed follow-up window. For positive rates measured at two dates,
@@ -16,5 +24,4 @@ Define eligibility, audience and the comprehension test before sampling. Match d
 
 [Collective self-understanding](understanding.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md) · [Test G7.3](../instruments/G7.md)
+</details>

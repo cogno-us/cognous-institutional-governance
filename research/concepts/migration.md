@@ -1,5 +1,13 @@
 # Verification migration
 
+Application of [Levels of correctness](correctness.md) · [Test G9.1](../instruments/G9.md)
+
+Reassess specification and validation when mechanical checking becomes cheaper.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 As one checking task becomes cheap, selecting the right specification or validating assumptions can become more important. A larger share of specification errors can be a mechanical effect of fewer implementation errors.
 
 | Automated | Possible next constraint |
@@ -17,5 +25,4 @@ Compare absolute frequency, severity and time spent by layer before and after au
 
 [Proof reuse and abstraction](proof.md) · [Levels of correctness](correctness.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f23) · Peripheral · Under [Governance by construction](placement.md) · Within [Optimal Governance](optimal.md) · [Test G9.1](../instruments/G9.md)
+</details>

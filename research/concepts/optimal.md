@@ -128,3 +128,11 @@ Compare layered monitoring against simpler permission limits, independent verifi
 **Subordinate concepts** · [Alignment and governability](alignment-and-governability.md) · [Conditions for meaningful control](control.md) · [Governance by construction](placement.md) · [Performance and renewal](instruments.md)
 
 **Related concepts** · [Rights and remedies](rights.md) · [Structural correction](structural-correction.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md)
+
+<details><summary>Applications and checks (3)</summary>
+
+- [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) — Compare accuracy and population coverage at the same total budget.
+- [Corrective attention allocation](corrective-attention-allocation.md) — Allocate scarce review time where intervention can still change material outcomes.
+- [Capability conversion efficiency](capability-conversion-efficiency.md) — Measure how much of a technical gain reaches the intended outcome after downstream costs.
+
+</details>

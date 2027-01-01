@@ -1,5 +1,13 @@
 # Governance implementation depth
 
+Application of [Intervention effectiveness gap](intervention-effectiveness-gap.md)
+
+Distinguish announced commitments, implemented controls and durable protection.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Depth describes how far a commitment has progressed toward durable protection. A training course establishes activity. A claimant who receives a corrected payment demonstrates a later stage for that case. Neither establishes coverage of the full eligible population.
 
 Distinguish the stage reached from the rate at which cases survive each handoff.
@@ -18,5 +26,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 
 [Governance transmission mechanism](governance-transmission-mechanism.md) · [Exceptional support dependence](exceptional-support-dependence.md) · [Implementation Asymmetry](implementation-asymmetry.md) · [Governance Commitment Drift](governance-commitment-drift.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f22) · Peripheral · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)
+</details>

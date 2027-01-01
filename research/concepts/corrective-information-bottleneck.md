@@ -1,5 +1,13 @@
 # Corrective information bottleneck
 
+Application of [Governability Gradient](gradient.md) · [Test G6.2](../instruments/G6.md)
+
+Compare the rate of incoming warnings with the ability to distinguish different required responses.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A corrective information bottleneck arises when material warnings arrive faster than an institution can distinguish the cases that require different responses. An individual warning may be accurate and easy to verify while the volume makes timely interpretation impossible.
 
 For example, a benefits office processes every appeal by the end of the week. It still misses urgent cases if reviewers cannot distinguish interruptions to essential payments before the next payment date. An empty queue can conceal this failure.
@@ -16,5 +24,4 @@ Use comparable batches with known urgent cases. Hold the deadlines and reviewer 
 
 [Verification bottleneck](verification.md) · [Selection and hidden errors](selection.md) · [Governance signal attrition](governance-signal-attrition.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Verification debt](verification-debt.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md) · [Test G6.2](../instruments/G6.md)
+</details>

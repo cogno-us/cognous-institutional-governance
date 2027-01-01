@@ -1,5 +1,13 @@
 # Procurement-induced governance constraints
 
+Application of [The two prices of delegation](cost.md)
+
+Identify future controls that procurement terms make costly or impossible.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Acquisition terms can determine which future controls remain feasible. A service might export final scores while retaining the historical inputs needed to explain disputed decisions. A buyer may then change suppliers but lose the ability to complete open appeals.
 
 Identify the constraint at purchase separately from dependence that develops through continued use.
@@ -18,5 +26,4 @@ Context for this proposed test — [Global Index on Responsible AI, second editi
 
 [Capability Ratchet](ratchet.md) · [Contextual fit](contextual-fit.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f21) · Peripheral · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md)
+</details>

@@ -16,3 +16,10 @@ Compare matched shifts before and after deployment. Count required staffing chan
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f01) · Supporting · Under [Relational governability](relational.md)
+
+<details><summary>Applications and checks (2)</summary>
+
+- [Countervailing intelligence](countervailing-intelligence.md) — Test whether affected parties can independently examine and contest the institution’s claims.
+- [Selective institutional self-restraint](selective-institutional-self-restraint.md) — Compare investment in directing others with investment in letting them challenge decisions.
+
+</details>

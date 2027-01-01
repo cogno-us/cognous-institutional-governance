@@ -1,5 +1,13 @@
 # Governance-Mediated Augmentation
 
+Application of [Distribution of corrective capacity](distribution.md)
+
+Compare who can select, verify and implement the same advice.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 The same assistance may yield different benefits because people differ in their ability to select, verify and implement advice. This is a hypothesis about how outcomes vary. Baseline differences in money or opportunity may explain the same pattern.
 
 If participants choose the same advice but only some can finance it, test implementation resources before concluding that judgment accounts for unequal results.
@@ -16,5 +24,4 @@ Vary review support while holding the task and assistance constant. Compare inde
 
 [Capability conversion efficiency](capability-conversion-efficiency.md) · [Recommendation Selection Capacity](recommendation-selection-capacity.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)
+</details>

@@ -1,5 +1,13 @@
 # Semantic compression versus collapse
 
+Application of [Fidelity](fidelity.md) · [Test G2.1](../instruments/G2.md)
+
+Compress only when cases requiring different actions remain distinguishable.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Compression preserves the distinctions a recipient needs while reducing the effort of communication. Collapse occurs when materially different situations become indistinguishable to that recipient. Brevity, symbolic language and repetition alone establish neither.
 
 A team uses a single mark for a completed review. If everyone can recover whether an exception was granted and when it expires, the shorthand may work well. If an expired exception now looks like permanent permission, the same mark can produce a wrong decision.
@@ -12,5 +20,4 @@ Construct paired records differing in one fact that changes the required action.
 
 [Governance compression loss](governance-compression-loss.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Contextual information loss](contextual-information-loss.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f07) · Peripheral · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md) · [Test G2.1](../instruments/G2.md)
+</details>

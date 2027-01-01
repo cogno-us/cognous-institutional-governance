@@ -1,5 +1,13 @@
 # Bottleneck displacement
 
+Application of [Governability Gradient](gradient.md)
+
+Track the next queue after relieving a constraint.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Removing a constraint at one stage can move the queue elsewhere. Faster screening can leave more people waiting for the same number of appointments.
 
 ## Downstream cost transfer
@@ -16,5 +24,4 @@ Compare waiting times, unfinished cases and work hours at every stage before and
 
 [Governability Ceiling](governability-ceiling.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md)
+</details>

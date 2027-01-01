@@ -1,5 +1,13 @@
 # Epistemic Concentration Risk
 
+Application of [Correlated verification](correlated-verification.md) · [Test G3.2](../instruments/G3.md)
+
+Trace apparently different providers to common sources of judgment.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Institutions can share a source of mistaken judgment while their infrastructure remains available. Two lenders using different vendors may rely on the same flawed classification of seasonal income.
 
 Inventory evaluation suppliers alongside model suppliers. Separate laboratories may share benchmark items, labels and scoring assumptions even when their funding and personnel differ.
@@ -16,5 +24,4 @@ Trace shared data, assumptions, benchmarks and reviewers across providers. Compa
 
 [Correlated judgment failure](correlation.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Dependence Redistribution](dependence-redistribution.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G3.2](../instruments/G3.md)
+</details>

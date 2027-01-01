@@ -1,5 +1,13 @@
 # Evaluation–deployment gap
 
+Application of [Contextual validity of evaluation](contextual-validity-of-evaluation.md)
+
+Compare predicted with observed performance under deployment conditions.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An evaluation supports a prediction about performance in use. The gap is the difference between that prediction and observed behavior under deployment conditions. It can run in either direction. A change in users, permissions or time pressure can produce a gap even when the system cannot recognize a test.
 
 A document assistant may identify exceptions in clean files but miss them in scans. Conversely, experienced staff may catch mistakes that an isolated benchmark counts as final failures.
@@ -18,5 +26,4 @@ Source — [*International AI Safety Report 2026*, §3.1](https://internationala
 
 [Evaluation awareness asymmetry](evaluation-awareness-asymmetry.md) · [Assurance expiration](assurance-expiration.md) · [Population-specific assurance](population-specific-assurance.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f07) · Peripheral · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md)
+</details>

@@ -1,5 +1,13 @@
 # Personality and reliance
 
+Application of [Agency Preservation Invariant](preservation.md) · [Test G1.2](../instruments/G1.md)
+
+Check whether simulated intimacy or agreement displaces independent judgment.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 The normative concern is whether simulated intimacy, certainty or habitual agreement displaces independent sources of judgment. Friendly language alone establishes no injury.
 
 ### Justified reliance
@@ -18,5 +26,4 @@ Hold factual content constant and vary presentation. Test calibrated trust, will
 
 [Human agency](agency.md) · [Influence before approval](influence.md) · [Trust scope creep](trust-scope-creep.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md) · [Test G1.2](../instruments/G1.md)
+</details>

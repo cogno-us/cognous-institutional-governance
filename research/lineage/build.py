@@ -86,6 +86,8 @@ def build(use_git):
     # Preserve former keys as historical evidence records.
     with (R/'hierarchy/merged.csv').open(encoding='utf-8') as stream:
         merged = list(csv.DictReader(stream))
+    with (R/'hierarchy/overlap.csv').open(encoding='utf-8') as stream:
+        merged.extend(row for row in csv.DictReader(stream) if row['decision']=='Apply')
     active = set(concepts)
     for row in merged:
         slug = row['concept_key']

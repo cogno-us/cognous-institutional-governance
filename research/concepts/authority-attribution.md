@@ -1,5 +1,13 @@
 # Authority Attribution
 
+Application of [Authority and custody](authority.md)
+
+Trace each action to the mandate that authorized it, beyond the executing identity.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Attributing authority means establishing whose mandate permitted a particular action, for which purpose and under which conditions. A service identity may identify the process that paid a claim while leaving open whether anyone delegated payment authority.
 
 ## Practical check
@@ -10,5 +18,4 @@ Reconstruct the principal, chain of delegation, scope, expiry and policy version
 
 [Authority and custody](authority.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
+</details>

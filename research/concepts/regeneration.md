@@ -56,6 +56,13 @@ Have another team reconstruct a consequential judgment from retained evidence. C
 
 Test whether the next generation can investigate, repair and teach unfamiliar work independently. Present expertise can outlast the training that produced it.
 
+<details><summary>Applications and checks (2)</summary>
+
+- [Epistemic Capital Durability](epistemic-capital-durability.md) — Verify that successors can interpret, lawfully reuse and update inherited evidence.
+- [Epistemic stewardship](epistemic-stewardship.md) — Assign continuing responsibility for preserving, challenging and transferring knowledge.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Cognitive Public Goods](cognitive-public-goods.md) · [Collective Competence Externality](collective-competence-externality.md) · [The Index](the-index.md) · [Cognitive mercantilism](mercantilism.md) · [Proof reuse and abstraction](proof.md)

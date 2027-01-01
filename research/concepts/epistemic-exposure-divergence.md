@@ -1,5 +1,13 @@
 # Epistemic exposure divergence
 
+Application of [Governability Gradient](gradient.md) · [Test G9.1](../instruments/G9.md)
+
+Compare growth in consequences with growth in independent knowledge available to justify them.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 The consequences of reliance expand while the independent knowledge available to justify that reliance falls behind. For example, a screening model moves from sorting applications to excluding applicants while reviewers lose access to the underlying records.
 
 An incomplete measurement system can obscure this divergence. Establishing it requires evidence about both the change in consequences and the ability to reconstruct a judgment.
@@ -12,5 +20,4 @@ Related evidence for this proposed concept — [Stanford AI Index 2026, responsi
 
 [Epistemic sovereignty](epistemic-sovereignty.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md) · [Test G9.1](../instruments/G9.md)
+</details>

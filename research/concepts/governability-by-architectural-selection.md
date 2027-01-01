@@ -14,3 +14,9 @@ Run the same cases through a simple workflow and a more autonomous alternative. 
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f23) · Supporting · Under [Governance by construction](placement.md) · Within [Optimal Governance](optimal.md) · [Test G6.1](../instruments/G6.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Capability requirement reduction](capability-requirement-reduction.md) — Compare alternative designs that achieve the same outcome with less technical capability.
+
+</details>

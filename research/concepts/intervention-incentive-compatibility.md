@@ -12,3 +12,9 @@ Compare justified interventions and missed errors under ordinary targets and pro
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Corrective friction asymmetry](corrective-friction-asymmetry.md) — Compare the effort required to accept a recommendation with the effort required to challenge it.
+
+</details>

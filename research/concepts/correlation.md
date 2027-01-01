@@ -1,5 +1,13 @@
 # Correlated judgment failure
 
+Application of [Correlated verification](correlated-verification.md) · [Test G3.3](../instruments/G3.md)
+
+Test whether a shared error can persist while every service remains available.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An outage stops service. A common mistaken assumption can leave every service available while producing correlated losses. A second reviewer using the same source may add little protection.
 
 Distinguish errors shared before discussion from errors acquired during it. Compare independent first answers with later choices and retain the source of each revision. A rising concentration of errors after interaction warrants testing whether the exchange itself spread the mistake.
@@ -22,5 +30,4 @@ Map dependencies even when every reviewer answered correctly. A common source ca
 
 [Correlated verification](correlated-verification.md) · [Insurance and prevention](insurance.md) · [Epistemic independence](independence.md) · [Convergence–correctness divergence](convergence-correctness-divergence.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Epistemic Concentration Risk](epistemic-concentration-risk.md) · [Evaluation Monoculture](evaluation-monoculture.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G3.3](../instruments/G3.md)
+</details>

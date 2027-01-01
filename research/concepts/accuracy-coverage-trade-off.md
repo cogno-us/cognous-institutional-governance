@@ -1,5 +1,13 @@
 # Accuracy–Coverage Trade-off
 
+Application of [Optimal Governance](optimal.md)
+
+Compare accuracy and population coverage at the same total budget.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Under a fixed budget, a more discriminating assessment can consume resources that would otherwise fund additional benefits. A cheaper screen can also miss eligible households systematically. Either method can prevail as costs and the population change.
 
 ## Practical check
@@ -10,5 +18,4 @@ Hold benefit size and rights fixed. Vary budget per household screened. Count co
 
 [Distribution of corrective capacity](distribution.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md)
+</details>

@@ -1,5 +1,13 @@
 # Epistemic sovereignty
 
+Application of [Adaptive Sovereignty](adaptive-sovereignty.md) · [Test G8.3](../instruments/G8.md)
+
+Verify the ability to reconstruct and revise essential knowledge independently.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An institution or community has epistemic sovereignty over a decision when it can maintain, reconstruct, challenge and revise the knowledge needed to make it without requiring one outside party’s continuing permission. It can rely on specialists and shared infrastructure while retaining credible alternatives.
 
 A city holds copies of its forecasts. A contractor alone can recover the assumptions, evaluate a disputed input and regenerate the series. The files survive, but the city cannot independently revise a consequential estimate before its budget vote.
@@ -26,5 +34,4 @@ Rehearse loss of the primary supplier. Ask an authorized successor to recover th
 
 [Epistemic independence](independence.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Dependence and subordination](dependence.md) · [Recursive regulatory dependence](recursive-regulatory-dependence.md) · [Access–sovereignty divergence](access-sovereignty-divergence.md) · [Decision-level discoverability](decision-level-discoverability.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Adaptive Sovereignty](adaptive-sovereignty.md) · [Reciprocal Verifiability](reciprocal-verifiability.md) · [Assurance Portability](assurance-portability.md) · [Evaluation Sovereignty](evaluation-sovereignty.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md) · [Test G8.3](../instruments/G8.md)
+</details>

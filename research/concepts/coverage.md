@@ -14,3 +14,10 @@ Sample the complete transaction population. Estimate timely effective protection
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f08) · Supporting · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md)
+
+<details><summary>Applications and checks (2)</summary>
+
+- [Aggregation blindness](aggregation-blindness.md) — Disaggregate coverage by consequential pathway before accepting a favorable average.
+- [Actionable disclosure coverage](actionable-disclosure-coverage.md) — Count material departures reaching someone who can still act.
+
+</details>

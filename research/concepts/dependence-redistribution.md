@@ -1,5 +1,13 @@
 # Dependence Redistribution
 
+Application of [Dependence and subordination](dependence.md) · [Test G8.2](../instruments/G8.md)
+
+Trace shared dependencies after changing suppliers.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A change of supplier or institutional arrangement can move a critical dependency while leaving vulnerability unchanged. Three replacement vendors may all rely on the same evaluation service.
 
 ## Practical check
@@ -10,5 +18,4 @@ Map providers, underlying dependencies and decision rights before and after the 
 
 [Dependence and subordination](dependence.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f21) · Peripheral · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md) · [Test G8.2](../instruments/G8.md)
+</details>

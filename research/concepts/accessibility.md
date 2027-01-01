@@ -1,5 +1,13 @@
 # Cognitive accessibility
 
+Application of [Conditions for meaningful control](control.md) · [Test G7.2](../instruments/G7.md)
+
+Ask recipients to explain scope, exceptions and consequences in their own terms.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 The person relying on a result may need to understand its scope, exceptions and consequences without following every proof step. Access to a complete file can coexist with practical inability to use it.
 
 | Variable | Question |
@@ -21,5 +29,4 @@ Compare raw artifacts with compact guarantees, assumptions and independent repla
 
 [Proof reuse and abstraction](proof.md) · [Abstraction capital and debt](abstraction.md) · [Epistemic sovereignty](epistemic-sovereignty.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md) · [Test G7.2](../instruments/G7.md)
+</details>

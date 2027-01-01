@@ -1,5 +1,13 @@
 # Governance demand elasticity
 
+Application of [Demand and capacity drivers](drivers.md)
+
+Estimate the proportional change in oversight demand for a specified change in activity.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Governance demand elasticity measures the proportional change in required oversight or correction associated with a proportional change in a specified productive capability. Choose a meaningful unit for each. For example, compare decisions a system can process per day at fixed quality with reviewer hours needed per day to maintain agreed protections at full use.
 
 For positive quantities and a change in capability, estimate the interval elasticity as
@@ -18,5 +26,4 @@ Estimate required work from independently sampled cases, including unresolved ob
 
 [Governability Gradient](gradient.md) · [Demand and capacity drivers](drivers.md) · [Cognitive rebound](rebound.md) · [Residual exposure growth](residual-exposure-growth.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md)
+</details>

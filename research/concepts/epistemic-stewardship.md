@@ -1,5 +1,13 @@
 # Epistemic stewardship
 
+Application of [Regeneration of competence](regeneration.md)
+
+Assign continuing responsibility for preserving, challenging and transferring knowledge.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Epistemic stewardship is the continuing responsibility to keep knowledge understandable, contestable and transferable as people, tools and assumptions change. [Neil Lawrence’s account of the university’s purpose](https://www.youtube.com/watch?v=mDoponmpoS4&t=793s) makes the educational stakes concrete. A discovery can circulate widely without anyone learning how to recognize its limits.
 
 A research archive retains a forecast, the original observations and the software. A successor still needs to know why a particular comparison was chosen, which alternatives were rejected and which observations would invalidate the result.
@@ -14,5 +22,4 @@ Assign responsibility for keeping an example, a counterexample and a correction 
 
 [The Index](the-index.md) · [Understanding Gradient](understanding-gradient.md) · [Cognitive accessibility](accessibility.md) · [Epistemic readiness](epistemic-readiness.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f20) · Peripheral · Under [Regeneration of competence](regeneration.md) · Within [Delegation Slope](endogenous-governance-capacity.md)
+</details>

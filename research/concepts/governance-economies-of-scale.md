@@ -1,5 +1,13 @@
 # Governance Economies of Scale
 
+Application of [Governance as productive capital](governance-as-productive-capital.md) · [Test G6.3](../instruments/G6.md)
+
+Measure whether reuse reduces the cost per adequately protected decision as volume grows.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A reusable safeguard can lower the cost of adequate oversight per decision as volume grows. Several districts might share a test facility while retaining local appeal officers. Congestion or a common testing error can erase the gain.
 
 Compare the savings from shared evaluation with member-specific wait times during simultaneous demand. Lower average cost can coexist with a missed intervention window for a smaller member.
@@ -14,5 +22,4 @@ Compare full costs at several volumes while holding protection and case mix cons
 
 [Governance as productive capital](governance-as-productive-capital.md) · [Pooled Governance Capacity](pooled-governance-capacity.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md) · [Test G6.3](../instruments/G6.md)
+</details>

@@ -1,5 +1,13 @@
 # Effective Normative Participation
 
+Application of [Constitutive participation](constitutive-participation.md)
+
+Trace whether affected people could change the question, alternatives or rule.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Affected parties have practical influence over rules when they can frame a problem, introduce alternatives, obtain reasons and challenge an outcome. A consultation held after procurement may leave no way to change eligibility criteria.
 
 ## Practical check
@@ -10,5 +18,4 @@ Trace one accepted proposal and one rejected proposal from submission through de
 
 [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md)
+</details>

@@ -32,3 +32,11 @@ Proposed governance extension to the economic model in [Imas, Koh and Legg, *Org
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f25) · Supporting · Under [Optimal Governance](optimal.md)
+
+<details><summary>Applications and checks (3)</summary>
+
+- [Governance Economies of Scale](governance-economies-of-scale.md) — Measure whether reuse reduces the cost per adequately protected decision as volume grows.
+- [Abstraction capital](capital.md) — Check whether reusable abstractions reduce later reasoning costs while preserving validity.
+- [Governance conversion efficiency](governance-conversion-efficiency.md) — Compare additional protection per unit of total investment.
+
+</details>

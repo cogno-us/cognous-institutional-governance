@@ -25,3 +25,9 @@ Trace a proposal from a group bearing the costs. Could it introduce an alternati
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f02) · Supporting · Under [Human agency](agency.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Effective Normative Participation](effective-normative-participation.md) — Trace whether affected people could change the question, alternatives or rule.
+
+</details>

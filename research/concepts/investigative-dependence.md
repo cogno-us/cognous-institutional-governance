@@ -1,5 +1,13 @@
 # Investigative dependence
 
+Application of [Epistemic independence](independence.md)
+
+Test whether investigators can reconstruct an event without the assistant under review.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An institution depends on analytical assistance when it cannot reconstruct a material event within the decision window without that assistance. The relevant question is whether another reviewer can test the resulting account, including what the first analysis omitted.
 
 A search tool can find relevant messages quickly yet omit an entire category of records. Auditing only the messages it selected cannot reveal that failure.
@@ -14,5 +22,4 @@ Related evidence — [METR, independent investigation and limitations (2026)](ht
 
 [Governance measurement recursion](governance-measurement-recursion.md) · [Evaluator Access Independence](evaluator-access-independence.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)
+</details>

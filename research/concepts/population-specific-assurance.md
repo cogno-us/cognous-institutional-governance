@@ -1,5 +1,13 @@
 # Population-specific assurance
 
+Application of [Contextual validity of evaluation](contextual-validity-of-evaluation.md)
+
+Test each materially different population separately.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 The evidence supporting a use has a population boundary. Overall performance can conceal systematic mistakes for a dialect, literacy level or accessibility need. The relevant outcome may also depend on whether people can recognize a mistake and obtain help.
 
 An excellent translation score across languages can coexist with unreliable explanations of appeal deadlines in one dialect.
@@ -16,5 +24,4 @@ Related evidence — [Independent International Scientific Panel on AI, *Prelimi
 
 [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Contextual validity of evaluation](contextual-validity-of-evaluation.md) · [Assurance Portability](assurance-portability.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f07) · Peripheral · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md)
+</details>

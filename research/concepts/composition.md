@@ -72,6 +72,13 @@ Give each party the same incident. Compare their interpretation of the obligatio
 
 Which effects must be assessed together? Separate decisions can each meet a local limit while their combined effect breaks a shared constraint across agents, institutions or time.
 
+<details><summary>Applications and checks (2)</summary>
+
+- [Collective intelligence](collective.md) — Distinguish group performance from the capabilities accessible to individual participants.
+- [Emergent governance perimeter](emergent-governance-perimeter.md) — Extend the scope of review to participants newly able to affect a common outcome.
+
+</details>
+
 <details><summary>Former terms and source notes</summary>
 
 [Implementation Asymmetry](implementation-asymmetry.md) · [Governance Interoperability](governance-interoperability.md) · [Selective coupling](coupling.md) · [Shared resources](commons.md) · [Semantic Treaty Gap](semantic-treaty-gap.md)

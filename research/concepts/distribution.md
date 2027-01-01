@@ -16,3 +16,9 @@ Match deployments by release, workload and population. Compare detection, suspen
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f01) · Supporting · Under [Relational governability](relational.md) · [Test G6.3](../instruments/G6.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Governance-Mediated Augmentation](governance-mediated-augmentation.md) — Compare who can select, verify and implement the same advice.
+
+</details>

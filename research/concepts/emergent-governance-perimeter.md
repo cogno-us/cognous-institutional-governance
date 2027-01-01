@@ -1,5 +1,13 @@
 # Emergent governance perimeter
 
+Application of [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)
+
+Extend the scope of review to participants newly able to affect a common outcome.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 The scope of oversight changes when previously separate participants acquire the ability to affect a common outcome. Separate purchasing teams may share a spending limit or act on one another’s unfinished orders. A chart of reporting lines will miss those connections.
 
 Collective organization describes how participants coordinate. The perimeter identifies which relationships and downstream effects a specific control must cover.
@@ -16,5 +24,4 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 
 [Compositional governability](composition.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md) · [Test G4.1](../instruments/G4.md)
+</details>

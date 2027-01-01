@@ -1,5 +1,13 @@
 # Recursive regulatory dependence
 
+Application of [Control-plane independence](control-plane-independence.md)
+
+Test whether a regulator can judge a provider without relying on that provider’s own interpretation.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 A regulator depends recursively on a regulated institution when that institution also supplies the means by which the regulator judges the adequacy of its oversight. A supplier might define the eligible incidents, produce the evidence and score the monitoring program against its own definitions.
 
 Specialist testimony can improve public decisions. The danger arises when the authority cannot discover an omission, test a competing account or change the method independently.
@@ -12,5 +20,4 @@ Related evidence for this proposed concept — [Stanford AI Index 2026, policy a
 
 [Governance measurement recursion](governance-measurement-recursion.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)
+</details>

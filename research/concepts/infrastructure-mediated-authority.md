@@ -1,5 +1,13 @@
 # Infrastructure-Mediated Authority
 
+Application of [Dependence and subordination](dependence.md)
+
+Identify dependencies whose operators can veto decisions by changing access.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 Control over an essential technical dependency can give its operator an effective veto over decisions made elsewhere. A change in access conditions can prevent a public agency from implementing a lawful decision.
 
 ## Practical check
@@ -10,5 +18,4 @@ Identify a decision the customer could make against the supplier’s wishes. Reh
 
 [Dependence and subordination](dependence.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
+</details>

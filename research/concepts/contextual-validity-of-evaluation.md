@@ -16,3 +16,12 @@ Compare translated items with locally authored tasks under routine conditions. E
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f07) · Supporting · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md)
+
+<details><summary>Applications and checks (4)</summary>
+
+- [Contextual fit](contextual-fit.md) — Verify operational assumptions in the actual setting of use.
+- [Evaluation–deployment gap](evaluation-deployment-gap.md) — Compare predicted with observed performance under deployment conditions.
+- [Exceptional support dependence](exceptional-support-dependence.md) — Repeat the pilot with routine staffing, infrastructure and funding.
+- [Population-specific assurance](population-specific-assurance.md) — Test each materially different population separately.
+
+</details>

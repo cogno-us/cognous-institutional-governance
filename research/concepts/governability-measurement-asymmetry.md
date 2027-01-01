@@ -1,5 +1,13 @@
 # Governability measurement asymmetry
 
+Application of [Evidence-Generation Capacity](evidence-generation-capacity.md) · [Test G5.3](../instruments/G5.md)
+
+Compare the precision of deployment measures with that of remedy measures.
+
+<details><summary>Evidence, examples and limits</summary>
+
+<!-- application evidence -->
+
 An institution may know exactly how fast it deploys decisions and have only anecdotes about whether it can repair them. This imbalance concerns the quality of evidence on each side. It leaves the direction of change in governability open.
 
 A service logs every approval in seconds but records appeals only when the original decision maker accepts them. A dashboard built from these records will omit the very cases most likely to reveal failed correction.
@@ -16,5 +24,4 @@ Related evidence for this proposed concept — [Stanford AI Index 2026, responsi
 
 [Governability Gradient and relative containment degradation](gradient.md) · [Governance transmission mechanism](governance-transmission-mechanism.md) · [Evidence availability asymmetry](evidence-availability-asymmetry.md) · [Concept index](README.md)
 
-<!-- reading path -->
-[Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G5.3](../instruments/G5.md)
+</details>

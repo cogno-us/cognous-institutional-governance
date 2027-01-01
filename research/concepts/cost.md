@@ -19,3 +19,9 @@ Price a credible migration and compare it with continued service under changed t
 
 <!-- reading path -->
 [Applied framework](../hierarchy/README.md#f21) · Supporting · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md)
+
+<details><summary>Applications and checks (1)</summary>
+
+- [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) — Identify future controls that procurement terms make costly or impossible.
+
+</details>
