@@ -25,7 +25,7 @@ Each review separates the source finding, a competing explanation, a test that c
 
 ## Subsequent reviews
 
-## Subsequent reviews
+[Delegation and the boundaries of the firm](firm-boundaries.md) · Project Swap, transaction costs and incomplete agreements. AS-0553–0557.
 
 [Warnings and policy responses](warnings-and-policy.md) · Two Economist articles, a forecast reported by The Hill and historical comparisons. AS-0150 and AS-0545–0552.
 

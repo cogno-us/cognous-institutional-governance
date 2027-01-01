@@ -1817,6 +1817,20 @@ AS-0551,interpreted_through,incident-visibility-bias
 AS-0552,interpreted_through,authority-recoverability
 AS-0552,interpreted_through,failure-induced-authorization
 AS-0552,tested_against,failure-induced-authorization
+AS-0553,interpreted_through,emergent-governance-perimeter
+AS-0553,interpreted_through,optimal
+AS-0554,interpreted_through,governance-economies-of-scale
+AS-0554,interpreted_through,optimal
+AS-0555,interpreted_through,dependence
+AS-0555,interpreted_through,procurement-as-authority-allocation
+AS-0555,interpreted_through,specification-discretion
+AS-0556,interpreted_through,emergent-governance-perimeter
+AS-0556,interpreted_through,governance-economies-of-scale
+AS-0556,interpreted_through,optimal
+AS-0557,interpreted_through,agency
+AS-0557,interpreted_through,agenda
+AS-0557,interpreted_through,capability-conversion-efficiency
+AS-0557,interpreted_through,specification-discretion
 C01,applies,authority
 C01,applies,contextual-fit
 C01,bibliography,AS-0060
@@ -3230,6 +3244,17 @@ Who controls AI research?,cites,AS-0018
 Who controls AI research?,cites,AS-0160
 Who controls agents and the rules they propose?,cites,AS-0046
 Who controls agents and the rules they propose?,links_concept,authority-attribution
+Who decides when the agreement runs out?,cites,AS-0553
+Who decides when the agreement runs out?,cites,AS-0554
+Who decides when the agreement runs out?,cites,AS-0555
+Who decides when the agreement runs out?,cites,AS-0556
+Who decides when the agreement runs out?,cites,AS-0557
+Who decides when the agreement runs out?,links_concept,agency
+Who decides when the agreement runs out?,links_concept,dependence
+Who decides when the agreement runs out?,links_concept,emergent-governance-perimeter
+Who decides when the agreement runs out?,links_concept,specification-discretion
+Who decides when the agreement runs out?,mentions,C37
+Who decides when the agreement runs out?,mentions,C38
 Who may change the purpose of delegated work?,cites,AS-0026
 Who may change the purpose of delegated work?,cites,AS-0027
 Who may change the purpose of delegated work?,cites,AS-0028
@@ -3251,6 +3276,7 @@ agency,cites,AS-0003
 agency,cites,AS-0223
 agency,cites,AS-0325
 agency,cites,AS-0502
+agency,cites,AS-0557
 agency,illustrated_by_public_case,AC-0005
 aggregation-blindness,cites,AS-0017
 alignment-and-governability,cites,AS-0024
@@ -3327,6 +3353,7 @@ dependence,cites,AS-0119
 dependence,cites,AS-0223
 dependence,cites,AS-0318
 dependence,cites,AS-0438
+dependence,cites,AS-0555
 dependence-redistribution,cites,AS-0048
 derivative-knowledge-governability,cites,AS-0023
 developmental-ladder-erosion,cites,AS-0044
@@ -3381,6 +3408,7 @@ governance-commitment-drift,cites,AS-0047
 governance-conversion-efficiency,cites,AS-0038
 governance-conversion-efficiency,cites,AS-0542
 governance-economies-of-scale,cites,AS-0044
+governance-economies-of-scale,cites,AS-0556
 governance-implementation-depth,cites,AS-0042
 governance-importation,cites,AS-0045
 governance-interoperability,cites,AS-0045
@@ -3453,6 +3481,7 @@ optimal,cites,AS-0223
 optimal,cites,AS-0312
 optimal,cites,AS-0338
 optimal,cites,AS-0345
+optimal,cites,AS-0554
 organizational-scaling-laws,cites,AS-0032
 oversight-evidence-integrity,cites,AS-0041
 oversight-remedy-divergence,cites,AS-0042
@@ -3476,6 +3505,7 @@ precursor-signal-governability,cites,AS-0047
 precursor-signal-governability,cites,AS-0550
 prevention,cites,AS-0150
 procurement-as-authority-allocation,cites,AS-0048
+procurement-as-authority-allocation,cites,AS-0555
 procurement-induced-governance-constraints,cites,AS-0042
 protected-epistemic-escalation,cites,AS-0047
 reciprocal-verifiability,cites,AS-0045
@@ -3517,6 +3547,7 @@ selective-institutional-self-restraint,cites,AS-0042
 semantic-coverage-adequacy,cites,AS-0049
 semantic-treaty-gap,cites,AS-0112
 software-singularity,cites,AS-0258
+specification-discretion,cites,AS-0557
 strategic-opacity-externality,cites,AS-0045
 structural-correction,cites,AS-0223
 structural-correction,cites,AS-0330

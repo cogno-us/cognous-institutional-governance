@@ -93,6 +93,8 @@ An emergency response overshoots when a feasible narrower response could maintai
 
 Name the authority responsible for reassessment, the evidence needed to continue and the process for restoring ordinary rights. Track both [governance oscillation](oscillation.md) and [authority recoverability](authority-recoverability.md).
 
+[Coase’s comparison](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x) applies to the next transaction. Compare internal provision, contracting and a shared service at the same quality and risk. Include the work of specifying exceptions, verifying performance, resolving disputes and changing suppliers. Keep minimum protections fixed and count each cost once.
+
 ## Practical check
 
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.

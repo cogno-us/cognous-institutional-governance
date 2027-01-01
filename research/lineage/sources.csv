@@ -551,3 +551,8 @@ AS-0549,Targeted review,,failure-induced-authorization,failure-induced-authoriza
 AS-0550,Targeted review,,precursor-signal-governability,precursor-signal-governability timing,Governing before failure,G-3d517c2f88ad,,,
 AS-0551,Targeted review,,,incident-visibility-bias,Governing before failure,G-3d517c2f88ad,,,
 AS-0552,Targeted review,,failure-induced-authorization,authority-recoverability failure-induced-authorization,Governing before failure,G-3d517c2f88ad,,,failure-induced-authorization
+AS-0553,Targeted review,,,emergent-governance-perimeter optimal,Who decides when the agreement runs out?,,,,
+AS-0554,Targeted review,,optimal,governance-economies-of-scale optimal,Who decides when the agreement runs out?,,,,
+AS-0555,Targeted review,,dependence procurement-as-authority-allocation,dependence procurement-as-authority-allocation specification-discretion,Who decides when the agreement runs out?,,,,
+AS-0556,Targeted review,,governance-economies-of-scale,emergent-governance-perimeter governance-economies-of-scale optimal,Who decides when the agreement runs out?,,,,
+AS-0557,Analyzed,,agency specification-discretion,agency agenda capability-conversion-efficiency specification-discretion,Who decides when the agreement runs out?,,,,

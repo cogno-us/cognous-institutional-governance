@@ -12,6 +12,8 @@ An implementer can discover a new end while selecting a means. A team asked to t
 
 Before distributing a specification across teams, identify who can resolve omissions and which assumptions require renewed approval. Give two teams an ambiguous exception. Check whether a convenient local interpretation spreads to other teams as if it were an approved rule.
 
+Compare an independently stated preference, the system’s inferred ranking and the action taken. [Project Swap](https://www.anthropic.com/research/project-swap) illustrates how a capable negotiator can pursue an inaccurate ranking. If the principal has never settled the trade-off, record who may resolve it. More accurate prediction cannot establish permission.
+
 ## Practical check
 
 Ask two implementers to produce materially different outcomes that satisfy the same instructions and tests. For each difference affecting rights, cost or reversibility, identify the rule or person authorized to resolve it. If authority is unclear, keep the alternatives reversible and obtain a decision before either affects users. Agreement between implementers may reflect a shared default.

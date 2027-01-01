@@ -13,6 +13,8 @@ Augmentation and dependence vary independently. Access can increase capability a
 
 For an essential imported service, distinguish interruption risk from power over policy. Could the buyer refuse a new condition while maintaining the service through a qualified alternative?
 
+After an institution invests in a particular supplier’s interfaces, compare the terms it can refuse with those it could refuse before investing. [Ownership theory](https://doi.org/10.1086/261404) suggests testing whether control of a necessary complementary asset changes bargaining power. A price increase alone could reflect higher costs. Examine credible alternatives, access to prior decisions and the cost of restoring equivalent service.
+
 ## Practical check
 
 Remove the supplier while retaining the capability through a substitute. Then test withdrawal of the capability itself. Different outcomes separate supplier lock-in from deeper dependence.

@@ -13,6 +13,8 @@ Choice can have intrinsic value even when delegation improves performance. A hel
 
 Follow choice from agenda formation through alternatives, evaluation, authorization and repair. Ask what would happen if the person rejected the proposed framing before seeing a preferred answer.
 
+In [Project Swap](https://www.anthropic.com/research/project-swap), inferred preferences accounted for most of the shortfall against the study’s best feasible book assignment. Ask people to compare options privately before seeing the recommendation. Allow them to express uncertainty, revise their view and refuse delegation. Satisfaction with a result and authorization to choose are separate observations.
+
 ## Practical check
 
 Ask whether an affected person can understand, refuse, revise or recover from the choice. Distinguish voluntary reliance from a situation where no viable alternative remains.

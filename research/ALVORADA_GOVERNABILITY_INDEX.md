@@ -335,6 +335,14 @@ Report confirmed gaps among assessable warning–action pairs, the count of unas
 | Did the response overshoot? | Compare protection and burdens with the narrowest feasible alternative meeting the same essential conditions. Record review dates, appeals and justified renewals. |
 | Did power return? | Among expired grants test ordinary authority in practice. Report residual access, enforceable overrides, unresolved obligations and missing tests. Exclude lawful renewals from the expired denominator and review them separately. |
 
+### Comparing internal and contracted work
+
+Use comparable requests and common protection requirements. [Evidence and limitations](bibliography/reviews/firm-boundaries.md).
+
+- Before recommendations, record independently expressed preferences and unresolved choices separately. Compare agreement on stated choices with later acceptance and reversal. Never score an unresolved choice as a prediction error.
+- For each exception identify who could authorize, implement and reverse it. Among tested commitments report how many could be halted across all affected services by the deadline. Report incomplete records separately.
+- At renewal repeat a replacement exercise. Record time, cost, retained evidence and failures of service under both arrangements. Compare the same functions over time before inferring that exit has become harder.
+
 ## Reporting and validation
 
 Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.

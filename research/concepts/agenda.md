@@ -15,6 +15,8 @@ Track who selects the forum, defines admissible evidence and can prevent a propo
 
 A system proposing most policy changes can shape which problems reach approval. Sample missed incidents and ask who could originate a rule outside the existing proposal stream.
 
+Ask which trade-offs remained unresolved before the system proposed a ranking. Record who could reopen the question. A supplier can influence the objective by deciding which alternatives appear, even when a buyer approves the final selection.
+
 ## Practical check
 
 Compare unconstrained proposals with a preselected menu. Invite an independent group to frame the task first. Record valuable omitted alternatives and whether an outsider can reopen the objective.

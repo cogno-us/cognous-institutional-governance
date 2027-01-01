@@ -6,6 +6,14 @@
 
 Each entry links the source to its treatment. **Analyzed** means the linked discussion interprets a finding, method or proposal and its implications for AI governance. **Targeted review** identifies a narrower assessment of particular sections or comparisons. A proposal, a reported incident and an experiment support different inferences.
 
+## Delegation and the boundaries of the firm
+
+- [The Economist · AI will redraw the boundaries of companies (17 December 2026)](https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies) — Targeted review · [Evidence and application](reviews/firm-boundaries.md) · `AS-0553`
+- [Coase · The Nature of the Firm (1937)](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x) — Targeted review · [Evidence and application](reviews/firm-boundaries.md) · `AS-0554`
+- [Grossman and Hart · The Costs and Benefits of Ownership (1986)](https://doi.org/10.1086/261404) — Targeted review · [Evidence and application](reviews/firm-boundaries.md) · `AS-0555`
+- [Shahidi, Rusak, Manning, Fradkin and Horton · The Coasean Singularity? Demand, Supply, and Market Design with AI Agents](https://www.nber.org/papers/w34468) — Targeted review · [Evidence and application](reviews/firm-boundaries.md) · `AS-0556`
+- [Anthropic · Project Swap: What happens when agents trade for us?](https://www.anthropic.com/research/project-swap) — Analyzed · [Evidence and application](reviews/firm-boundaries.md) · `AS-0557`
+
 ## Warnings and policy responses
 
 [Comparative review and scope of each source](reviews/warnings-and-policy.md)

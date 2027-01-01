@@ -4,6 +4,8 @@ A reusable safeguard can lower the cost of adequate oversight per decision as vo
 
 Compare the savings from shared evaluation with member-specific wait times during simultaneous demand. Lower average cost can coexist with a missed intervention window for a smaller member.
 
+[Shahidi and colleagues](https://www.nber.org/papers/w34468) describe how cheaper agent transactions can generate congestion. Compare total review work and review work per completed transaction as participation rises. A shared clearing service may reduce duplication while concentrating control over which offers are visible.
+
 ## Practical check
 
 Compare full costs at several volumes while holding protection and case mix constant. Include local validation, contested cases and a simultaneous failure across districts.

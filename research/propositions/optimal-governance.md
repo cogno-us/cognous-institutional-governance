@@ -165,6 +165,14 @@ Use the comment sensitivity example to show how stronger scrutiny can resemble d
 - **Independent judgment.** Distinguish missing records, lost signals, shared error and self-preference. Give each a separate diagnostic. A second evaluator is useful insofar as it catches consequential errors still missed by the first.
 - **Counterexample to preserve.** Fewer approvals, greater automation and faster remedies may coexist. Evaluate against the incumbent and the strongest feasible alternative while keeping requirements for legitimate authority and remedy explicit.
 
+## The boundaries of the firm
+
+[Evidence review](../bibliography/reviews/firm-boundaries.md) · [Comparison](../ALVORADA_GOVERNABILITY_INDEX.md#comparing-internal-and-contracted-work)
+
+Use Coase to compare internal and contracted work and Grossman and Hart to explain the significance of unanticipated choices. Include the counterargument that integration can weaken a supplier’s incentives. Test legal control and practical ability separately. Follow one exception through the person selecting the objective, the party controlling implementation and the party able to restore service.
+
+Use Project Swap to separate representation from execution. Its 85% estimate concerns a particular rank-based comparison. Preserve the possibility of unstable or conflicting preferences. Do not generalize to corporate welfare, firm size or an inevitable loss of independence. Keep these examples within the existing discussions of discretion, dependence and choice.
+
 ## Claims to withhold
 
 The incident sample cannot establish a historical law of decline. A favorable assisted score cannot establish learning. A formal mandate cannot establish an effective remedy. The case register cannot supply a prevalence estimate, and the proposed Index has no validated universal cutoff. Preserve these limits even when an illustrative case fits the argument closely.

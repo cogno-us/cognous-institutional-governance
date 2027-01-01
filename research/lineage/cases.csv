@@ -35,8 +35,8 @@ C33,AS-0036 AS-0041 AS-0107 AS-0108 AS-0109 AS-0223,AS-0036 AS-0041 AS-0107 AS-0
 C34,AS-0043 AS-0048 AS-0055 AS-0056,AS-0048 AS-0055 AS-0056,,bottleneck-displacement contextual-fit,governance-mediated-augmentation,From coding activity to useful software,AR-023
 C35,AS-0044 AS-0048 AS-0057,AS-0048 AS-0057,,accuracy-coverage-trade-off coverage,governance-mediated-augmentation,,AR-024
 C36,AS-0045 AS-0047 AS-0048 AS-0110 AS-0111 AS-0112 AS-0113 AS-0114,AS-0047 AS-0048 AS-0110 AS-0111 AS-0112 AS-0113,,cross-jurisdictional-correction reciprocal-verifiability,contested-governability,Governing before failure,AR-025
-C37,AS-0046 AS-0048,AS-0046 AS-0048,,authority-attribution termination-propagation,authority-attribution,,AR-026
-C38,AS-0046,AS-0046,,authority-attribution epistemic-concentration-risk,governance-mediated-augmentation,,AR-026
+C37,AS-0046 AS-0048,AS-0046 AS-0048,,authority-attribution termination-propagation,authority-attribution,Who decides when the agreement runs out?,AR-026
+C38,AS-0046,AS-0046,,authority-attribution epistemic-concentration-risk,governance-mediated-augmentation,Who decides when the agreement runs out?,AR-026
 C39,AS-0047 AS-0048 AS-0115 AS-0116,AS-0047 AS-0048 AS-0115,,contested-governability evaluator-access-independence,contested-governability,Governing before failure,AR-027
 C40,AS-0048 AS-0049 AS-0117,AS-0048 AS-0049 AS-0117,,assurance-portability minimum-viable-governance-capacity,contested-governability,,AR-028
 C41,AS-0058,AS-0058,,contextual-fit governance-mediated-augmentation,governance-mediated-augmentation,,AR-029
