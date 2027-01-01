@@ -6,6 +6,7 @@ Each row describes a selected revision. A source ID marks a link in added lines.
 
 | Change | Sources | Cases | Analytical change |
 |---|---|---|---|
+| [G-b5748228354b](https://github.com/cogno-us/cognous-institutional-governance/commit/b5748228354ba528961291f550a09eecc1b15306) | — | — | Automatic diff. See commit for scope. |
 | [G-484de9249c7d](https://github.com/cogno-us/cognous-institutional-governance/commit/484de9249c7d2d5c35a6046a223ab904a75c1510) | — | — | Automatic diff. See commit for scope. |
 | [G-883d6db5e35d](https://github.com/cogno-us/cognous-institutional-governance/commit/883d6db5e35dfe2c8947e94446277dd916460e0d) | — | — | Automatic diff. See commit for scope. |
 | [G-8290f3ded6e7](https://github.com/cogno-us/cognous-institutional-governance/commit/8290f3ded6e7e48101eb058670ccb0d26390cb05) | AS-0553 AS-0554 AS-0555 AS-0556 AS-0557 | — | [Who decides when the agreement runs out?](../ALVORADA_RUNNING_ANALYSIS.md#who-decides-when-the-agreement-runs-out) — Distinguished inferred preferences from authority to resolve open choices. Added comparable tests of internal provision, contracting, interruption and replacement to existing concepts. |
