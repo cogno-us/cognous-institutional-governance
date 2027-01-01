@@ -298,6 +298,20 @@ Define the activity, scope, responsible authority, consequence, deadline and pro
 
 Preserve mandatory protections. If delivery rises while recovery declines, report both. Do not divide percentage changes in different measures to estimate conversion.
 
+### When review queues grow
+
+[Evidence audit and sensitivity check](bibliography/reviews/AS-0542.md) · Record these observations separately by risk class. A tool's adoption rate cannot stand in for effective protection.
+
+| Measure | Denominator and check |
+|---|---|
+| Arrival and disposition | Track each eligible submission to acceptance, refusal, withdrawal or pending status at a fixed horizon. Reconcile opening stock plus arrivals minus exits with closing stock. Separate transfers and reopenings. |
+| Waiting and work | Record first automated check, first substantive human response where applicable, final disposition and remedy. Report elapsed time separately from staff minutes. Retain uncommented cases and account for unfinished ones. |
+| Automated reach | Report logged executions per eligible item and the fraction of unique items checked. Separate silent passes, comments, enforced holds, overrides and escalations. Label missing telemetry unknown. |
+| Effective protection | Independently sample flagged and unflagged work. Weight by sampling probability. Report missed material defects, false stops and timely correction among confirmed problems with uncertainty. |
+| Capacity under load | At comparable risk and budget, find the highest sustained arrival rate meeting predefined protection and remedy requirements without growing overdue stock. Report untested ranges. |
+
+Use the same observation windows for comparisons. Report changes in demand, effort, quality and coverage separately. A longer queue calls for investigation before changing the assessment.
+
 ## Reporting and validation
 
 Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.

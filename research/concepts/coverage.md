@@ -4,6 +4,8 @@ Separate the fraction of consequential actions actually protected from the ratio
 
 Suppose 90 of 100 eligible payments receive a timely check. Two reviews of the same payment still count once. If the ten missed payments account for most value at risk, publish both transaction coverage and exposure coverage.
 
+[Chen and Stratton](https://fion.ac/jellyfish.pdf) distinguish firms using AI review, the share of comments AI generates and requests receiving an AI comment. Each has a different denominator. A silent check can protect an action. A visible comment can go unheeded. Link execution records to dispositions and sampled outcomes before estimating protection.
+
 ## Practical check
 
 Sample the complete transaction population. Estimate timely effective protection by risk class. Report unknown traffic and overlapping controls separately.

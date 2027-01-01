@@ -53,6 +53,8 @@ $
 
 This conditional identity depends on the assumed demand relationship. If exposure per unit changes through $k$, subtract its growth rate as well. If the elasticity varies, return to directly measured demand or estimate a local relationship. Avoid inferring the sign of the gradient from a capability score alone.
 
+A longer queue can accompany growth in completed work. [Chen and Stratton](https://fion.ac/jellyfish.pdf) observe faster growth in submissions than merges and longer waits. Count work requiring a decision before a deadline and independently verify which decisions remained effective. Merge speed alone cannot determine the sign of the gradient.
+
 ## Understanding and corrective power
 
 Compare the share of findings people can explain with the share of consequential errors they can correct in time. Use distinct denominators. A community may understand more evidence yet lose its right to reopen decisions. An automatic safeguard may prevent more errors while fewer people can explain why it works. Report both trends before attributing one to the other.

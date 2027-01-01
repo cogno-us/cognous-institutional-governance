@@ -23,9 +23,11 @@ Each review separates the source finding, a competing explanation, a test that c
 | 14 | [AS-0227 · How much independent information does a panel add?](AS-0227.md) | Analyzed | 04 · 09 · 10 · 11 |
 | 15 | [AS-0184 · How governance enters an existing business process](AS-0184.md) | Analyzed | 02 · 04 · 06 · 07 · 11 |
 
-## Subsequent review
+## Subsequent reviews
 
-[AS-0541 · How much more software reaches users?](AS-0541.md) · With targeted comparisons to AS-0542 and AS-0543. The strongest implications concern 03 and 05. This review is separate from the fifteen above.
+[AS-0542 · When code waits for review](AS-0542.md) · Firm evidence, model sensitivity, automated oversight and a targeted comparison with AS-0544. Propositions 03–05 and 09.
+
+[AS-0541 · How much more software reaches users?](AS-0541.md) · Includes the initial comparison with AS-0542 and a targeted reading of AS-0543. The strongest implications concern 03 and 05. This review is separate from the fifteen above.
 
 ## Which result would change the argument?
 

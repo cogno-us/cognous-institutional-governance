@@ -9,7 +9,8 @@ Each entry links the source to its treatment. **Analyzed** means the linked disc
 ## Software delivery and institutional capacity
 
 - [Demirer, Musolff and Yang · Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools](https://doi.org/10.3386/w35275) — Analyzed · [Evidence and limits](reviews/AS-0541.md) · `AS-0541`
-- [Chen and Stratton · Artificial Intelligence in the Firm: Bottlenecks in Software Production](https://fion.ac/jellyfish.pdf) — Targeted review · [Evidence and limits](reviews/AS-0541.md) · `AS-0542`
+- [Chen and Stratton · Artificial Intelligence in the Firm: Bottlenecks in Software Production](https://fion.ac/jellyfish.pdf) — Analyzed · [When code waits for review](reviews/AS-0542.md) · `AS-0542`
+- [Maddila et al. · AI-Assisted Fixes to Code Review Comments at Scale (2025)](https://arxiv.org/abs/2507.13499) — Targeted review · [Comparison of review workflows](reviews/AS-0542.md#does-this-settle-ai-monitoring-ai) · `AS-0544`
 - [Cohen and Levinthal · Absorptive Capacity: A New Perspective on Learning and Innovation (1990)](https://doi.org/10.2307/2393553) — Targeted review · [Evidence and limits](reviews/AS-0541.md) · `AS-0543`
 
 ## Testing the weaker links

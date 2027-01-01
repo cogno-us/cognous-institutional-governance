@@ -132,6 +132,16 @@ Use the interactive-agent comparison from Table 6. Explain the rolling repositor
 
 Treat automated monitoring as a candidate response to volume. Test it against manual and combined review at equal resources, counting independent discoveries after approval, wrongful stops, remedy time and the retained authority to suspend and resume. Comparable protection with lower total effort favors automation. Shared blind spots or fewer useful outcomes weaken that conclusion. These data cannot establish a unique sustainable arrangement.
 
+## When review becomes the constraint
+
+[Chen and Stratton evidence audit](../bibliography/reviews/AS-0542.md) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#when-review-queues-grow)
+
+In the chapter on protective friction, show a team completing more reviews while work waits longer. Use the 35.7% rise in submissions, 26.0% in merges and 1.99 additional days at month twelve as three distinct estimates. Explain why monthly flow differences cannot identify which work was lost. Include the similar issue outcomes across firms with different delays as counterevidence.
+
+In the discussion of delegated oversight, distinguish who checks, who can stop an action, who may authorize resumption and who verifies that correction worked. Test whether automated checks with selective escalation preserve independent correction at loads that defeat routine individual approval. Include silent decisions, shared misses and costs borne by other people. The strongest comparison gives each feasible arrangement the same resources and protections.
+
+Use the comment sensitivity example to show how stronger scrutiny can resemble declining productivity. Keep the labor shift and 62.4% decomposition in a labeled model discussion. Omit calendar predictions of exhaustion and job losses. Neither lower reviewer productivity nor the unique sustainability of AI monitoring AI follows from the evidence. A credible demonstration requires sustained load, independent error detection and a tested remedy.
+
 ## What the fifteen comparisons change
 
 [Review notes](../bibliography/reviews/README.md) · [Evidence by proposition](../ALVORADA_RUNNING_ANALYSIS.md#testing-the-weaker-links)

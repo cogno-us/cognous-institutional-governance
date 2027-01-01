@@ -14,6 +14,10 @@ Divide material findings receiving a warranted, timely response by all findings 
 
 For a faster claims service, measure additional errors prevented per review hour. Measure the share of processing gains reaching eligible claimants separately. The first can improve while the second falls.
 
+### More findings or better protection?
+
+In the [firm review study](https://fion.ac/jellyfish.pdf), a change in commenting enters the model of effective review productivity. Independent adjudication can separate more incoming defects from more thorough detection. Count confirmed material errors corrected by the deadline per total hour across authors, reviewers and recipients. Also report remaining errors per eligible action. A higher correction count can coexist with a higher incoming defect rate.
+
 ## Practical check
 
 Compare matched offices or stagger introduction. Measure additional justified corrections completed before the deadline per staff hour, counting appeals and work shifted to applicants. Track false stops and severity separately. If outcomes would have improved anyway, do not credit the full change to the intervention.

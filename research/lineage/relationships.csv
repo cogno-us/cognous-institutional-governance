@@ -1780,9 +1780,14 @@ AS-0541,interpreted_through,capability-conversion-efficiency
 AS-0541,interpreted_through,governance-as-productive-capital
 AS-0541,interpreted_through,governance-mediated-augmentation
 AS-0542,interpreted_through,bottleneck-displacement
+AS-0542,interpreted_through,capability-conversion-efficiency
+AS-0542,interpreted_through,coverage
 AS-0542,interpreted_through,governance-as-productive-capital
+AS-0542,interpreted_through,governance-conversion-efficiency
 AS-0542,interpreted_through,gradient
 AS-0543,interpreted_through,governance-mediated-augmentation
+AS-0544,interpreted_through,bottleneck-displacement
+AS-0544,interpreted_through,governance-conversion-efficiency
 C01,applies,authority
 C01,applies,contextual-fit
 C01,bibliography,AS-0060
@@ -3107,6 +3112,14 @@ When independent agents act at once,links_concept,collective-failure-under-local
 When independent agents act at once,links_concept,emergent-temporal-synchronization
 When independent agents act at once,links_concept,temporal-capacity-mismatch
 When independent agents act at once,links_concept,temporal-coordination-misattribution
+When more work waits for review,cites,AS-0542
+When more work waits for review,cites,AS-0544
+When more work waits for review,links_concept,bottleneck-displacement
+When more work waits for review,links_concept,coverage
+When more work waits for review,links_concept,governance-conversion-efficiency
+When more work waits for review,links_concept,gradient
+When more work waits for review,mentions,C21
+When more work waits for review,mentions,C30
 Who benefits when discovery accelerates?,cites,AS-0052
 Who benefits when discovery accelerates?,links_concept,capability-conversion-efficiency
 Who benefits when discovery accelerates?,links_concept,consequence-bearing-asymmetry
@@ -3192,6 +3205,7 @@ behavioral-independence-deficit,cites,AS-0538
 borrowed-trust,cites,AS-0043
 bottleneck-displacement,cites,AS-0043
 bottleneck-displacement,cites,AS-0542
+bottleneck-displacement,cites,AS-0544
 capability-conversion-efficiency,cites,AS-0052
 capability-conversion-efficiency,cites,AS-0541
 capability-overhang,cites,AS-0104
@@ -3229,6 +3243,7 @@ correctness,cites,AS-0402
 correctness,cites,AS-0405
 correctness,illustrated_by_public_case,AC-0024
 countervailing-intelligence,cites,AS-0052
+coverage,cites,AS-0542
 cross-jurisdictional-correction,cites,AS-0112
 decision-comprehension,cites,AS-0018
 decision-level-discoverability,cites,AS-0042
@@ -3285,6 +3300,7 @@ governance-as-productive-capital,cites,AS-0541
 governance-capacity-inequality,cites,AS-0048
 governance-commitment-drift,cites,AS-0047
 governance-conversion-efficiency,cites,AS-0038
+governance-conversion-efficiency,cites,AS-0542
 governance-economies-of-scale,cites,AS-0044
 governance-implementation-depth,cites,AS-0042
 governance-importation,cites,AS-0045
@@ -3299,6 +3315,7 @@ gradient,cites,AS-0135
 gradient,cites,AS-0157
 gradient,cites,AS-0223
 gradient,cites,AS-0326
+gradient,cites,AS-0542
 gradient,illustrated_by_public_case,AC-0001
 handoff,cites,AS-0017
 horizontal-authority-substitution,cites,AS-0041
