@@ -25,7 +25,10 @@ original = index.read_text(encoding='utf-8')
 by_use = original[original.index('## Foundations\n'):]
 titles = {k:t for t,k in re.findall(r'\[([^\]]+)\]\(([\w-]+)\.md\)', by_use)}
 keys = {r['concept_key'] for r in rows}
-require(len(keys) == len(rows) and keys == set(titles) and keys == {p.stem for p in concepts.glob('*.md') if p != index}, 'Check for duplicate or missing concepts')
+merged = read(here/'merged.csv')
+former = {r['concept_key'] for r in merged}
+require(len(former)==len(merged) and not former & keys and not former & tests.keys(), 'Invalid consolidation')
+require(len(keys) == len(rows) and keys == set(titles) and (keys | former) == {p.stem for p in concepts.glob('*.md') if p != index}, 'Check for duplicate or missing concepts')
 require(tests.keys() <= keys, 'Unmapped instrument concept')
 levels = dict.fromkeys(['Foundational','Shared principle','Subordinate concept'], 'Core framework')
 levels.update(Supporting='Applied framework', Peripheral='Research corpus')
@@ -101,7 +104,22 @@ for r in rows:
         related = [x for x in subs if x['secondary_link']==k]
         if related:
             notes.append('**Related concepts** · '+links(related))
+    cross_refs = [link(item,'') for item in merged if item['target']==k]
+    if cross_refs:
+        notes.append('<details><summary>Former terms and source notes</summary>\n\n'+' · '.join(cross_refs)+'\n\n</details>')
     out[path] = body+'\n\n<!-- reading path -->\n'+'\n\n'.join(notes)+'\n'
+
+# Preserve citations on the original keys so a narrower source is never
+# silently credited with the broader conclusion.
+for item in merged:
+    k, target = item['concept_key'], item['target']
+    path = concepts / (k+'.md')
+    heading = item['heading']
+    require(target in keys and '## '+heading+'\n' in out[concepts/(target+'.md')], k)
+    anchor = heading.lower().replace(' ','-').rstrip('?')
+    refs = item['source_context']
+    entry = f"# {item['title']}\n\nConsolidated under [{by_key[target]['title']}]({target}.md#{anchor}). {item['distinction']}"
+    out[path] = entry + ('\n\n'+refs if refs else '')+'\n'
 
 guide = ['# Seven foundations and three shared principles',
          '[Public introduction](introduction.md) · [Concept index](../concepts/README.md) · [Classification register](concepts.csv) · [Governance instruments](../instruments/README.md)',
@@ -126,6 +144,8 @@ for f in principles + public:
             if items:
                 guide.append('**'+levels[tier]+'** · '+links(items,'../concepts/'))
 guide.extend(['## Maintaining the hierarchy',
+              'Use an existing concept whenever it can express the same decision or test. The [consolidation register](merged.csv) maps former names to active entries. Each old link retains its narrower distinction and sources. Historical classifications stay with the original key.',
+              'The December 2026 review selected peripheral entries without recorded case applications, comparison cases, case links, running analysis links or instrument assignments. Direct uses in the propositions, synthesis and Governability Index were retained. This measures recorded use only.',
               'In [concepts.csv](concepts.csv), core_id preserves the original group and its f01–f25 anchor. The question column retains the thematic grouping. Follow primary_parent for the hierarchy and secondary_link for an additional application. Only the seven foundations have public_order.',
               'The [embedded terms](subordinate.csv) share their parent’s page and key. The 15 separately registered subordinate concepts retain their own keys. Preserve keys when titles change.',
               'For a new concept add its entry and subject link under Browse by use. Run `python3 research/hierarchy/build.py` from the repository root and repeat with `--check`. Review the introduction and manuscript notes whenever the selection changes. Instrument links come from the [test mapping](../instruments/mapping.csv).'])
@@ -151,7 +171,7 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 | [Applied framework](../hierarchy/README.md#f01) | {counts[1]} | Use the supporting concepts under each core entry to investigate a mechanism or design a check. |
 | [Research corpus](../hierarchy/concepts.csv) | {counts[2]} | Filter by Peripheral for specialist applications and research questions, also grouped under each core entry. |
 
-The [register](../hierarchy/concepts.csv) contains {len(rows)} distinct concepts. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
+The [register](../hierarchy/concepts.csv) contains {len(rows)} active concepts. The [former names](../hierarchy/merged.csv) are searchable cross-references and do not count separately. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
 
 ## Core framework
 

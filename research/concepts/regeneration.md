@@ -47,7 +47,17 @@ Budget time for independent reproduction, supervised practice and rotation into 
 
 [Preston, Murray and Ginns, pp. 44–45](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Who can rebuild the knowledge?
+
+Have another team reconstruct a consequential judgment from retained evidence. Check who maintains the shared methods and trains the next independent reviewer.
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f20) · Subordinate concept · Under [Delegation Slope](endogenous-governance-capacity.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G7.2](../instruments/G7.md)
 
 Test whether the next generation can investigate, repair and teach unfamiliar work independently. Present expertise can outlast the training that produced it.
+
+<details><summary>Former terms and source notes</summary>
+
+[Cognitive Public Goods](cognitive-public-goods.md) · [Collective Competence Externality](collective-competence-externality.md) · [The Index](the-index.md) · [Cognitive mercantilism](mercantilism.md) · [Proof reuse and abstraction](proof.md)
+
+</details>

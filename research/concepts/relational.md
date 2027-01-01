@@ -34,7 +34,17 @@ A developer can suspend its own run while a third party affected by the run may 
 
 [Preston, Murray and Ginns, pp. 28–29](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Who can obtain a remedy?
+
+Trace one disputed decision from the affected party to the institution able to change it. Compare access, expertise and response times across groups, including those bearing indirect costs.
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f01) · Shared principle
 
 Who can direct or contest which decision, for whose benefit and by when? An operator can gain control while a person affected by the same system loses it.
+
+<details><summary>Former terms and source notes</summary>
+
+[Bounded operator stance](bounded.md) · [Exposure–Vulnerability Divergence](exposure-vulnerability-divergence.md) · [Governance Capacity Inequality](governance-capacity-inequality.md) · [Institutional Competence Allocation](institutional-competence-allocation.md) · [Regulatory Forum Competition](regulatory-forum-competition.md)
+
+</details>

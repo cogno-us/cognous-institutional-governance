@@ -16,7 +16,7 @@ Use this index to follow an external work into a case, see how a concept is appl
 
 The [Firefly analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once) adds two research-derived entries and two applications. Temporal Capacity Mismatch and Behavioral Independence Deficit have an initial S2 classification pending separate adversarial comparison. The historical review covers 136 syntheses and its 72 operationalizations retain their original mapping.
 
-The [policy response review](../bibliography/reviews/warnings-and-policy.md) adds an S3 timing diagnostic and an S2 application of focusing events. The live register contains 262 concepts and 140 syntheses. The earlier assessments remain historical snapshots.
+The [policy response review](../bibliography/reviews/warnings-and-policy.md) adds an S3 timing diagnostic and an S2 application of focusing events. The historical register covers 262 keys, including 140 syntheses. The [active register](../hierarchy/concepts.csv) counts 209 concepts. The [consolidation register](../hierarchy/merged.csv) preserves 53 former keys with their individual evidence histories. A source for a specific application need not support the entire parent concept. The earlier assessments remain historical snapshots.
 
 ## Synthesis contributions
 

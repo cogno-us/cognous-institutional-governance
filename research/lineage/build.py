@@ -83,6 +83,14 @@ def build(use_git):
             require(key(url) not in links, 'Ambiguous URL '+url)
             links[key(url)] = sid
     concepts = {f:t for t,f in re.findall(r'\[([^\]]+)\]\(([\w-]+)\.md\)',read(R/'concepts/README.md'))}
+    # Preserve former keys as historical evidence records.
+    with (R/'hierarchy/merged.csv').open(encoding='utf-8') as stream:
+        merged = list(csv.DictReader(stream))
+    active = set(concepts)
+    for row in merged:
+        slug = row['concept_key']
+        require(slug not in concepts and row['target'] in active, slug)
+        concepts[slug] = row['title']
     articles = sections(read(R/RUN),r'^## (.+)$')
     raw = read(R/CASE)
     cases = sections(raw,CASE_RE)

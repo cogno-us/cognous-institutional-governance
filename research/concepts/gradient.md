@@ -113,7 +113,17 @@ Calculate separate trends for initial screening, escalation, independent judgmen
 
 [Preston, Murray and Ginns, pp. 27–29, 45](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Which stage sets the pace?
+
+Compare growth in commitments with the capacity to plan, verify and repair them. Include new demand induced by cheaper production and work deferred to later periods.
+
 <!-- reading path -->
 [Public introduction · 2 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f18) · Foundation
 
 **Subordinate concepts** · [Intervention margin](timing.md)
+
+<details><summary>Former terms and source notes</summary>
+
+[Cognitive rebound and restraint](rebound.md) · [Automation debts](debt.md) · [Diverging capabilities](divergence.md) · [Software singularity](software-singularity.md)
+
+</details>

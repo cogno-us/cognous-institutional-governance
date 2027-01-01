@@ -63,7 +63,17 @@ Review cumulative permissions, resource use and dependencies across runs. A seri
 
 [Preston, Murray and Ginns, pp. 32–34, 42](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Can the parties act together?
+
+Give each party the same incident. Compare their interpretation of the obligation and test the handoff under simultaneous demand on shared resources.
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f11) · Shared principle
 
 Which effects must be assessed together? Separate decisions can each meet a local limit while their combined effect breaks a shared constraint across agents, institutions or time.
+
+<details><summary>Former terms and source notes</summary>
+
+[Implementation Asymmetry](implementation-asymmetry.md) · [Governance Interoperability](governance-interoperability.md) · [Selective coupling](coupling.md) · [Shared resources](commons.md) · [Semantic Treaty Gap](semantic-treaty-gap.md)
+
+</details>

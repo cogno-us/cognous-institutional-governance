@@ -68,9 +68,19 @@ A classifier can determine which actions ever reach a person with authority to r
 
 [Preston, Murray and Ginns, pp. 25–28](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Who set the terms of judgment?
+
+Reconstruct the alternatives before approval and at renewal. Check whether the adviser chose the standard by which its own success was judged.
+
 <!-- reading path -->
 [Public introduction · 4 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f04) · Foundation
 
 **Subordinate concepts** · [Authority Substitution](substitution.md#authority-substitution) · [Authority and custody](authority.md)
 
 **Related concepts** · [Alignment and governability](alignment-and-governability.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md) · [Dependence and subordination](dependence.md)
+
+<details><summary>Former terms and source notes</summary>
+
+[Authority inversion](inversion.md) · [Influence before approval](influence.md)
+
+</details>

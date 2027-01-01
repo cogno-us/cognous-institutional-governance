@@ -38,7 +38,17 @@ After restoring the affected state, change the rule or classification that admit
 
 [Preston, Murray and Ginns, pp. 41–42](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Did the method improve?
+
+Specify what would disprove the proposed fix. Test it on new decisions and check whether it preserves the ability to detect its own failures.
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f15) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
 
 Change the rule, objective or process that caused repeated errors. Verify a remedy for the individual separately from any reduction in recurrence.
+
+<details><summary>Former terms and source notes</summary>
+
+[Competing explanations](falsification.md) · [Improving inquiry](inquiry.md) · [Recursive improvement](recursion.md) · [Forms of unpredictability](uncertainty.md) · [Reflexivity and forecasting](reflexivity.md)
+
+</details>

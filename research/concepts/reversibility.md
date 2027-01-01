@@ -43,7 +43,17 @@ Assess restoration separately for each affected party. Ending an operation can l
 
 [Preston, Murray and Ginns, pp. 36, 57](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Can essential work continue during exit?
+
+Rehearse withdrawal across dependent workflows. Compare independent capacity with minimum demand and verify when the last downstream use actually stops.
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f14) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Governability Ceiling](governability-ceiling.md) · [Test G9.3](../instruments/G9.md)
 
 A stop can prevent further effects without restoring what someone lost. Identify separately what can still be undone and by when.
+
+<details><summary>Former terms and source notes</summary>
+
+[Asymmetric reversibility](asymmetry.md) · [Recovery margin](recovery.md) · [Reversal record](record.md) · [Withdrawal latency](withdrawal.md) · [Planning horizon divergence](planning-horizon-divergence.md)
+
+</details>

@@ -36,7 +36,17 @@ Treat restart as a fresh authorization. Record the suspension trigger, independe
 
 [Preston, Murray and Ginns, pp. 29, 59–60](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## What can the institution still do at renewal?
+
+Repeat an independent challenge under realistic constraints. Compare the current ability to inspect, redirect and replace the work with the ability demonstrated at authorization.
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f24) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 
 A verified repair informs the decision to renew. Continuing authority also requires current evidence of legitimacy, competence and the ability to withdraw.
+
+<details><summary>Former terms and source notes</summary>
+
+[Effective handoff](effective-handoff.md) · [Handoff](handoff.md) · [Stress testing](stress.md)
+
+</details>

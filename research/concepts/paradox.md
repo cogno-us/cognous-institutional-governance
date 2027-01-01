@@ -61,5 +61,15 @@ Automating review can generate enough interruptions to put the safeguards themse
 
 [Preston, Murray and Ginns, pp. 36–38, 44](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## What protection survived the change?
+
+Compare the errors prevented, work displaced and independence of review before and after changing a safeguard. Include effects on other teams sharing the same resources.
+
 <!-- reading path -->
 [Public introduction · 1 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f16) · Foundation
+
+<details><summary>Former terms and source notes</summary>
+
+[Governance Commitment Drift](governance-commitment-drift.md) · [Governance oscillation](oscillation.md) · [Second-order paradox and displacement](displacement.md) · [Third-order paradox](oversight.md) · [Functions of friction](friction.md) · [Insurance and prevention](insurance.md)
+
+</details>

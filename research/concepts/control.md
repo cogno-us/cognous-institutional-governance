@@ -46,7 +46,17 @@ Allocate control across roles and timescales. Exercise an immediate stop, an ind
 
 [Preston, Murray and Ginns, pp. 29, 59–60](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## Could a challenge change the outcome?
+
+Ask the responsible party to explain a disputed action, escalate it past a conflicted reviewer and demonstrate a timely alternative. Verify the result.
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f10) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 
 Screen proposed arrangements for authority, knowledge, capacity and independence before comparing their benefits. A nominal supervisor can lack any of these.
+
+<details><summary>Former terms and source notes</summary>
+
+[Bindingness](bindingness.md) · [Decision comprehension](decision-comprehension.md) · [Fallback authority](mandate.md) · [Protected Epistemic Escalation](protected-epistemic-escalation.md)
+
+</details>

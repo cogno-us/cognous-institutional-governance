@@ -43,7 +43,17 @@ Identify who controls permissions, execution and the record of execution. If one
 
 [Preston, Murray and Ginns, pp. 25, 29](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
+## What did the mandate cover?
+
+Trace permissions separately for obtaining information, framing options, deciding and acting. A transfer at one stage need not authorize the next.
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f03) · Subordinate concept · Under [Authority Drift](substitution.md) · Also informs [Institutional Self-Correction](loops.md)
 
 Establish the baseline distribution of power over evidence, rules, action and records. Compare it over time to determine whether authority has shifted.
+
+<details><summary>Former terms and source notes</summary>
+
+[Delegation ladder](delegation.md) · [Knowledge Contribution Governance](knowledge-contribution-governance.md) · [Least Cognitive Privilege](privilege.md)
+
+</details>
