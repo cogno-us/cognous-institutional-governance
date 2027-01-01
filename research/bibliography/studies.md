@@ -6,6 +6,12 @@
 
 Each entry links the source to its treatment. **Analyzed** means the linked discussion interprets a finding, method or proposal and its implications for AI governance. **Targeted review** identifies a narrower assessment of particular sections or comparisons. A proposal, a reported incident and an experiment support different inferences.
 
+## Software delivery and institutional capacity
+
+- [Demirer, Musolff and Yang · Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools](https://doi.org/10.3386/w35275) — Analyzed · [Evidence and limits](reviews/AS-0541.md) · `AS-0541`
+- [Chen and Stratton · Artificial Intelligence in the Firm: Bottlenecks in Software Production](https://fion.ac/jellyfish.pdf) — Targeted review · [Evidence and limits](reviews/AS-0541.md) · `AS-0542`
+- [Cohen and Levinthal · Absorptive Capacity: A New Perspective on Learning and Innovation (1990)](https://doi.org/10.2307/2393553) — Targeted review · [Evidence and limits](reviews/AS-0541.md) · `AS-0543`
+
 ## Testing the weaker links
 
 [Read in order](reviews/README.md) · [Combined interpretation](../ALVORADA_RUNNING_ANALYSIS.md#testing-the-weaker-links)

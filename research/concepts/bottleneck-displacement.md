@@ -2,6 +2,10 @@
 
 Removing a constraint at one stage can move the queue elsewhere. Faster screening can leave more people waiting for the same number of appointments.
 
+## Downstream cost transfer
+
+A producer can save effort by shifting verification, integration or repair to another party. Extra staffing may conceal the transfer by keeping queues short. Conversely, demand can create a queue with no transfer. [Chen and Stratton](https://fion.ac/jellyfish.pdf) measure longer review intervals. Establishing a transfer also requires evidence of effort saved and added, who bears each cost and what service changed. Separate elapsed waiting from labor time.
+
 ## Practical check
 
 Compare waiting times, unfinished cases and work hours at every stage before and after the change. Include travel and repeat visits.

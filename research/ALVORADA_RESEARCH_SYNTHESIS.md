@@ -136,6 +136,8 @@ Screening costs can change which method delivers the most benefit. Compare metho
 
 ## Optimal Governance revision priorities
 
+[Production and verification](propositions/optimal-governance.md#when-governance-makes-production-valuable) · Test whether governance investment enables additional useful delivery after transferred work, maintenance and remedy. Measure the effects of selection separately from delay.
+
 When a team writes its own procedures, assess both the decisions and the authority to make the next rule. A copied exception may become compulsory. A withdrawn approval requirement may still block work. Follow [Anthropic’s operational accounts](ALVORADA_AUTHORITY_CASES.md#c13) through [three proposed comparisons](propositions/optimal-governance.md#governing-rules-made-during-work) on authority, deferred maintenance and independence of evidence.
 
 [Foundational propositions](propositions/README.md) · [Conditional hypotheses and tests](propositions/hypotheses.md) · [Revision decisions and limits](propositions/optimal-governance.md)

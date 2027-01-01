@@ -6,7 +6,7 @@ An institution can follow every required procedure and still leave a serious ris
 
 [Concepts by role](concepts/README.md) · [Case comparisons](ALVORADA_AUTHORITY_CASES.md#find-a-comparison) · [Selecting measures](ALVORADA_GOVERNABILITY_INDEX.md#selecting-measures) · [Optimal Governance revision priorities](ALVORADA_RESEARCH_SYNTHESIS.md#optimal-governance-revision-priorities)
 
-[Fifteen reviews](#testing-the-weaker-links) · [Delegated oversight](#when-governance-becomes-a-delegated-activity) · [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
+[Software delivery](#from-coding-activity-to-useful-software) · [Fifteen reviews](#testing-the-weaker-links) · [Delegated oversight](#when-governance-becomes-a-delegated-activity) · [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
 
 [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Agent governance](#how-agent-teams-make-and-retire-rules) · [Democratic authority](#who-can-change-the-rules)
 
@@ -856,6 +856,14 @@ The public sequence and the research hypotheses serve different purposes. These 
 The [case applications](lineage/applications.md) preserve a distinct question for each comparison. AS-0223 supplies a later analytical lens. The cases retain their own evidence and the concepts retain their formative sources. The five walkthroughs add no cases. The public page uses its own AC identifiers.
 
 Track four outcomes prospectively across successive renewals. Does a successful record displace independent reassessment? Do interruption costs selectively remove protective checks? Can independent performance decline while assisted output improves? How much does a demonstrated ability to switch, refuse or restore cost? Use fresh tasks, matched workloads, independent outcome adjudication and recorded staffing changes. Improvements in independent performance and intervention at lower total cost would weaken the deterioration hypothesis. See the [seven measures](ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight) and [book revision notes](propositions/optimal-governance.md#when-governance-becomes-a-delegated-activity).
+
+## From coding activity to useful software
+
+[AS-0541 · Demirer, Musolff and Yang](https://doi.org/10.3386/w35275) strengthens proposition 03. In the pooled interactive comparison, weekly commits rose an estimated 153.2% and the repository release measure rose 19.8%. The latter counts recently touched repositories issuing releases. The estimate does not trace a developer’s code to use. No separate release estimate exists for autonomous agents. [Full review and proposition map](bibliography/reviews/AS-0541.md).
+
+[AS-0542 · Chen and Stratton](https://fion.ac/jellyfish.pdf) gives proposition 05 a more direct test. Longer waits for review in firms make [bottleneck displacement](concepts/bottleneck-displacement.md) credible. A review interval alone cannot establish labor cost under 04. In [C21](ALVORADA_AUTHORITY_CASES.md#c21), an additional comparison exposed defects that passing tests missed. In [C34](ALVORADA_AUTHORITY_CASES.md#c34), completion required work beyond screening. Neither case estimates a general loss.
+
+Separate [capability conversion](concepts/capability-conversion-efficiency.md) from the [institution’s ability to use output](concepts/governance-mediated-augmentation.md). [AS-0543 · Cohen and Levinthal](https://doi.org/10.2307/2393553) provides the learning precedent. Additional review is [productive capital](concepts/governance-as-productive-capital.md) when it enables more valuable outcomes after costs. Useful rejection, larger releases and weak demand can all coexist with slower growth in release counts. Test delegated monitoring against equal-budget alternatives and independently measured misses before drawing conclusions under 09 or 11. Retain all twelve ratings.
 
 ## Testing the weaker links
 

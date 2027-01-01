@@ -284,6 +284,20 @@ Define the activity, scope, responsible authority, consequence, deadline and pro
 
 **Prospective test.** Compare current practice, simpler enforceable limits and layered monitoring on matched fresh work. Measure first at baseline and again after workload changes, reviewer turnover and renewal. Test refusal and restart in a controlled exercise. Use held-out outcomes to check whether extra layers improve protection beyond what the same resources could achieve elsewhere. Results are provisional and specific to the workflow.
 
+## Optional module for delivery and displaced work
+
+[Evidence and design limits](bibliography/reviews/AS-0541.md) · Apply to comparable work over a prespecified horizon. Keep this diagnostic outside the score.
+
+| Question | Observation |
+|---|---|
+| What arrived? | Fix the eligible request cohort before treatment. Track attempts, rejections, pending items and completions by risk and complexity. |
+| What reached users? | Count independently accepted outcomes still useful at 30 and 90 days per eligible request. Report missing follow-up and later failures. Keep unlinked stage counts separate. |
+| Who paid? | Compare producer, reviewer, recipient and remedy hours per eligible request. Report waiting, compute, maintenance and fixed investment separately. Show total cost per sustained outcome when defined. |
+| What protected users? | Audit samples of approvals and refusals independently. Report missed defects, unnecessary stops, timely remedies and subgroup differences. |
+| What constrained delivery? | Compare added review capacity with unchanged review at comparable demand. Test selection, scope, adoption delay and demand before inferring overload. |
+
+Preserve mandatory protections. If delivery rises while recovery declines, report both. Do not divide percentage changes in different measures to estimate conversion.
+
 ## Reporting and validation
 
 Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.

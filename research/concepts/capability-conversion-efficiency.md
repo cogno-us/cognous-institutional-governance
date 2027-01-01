@@ -10,6 +10,10 @@ Report conversion separately for each intended population. Show who could enter 
 
 Compare realized benefits with a credible alternative within each starting competence group. Report uncertainty and implementation resources. An average near zero can conceal gains and losses in different groups.
 
+## Productivity transmission
+
+Trace the same work from production through acceptance to actual use. [Demirer, Musolff and Yang](https://doi.org/10.3386/w35275) show how activity and release measures can grow at different rates. Their marketplace evidence concerns separate populations. A valid conversion fraction needs linked units and a common denominator. When measures differ report them side by side. More experiments per accepted result can be worthwhile if quality improves or trials cost less.
+
 ## Practical check
 
 Name the intended beneficiary and outcome before deployment. Compare matched shifts with similar staffing and patient needs. Record gross savings, added work, who receives the gain and any change in service quality. If the gain and outcome use different units, report both with the conversion assumptions. Avoid ratios when the gain is zero or unmeasured.

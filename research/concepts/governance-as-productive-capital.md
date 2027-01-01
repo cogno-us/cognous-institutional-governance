@@ -18,6 +18,10 @@ A national testing facility can spread fixed costs across many services. Verify 
 
 Compare the recurring value of reusable evidence and evaluation sets with the cost of rebuilding them for each supplier. Discount stale tests and include the expense of maintaining independent reviewers.
 
+## Delivery and protection
+
+[Software production evidence](https://doi.org/10.3386/w35275) motivates a test of complementary investment. Compare the benefit of adding review capacity with and without production assistance. Measure accepted work that remains useful after correction costs. Include [downstream cost transfer](bottleneck-displacement.md#downstream-cost-transfer). A larger queue can coexist with better selection. A smaller queue can conceal missed defects.
+
 ## Practical check
 
 Compare ordinary practice with the proposed control at several loads. Keep rights and remedy requirements fixed. Count valid, authorized outcomes per total cost, including appeals and time borne by affected people. Test a simpler alternative and repeat after turnover. A right can warrant protection even when the productivity claim fails.

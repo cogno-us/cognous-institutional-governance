@@ -122,6 +122,16 @@ Use [Firefly](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-onc
 
 **Evidence that would change the argument.** Look for successive renewals in which independent discovery improves, refusal remains practicable and switching costs fall even as assistance expands. Retain the possibility that distributed control outperforms universal human approval. Do not infer incident frequency, aggregate effectiveness or a universal preference for the proposed seventeen components.
 
+## When governance makes production valuable
+
+[Evidence audit](../bibliography/reviews/AS-0541.md) · [Measurement design](../ALVORADA_GOVERNABILITY_INDEX.md#optional-module-for-delivery-and-displaced-work)
+
+In the discussion of economic pressure to remove friction, add the productive function of governance. A check can enable a useful change that would otherwise remain unsafe to authorize. It can also absorb scarce time without changing the result. Compare sustained benefits, avoided losses and transferred work separately. Deduct implementation and ongoing costs once. Preserve rights and future correction as constraints.
+
+Use the interactive-agent comparison from Table 6. Explain the rolling repository measure and the missing autonomous release estimate. Contrast C21 with a successful low-cost rejection. Preserve experimentation, increased scope and weak demand as competing explanations. Withhold any numerical estimate of lost value.
+
+Treat automated monitoring as a candidate response to volume. Test it against manual and combined review at equal resources, counting independent discoveries after approval, wrongful stops, remedy time and the retained authority to suspend and resume. Comparable protection with lower total effort favors automation. Shared blind spots or fewer useful outcomes weaken that conclusion. These data cannot establish a unique sustainable arrangement.
+
 ## What the fifteen comparisons change
 
 [Review notes](../bibliography/reviews/README.md) · [Evidence by proposition](../ALVORADA_RUNNING_ANALYSIS.md#testing-the-weaker-links)

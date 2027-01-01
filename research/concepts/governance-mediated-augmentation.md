@@ -4,6 +4,10 @@ The same assistance may yield different benefits because people differ in their 
 
 If participants choose the same advice but only some can finance it, test implementation resources before concluding that judgment accounts for unequal results.
 
+## Institutional absorption capacity
+
+[Cohen and Levinthal](https://doi.org/10.2307/2393553) describe how prior knowledge helps firms recognize, assimilate and apply external information. Operational capacity to use AI output also depends on time, authority and resources. Compare equally capable teams given the same proposals and different verification or implementation support. Test whether independently accepted outcomes improve under sustained load. Check for insufficient demand and useful rejection before diagnosing a capacity deficit.
+
 ## Practical check
 
 Vary review support while holding the task and assistance constant. Compare independently assessed outcomes by prior competence and resources. Check for gains, losses and unchanged results.
