@@ -1,6 +1,6 @@
 # Alvorada bibliography
 
-**30 December 2026** · [Research overview](../README.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md) · [Research synthesis](../ALVORADA_RESEARCH_SYNTHESIS.md)
+**31 December 2026** · [Research overview](../README.md) · [Running analysis](../ALVORADA_RUNNING_ANALYSIS.md) · [Research synthesis](../ALVORADA_RESEARCH_SYNTHESIS.md)
 
 [Research lineage](../lineage/README.md) · [External source register](register/README.md) · [Search all source IDs](register/sources.csv)
 
@@ -8,7 +8,7 @@ Use this bibliography to find the evidence behind a governance claim or select t
 
 | Review status | What is recorded |
 |---|---|
-| [Analyzed or targeted review](studies.md) | 73 studies, frameworks and related works. Each entry identifies the question examined and links to the assessment. Targeted reviews cover selected passages or specific comparisons. |
+| [Analyzed or targeted review](studies.md) | 74 studies, frameworks and related works. Each entry identifies the question examined and links to the assessment. Targeted reviews cover selected passages or specific comparisons. |
 | [Not yet analyzed](pending.md) | 28 works identified for further analysis. Each has a question to investigate. |
 | [Prior and parallel literature](prior-literature.md) | 48 works compared with 37 formulations. Comparison and standalone review are tracked separately. |
 | [Synthesis comparisons](synthesis-literature.md) | 227 works used to challenge 136 claims. [Results](../lineage/synthesis-review.md) |

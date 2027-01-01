@@ -58,6 +58,12 @@ Alvorada traces how the burden of justifying a departure shifts. Authority Subst
 
 **Related case.** [Rite Aid’s facial recognition alerts](https://alvorada-ai.org/AC-0002.html) How did staff act on a facial recognition alert? The allegations and the terms of the settlement are separate evidence.
 
+## Delegated oversight
+
+A classifier can determine which actions ever reach a person with authority to refuse. Independently sample the actions excluded from review and ask whether the reviewer could discover and reverse an incorrect classification.
+
+[Preston, Murray and Ginns, pp. 25–28](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Public introduction · 4 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f04) · Foundation
 

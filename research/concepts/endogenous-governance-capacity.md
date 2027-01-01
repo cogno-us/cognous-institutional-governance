@@ -49,6 +49,12 @@ Alvorada extends the question to supervision, correction and succession. It asks
 
 **Related case.** [METR’s study of AI coding time](https://alvorada-ai.org/AC-0003.html) What did the study measure about task duration, and what would a separate test of learning require?
 
+## Delegated oversight
+
+Delegating evaluation changes how supervisors learn. Follow experienced reviewers and incoming staff separately. Test unaided diagnosis on unfamiliar work alongside assisted performance and record the independent practice each group retains.
+
+[Preston, Murray and Ginns, pp. 44, 47](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Public introduction · 5 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f19) · Foundation
 

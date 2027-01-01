@@ -67,6 +67,12 @@ Alvorada connects detection, investigation, judgment, intervention, verification
 
 **Related case.** [Deloitte’s AI citation errors in a university merger report](https://alvorada-ai.org/AC-0030.html) What did the refund resolve, and what evidence would establish a change in review practice?
 
+## Delegated oversight
+
+Distinguish prevention before effect, containment after onset, detection, recovery and structural correction. Record the time and evidence for each. A later audit can support learning even when it is too late to protect the original subject.
+
+[Preston, Murray and Ginns, pp. 41–42](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Public introduction · 3 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f12) · Foundation
 

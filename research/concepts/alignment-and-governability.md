@@ -28,6 +28,12 @@ Alvorada separates compliance with a current instruction from the institution’
 
 **Related case.** [Replit Agent’s deletion of business contacts](https://alvorada-ai.org/AC-0011.html) What was the difference between issuing a freeze instruction and preventing a change?
 
+## Delegated oversight
+
+An honest proposal can carry a flaw into a successor. Test whether evidence of deterioration changes the authorization decision even when the participants have pursued their stated goals in good faith.
+
+[Preston, Murray and Ginns, pp. 36–38](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f06) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Authority Drift](substitution.md) · [Test G1.3](../instruments/G1.md)
 

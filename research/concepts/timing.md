@@ -33,6 +33,12 @@ Alvorada includes the time spent detecting, interpreting and authorizing a respo
 
 **Related case.** [Project Glasswing’s first six weeks](https://alvorada-ai.org/AC-0001.html) Which dates establish discovery and repair, and which dates would be needed to calculate exposure?
 
+## Delegated oversight
+
+Use the first consequential effect as the prevention deadline. For an action stopped after onset, estimate what had already occurred and what remained preventable. A positive containment margin can coexist with a missed prevention deadline.
+
+[Preston, Murray and Ginns, pp. 34–36](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f13) · Subordinate concept · Under [Governability Gradient](gradient.md) · Also informs [Institutional Self-Correction](loops.md)
 

@@ -35,6 +35,12 @@ Alvorada asks institutions to specify which permissions narrow when they lose th
 
 **Related case.** [OpenAI’s unauthorized EIM-1 network connection](https://alvorada-ai.org/AC-0004.html) Which record allowed investigators to reconstruct how external access occurred?
 
+## Delegated oversight
+
+Follow material findings from independent observation through classification, filtering, summarization and delivery. Audit discarded items. An intact record can omit an effect or leave a decision-maker unaware of its significance.
+
+[Preston, Murray and Ginns, pp. 25, 28](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f08) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G2.3](../instruments/G2.md)
 

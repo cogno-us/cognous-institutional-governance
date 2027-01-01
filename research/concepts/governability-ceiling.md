@@ -51,6 +51,12 @@ Alvorada defines a limit by the first required protection an institution can no 
 
 **Related case.** [Project Glasswing’s first six weeks](https://alvorada-ai.org/AC-0001.html) Which stages of repair would have to be measured before estimating a sustainable rate of discovery?
 
+## Delegated oversight
+
+Set authorization limits using demonstrated capacity at peak review demand. If independent checks remain untested at the proposed scale, restrict scope or stage the expansion until the institution can demonstrate timely intervention.
+
+[Preston, Murray and Ginns, pp. 42–45](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Public introduction · 6 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f17) · Foundation · [Test G6.2](../instruments/G6.md)
 

@@ -25,6 +25,8 @@ Each entry links the source to its treatment. **Analyzed** means the linked disc
 
 ## Delegation and research oversight
 
+- [Preston, Murray and Ginns · When AI Checks AI (December 2026)](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) — Analyzed · [Oversight, disagreement and resumption](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · `AS-0223`
+
 - [Sagi Shaier and Orit Peleg · The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs (2026, arXiv:2612.46851v1)](https://arxiv.org/html/2612.46851v1) — Analyzed · [Timing, capacity and attribution](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once) · [Code](https://github.com/Shaier/multi_agent_synchronization) · `AS-0538`
 
 - [Hall, Wang, Zou, McCain and Ganguli · The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance) · [Appendices A–D](https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf) · [Experimental code](https://github.com/anthropics/multi-agent-political-economy) — Analyzed · [Collective failures, communication and rule withdrawal](../ALVORADA_RUNNING_ANALYSIS.md#how-agent-teams-make-and-retire-rules) · `AS-0015`

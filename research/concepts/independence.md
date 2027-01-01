@@ -56,6 +56,12 @@ Alvorada defines independence in relation to a particular error. A second check 
 
 **Related case.** [Fabricated ChatGPT citations in Mata v. Avianca](https://alvorada-ai.org/AC-0014.html) Which source could establish whether the cited decisions existed?
 
+## Delegated oversight
+
+Test independence of failure. Among independently established errors missed by the first check, measure which a second check detects in time. Compare methods and evidence sources as well as providers. Report shared misses and false alarms.
+
+[Preston, Murray and Ginns, pp. 27–28, 43](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f09) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G3.1](../instruments/G3.md)
 

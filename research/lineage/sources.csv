@@ -24,7 +24,7 @@ AS-0022,Analyzed,C28,intervention-amplification pacing recursion,,Can correction
 AS-0023,Analyzed,C28,derivative-knowledge-governability,capability-overhang control-displacement,What does a research pause change?,AR-009,control-displacement derivative-knowledge-governability intervention-effectiveness-gap,,intervention-amplification pacing
 AS-0024,Analyzed,C28 C29,alignment-and-governability evidentiary-endogeneity intervention-induced-opacity normative-transfer-limits recursive-behavioral-inheritance,alignment-and-governability intervention-induced-opacity,What does better behavior establish?,AR-010,alignment-and-governability evidentiary-endogeneity intervention-induced-opacity normative-transfer-limits recursive-behavioral-inheritance,,
 AS-0025,Analyzed,C29,evaluation-awareness-asymmetry,,What does better behavior establish?,AR-010,evaluation-awareness-asymmetry,,
-AS-0026,Analyzed,C30,governance-signal-attrition gradient independence observability-as-a-condition-of-delegation,corrective-information-bottleneck governance-signal-attrition,When a detected warning disappears | Who may change the purpose of delegated work?,AR-011 AR-012,control-plane-independence corrective-information-bottleneck governance-compression-loss governance-signal-attrition,,
+AS-0026,Analyzed,C30,governance-signal-attrition gradient independence observability-as-a-condition-of-delegation,corrective-information-bottleneck governance-signal-attrition,When a detected warning disappears | When governance becomes a delegated activity | Who may change the purpose of delegated work?,AR-011 AR-012,control-plane-independence corrective-information-bottleneck governance-compression-loss governance-signal-attrition,,
 AS-0027,Analyzed,C12 C31,instruction-authority-conflation,agenda emergent-collective-organization instruction-authority-conflation,Cross-case comparisons | Who may change the purpose of delegated work?,AR-004 AR-012,emergent-collective-organization emergent-communicative-opacity instruction-authority-conflation instrumental-persistence-and-corrigibility privilege,,
 AS-0028,Analyzed,C31,exploration-control-dilemma recursive-behavioral-inheritance,,Who may change the purpose of delegated work?,AR-012,emergent-collective-organization emergent-communicative-opacity exploration-control-dilemma instruction-authority-conflation instrumental-persistence-and-corrigibility,,
 AS-0029,Analyzed,C31,,,When does agreement stop tracking evidence?,AR-016,convergence-correctness-divergence endogenous-semantic-attractor epistemic-escape-capacity recursive-reinforcement semantic-compression-versus-collapse,,
@@ -33,7 +33,7 @@ AS-0031,Analyzed,C31,,,When does agreement stop tracking evidence?,AR-016,conver
 AS-0032,Analyzed,,composition coordination-governability-divergence governability-ceiling governance-as-productive-capital organizational-scaling-laws scarcity-rent-erosion supercooperative-intelligence,,What limits the scale of organized intelligence?,AR-017,coordination-governability-divergence governability-ceiling governance-as-productive-capital organizational-scaling-laws scarcity-rent-erosion supercooperative-intelligence,,
 AS-0033,Analyzed,,,,What limits the scale of organized intelligence?,AR-017,,,governability-by-architectural-selection
 AS-0034,Analyzed,C21,,bottleneck-displacement verification,Cross-case comparisons,AR-004,verification,,
-AS-0035,Analyzed,C22,,abstraction capital,Cross-case comparisons,AR-004,migration proof,,
+AS-0035,Analyzed,C22,,abstraction capital,Cross-case comparisons | When governance becomes a delegated activity,AR-004,migration proof,,
 AS-0036,Analyzed,C33,investigative-dependence,emergent-governance-perimeter remediation-reauthorization-gap,What warrants restarting a collective activity?,AR-021,investigative-dependence,,
 AS-0037,Analyzed,,corrective-friction-asymmetry evaluation-deployment-gap evidence-dilemma observability-as-a-condition-of-delegation residual-exposure-growth safeguard-failure-correlation,,What evidence warrants continued delegation?,AR-018,corrective-friction-asymmetry evaluation-deployment-gap evidence-dilemma observability-as-a-condition-of-delegation residual-exposure-growth safeguard-failure-correlation,,control-retention-horizon
 AS-0038,Analyzed,,assurance-expiration epistemic-exposure-divergence governability-measurement-asymmetry governance-conversion-efficiency incident-visibility-bias recursive-regulatory-dependence verification-debt,,Can governance gains be measured?,AR-019,assurance-expiration epistemic-exposure-divergence governability-measurement-asymmetry governance-conversion-efficiency incident-visibility-bias recursive-regulatory-dependence verification-debt,,governability-measurement-asymmetry
@@ -221,7 +221,7 @@ AS-0219,Listed,,,,,,,,
 AS-0220,Listed,,,,,,,,
 AS-0221,Listed,,,,,,,,
 AS-0222,Listed,,,,,,,,
-AS-0223,Listed,,,,,,,,
+AS-0223,Analyzed,C06 C13 C17 C18 C19 C20 C21 C22 C28 C29 C30 C31 C32 C33,agency alignment-and-governability authority composition control correctness dependence endogenous-governance-capacity governability-ceiling gradient independence instruments loops non-compensable-governance-conditions observability-as-a-condition-of-delegation optimal paradox placement regeneration relational reversibility rights structural-correction substitution timing,agency alignment-and-governability authority composition control correctness dependence endogenous-governance-capacity governability-ceiling gradient independence instruments loops non-compensable-governance-conditions observability-as-a-condition-of-delegation optimal paradox placement regeneration relational reversibility rights structural-correction substitution timing,When governance becomes a delegated activity,,,,
 AS-0224,Listed,,,,,,,,
 AS-0225,Listed,,,,,,,,
 AS-0226,Listed,,,,,,,,
@@ -353,7 +353,7 @@ AS-0351,Literature comparison,,,,,,,,displacement
 AS-0352,Literature comparison,,,,,,,,endogenous-loss-of-intervention-capacity risk
 AS-0353,Literature comparison,,,,,,,,capture endogenous-loss-of-intervention-capacity
 AS-0354,Literature comparison,,behavioral-independence-deficit,,,,behavioral-independence-deficit,,epistemic-concentration-risk insurance
-AS-0355,Literature comparison,,behavioral-independence-deficit,,,,behavioral-independence-deficit,,correlated-verification correlation epistemic-concentration-risk evaluation-monoculture residual-exposure-growth safeguard-failure-correlation
+AS-0355,Literature comparison,,behavioral-independence-deficit,,When governance becomes a delegated activity,,behavioral-independence-deficit,,correlated-verification correlation epistemic-concentration-risk evaluation-monoculture residual-exposure-growth safeguard-failure-correlation
 AS-0356,Literature comparison,,,,,,,,prevention
 AS-0357,Literature comparison,,,,,,,,prevention
 AS-0358,Literature comparison,,,,,,,,recursive-governance-improvement
@@ -537,3 +537,5 @@ AS-0535,Case evidence,C43,,contextual-information-loss decision-level-discoverab
 AS-0536,Case evidence,C43,,,,,,,
 AS-0537,Case evidence,C10,,,,,,,
 AS-0538,Analyzed,,behavioral-independence-deficit emergent-temporal-synchronization temporal-capacity-mismatch temporal-coordination-misattribution,,When independent agents act at once,G-1e94f0751b4b,behavioral-independence-deficit emergent-temporal-synchronization temporal-capacity-mismatch temporal-coordination-misattribution,,
+AS-0539,Literature comparison,,,independence optimal,When governance becomes a delegated activity,,,,
+AS-0540,Literature comparison,,,independence,When governance becomes a delegated activity,,,,

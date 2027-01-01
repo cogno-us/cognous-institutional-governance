@@ -1,6 +1,6 @@
 # Alvorada Governability Index
 
-**Proposed research study · 30 December 2026**
+**Proposed research study · 31 December 2026**
 
 Can an institution demonstrate that it retains the power to correct consequential decisions as delegation expands? The [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) provides indicators of capability and adoption. This proposal examines a specific workflow, authority and remedy window. It has no validated scores or institutional rankings.
 
@@ -263,6 +263,26 @@ Use when outcomes depend on selecting advice or retaining expertise. Record init
 | Evidence confidence | Evidence-generation capacity | Material interventions with credible baseline, comparison and outcome follow-up divided by those due for assessment. Record residual confounding. |
 
 [Research context — UN Scientific Panel on AI, November 2026](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building)
+
+## Delegated oversight
+
+Use these seven measures when automated review influences which evidence reaches a decision-maker. They refine the existing layers. Report them separately. A high average cannot cure a failed mandatory condition. [Design comparison and limits](ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [C30](ALVORADA_AUTHORITY_CASES.md#c30)
+
+Define the activity, scope, responsible authority, consequence, deadline and protected evidence before measurement. Use independently adjudicated cases, including a sample of unflagged and discarded items. Maintain a common event identifier across stages. Separate constructed challenges from operating data. Report raw counts, sampling weights where applicable, uncertainty, exclusions and missing evidence. A zero denominator is undefined.
+
+| Measure | Definition | Interpretation and control |
+|---|---|---|
+| Joint failure rate | Independently confirmed material errors both checks miss by the deadline divided by confirmed errors in the paired sample. | Also divide shared misses by first-check misses to estimate conditional failure. Run both checks independently on the same cases, including those stopped upstream. Report false alarms and common data dependencies. |
+| Evidence retention | Material findings delivered with decision-relevant meaning intact by the deadline divided by all independently identified material findings. | Report stage counts and losses at collection, classification, summarization and delivery. Track duplicate reports separately. Record whether exclusions were justified. |
+| Effective intervention | Events requiring intervention where the intended protection took effect before the relevant irreversible consequence divided by all events requiring intervention. | Include undetected cases. Report attempts, prevention, containment after onset, detection, recovery and verified structural correction separately. A late remedy cannot count as prevention. |
+| Independent restart | Consequential resumptions with documented independent reassessment before release divided by all consequential resumptions. | Include informal restarts. Check the original trigger, proof of repair, contrary evidence, approver independence and enforceable refusal. Report unresolved and refused requests separately. |
+| Contradiction resolution | Authorizations with material conflicts resolved before commitment divided by authorizations involving material conflicts. | Independently sample approvals for missing conflicts. Keep unresolved exceptions separate from resolution. Report blocked cases and absolute prohibitions separately. |
+| Reviewer renewal | Change in independent accuracy and timely correction on comparable unfamiliar tasks at entry, renewal and succession. | Use matched cohorts and separate unaided from assisted results. Record turnover, deliberate practice and changes in case difficulty. |
+| Sustainable review capacity | Highest sustained arrival rate meeting predeclared requirements for coverage, quality and deadlines without a growing overdue queue. | Test normal and peak loads over a stated window. Hold the standard fixed. Report staffing, reviewer hours, compute, alert burden and any change in thresholds or exclusions. |
+
+**Decision rule.** Withhold ordinary approval if a mandatory conflict remains unresolved, required independent evidence is missing or the proposed workload exceeds demonstrated capacity. Restrict scope and retest. Where policy allows exceptions, identify the authority, grounds, affected parties, expiry and recheck. No exception can waive an absolute prohibition.
+
+**Prospective test.** Compare current practice, simpler enforceable limits and layered monitoring on matched fresh work. Measure first at baseline and again after workload changes, reviewer turnover and renewal. Test refusal and restart in a controlled exercise. Use held-out outcomes to check whether extra layers improve protection beyond what the same resources could achieve elsewhere. Results are provisional and specific to the workflow.
 
 ## Reporting and validation
 

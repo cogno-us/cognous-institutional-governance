@@ -37,6 +37,12 @@ Alvorada separates control of evidence, rules and action, then asks who can pres
 
 **Related case.** [Anthropic’s weakened tests during an API rewrite](https://alvorada-ai.org/AC-0024.html) Who could compare the original tests with those used to approve the rewrite?
 
+## Delegated oversight
+
+Identify who controls permissions, execution and the record of execution. If one gateway serves all three functions, reconcile its record with observations collected independently of its classifications.
+
+[Preston, Murray and Ginns, pp. 25, 29](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f03) · Subordinate concept · Under [Authority Drift](substitution.md) · Also informs [Institutional Self-Correction](loops.md)
 

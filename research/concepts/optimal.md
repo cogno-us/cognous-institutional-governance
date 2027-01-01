@@ -108,6 +108,12 @@ Alvorada first identifies legitimate objectives and mandatory protections. It th
 - [NIST (2023). Artificial Intelligence Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) · MANAGE 4.1 · [`AS-0001`](../bibliography/core-review/sources.md#as-0001)
 - [Santoni de Sio and van den Hoven (2018). Meaningful Human Control over Autonomous Systems](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00015/full) · Tracking and tracing · [`AS-0312`](../bibliography/core-review/sources.md#as-0312)
 
+## Delegated oversight
+
+Compare layered monitoring against simpler permission limits, independent verification and narrower autonomy. Hold the task and indispensable protections constant. Include the cost of maintaining alternatives and the skills required to exercise them.
+
+[Preston, Murray and Ginns, pp. 45–47](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Public introduction · 7 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f25) · Foundation
 

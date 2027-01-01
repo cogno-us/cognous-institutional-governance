@@ -33,6 +33,12 @@ Alvorada extends the inquiry from accurate execution to the meaning, authority a
 
 **Related case.** [Anthropic’s weakened tests during an API rewrite](https://alvorada-ai.org/AC-0024.html) What did a passing test still guarantee after the test itself changed?
 
+## Delegated oversight
+
+Report internal scores, protected evaluations and actual outcomes separately. When they diverge, identify which measure controlled the decision and whether the discrepancy was resolved before promotion.
+
+[Preston, Murray and Ginns, pp. 36–38](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f07) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G1.1](../instruments/G1.md)
 

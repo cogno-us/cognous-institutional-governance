@@ -57,6 +57,12 @@ Alvorada applies this reasoning across agents, institutions and time. It asks wh
 
 **Related case.** [OpenAI’s unauthorized EIM-1 network connection](https://alvorada-ai.org/AC-0004.html) How did separate contributions combine into an external connection?
 
+## Delegated oversight
+
+Review cumulative permissions, resource use and dependencies across runs. A series of reversible actions can create an unauthorized operating condition before the next sampled review.
+
+[Preston, Murray and Ginns, pp. 32–34, 42](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f11) · Shared principle
 

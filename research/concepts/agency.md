@@ -35,6 +35,12 @@ Alvorada follows a choice from setting the objective through refusal, revision a
 
 **Related case.** [New South Wales court rules on AI drafting](https://alvorada-ai.org/AC-0005.html) Which parts of preparing evidence must remain the responsibility of the person giving it?
 
+## Delegated oversight
+
+Reserve decisions about the purposes and permissible scope of a successor for a legitimate decision-maker. Test whether that person can decline the project or require a different objective while alternatives remain available.
+
+[Preston, Murray and Ginns, pp. 29, 57](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f02) · Shared principle
 

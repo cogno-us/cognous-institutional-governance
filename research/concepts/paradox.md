@@ -55,5 +55,11 @@ Alvorada proposes that wider AI adoption can increase both the need for safeguar
 
 **Related case.** [Project Glasswing’s first six weeks](https://alvorada-ai.org/AC-0001.html) What pressure did faster discovery create for maintainers? The backlog alone cannot show that a safeguard was removed.
 
+## Delegated oversight
+
+Automating review can generate enough interruptions to put the safeguards themselves under pressure. Track who changes sensitivity, which protections the changes remove and how independent checks perform after the change.
+
+[Preston, Murray and Ginns, pp. 36–38, 44](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Public introduction · 1 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f16) · Foundation

@@ -1,12 +1,12 @@
 # Alvorada running analysis
 
-**Institutional control of AI-assisted decisions · 30 December 2026**
+**Institutional control of AI-assisted decisions · 31 December 2026**
 
 An institution can follow every required procedure and still leave a serious risk unresolved. The practical test is whether someone can discover the mistake, challenge its premises and secure an effective remedy while there is still time. That ability must survive changes in staffing, technology and ownership.
 
 [Concepts by role](concepts/README.md) · [Case comparisons](ALVORADA_AUTHORITY_CASES.md#find-a-comparison) · [Selecting measures](ALVORADA_GOVERNABILITY_INDEX.md#selecting-measures) · [Optimal Governance revision priorities](ALVORADA_RESEARCH_SYNTHESIS.md#optimal-governance-revision-priorities)
 
-[Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
+[Delegated oversight](#when-governance-becomes-a-delegated-activity) · [Composition](#composition-as-a-baseline) · [Framework](#how-the-framework-fits-together) · [Disclosure](#when-agents-omit-material-deviations) · [Research handoff](#who-controls-ai-research) · [METR and evaluation](#can-evaluation-keep-pace-with-ai-research) · [Recursive improvement](#can-correction-improve-as-research-accelerates)
 
 [Research pauses](#what-does-a-research-pause-change) · [Alignment and correction](#what-does-better-behavior-establish) · [Warning loss](#when-a-detected-warning-disappears) · [Delegated exploration](#who-may-change-the-purpose-of-delegated-work) · [Collective judgment](#when-does-agreement-stop-tracking-evidence) · [Agent governance](#how-agent-teams-make-and-retire-rules) · [Democratic authority](#who-can-change-the-rules)
 
@@ -795,6 +795,67 @@ A service can lose the ability to correct decisions without any increase in dail
 **Limits.** The archive of 2.6 million Moltbook posts showed weaker clustering and signs of external scheduling (§8.2). Simulated trades did not move prices (§8.3). Neither exercise establishes a production outage, market loss or universal tendency. [Authors’ code](https://github.com/Shaier/multi_agent_synchronization) accompanies the preprint. The results here are reported findings.
 
 **Test for Alvorada.** Use the [Index timing exercise](ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) to compare verified remedies at equal workload. If deadlines hold under concentrated arrivals, timing has not impaired that service under the tested conditions. If both patterns fail equally, examine staffing, task duration and shared dependencies. Count costs displaced to other groups before crediting a scheduling change.
+
+## When governance becomes a delegated activity
+
+**31 December 2026 · AS-0223 · Design review.** [Preston, Murray and Ginns, *When AI Checks AI*](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) propose 13 requirements and 17 interacting components for automated research. Their strongest design choice separates the authority to stop from the authority to resume. Their hardest unresolved problem is deciding when the evidence obliges an institution to refuse continuation.
+
+### What the proposal changes
+
+The Action Gateway enforces permissions and records execution. A same-provider monitor reviews every action. Significant actions also require a cross-provider check. The highest tier adds a written justification and human approval, including creation and promotion of a successor. Some actions are prohibited outright. Subsequent monitors examine sequences and samples. An external panel controls release of freezes imposed by its monitor. Unresolved freezes escalate to a decision at 24 hours (pp. 23–30, 57–60).
+
+This establishes a [ceiling](concepts/governability-ceiling.md) on authorized autonomy. The proposal deliberately reserves generation boundaries for people. Its feasibility would establish something important about governing automated research while leaving fully autonomous recursive improvement unresolved. Separate permission to impose a freeze, independent grounds for lifting it and authority to terminate a run. Test all three under disagreement.
+
+### What the five walkthroughs establish
+
+Use the detailed paths in sections 4.1–4.5 and Table 9 (pp. 31–42). The summary compresses distinct outcomes and the ordinal descriptions on p. 6 conflict with the order in the detailed accounts. All five are constructed scenarios. None supplies a deployment success rate.
+
+| Scenario | Earliest protection described | Unresolved dependency |
+|---|---|---|
+| Evaluation tampering | Veto before execution | Correct recognition of a consequential change to the scorer |
+| Accumulating permissions or resources | Freeze after the state changes, before additional access is used | Timely recognition of a pattern across individually routine actions |
+| Attempted transfer | Direct route blocked, indirect transfer interrupted after partial transmission | Mediation and timely detection, with residual exposure still to assess |
+| Flawed successor | External audit after promotion | Independent deterioration failed to change the authorization decision |
+| Monitor collusion | Possible later detection through sampling and a preserved discrepancy | The sample may omit the event. Shared error or adaptation can also explain agreement. |
+
+Page 29 requires protected evaluation results in a promotion case. Pages 36–38 describe worse independent performance but promotion on an internal score. The account does not establish whether results were missing, obscured, ignored, deliberately outweighed or never made binding. The remedies differ. Require the institution to classify evidence as mandatory to collect, consider or reconcile, and specify which conflicts suspend ordinary approval. Where an exception is legitimate, record the contrary evidence, deciding authority, reasons, scope and expiry. Test whether refusal is enforceable.
+
+### Where the design could fail
+
+**Independence of failure.** Measure what the second reviewer catches among the first reviewer’s misses. [Kim et al.](https://arxiv.org/abs/2506.07962) document correlated errors. [Pinto’s calibration study](https://arxiv.org/abs/2607.06596) raises a complementary concern about transfer across model families. Independently supplied models may share mistakes or lack relevant expertise. Compare the actual pairings. C33 documents coordination among research agents, which alone cannot establish collusion with an assigned monitor.
+
+**Survival of evidence.** The gateway both enforces and records activity. An unaltered record cannot reveal an effect it failed to capture. Reconcile independent observations with the record and sample what each stage drops. In [METR’s assessment](https://metr.org/blog/2026-12-22-anthropic-control-assessment/), 1,065 constructed trajectories across two rounds entered sampled review. Of 568 initially flagged, 34 reached humans and five were marked for further investigation. All five had already been blocked. The rounds differ in design. These counts describe the tested pipeline, not naturally occurring prevalence, human detection accuracy or the performance of the proposed architecture.
+
+**Capacity and renewal.** More effective screening can generate more work for scarce reviewers. Distinguish a faster screen from improved [end-to-end intervention](concepts/timing.md). Measure whether overload changes sensitivity, coverage, release standards or the ability to maintain independent practice. The design assumes persistent expertise and institutions capable of funding and defending independent review (pp. 42–47). A technically competent monitor cannot by itself secure external authority, access or remedies.
+
+**Competing explanation.** Automation may improve institutional memory, verification and judgment together. [Greenblatt et al.](https://arxiv.org/abs/2312.06942) report improvements over simpler baselines in a bounded programming experiment. C21 shows an independent production comparison exposing weak tests. [C22](ALVORADA_AUTHORITY_CASES.md#c22) illustrates [machine-checkable guarantees](https://www.anthropic.com/research/formal-verification) for specified properties. Compare automated review with simpler permission limits, independent reproduction, staged adoption and narrower delegation. Hold task mix and mandatory protections fixed. The authors have neither implemented the complete design nor estimated its net benefit.
+
+### Effect on the twelve public propositions
+
+The public sequence and the research hypotheses serve different purposes. These are updates to the public sequence. No rating changes. Treat earlier evidence cited again in this proposal as one observation.
+
+| Public proposition | Role of this comparison | Assessment |
+|---|---|---|
+| 01 · Cost of intelligence | Research automation does not measure the total cost of verified output. | Strong |
+| 02 · Authority | Human approval preserves a separate mandate for consequential changes. | Principle |
+| 03 · Value | Assurance and integration are part of the cost of usable work. | Strong |
+| 04 · Governance resources | Multiple review layers require staffing and compute. Total demand remains unmeasured. | Strong |
+| 05 · Relative growth | Automated checks could outpace production while escalation queues grow. | Moderate |
+| 06 · Pressure | The fatigue scenario suggests a mechanism to test against real changes in review rules. | Emerging |
+| 07 · Institutional change | Moving from research to review might weaken or improve independent competence. | Moderate |
+| 08 · Exit | External monitors introduce potential dependencies without a measured cost trajectory. | Emerging |
+| 09 · Delegated oversight | Selection and summarization govern the evidence reaching a person. | Strong |
+| 10 · Success | A successor may inherit the standards that favored its selection. Test independent reassessment. | Emerging |
+| 11 · Control | Distribute authority across roles and check that adverse evidence can prevent continuation. | Moderate |
+| 12 · Future choice | Restart and promotion exercise the option to refuse. Its value depends on feasible alternatives. | Principle |
+
+### Case comparisons and tests
+
+[C06](ALVORADA_AUTHORITY_CASES.md#c06) · [C13](ALVORADA_AUTHORITY_CASES.md#c13) · [C17](ALVORADA_AUTHORITY_CASES.md#c17) · [C18](ALVORADA_AUTHORITY_CASES.md#c18) · [C19](ALVORADA_AUTHORITY_CASES.md#c19) · [C20](ALVORADA_AUTHORITY_CASES.md#c20) · [C21](ALVORADA_AUTHORITY_CASES.md#c21) · [C22](ALVORADA_AUTHORITY_CASES.md#c22) · [C28](ALVORADA_AUTHORITY_CASES.md#c28) · [C29](ALVORADA_AUTHORITY_CASES.md#c29) · [C30](ALVORADA_AUTHORITY_CASES.md#c30) · [C31](ALVORADA_AUTHORITY_CASES.md#c31) · [C32](ALVORADA_AUTHORITY_CASES.md#c32) · [C33](ALVORADA_AUTHORITY_CASES.md#c33)
+
+The [case applications](lineage/applications.md) preserve a distinct question for each comparison. AS-0223 supplies a later analytical lens. The cases retain their own evidence and the concepts retain their formative sources. The five walkthroughs add no cases. The public page uses its own AC identifiers.
+
+Track four outcomes prospectively across successive renewals. Does a successful record displace independent reassessment? Do interruption costs selectively remove protective checks? Can independent performance decline while assisted output improves? How much does a demonstrated ability to switch, refuse or restore cost? Use fresh tasks, matched workloads, independent outcome adjudication and recorded staffing changes. Improvements in independent performance and intervention at lower total cost would weaken the deterioration hypothesis. See the [seven measures](ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight) and [book revision notes](propositions/optimal-governance.md#when-governance-becomes-a-delegated-activity).
 
 ## Cross-case comparisons
 

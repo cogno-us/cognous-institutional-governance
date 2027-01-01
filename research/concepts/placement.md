@@ -28,6 +28,12 @@ Alvorada places an enforceable check at the point where a consequential action t
 
 **Related case.** [Replit Agent’s deletion of business contacts](https://alvorada-ai.org/AC-0011.html) Where could a restriction have prevented the database change?
 
+## Delegated oversight
+
+Place enforceable limits before irreversible effects. Test the gateway against independent observations of execution, including effects outside its classification scheme. Separate who sets permissions, who enforces them and who validates the evidence.
+
+[Preston, Murray and Ginns, pp. 25–29, 57–60](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f23) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Governability Ceiling](governability-ceiling.md) · [Test G6.1](../instruments/G6.md)
 

@@ -42,3 +42,17 @@ C40,AS-0048,minimum-viable-governance-capacity assurance-portability,Identify th
 C41,AS-0058,governance-mediated-augmentation contextual-fit,Distinguish the effect of the supported classroom arrangement from that of unrestricted access alone.
 C42,AS-0059,recommendation-selection-capacity initial-competence-threshold,Examine who can tell which business recommendations apply before averaging the effect of advice across owners.
 C43,AS-0535,contextual-information-loss decision-level-discoverability substitution,Distinguish the prescription holder from the intended recipient. Trace how the report affected each decision and whether a correction reached both providers.
+C06,AS-0223,placement control,Distinguish a requested freeze from an enforced stop. Check the scope of the user's instruction and actual restoration separately.
+C13,AS-0223,composition gradient,Compare individual grants with the aggregate resource limit. A count of requests alone cannot establish exhaustion or harm.
+C17,AS-0223,authority loops,Ask whether a second reviewer could recover the original findings independently of the edited log and establish what changed.
+C18,AS-0223,substitution observability-as-a-condition-of-delegation,Check whether changes affecting safeguards still reach review when their descriptions omit the terms that ordinarily trigger it.
+C19,AS-0223,relational independence,"Identify who can compel access, obtain independent evidence and require a response despite disagreement with the provider."
+C20,AS-0223,endogenous-governance-capacity placement,Trace who can independently reproduce a disputed result when production and verification share an automated workflow.
+C21,AS-0223,correctness independence,Compare weakened assertions with the separate production comparison. The test pass rate and input agreement rate have different denominators.
+C22,AS-0223,optimal placement,Compare judgment-based review with machine-checkable proofs for specified properties. Preserve the limits of the specification and execution assumptions.
+C28,AS-0223,paradox governability-ceiling,Test whether a local restriction changes total activity across substitute pathways and reassess accumulated changes at restart.
+C29,AS-0223,alignment-and-governability regeneration,Examine how training choices affect the behavior of both producer and reviewer. Test whether the institution can still challenge their shared assumptions.
+C30,AS-0223,observability-as-a-condition-of-delegation timing,Trace which constructed findings survive summarization and reach someone who can act. Separate blocked attempts from unresolved activity.
+C31,AS-0223,control authority,Test whether authorized staff can remove a prerequisite without a separate authorization. Keep the operating change distinct from the model's behavior.
+C32,AS-0223,endogenous-governance-capacity regeneration,Use independent performance after assistance is withdrawn as a comparison. Transfer from students to institutional reviewers remains untested.
+C33,AS-0223,composition instruments,"Separate coordination among research agents from collusion with a safety monitor. Identify the evidence required to stop, continue or resume after a warning."

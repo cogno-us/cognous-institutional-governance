@@ -37,6 +37,12 @@ Alvorada follows an action into downstream records, obligations and lost opportu
 
 **Related case.** [Replit Agent’s deletion of business contacts](https://alvorada-ai.org/AC-0011.html) Which records could be restored, and what evidence established recovery?
 
+## Delegated oversight
+
+Assess restoration separately for each affected party. Ending an operation can limit further effects without recovering what has already left institutional control.
+
+[Preston, Murray and Ginns, pp. 36, 57](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f14) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Governability Ceiling](governability-ceiling.md) · [Test G9.3](../instruments/G9.md)
 

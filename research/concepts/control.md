@@ -40,6 +40,12 @@ Alvorada separates four prerequisites for control from four tests of its exercis
 
 **Related case.** [New South Wales court rules on AI drafting](https://alvorada-ai.org/AC-0005.html) What would a person responsible for a filing have to verify independently?
 
+## Delegated oversight
+
+Allocate control across roles and timescales. Exercise an immediate stop, an independent challenge and a refusal to resume. Verify that each role can act under disagreement and that handoffs preserve authority, knowledge, time and independence.
+
+[Preston, Murray and Ginns, pp. 29, 59–60](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f10) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 

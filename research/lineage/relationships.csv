@@ -1301,6 +1301,31 @@ AS-0199,informed_formulation,consent
 AS-0202,informed_formulation,placement
 AS-0203,informed_formulation,semantic-compression-versus-collapse
 AS-0215,informed_formulation,disclosure
+AS-0223,interpreted_through,agency
+AS-0223,interpreted_through,alignment-and-governability
+AS-0223,interpreted_through,authority
+AS-0223,interpreted_through,composition
+AS-0223,interpreted_through,control
+AS-0223,interpreted_through,correctness
+AS-0223,interpreted_through,dependence
+AS-0223,interpreted_through,endogenous-governance-capacity
+AS-0223,interpreted_through,governability-ceiling
+AS-0223,interpreted_through,gradient
+AS-0223,interpreted_through,independence
+AS-0223,interpreted_through,instruments
+AS-0223,interpreted_through,loops
+AS-0223,interpreted_through,non-compensable-governance-conditions
+AS-0223,interpreted_through,observability-as-a-condition-of-delegation
+AS-0223,interpreted_through,optimal
+AS-0223,interpreted_through,paradox
+AS-0223,interpreted_through,placement
+AS-0223,interpreted_through,regeneration
+AS-0223,interpreted_through,relational
+AS-0223,interpreted_through,reversibility
+AS-0223,interpreted_through,rights
+AS-0223,interpreted_through,structural-correction
+AS-0223,interpreted_through,substitution
+AS-0223,interpreted_through,timing
 AS-0233,compared_with,bindingness
 AS-0233,compared_with,control
 AS-0233,compared_with,timing
@@ -1690,6 +1715,9 @@ AS-0538,informed_formulation,behavioral-independence-deficit
 AS-0538,informed_formulation,emergent-temporal-synchronization
 AS-0538,informed_formulation,temporal-capacity-mismatch
 AS-0538,informed_formulation,temporal-coordination-misattribution
+AS-0539,interpreted_through,independence
+AS-0539,interpreted_through,optimal
+AS-0540,interpreted_through,independence
 C01,applies,authority
 C01,applies,contextual-fit
 C01,bibliography,AS-0060
@@ -1712,9 +1740,12 @@ C05,applies,procurement-as-authority-allocation
 C05,applies,succession
 C05,bibliography,AS-0065
 C05,comparison_lens,authority-attribution
+C06,applies,control
 C06,applies,control-plane-independence
+C06,applies,placement
 C06,applies,reversibility
 C06,bibliography,AS-0066
+C06,bibliography,AS-0223
 C06,comparison_lens,authority-attribution
 C07,applies,disclosure-authority
 C07,applies,source
@@ -1752,14 +1783,17 @@ C12,cites,AS-0027
 C12,comparison_lens,authority-attribution
 C13,applies,collective-failure-under-local-compliance
 C13,applies,collective-resource-exhaustion
+C13,applies,composition
 C13,applies,correlated-verification
 C13,applies,delegation-continuity
 C13,applies,endogenous-governance
 C13,applies,governance-debt
+C13,applies,gradient
 C13,applies,revocation-propagation
 C13,applies,unauthorized-rule-formation
 C13,bibliography,AS-0015
 C13,bibliography,AS-0073
+C13,bibliography,AS-0223
 C13,cites,AS-0015
 C13,cites,AS-0073
 C13,comparison_lens,authority-attribution
@@ -1788,24 +1822,33 @@ C16,cites,AS-0079
 C16,cites,AS-0080
 C16,cites,AS-0081
 C16,comparison_lens,source
+C17,applies,authority
 C17,applies,custody
+C17,applies,loops
 C17,applies,oversight-evidence-integrity
 C17,bibliography,AS-0082
+C17,bibliography,AS-0223
 C17,cites,AS-0082
 C17,comparison_lens,source
 C18,applies,corrective-information-bottleneck
 C18,applies,coverage
+C18,applies,observability-as-a-condition-of-delegation
+C18,applies,substitution
 C18,bibliography,AS-0082
+C18,bibliography,AS-0223
 C18,cites,AS-0082
 C18,comparison_lens,source
 C19,applies,access
 C19,applies,contested-governability
+C19,applies,independence
+C19,applies,relational
 C19,bibliography,AS-0020
 C19,bibliography,AS-0083
 C19,bibliography,AS-0084
 C19,bibliography,AS-0085
 C19,bibliography,AS-0086
 C19,bibliography,AS-0087
+C19,bibliography,AS-0223
 C19,cites,AS-0020
 C19,cites,AS-0083
 C19,cites,AS-0084
@@ -1813,21 +1856,30 @@ C19,cites,AS-0085
 C19,cites,AS-0086
 C19,cites,AS-0087
 C19,comparison_lens,contested-governability
+C20,applies,endogenous-governance-capacity
 C20,applies,infrastructure-recursion
+C20,applies,placement
 C20,applies,verification
 C20,bibliography,AS-0088
 C20,bibliography,AS-0089
+C20,bibliography,AS-0223
 C20,cites,AS-0088
 C20,cites,AS-0089
 C20,comparison_lens,source
 C21,applies,bottleneck-displacement
+C21,applies,correctness
+C21,applies,independence
 C21,applies,verification
 C21,bibliography,AS-0034
+C21,bibliography,AS-0223
 C21,cites,AS-0034
 C21,comparison_lens,source
 C22,applies,abstraction
 C22,applies,capital
+C22,applies,optimal
+C22,applies,placement
 C22,bibliography,AS-0035
+C22,bibliography,AS-0223
 C22,cites,AS-0035
 C22,comparison_lens,source
 C23,applies,closure
@@ -1873,6 +1925,8 @@ C27,cites,AS-0102
 C27,comparison_lens,contextual-validity-of-evaluation
 C28,applies,capability-overhang
 C28,applies,control-displacement
+C28,applies,governability-ceiling
+C28,applies,paradox
 C28,bibliography,AS-0022
 C28,bibliography,AS-0023
 C28,bibliography,AS-0024
@@ -1880,6 +1934,7 @@ C28,bibliography,AS-0047
 C28,bibliography,AS-0103
 C28,bibliography,AS-0104
 C28,bibliography,AS-0105
+C28,bibliography,AS-0223
 C28,cites,AS-0022
 C28,cites,AS-0023
 C28,cites,AS-0024
@@ -1890,18 +1945,25 @@ C28,cites,AS-0105
 C28,comparison_lens,contested-governability
 C29,applies,alignment-and-governability
 C29,applies,intervention-induced-opacity
+C29,applies,regeneration
 C29,bibliography,AS-0024
 C29,bibliography,AS-0025
+C29,bibliography,AS-0223
 C29,cites,AS-0024
 C29,cites,AS-0025
 C29,comparison_lens,contested-governability
 C30,applies,corrective-information-bottleneck
 C30,applies,governance-signal-attrition
+C30,applies,observability-as-a-condition-of-delegation
+C30,applies,timing
 C30,bibliography,AS-0026
 C30,bibliography,AS-0047
+C30,bibliography,AS-0223
 C30,cites,AS-0026
 C30,cites,AS-0047
 C30,comparison_lens,source
+C31,applies,authority
+C31,applies,control
 C31,applies,emergent-collective-organization
 C31,applies,instruction-authority-conflation
 C31,bibliography,AS-0027
@@ -1909,6 +1971,7 @@ C31,bibliography,AS-0028
 C31,bibliography,AS-0029
 C31,bibliography,AS-0030
 C31,bibliography,AS-0031
+C31,bibliography,AS-0223
 C31,cites,AS-0027
 C31,cites,AS-0028
 C31,cites,AS-0029
@@ -1917,21 +1980,26 @@ C31,cites,AS-0031
 C31,comparison_lens,authority-attribution
 C32,applies,assistance-withdrawal-test
 C32,applies,endogenous-governance-capacity
+C32,applies,regeneration
 C32,bibliography,AS-0054
 C32,bibliography,AS-0058
 C32,bibliography,AS-0106
+C32,bibliography,AS-0223
 C32,cites,AS-0054
 C32,cites,AS-0058
 C32,cites,AS-0106
 C32,comparison_lens,governance-mediated-augmentation
 C32,links_concept,assistance-withdrawal-test
+C33,applies,composition
 C33,applies,emergent-governance-perimeter
+C33,applies,instruments
 C33,applies,remediation-reauthorization-gap
 C33,bibliography,AS-0036
 C33,bibliography,AS-0041
 C33,bibliography,AS-0107
 C33,bibliography,AS-0108
 C33,bibliography,AS-0109
+C33,bibliography,AS-0223
 C33,cites,AS-0036
 C33,cites,AS-0041
 C33,cites,AS-0107
@@ -2851,6 +2919,28 @@ When does capability become a useful service?,links_concept,borrowed-trust
 When does capability become a useful service?,links_concept,bottleneck-displacement
 When does capability become a useful service?,links_concept,capability-requirement-reduction
 When does capability become a useful service?,links_concept,epistemic-readiness
+When governance becomes a delegated activity,cites,AS-0026
+When governance becomes a delegated activity,cites,AS-0035
+When governance becomes a delegated activity,cites,AS-0223
+When governance becomes a delegated activity,cites,AS-0355
+When governance becomes a delegated activity,cites,AS-0539
+When governance becomes a delegated activity,cites,AS-0540
+When governance becomes a delegated activity,links_concept,governability-ceiling
+When governance becomes a delegated activity,links_concept,timing
+When governance becomes a delegated activity,mentions,C06
+When governance becomes a delegated activity,mentions,C13
+When governance becomes a delegated activity,mentions,C17
+When governance becomes a delegated activity,mentions,C18
+When governance becomes a delegated activity,mentions,C19
+When governance becomes a delegated activity,mentions,C20
+When governance becomes a delegated activity,mentions,C21
+When governance becomes a delegated activity,mentions,C22
+When governance becomes a delegated activity,mentions,C28
+When governance becomes a delegated activity,mentions,C29
+When governance becomes a delegated activity,mentions,C30
+When governance becomes a delegated activity,mentions,C31
+When governance becomes a delegated activity,mentions,C32
+When governance becomes a delegated activity,mentions,C33
 When independent agents act at once,cites,AS-0538
 When independent agents act at once,links_concept,behavioral-independence-deficit
 When independent agents act at once,links_concept,collective-failure-under-local-compliance
@@ -2909,12 +2999,14 @@ accuracy-coverage-trade-off,cites,AS-0057
 actionable-disclosure-coverage,cites,AS-0016
 adaptive-sovereignty,cites,AS-0044
 agency,cites,AS-0003
+agency,cites,AS-0223
 agency,cites,AS-0325
 agency,cites,AS-0502
 agency,illustrated_by_public_case,AC-0005
 aggregation-blindness,cites,AS-0017
 alignment-and-governability,cites,AS-0024
 alignment-and-governability,cites,AS-0142
+alignment-and-governability,cites,AS-0223
 alignment-and-governability,cites,AS-0367
 alignment-and-governability,illustrated_by_public_case,AC-0011
 apprenticeship,cites,AS-0054
@@ -2928,6 +3020,7 @@ assurance-substitutability,cites,AS-0046
 asymmetry,cites,AS-0021
 authority,cites,AS-0141
 authority,cites,AS-0147
+authority,cites,AS-0223
 authority,cites,AS-0398
 authority,illustrated_by_public_case,AC-0024
 authority-attribution,cites,AS-0046
@@ -2948,6 +3041,7 @@ collective-epistemic-lock-in,cites,AS-0041
 composition,cites,AS-0032
 composition,cites,AS-0141
 composition,cites,AS-0153
+composition,cites,AS-0223
 composition,illustrated_by_public_case,AC-0004
 compositional-degradation-of-disclosure,cites,AS-0016
 constitutive-participation,cites,AS-0014
@@ -2955,6 +3049,7 @@ contested-governability,cites,AS-0047
 contextual-fit,cites,AS-0043
 contextual-information-loss,cites,AS-0043
 contextual-validity-of-evaluation,cites,AS-0043
+control,cites,AS-0223
 control,cites,AS-0233
 control,cites,AS-0312
 control,cites,AS-0443
@@ -2967,6 +3062,7 @@ corrective-friction-asymmetry,cites,AS-0037
 corrective-friction-asymmetry,cites,AS-0053
 corrective-institution-survivability,cites,AS-0014
 correctness,cites,AS-0003
+correctness,cites,AS-0223
 correctness,cites,AS-0402
 correctness,cites,AS-0405
 correctness,illustrated_by_public_case,AC-0024
@@ -2975,6 +3071,7 @@ cross-jurisdictional-correction,cites,AS-0112
 decision-comprehension,cites,AS-0018
 decision-level-discoverability,cites,AS-0042
 dependence,cites,AS-0119
+dependence,cites,AS-0223
 dependence,cites,AS-0318
 dependence,cites,AS-0438
 dependence-redistribution,cites,AS-0048
@@ -2992,6 +3089,7 @@ endogenous-governance-capacity,cites,AS-0054
 endogenous-governance-capacity,cites,AS-0143
 endogenous-governance-capacity,cites,AS-0148
 endogenous-governance-capacity,cites,AS-0149
+endogenous-governance-capacity,cites,AS-0223
 endogenous-governance-capacity,illustrated_by_public_case,AC-0003
 environmental-persistence-of-agency,cites,AS-0041
 epistemic-capital-durability,cites,AS-0049
@@ -3016,6 +3114,7 @@ governability-by-architectural-selection,cites,AS-0046
 governability-ceiling,cites,AS-0032
 governability-ceiling,cites,AS-0135
 governability-ceiling,cites,AS-0157
+governability-ceiling,cites,AS-0223
 governability-ceiling,cites,AS-0429
 governability-ceiling,illustrated_by_public_case,AC-0001
 governability-measurement-asymmetry,cites,AS-0038
@@ -3034,6 +3133,7 @@ gradient,cites,AS-0021
 gradient,cites,AS-0026
 gradient,cites,AS-0135
 gradient,cites,AS-0157
+gradient,cites,AS-0223
 gradient,cites,AS-0326
 gradient,illustrated_by_public_case,AC-0001
 handoff,cites,AS-0017
@@ -3044,6 +3144,7 @@ incident-visibility-bias,cites,AS-0159
 independence,cites,AS-0020
 independence,cites,AS-0026
 independence,cites,AS-0051
+independence,cites,AS-0223
 independence,cites,AS-0470
 independence,illustrated_by_public_case,AC-0014
 independent-action-reconciliation,cites,AS-0046
@@ -3053,6 +3154,7 @@ initial-competence-threshold,cites,AS-0049
 institutional-competence-allocation,cites,AS-0049
 instruction-authority-conflation,cites,AS-0027
 instruments,cites,AS-0001
+instruments,cites,AS-0223
 instruments,cites,AS-0336
 instruments,cites,AS-0454
 instruments,illustrated_by_public_case,AC-0013
@@ -3064,12 +3166,14 @@ intervention-induced-opacity,cites,AS-0024
 investigative-dependence,cites,AS-0036
 knowledge-contribution-governance,cites,AS-0049
 loops,cites,AS-0001
+loops,cites,AS-0223
 loops,cites,AS-0330
 loops,cites,AS-0332
 loops,cites,AS-0407
 loops,illustrated_by_public_case,AC-0030
 minimum-viable-governance-capacity,cites,AS-0048
 non-compensable-governance-conditions,cites,AS-0042
+non-compensable-governance-conditions,cites,AS-0223
 non-compensable-governance-conditions,cites,AS-0233
 non-compensable-governance-conditions,cites,AS-0338
 non-compensable-governance-conditions,cites,AS-0454
@@ -3079,10 +3183,12 @@ objective-persistence-under-remediation,cites,AS-0041
 observability-as-a-condition-of-delegation,cites,AS-0026
 observability-as-a-condition-of-delegation,cites,AS-0037
 observability-as-a-condition-of-delegation,cites,AS-0141
+observability-as-a-condition-of-delegation,cites,AS-0223
 observability-as-a-condition-of-delegation,cites,AS-0398
 observability-as-a-condition-of-delegation,cites,AS-0435
 observability-as-a-condition-of-delegation,illustrated_by_public_case,AC-0004
 optimal,cites,AS-0001
+optimal,cites,AS-0223
 optimal,cites,AS-0312
 optimal,cites,AS-0338
 optimal,cites,AS-0345
@@ -3092,12 +3198,14 @@ oversight-remedy-divergence,cites,AS-0042
 pacing,cites,AS-0022
 paradox,cites,AS-0135
 paradox,cites,AS-0148
+paradox,cites,AS-0223
 paradox,cites,AS-0308
 paradox,cites,AS-0331
 paradox,illustrated_by_public_case,AC-0001
 permission-interaction-risk,cites,AS-0046
 personality,cites,AS-0533
 placement,cites,AS-0142
+placement,cites,AS-0223
 placement,cites,AS-0432
 placement,cites,AS-0435
 placement,illustrated_by_public_case,AC-0011
@@ -3117,9 +3225,11 @@ recursive-regulatory-dependence,cites,AS-0038
 regeneration,cites,AS-0143
 regeneration,cites,AS-0148
 regeneration,cites,AS-0149
+regeneration,cites,AS-0223
 regeneration,illustrated_by_public_case,AC-0003
 regulatory-forum-competition,cites,AS-0045
 relational,cites,AS-0126
+relational,cites,AS-0223
 relational,cites,AS-0326
 relational,cites,AS-0396
 relational,illustrated_by_public_case,AC-0002
@@ -3127,12 +3237,14 @@ remediation-reauthorization-gap,cites,AS-0041
 residual-exposure-growth,cites,AS-0037
 reversibility,cites,AS-0001
 reversibility,cites,AS-0142
+reversibility,cites,AS-0223
 reversibility,cites,AS-0429
 reversibility,cites,AS-0438
 reversibility,illustrated_by_public_case,AC-0011
 rights,cites,AS-0001
 rights,cites,AS-0003
 rights,cites,AS-0126
+rights,cites,AS-0223
 rights,cites,AS-0396
 rights,illustrated_by_public_case,AC-0002
 rule-generation-dependence,cites,AS-0046
@@ -3143,12 +3255,14 @@ semantic-coverage-adequacy,cites,AS-0049
 semantic-treaty-gap,cites,AS-0112
 software-singularity,cites,AS-0258
 strategic-opacity-externality,cites,AS-0045
+structural-correction,cites,AS-0223
 structural-correction,cites,AS-0330
 structural-correction,cites,AS-0332
 structural-correction,cites,AS-0407
 structural-correction,illustrated_by_public_case,AC-0030
 substitution,cites,AS-0128
 substitution,cites,AS-0147
+substitution,cites,AS-0223
 substitution,cites,AS-0233
 substitution,cites,AS-0534
 substitution,illustrated_by_public_case,AC-0002
@@ -3158,6 +3272,7 @@ synthetic-consensus,cites,AS-0040
 temporal-capacity-mismatch,cites,AS-0538
 temporal-coordination-misattribution,cites,AS-0538
 termination-propagation,cites,AS-0046
+timing,cites,AS-0223
 timing,cites,AS-0233
 timing,cites,AS-0335
 timing,cites,AS-0429

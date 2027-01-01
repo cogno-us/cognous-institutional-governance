@@ -34,6 +34,12 @@ Alvorada asks which obligations every feasible arrangement must satisfy before b
 
 **Related case.** [New South Wales court rules on AI drafting](https://alvorada-ai.org/AC-0005.html) Which requirements apply regardless of how accurate the drafted material appears?
 
+## Delegated oversight
+
+Specify which evidence must be collected, considered or reconciled and which conflicts suspend ordinary approval. Name the authority and grounds for any permissible exception. Preserve absolute prohibitions even if performance improves elsewhere.
+
+[Preston, Murray and Ginns, pp. 29, 36–38](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f22) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Optimal Governance](optimal.md)
 

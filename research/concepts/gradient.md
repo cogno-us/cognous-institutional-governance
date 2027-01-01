@@ -105,6 +105,12 @@ Alvorada compares the change in effective oversight capacity with the change in 
 
 **Related case.** [Project Glasswing’s first six weeks](https://alvorada-ai.org/AC-0001.html) Which measures of discovery and repair have comparable denominators and observation periods?
 
+## Delegated oversight
+
+Calculate separate trends for initial screening, escalation, independent judgment and effective intervention. A faster first stage can increase the queue at the next stage. Compare end-to-end completion before the consequence at a fixed review standard.
+
+[Preston, Murray and Ginns, pp. 27–29, 45](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Public introduction · 2 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f18) · Foundation
 

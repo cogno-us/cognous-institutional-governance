@@ -41,6 +41,12 @@ Alvorada follows competence across generations of practitioners, including the a
 
 **Related case.** [METR’s study of AI coding time](https://alvorada-ai.org/AC-0003.html) Why would measuring time saved by experienced developers leave the training question open?
 
+## Delegated oversight
+
+Budget time for independent reproduction, supervised practice and rotation into the underlying work. Compare cohorts at entry, renewal and succession on fresh unaided tasks. Include the ability to recognize a plausible but faulty recommendation.
+
+[Preston, Murray and Ginns, pp. 44–45](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f20) · Subordinate concept · Under [Delegation Slope](endogenous-governance-capacity.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G7.2](../instruments/G7.md)
 

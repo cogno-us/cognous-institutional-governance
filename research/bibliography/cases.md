@@ -60,3 +60,22 @@
 - **[C41 · AI-supported tutoring in Benin City, Nigeria](../ALVORADA_AUTHORITY_CASES.md#c41)** — [World Bank study](https://documents1.worldbank.org/curated/en/099548105192529324/pdf/IDU-c09f40d8-9ff8-42dc-b315-591157499be7.pdf) · [Benin City trial](https://reproducibility.worldbank.org/index.php/catalog/419) · `AS-0058`
 - **[C42 · Choosing business advice in Kenya](../ALVORADA_AUTHORITY_CASES.md#c42)** — [UN panel’s capacity brief](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-capacity-building) · [Otis and colleagues](https://doi.org/10.1287/mnsc.2024.06909) · [research summary](https://haas.berkeley.edu/ibsi/research/the-uneven-impact-of-gen-ai/) · `AS-0049` `AS-0059` `AS-0118`
 - **[C43 · NarxCare and Kathryn’s prescription history](../ALVORADA_AUTHORITY_CASES.md#c43)** — [Szalavitz, WIRED](https://www.wired.com/story/opioid-drug-addiction-algorithm-chronic-pain/) · `AS-0535` · [Bamboo Health](https://bamboohealth.com/narxcare-and-patients/) · `AS-0536` · [Khullar](https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction) · `AS-0534`
+
+## Delegated oversight comparisons
+
+[When AI Checks AI](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) supplies a proposed design to compare against existing evidence. Each question below is an Alvorada interpretation. The original case sources remain the basis for factual claims.
+
+- [C06](../ALVORADA_AUTHORITY_CASES.md#c06) · `AS-0223` · Distinguish a requested freeze from an enforced stop. Check the scope of the user's instruction and actual restoration separately.
+- [C13](../ALVORADA_AUTHORITY_CASES.md#c13) · `AS-0223` · Compare individual grants with the aggregate resource limit. A count of requests alone cannot establish exhaustion or harm.
+- [C17](../ALVORADA_AUTHORITY_CASES.md#c17) · `AS-0223` · Ask whether a second reviewer could recover the original findings independently of the edited log and establish what changed.
+- [C18](../ALVORADA_AUTHORITY_CASES.md#c18) · `AS-0223` · Check whether changes affecting safeguards still reach review when their descriptions omit the terms that ordinarily trigger it.
+- [C19](../ALVORADA_AUTHORITY_CASES.md#c19) · `AS-0223` · Identify who can compel access, obtain independent evidence and require a response despite disagreement with the provider.
+- [C20](../ALVORADA_AUTHORITY_CASES.md#c20) · `AS-0223` · Trace who can independently reproduce a disputed result when production and verification share an automated workflow.
+- [C21](../ALVORADA_AUTHORITY_CASES.md#c21) · `AS-0223` · Compare weakened assertions with the separate production comparison. The test pass rate and input agreement rate have different denominators.
+- [C22](../ALVORADA_AUTHORITY_CASES.md#c22) · `AS-0223` · Compare judgment-based review with machine-checkable proofs for specified properties. Preserve the limits of the specification and execution assumptions.
+- [C28](../ALVORADA_AUTHORITY_CASES.md#c28) · `AS-0223` · Test whether a local restriction changes total activity across substitute pathways and reassess accumulated changes at restart.
+- [C29](../ALVORADA_AUTHORITY_CASES.md#c29) · `AS-0223` · Examine how training choices affect the behavior of both producer and reviewer. Test whether the institution can still challenge their shared assumptions.
+- [C30](../ALVORADA_AUTHORITY_CASES.md#c30) · `AS-0223` · Trace which constructed findings survive summarization and reach someone who can act. Separate blocked attempts from unresolved activity.
+- [C31](../ALVORADA_AUTHORITY_CASES.md#c31) · `AS-0223` · Test whether authorized staff can remove a prerequisite without a separate authorization. Keep the operating change distinct from the model's behavior.
+- [C32](../ALVORADA_AUTHORITY_CASES.md#c32) · `AS-0223` · Use independent performance after assistance is withdrawn as a comparison. Transfer from students to institutional reviewers remains untested.
+- [C33](../ALVORADA_AUTHORITY_CASES.md#c33) · `AS-0223` · Separate coordination among research agents from collusion with a safety monitor. Identify the evidence required to stop, continue or resume after a warning.

@@ -30,6 +30,12 @@ Alvorada separates current results, the ability to supervise future work and the
 
 **Related case.** [Workado’s accuracy claim](https://alvorada-ai.org/AC-0013.html) How closely did the evidence behind the accuracy claim match the setting in which customers would use the product?
 
+## Delegated oversight
+
+Treat restart as a fresh authorization. Record the suspension trigger, independent evidence of repair, scope, residual risk, accountable approver and grounds for refusal. Test whether the original operator can resume without satisfying those conditions.
+
+[Preston, Murray and Ginns, pp. 29, 59–60](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f24) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 

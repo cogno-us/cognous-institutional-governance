@@ -33,6 +33,12 @@ Alvorada connects each right to a duty holder, an independent way to verify perf
 
 **Related case.** [Rite Aid’s facial recognition alerts](https://alvorada-ai.org/AC-0002.html) How could a person discover an alert and dispute the identification?
 
+## Delegated oversight
+
+Trace whether affected outsiders can obtain a decision, challenge the record and secure timely repair. An external audit channel can function even when no one has a duty to resolve an individual complaint.
+
+[Preston, Murray and Ginns, pp. 28–29](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f05) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
 

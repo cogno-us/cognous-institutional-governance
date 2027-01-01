@@ -33,6 +33,12 @@ Alvorada asks when fewer alternatives give another party the practical ability t
 - [Stanford Encyclopedia of Philosophy (2025 revision). Domination](https://plato.stanford.edu/entries/domination/) · Accounts of uncontrolled power · [`AS-0318`](../bibliography/core-review/sources.md#as-0318)
 - [Prudential Regulation Authority (2024 edition). Outsourcing and Third Party Risk Management](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf) · SS2/21, chapter 10 · [`AS-0438`](../bibliography/core-review/sources.md#as-0438)
 
+## Delegated oversight
+
+A separate monitor can introduce a second supplier dependency. Demonstrate access to records, continuity of independent review and the ability to replace that monitor when its provider withdraws.
+
+[Preston, Murray and Ginns, pp. 43–45](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f21) · Subordinate concept · Under [Delegation Slope](endogenous-governance-capacity.md) · Also informs [Authority Drift](substitution.md)
 

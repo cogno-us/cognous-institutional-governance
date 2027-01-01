@@ -108,6 +108,20 @@ In the design comparison, weigh timely remedies against delayed legitimate work,
 
 Use [Firefly](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once) as experimental motivation and the [Index exercise](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) as a proposed test. Keep the simulation results distinct from observed institutional harms.
 
+## When Governance Becomes a Delegated Activity
+
+**Revision brief · 31 December 2026.** Place after the treatment of delegated authority and before renewal decisions. Use [AS-0223](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) as a proposed architecture. Its five walkthroughs are thought experiments. Preserve the distinction between human approval at successor boundaries and fully autonomous recursive improvement.
+
+1. **Delegating supervision changes the institution.** Follow who defines evaluation criteria and selects exceptions. Ask what an authorized person can discover without the filtering system.
+2. **Evaluate the entire correction process.** Use C30 for loss through summarization and C21 for independent discovery of weakened tests. Show what was prevented, contained, detected, repaired and changed structurally. Mark differences in denominators.
+3. **Demonstrate independence through behavior.** Compare paired misses on independently adjudicated work. Contrast same-provider and external checks with different evidence and methods. C33 supports agent coordination. Monitor collusion requires separate evidence.
+4. **Price competence renewal.** Include reproduction, practice, rotation and succession in the cost of supervision. Use C32 as an analogy with limited transfer. Allow for positive learning and better institutional memory.
+5. **Require reasons to continue.** Distinguish automatic interruption from authority to resume. Use the promotion discrepancy on pp. 29 and 36–38 to separate collecting, considering, reconciling and acting on adverse evidence. Specify mandatory stops and the limits of exception authority.
+
+**Proposed exhibit.** For the same consequential workflow compare restricted autonomy, independent reproduction, bounded formal verification (C22) and layered monitoring. Report total expenditure, effective intervention, false alarms, maintained expertise and tested exit cost separately. Use the [seven measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight). Ask which arrangement preserves legitimate objectives at sustainable cost and who bears the residual harm.
+
+**Evidence that would change the argument.** Look for successive renewals in which independent discovery improves, refusal remains practicable and switching costs fall even as assistance expands. Retain the possibility that distributed control outperforms universal human approval. Do not infer incident frequency, aggregate effectiveness or a universal preference for the proposed seventeen components.
+
 ## Claims to withhold
 
 The incident sample cannot establish a historical law of decline. A favorable assisted score cannot establish learning. A formal mandate cannot establish an effective remedy. The case register cannot supply a prevalence estimate, and the proposed Index has no validated universal cutoff. Preserve these limits even when an illustrative case fits the argument closely.

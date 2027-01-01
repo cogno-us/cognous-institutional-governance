@@ -28,6 +28,12 @@ Alvorada follows the same decision from both sides. An operator may gain the pow
 
 **Related case.** [Rite Aid’s facial recognition alerts](https://alvorada-ai.org/AC-0002.html) Who could discover and challenge a mistaken identification?
 
+## Delegated oversight
+
+A developer can suspend its own run while a third party affected by the run may have no power to secure an investigation. Trace who can compel a stop, obtain the evidence and order a remedy across that boundary.
+
+[Preston, Murray and Ginns, pp. 28–29](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
+
 <!-- reading path -->
 [Core framework](../hierarchy/README.md#f01) · Shared principle
 
