@@ -4,6 +4,8 @@ A payment team can detect every erroneous denial and still leave people unpaid. 
 
 [Derived hypotheses](hypotheses.md) · [Tests 01–04](oversight.md) · [Tests 05–08](workflow.md) · [Tests 09–12](capacity.md) · [Study design](design.md) · [Revision notes](optimal-governance.md)
 
+[Adversarial review of necessity, independence and sufficiency](premise-review.md)
+
 ## Eight foundational propositions
 
 The [fourth consolidation](../hierarchy/fourth-pass.md) distinguishes four analytical starting points (P01, P02, P04, P06), two value commitments (P03, P07), a logical limit (P05) and a decision rule (P08). Challenge a definition by finding a distinction it hides, a logical implication by a counterexample under its assumptions, and a normative premise by questioning its legitimacy or consequences. Use empirical comparisons for predictions about behavior.

@@ -8,6 +8,8 @@
 
 Delegation can improve current output while changing who can discover, contest and repair future errors. The direction is an empirical question. A useful design preserves indispensable rights and selects among feasible arrangements using current service, future independent capacity and the distribution of both. The strongest challenge would be sustained improvement on all three under pressure and turnover at lower total cost.
 
+The [adversarial review](premise-review.md) separates feasible action, likely conduct, evidence and legitimacy. Test whether an actor can choose and implement the correct remedy with the information available before the deadline, including under resistance.
+
 ## Four reading levels for the next edition
 
 Use the [concept hierarchy](../hierarchy/README.md) to decide where an idea belongs. Keep the [eight propositions](README.md) as the grounds for the argument and the [twelve hypotheses](hypotheses.md) as claims open to challenge. Seven foundations organize the argument. Apply three shared principles throughout and develop 15 subordinate concepts where they affect a decision.

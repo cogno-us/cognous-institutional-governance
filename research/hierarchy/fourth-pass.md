@@ -8,6 +8,8 @@ The largest simplification concerns the Governability Paradox. A theory of gover
 
 [All 25 decisions and separation tests](core-review.csv) · [Eight propositions](../propositions/README.md) · [Twelve hypotheses](../propositions/hypotheses.md) · [Reading order](introduction.md)
 
+[Subsequent adversarial review of the six starting points](../propositions/premise-review.md)
+
 ## What must be supplied
 
 The existing propositions support a shorter argument. Start with four analytical requirements, make two value commitments explicit and add a decision rule only when choosing among designs. These are roles within the current framework. A unique minimal set of axioms would require a formal language and proof of independence.
