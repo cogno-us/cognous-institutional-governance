@@ -25,6 +25,10 @@ Each review separates the source finding, a competing explanation, a test that c
 
 ## Subsequent reviews
 
+## Subsequent reviews
+
+[Warnings and policy responses](warnings-and-policy.md) · Two Economist articles, a forecast reported by The Hill and historical comparisons. AS-0150 and AS-0545–0552.
+
 [AS-0542 · When code waits for review](AS-0542.md) · Firm evidence, model sensitivity, automated oversight and a targeted comparison with AS-0544. Propositions 03–05 and 09.
 
 [AS-0541 · How much more software reaches users?](AS-0541.md) · Includes the initial comparison with AS-0542 and a targeted reading of AS-0543. The strongest implications concern 03 and 05. This review is separate from the fifteen above.

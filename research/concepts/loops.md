@@ -32,6 +32,8 @@ Follow one warning through evidence, rules and action. Check speed, fidelity, in
 | Independence | Can the original judgment be challenged? | The reviewer inherits the author’s evidence |
 | Bindingness | Can the finding change the outcome? | The report is noted and filed |
 
+Separate learning from [failure-induced authorization](failure-induced-authorization.md). New evidence may change the diagnosis. Public scrutiny may instead enable a response already proposed. Record what changed, whether a remedy reached affected people and whether the underlying condition recurred.
+
 ## Endogenous corrective capacity
 
 The activity under review can help produce better oversight. For example, research tools may help redesign the tests applied to later tools. Trace whether those changes uncover unfamiliar errors in time for effective intervention. Include the work of independently validating each new test in the cost of correction.

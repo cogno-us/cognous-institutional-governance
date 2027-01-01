@@ -2,7 +2,7 @@
 
 **Pilot edition · 30 December 2026**
 
-Start with the decision an institution needs to make. Choose one instrument and add another only if its result could change that decision. The nine instruments combine 72 operationalizations into 27 tests. They are proposed exercises. No score, certification or validated threshold follows from completing them.
+Start with the decision an institution needs to make. Choose one instrument and add another only if its result could change that decision. The nine instruments combine 73 operationalizations into 27 tests. They are proposed exercises. No score, certification or validated threshold follows from completing them.
 
 | Instrument | Decision | Concepts |
 |---|---|---:|

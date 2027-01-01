@@ -36,6 +36,10 @@ Look for a shift in the burden of justification. Accepting the estimate may take
 
 [Khullar’s account](https://www.newyorker.com/culture/2026-in-review/what-a-futuristic-year-revealed-about-the-dangers-of-prediction) brings together [UnitedHealthcare and nH Predict, C10](../ALVORADA_AUTHORITY_CASES.md#c10) and [NarxCare, C43](../ALVORADA_AUTHORITY_CASES.md#c43). The first disputes whether the forecast drove a denial. The second documents a report cited in a letter. Neither establishes a binding threshold on its own.
 
+## Crisis-induced authority drift
+
+An explicit temporary grant changes formal authority. Drift occurs when emergency arrangements continue to determine decisions after ordinary authority returns, or when the effective reach of the grant expands without approval. Compare mandates, credentials, defaults and vetoes before, during and after the emergency. Test whether the ordinary decision maker can actually reverse an emergency choice. A duly authorized permanent transfer calls for a separate legitimacy assessment.
+
 ## Practical check
 
 Give reviewers a credible rival premise and a genuine but inapplicable rule. Compare ordinary approval with independent retrieval under equal time budgets. Reasoned agreement is a valid outcome.

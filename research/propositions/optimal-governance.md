@@ -132,6 +132,19 @@ Use the interactive-agent comparison from Table 6. Explain the rolling repositor
 
 Treat automated monitoring as a candidate response to volume. Test it against manual and combined review at equal resources, counting independent discoveries after approval, wrongful stops, remedy time and the retained authority to suspend and resume. Comparable protection with lower total effort favors automation. Shared blind spots or fewer useful outcomes weaken that conclusion. These data cannot establish a unique sustainable arrangement.
 
+## Governing before failure
+
+[Evidence and overlap review](../bibliography/reviews/warnings-and-policy.md) · [Index protocol](../ALVORADA_GOVERNABILITY_INDEX.md#optional-module-for-early-intervention-and-emergency-powers)
+
+**Proposed principle for the next edition.** Institutions should be able to learn from credible warnings and take proportionate protective action while they still have time to prevent harm.
+
+1. In the economics of prevention, distinguish fading visibility from actual erosion. Compare renewal decisions after quiet periods with controlled evidence of interceptions. A lower-cost substitute with equal protection weakens the erosion claim.
+2. In the intervention chapter, distinguish timely recognition, sufficient evidence, practical permission and effective execution. Use the threshold example. Earlier automated detection helps only when the remaining decision can still be made. Compare a bounded hold with delay and full suspension, including false stops and appeal rights.
+3. In institutional learning, compare accelerated legislation, transmission of near misses and activation of existing powers. Trace a proposal before and after the failure. Test whether new information explains the change. Treat repeated dependence on catastrophic evidence as a hypothesis.
+4. In the discussion of future choice, require separate grounds for containment, resumption and renewal of emergency authority. Identify who may interrupt, who can independently authorize resumption, when powers expire and how ordinary authority is demonstrated afterward. Check the distribution of harms and the least burdensome adequate response.
+
+Keep a counterexample in view. An institution can justifiably reject an early warning, revise its policy after receiving genuinely new evidence and restore ordinary authority on time. Faster action alone does not distinguish good governance. Do not infer an imminent catastrophe, a necessary pause or the legitimacy of unrestricted emergency power.
+
 ## When review becomes the constraint
 
 [Chen and Stratton evidence audit](../bibliography/reviews/AS-0542.md) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#when-review-queues-grow)

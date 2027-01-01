@@ -9,9 +9,9 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 | [Public introduction](../hierarchy/introduction.md) | 7 | Read the seven central questions about AI and institutional control. |
 | [Core framework](../hierarchy/README.md) | 25 | Seven foundations, three shared principles and 15 subordinate concepts. |
 | [Applied framework](../hierarchy/README.md#f01) | 50 | Use the supporting concepts under each core entry to investigate a mechanism or design a check. |
-| [Research corpus](../hierarchy/concepts.csv) | 185 | Filter by Peripheral for specialist applications and research questions, also grouped under each core entry. |
+| [Research corpus](../hierarchy/concepts.csv) | 187 | Filter by Peripheral for specialist applications and research questions, also grouped under each core entry. |
 
-The [register](../hierarchy/concepts.csv) contains 260 distinct concepts. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
+The [register](../hierarchy/concepts.csv) contains 262 distinct concepts. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
 
 ## Core framework
 
@@ -115,7 +115,7 @@ What could go wrong, and which competing explanation should be tested?
 
 **Bottlenecks and uncertainty** · [T05](../propositions/workflow.md#t05)
 
-[Oversight–remedy divergence](oversight-remedy-divergence.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Evidence dilemma](evidence-dilemma.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Verification bottleneck](verification.md) · [Verification migration](migration.md) · [Forms of unpredictability](uncertainty.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md)
+[Oversight–remedy divergence](oversight-remedy-divergence.md) · [Epistemic exposure divergence](epistemic-exposure-divergence.md) · [Evidence dilemma](evidence-dilemma.md) · [Intervention threshold gap](intervention-threshold-gap.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Verification bottleneck](verification.md) · [Verification migration](migration.md) · [Forms of unpredictability](uncertainty.md) · [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md)
 
 ## Institutional design
 
@@ -131,7 +131,7 @@ Which arrangements could change the outcome?
 
 **Information and challenge** · [T07](../propositions/workflow.md#t07)
 
-[Evaluator Access Independence](evaluator-access-independence.md) · [Precursor Signal Governability](precursor-signal-governability.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Countervailing intelligence](countervailing-intelligence.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [The Index](the-index.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Improving inquiry](inquiry.md)
+[Evaluator Access Independence](evaluator-access-independence.md) · [Precursor Signal Governability](precursor-signal-governability.md) · [Failure-induced authorization](failure-induced-authorization.md) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Countervailing intelligence](countervailing-intelligence.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [The Index](the-index.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Improving inquiry](inquiry.md)
 
 **Resilience and coordination** · [T12](../propositions/capacity.md#t12)
 

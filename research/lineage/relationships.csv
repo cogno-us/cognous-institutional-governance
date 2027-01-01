@@ -1006,6 +1006,7 @@ AS-0037,informed_formulation,observability-as-a-condition-of-delegation
 AS-0037,informed_formulation,residual-exposure-growth
 AS-0037,informed_formulation,safeguard-failure-correlation
 AS-0037,tested_against,control-retention-horizon
+AS-0037,tested_against,intervention-threshold-gap
 AS-0038,informed_formulation,assurance-expiration
 AS-0038,informed_formulation,epistemic-exposure-divergence
 AS-0038,informed_formulation,governability-measurement-asymmetry
@@ -1281,6 +1282,7 @@ AS-0149,tested_against,apprenticeship
 AS-0149,tested_against,collective-competence-externality
 AS-0149,tested_against,developmental-ladder-erosion
 AS-0149,tested_against,regeneration
+AS-0150,interpreted_through,prevention
 AS-0151,interpreted_through,governability-ceiling
 AS-0151,interpreted_through,gradient
 AS-0151,interpreted_through,loops
@@ -1470,6 +1472,7 @@ AS-0333,tested_against,epistemic-capital-durability
 AS-0333,tested_against,reversibility
 AS-0334,compared_with,abstraction
 AS-0335,compared_with,timing
+AS-0335,tested_against,intervention-threshold-gap
 AS-0336,compared_with,instruments
 AS-0336,tested_against,remediation-reauthorization-gap
 AS-0337,compared_with,governance-demand-elasticity
@@ -1496,6 +1499,7 @@ AS-0352,tested_against,endogenous-loss-of-intervention-capacity
 AS-0352,tested_against,risk
 AS-0353,tested_against,capture
 AS-0353,tested_against,endogenous-loss-of-intervention-capacity
+AS-0353,tested_against,intervention-threshold-gap
 AS-0354,informed_formulation,behavioral-independence-deficit
 AS-0354,tested_against,epistemic-concentration-risk
 AS-0354,tested_against,insurance
@@ -1788,6 +1792,31 @@ AS-0542,interpreted_through,gradient
 AS-0543,interpreted_through,governance-mediated-augmentation
 AS-0544,interpreted_through,bottleneck-displacement
 AS-0544,interpreted_through,governance-conversion-efficiency
+AS-0545,informed_formulation,failure-induced-authorization
+AS-0545,informed_formulation,intervention-threshold-gap
+AS-0545,interpreted_through,optimal
+AS-0545,interpreted_through,oscillation
+AS-0545,interpreted_through,substitution
+AS-0546,informed_formulation,failure-induced-authorization
+AS-0546,informed_formulation,intervention-threshold-gap
+AS-0546,interpreted_through,incident-visibility-bias
+AS-0546,interpreted_through,precursor-signal-governability
+AS-0547,informed_formulation,failure-induced-authorization
+AS-0547,informed_formulation,intervention-threshold-gap
+AS-0547,interpreted_through,failure-induced-authorization
+AS-0547,interpreted_through,intervention-threshold-gap
+AS-0548,informed_formulation,failure-induced-authorization
+AS-0548,interpreted_through,failure-induced-authorization
+AS-0548,tested_against,failure-induced-authorization
+AS-0549,informed_formulation,failure-induced-authorization
+AS-0549,interpreted_through,failure-induced-authorization
+AS-0549,tested_against,failure-induced-authorization
+AS-0550,interpreted_through,precursor-signal-governability
+AS-0550,interpreted_through,timing
+AS-0551,interpreted_through,incident-visibility-bias
+AS-0552,interpreted_through,authority-recoverability
+AS-0552,interpreted_through,failure-induced-authorization
+AS-0552,tested_against,failure-induced-authorization
 C01,applies,authority
 C01,applies,contextual-fit
 C01,bibliography,AS-0060
@@ -2953,6 +2982,24 @@ G-c51019123376,edited_file,rights
 G-c51019123376,edited_file,structural-correction
 G-c51019123376,edited_file,substitution
 G-c51019123376,edited_file,timing
+Governing before failure,cites,AS-0150
+Governing before failure,cites,AS-0545
+Governing before failure,cites,AS-0546
+Governing before failure,cites,AS-0547
+Governing before failure,cites,AS-0548
+Governing before failure,cites,AS-0549
+Governing before failure,cites,AS-0550
+Governing before failure,cites,AS-0551
+Governing before failure,cites,AS-0552
+Governing before failure,links_concept,failure-induced-authorization
+Governing before failure,links_concept,incident-visibility-bias
+Governing before failure,links_concept,intervention-threshold-gap
+Governing before failure,links_concept,optimal
+Governing before failure,links_concept,prevention
+Governing before failure,links_concept,substitution
+Governing before failure,mentions,C33
+Governing before failure,mentions,C36
+Governing before failure,mentions,C39
 How agent teams make and retire rules,cites,AS-0015
 How agent teams make and retire rules,links_concept,endogenous-governance
 How agent teams make and retire rules,links_concept,governance-debt
@@ -3294,6 +3341,9 @@ evidentiary-endogeneity,cites,AS-0024
 exceptional-support-dependence,cites,AS-0043
 exploration-control-dilemma,cites,AS-0028
 exposure-vulnerability-divergence,cites,AS-0044
+failure-induced-authorization,cites,AS-0548
+failure-induced-authorization,cites,AS-0549
+failure-induced-authorization,cites,AS-0552
 governability-by-architectural-selection,cites,AS-0046
 governability-ceiling,cites,AS-0032
 governability-ceiling,cites,AS-0135
@@ -3329,6 +3379,7 @@ horizontal-authority-substitution,cites,AS-0041
 implementation-asymmetry,cites,AS-0112
 incident-visibility-bias,cites,AS-0038
 incident-visibility-bias,cites,AS-0159
+incident-visibility-bias,cites,AS-0546
 independence,cites,AS-0020
 independence,cites,AS-0026
 independence,cites,AS-0051
@@ -3400,6 +3451,8 @@ placement,illustrated_by_public_case,AC-0011
 pooled-governance-capacity,cites,AS-0048
 population-specific-assurance,cites,AS-0040
 precursor-signal-governability,cites,AS-0047
+precursor-signal-governability,cites,AS-0550
+prevention,cites,AS-0150
 procurement-as-authority-allocation,cites,AS-0048
 procurement-induced-governance-constraints,cites,AS-0042
 protected-epistemic-escalation,cites,AS-0047

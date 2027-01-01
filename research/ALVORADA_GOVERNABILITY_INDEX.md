@@ -312,6 +312,29 @@ Preserve mandatory protections. If delivery rises while recovery declines, repor
 
 Use the same observation windows for comparisons. Report changes in demand, effort, quality and coverage separately. A longer queue calls for investigation before changing the assessment.
 
+## Optional module for early intervention and emergency powers
+
+[Source review](bibliography/reviews/warnings-and-policy.md) · [Disclosure and remedy exercise](instruments/G5.md) · Use one record per warning, protective action and affected population. Include quiet periods, false alarms, near misses and warnings followed by inaction. Keep diagnostics separate from the score.
+
+### Could the rule be satisfied in time?
+
+1. Fix the harm, authorized actor, actual evidence requirement and available alternatives before reviewing outcomes. Record the last instant at which protection could take effect.
+2. Subtract the minimum feasible time for remaining approval and execution after the evidence qualifies. Allow for parallel steps. This gives the latest qualifying time.
+3. Subtract that deadline from the earliest time the required evidence could be established. A positive result measures the [intervention threshold gap](concepts/intervention-threshold-gap.md) in time units. Report ranges. If the range crosses zero, classify as uncertain. Record impossible conditions separately from missing records.
+4. Record actual receipt, approval, implementation and verified remedy. Diagnose late transmission, discretion or execution separately. A feasible rule can still yield a missed intervention.
+
+Report confirmed gaps among assessable warning–action pairs, the count of unassessable pairs among all eligible pairs and the share with a feasible narrower intervention. Stratify by severity. Count false holds and foregone service. A timing gap alone cannot authorize a weaker standard.
+
+### What changed after failure?
+
+| Question | Evidence and comparison |
+|---|---|
+| Did failure unlock action? | Compare pending proposals before and after a visible incident with comparable unexposed proposals. Record changes in facts, political support, approval, implementation and verified protection separately. |
+| Did prevention lose support? | At renewal compare exposure, intercepted failures, cost, perceived need and tested protection. Record replacement controls. Quiet records alone are inconclusive. |
+| Did preparation improve correction? | Compare prepared and unprepared responses at similar severity and staffing. Measure timely remedies among eligible people, recurrence, false restrictions and uneven burdens. |
+| Did the response overshoot? | Compare protection and burdens with the narrowest feasible alternative meeting the same essential conditions. Record review dates, appeals and justified renewals. |
+| Did power return? | Among expired grants test ordinary authority in practice. Report residual access, enforceable overrides, unresolved obligations and missing tests. Exclude lawful renewals from the expired denominator and review them separately. |
+
 ## Reporting and validation
 
 Return one profile per workflow and period. Include mandatory conditions and reasons, operational outcomes by group, stress results and evidence limitations. Give each unresolved finding an owner, action and review date. Do not average across layers.

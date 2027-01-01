@@ -259,3 +259,5 @@ emergent-temporal-synchronization,Research-derived,High,AS-0538,The paper separa
 temporal-capacity-mismatch,Synthesis,High,AS-0538,Apply established queueing and deadline analysis to the concentration of requests reported in the shared-service experiment.,Synthesis,,,
 behavioral-independence-deficit,Synthesis,High,AS-0354 AS-0355 AS-0538,Apply work on algorithmic monoculture and correlated errors to the reliability of independently scheduled fallback paths.,Synthesis,,,
 temporal-coordination-misattribution,Research-derived,High,AS-0538,The detector experiment directly demonstrates that coincident times can cause false flags among agents without a joint plan.,Research-derived,,,
+intervention-threshold-gap,Synthesis,High,AS-0545 AS-0546 AS-0547,Joined the warning-shot discussion to the existing evidence dilemma and intervention margin. Timing and evidence precedents are comparison sources.,Synthesis,,,
+failure-induced-authorization,Synthesis,High,AS-0545 AS-0546 AS-0547 AS-0548 AS-0549,The reported pause prediction and competing responses prompted a test of focusing events against a documented pre-existing proposal.,Synthesis,,,

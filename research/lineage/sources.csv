@@ -35,7 +35,7 @@ AS-0033,Analyzed,,,,What limits the scale of organized intelligence?,AR-017,,,go
 AS-0034,Analyzed,C21,,bottleneck-displacement verification,Cross-case comparisons,AR-004,verification,,
 AS-0035,Analyzed,C22,,abstraction capital,Cross-case comparisons | When governance becomes a delegated activity,AR-004 G-4bfa725c8b68,migration proof,,
 AS-0036,Analyzed,C33,investigative-dependence,emergent-governance-perimeter remediation-reauthorization-gap,What warrants restarting a collective activity?,AR-021,investigative-dependence,,
-AS-0037,Analyzed,,corrective-friction-asymmetry evaluation-deployment-gap evidence-dilemma observability-as-a-condition-of-delegation residual-exposure-growth safeguard-failure-correlation,,What evidence warrants continued delegation?,AR-018,corrective-friction-asymmetry evaluation-deployment-gap evidence-dilemma observability-as-a-condition-of-delegation residual-exposure-growth safeguard-failure-correlation,,control-retention-horizon
+AS-0037,Analyzed,,corrective-friction-asymmetry evaluation-deployment-gap evidence-dilemma observability-as-a-condition-of-delegation residual-exposure-growth safeguard-failure-correlation,,What evidence warrants continued delegation?,AR-018,corrective-friction-asymmetry evaluation-deployment-gap evidence-dilemma observability-as-a-condition-of-delegation residual-exposure-growth safeguard-failure-correlation,,control-retention-horizon intervention-threshold-gap
 AS-0038,Analyzed,,assurance-expiration epistemic-exposure-divergence governability-measurement-asymmetry governance-conversion-efficiency incident-visibility-bias recursive-regulatory-dependence verification-debt,,Can governance gains be measured?,AR-019,assurance-expiration epistemic-exposure-divergence governability-measurement-asymmetry governance-conversion-efficiency incident-visibility-bias recursive-regulatory-dependence verification-debt,,governability-measurement-asymmetry
 AS-0039,Analyzed,,,,Can governance gains be measured?,AR-019,,,
 AS-0040,Analyzed,,access-sovereignty-divergence assistance-withdrawal-test assurance-affordability-gap corrective-attention-allocation endogenous-governance-capacity governance-transmission-mechanism population-specific-assurance synthetic-consensus,,How does deployment change the ability to govern?,AR-020,access-sovereignty-divergence assistance-withdrawal-test assurance-affordability-gap corrective-attention-allocation endogenous-governance-capacity governance-transmission-mechanism population-specific-assurance synthetic-consensus,,
@@ -148,7 +148,7 @@ AS-0146,Analyzed,,,agency collective control optimal,Testing the weaker links,G-
 AS-0147,Targeted review,,authority substitution,,,,,delegation substitution,authority effective-handoff
 AS-0148,Targeted review,,endogenous-governance-capacity paradox regeneration,,,,,friction ratchet,endogenous-governance-capacity
 AS-0149,Targeted review,,endogenous-governance-capacity regeneration,,,,,,apprenticeship collective-competence-externality developmental-ladder-erosion regeneration
-AS-0150,Awaiting analysis,,,,,,,,
+AS-0150,Targeted review,,prevention,prevention,Governing before failure,,,,
 AS-0151,Analyzed,,,governability-ceiling gradient loops timing,Testing the weaker links,G-7688b28d92a5,,,precursor-signal-governability
 AS-0152,Awaiting analysis,,,,,,,,
 AS-0153,Targeted review,,composition,,,,,composition,
@@ -333,7 +333,7 @@ AS-0331,Literature comparison,,paradox,,,,,paradox,
 AS-0332,Literature comparison,,loops structural-correction,,,,,loops understanding,recursive-governance-improvement structural-correction
 AS-0333,Literature comparison,,,,,,,record,epistemic-capital-durability reversibility
 AS-0334,Literature comparison,,,,,,,abstraction,
-AS-0335,Literature comparison,,timing,,,,,timing,
+AS-0335,Literature comparison,,timing,,,,,timing,intervention-threshold-gap
 AS-0336,Literature comparison,,instruments,,,,,instruments,remediation-reauthorization-gap
 AS-0337,Literature comparison,,,,,,,governance-demand-elasticity,
 AS-0338,Literature comparison,,non-compensable-governance-conditions optimal,,,,,incentives optimal,
@@ -351,7 +351,7 @@ AS-0349,Literature comparison,,,,,,,,coordination-governability-divergence
 AS-0350,Literature comparison,,,,,,,,displacement
 AS-0351,Literature comparison,,,,,,,,displacement
 AS-0352,Literature comparison,,,,,,,,endogenous-loss-of-intervention-capacity risk
-AS-0353,Literature comparison,,,,,,,,capture endogenous-loss-of-intervention-capacity
+AS-0353,Literature comparison,,,,,,,,capture endogenous-loss-of-intervention-capacity intervention-threshold-gap
 AS-0354,Literature comparison,,behavioral-independence-deficit,,,,behavioral-independence-deficit,,epistemic-concentration-risk insurance
 AS-0355,Literature comparison,,behavioral-independence-deficit,,When governance becomes a delegated activity,G-4bfa725c8b68,behavioral-independence-deficit,,correlated-verification correlation epistemic-concentration-risk evaluation-monoculture residual-exposure-growth safeguard-failure-correlation
 AS-0356,Literature comparison,,,,,,,,prevention
@@ -543,3 +543,11 @@ AS-0541,Analyzed,,capability-conversion-efficiency governance-as-productive-capi
 AS-0542,Analyzed,,bottleneck-displacement coverage governance-conversion-efficiency gradient,bottleneck-displacement capability-conversion-efficiency coverage governance-as-productive-capital governance-conversion-efficiency gradient,From coding activity to useful software | When more work waits for review,G-150a1bffc591 G-284bc47eefb6,,,
 AS-0543,Targeted review,,governance-mediated-augmentation,governance-mediated-augmentation,From coding activity to useful software,G-150a1bffc591,,,
 AS-0544,Targeted review,,bottleneck-displacement,bottleneck-displacement governance-conversion-efficiency,When more work waits for review,G-284bc47eefb6,,,
+AS-0545,Targeted review,,,optimal oscillation substitution,Governing before failure,,failure-induced-authorization intervention-threshold-gap,,
+AS-0546,Targeted review,,incident-visibility-bias,incident-visibility-bias precursor-signal-governability,Governing before failure,,failure-induced-authorization intervention-threshold-gap,,
+AS-0547,Targeted review,,,failure-induced-authorization intervention-threshold-gap,Governing before failure,,failure-induced-authorization intervention-threshold-gap,,
+AS-0548,Targeted review,,failure-induced-authorization,failure-induced-authorization,Governing before failure,,failure-induced-authorization,,failure-induced-authorization
+AS-0549,Targeted review,,failure-induced-authorization,failure-induced-authorization,Governing before failure,,failure-induced-authorization,,failure-induced-authorization
+AS-0550,Targeted review,,precursor-signal-governability,precursor-signal-governability timing,Governing before failure,,,,
+AS-0551,Targeted review,,,incident-visibility-bias,Governing before failure,,,,
+AS-0552,Targeted review,,failure-induced-authorization,authority-recoverability failure-induced-authorization,Governing before failure,,,,failure-induced-authorization

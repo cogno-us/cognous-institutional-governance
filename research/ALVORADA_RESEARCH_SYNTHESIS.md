@@ -136,6 +136,8 @@ Screening costs can change which method delivers the most benefit. Compare metho
 
 ## Optimal Governance revision priorities
 
+[Governing before failure](propositions/optimal-governance.md#governing-before-failure) · Test whether the evidence required to act can arrive in time. Separate learning from newly feasible authorization and test whether emergency powers actually end.
+
 [Review under load](propositions/optimal-governance.md#when-review-becomes-the-constraint) · Separate the queue from the cost of review and the protection it delivers. Test automated disposition and escalation against the strongest feasible alternative.
 
 [Production and verification](propositions/optimal-governance.md#when-governance-makes-production-valuable) · Test whether governance investment enables additional useful delivery after transferred work, maintenance and remedy. Measure the effects of selection separately from delay.

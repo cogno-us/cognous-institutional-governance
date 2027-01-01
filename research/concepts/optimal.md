@@ -87,6 +87,12 @@ Compare narrower delegation with investment in the skills, access and authority 
 
 Compare direct advice, guided review and independent practice by starting competence. Preserve refusal and learning opportunities. Include the full support package, reusable evidence and the ongoing cost of finding out whether the intervention still works.
 
+## Corrective overshoot
+
+An emergency response overshoots when a feasible narrower response could maintain required protection with less harm, or when continued restrictions impose unjustified costs after conditions change. Compare distributional effects, foregone benefits and remaining risk. Rule out arrangements that violate essential protections before weighing costs. A quiet period under a restriction alone cannot establish excess.
+
+Name the authority responsible for reassessment, the evidence needed to continue and the process for restoring ordinary rights. Track both [governance oscillation](oscillation.md) and [authority recoverability](authority-recoverability.md).
+
 ## Practical check
 
 Compare each option with competent ordinary practice under routine load, shocks and turnover. Record dissent, the evidence that would reverse the choice and its next review date.

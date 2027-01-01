@@ -84,7 +84,7 @@ Under [Governability Gradient](../concepts/gradient.md) · Also informs [Institu
 
 **Applied framework** · [Control Retention Horizon](../concepts/control-retention-horizon.md)
 
-**Research corpus** · [Competing clocks of capture](../concepts/capture.md) · [Pacing and governability](../concepts/pacing.md) · [Planning horizon divergence](../concepts/planning-horizon-divergence.md)
+**Research corpus** · [Competing clocks of capture](../concepts/capture.md) · [Pacing and governability](../concepts/pacing.md) · [Planning horizon divergence](../concepts/planning-horizon-divergence.md) · [Intervention threshold gap](../concepts/intervention-threshold-gap.md)
 
 <a id="f12"></a>
 
@@ -98,7 +98,7 @@ Institutional Self-Correction is the capacity of an institution to identify erro
 
 **Applied framework** · [Fidelity](../concepts/fidelity.md) · [Governance transmission mechanism](../concepts/governance-transmission-mechanism.md) · [Intervention effectiveness gap](../concepts/intervention-effectiveness-gap.md)
 
-**Research corpus** · [Adequacy and closure](../concepts/closure.md) · [Continuity of intelligence](../concepts/continuity.md) · [Corrective information bottleneck](../concepts/corrective-information-bottleneck.md) · [Delegation continuity](../concepts/delegation-continuity.md) · [Governance compression loss](../concepts/governance-compression-loss.md) · [Governance signal attrition](../concepts/governance-signal-attrition.md) · [Semantic Treaty Gap](../concepts/semantic-treaty-gap.md)
+**Research corpus** · [Adequacy and closure](../concepts/closure.md) · [Continuity of intelligence](../concepts/continuity.md) · [Corrective information bottleneck](../concepts/corrective-information-bottleneck.md) · [Delegation continuity](../concepts/delegation-continuity.md) · [Governance compression loss](../concepts/governance-compression-loss.md) · [Governance signal attrition](../concepts/governance-signal-attrition.md) · [Semantic Treaty Gap](../concepts/semantic-treaty-gap.md) · [Failure-induced authorization](../concepts/failure-induced-authorization.md)
 
 <a id="f05"></a>
 

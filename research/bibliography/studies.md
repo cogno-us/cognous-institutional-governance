@@ -6,6 +6,20 @@
 
 Each entry links the source to its treatment. **Analyzed** means the linked discussion interprets a finding, method or proposal and its implications for AI governance. **Targeted review** identifies a narrower assessment of particular sections or comparisons. A proposal, a reported incident and an experiment support different inferences.
 
+## Warnings and policy responses
+
+[Comparative review and scope of each source](reviews/warnings-and-policy.md)
+
+- [Healy and Malhotra · Myopic Voters and Natural Disaster Policy](https://www.cambridge.org/core/journals/american-political-science-review/article/abs/myopic-voters-and-natural-disaster-policy/039708A3223EC114365ADF56F1D26423) — Targeted review · `AS-0150`
+- [The Economist · An “AI Chernobyl” looks horrifyingly plausible (30 December 2026)](https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible) — Targeted review · `AS-0545`
+- [The Economist · How bad a disaster will it take to slow down AI development? (30 December 2026)](https://www.economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development) — Targeted review · `AS-0546`
+- [Miranda Nazzaro · Microsoft AI exec predicts ‘serious loss of control’ incident in 2027 (The Hill, 31 December 2026)](https://thehill.com/policy/technology/6309710-microsoft-ai-chief-predicts-rogue-agents/) — Targeted review · `AS-0547`
+- [Thomas A. Birkland · Focusing Events, Mobilization, and Agenda Setting (1998)](https://www.cambridge.org/core/journals/journal-of-public-policy/article/abs/focusing-events-mobilization-and-agenda-setting/B64F27089B0F6BC2DBCAB1E6CE1AA948) — Targeted review · `AS-0548`
+- [US FDA · Sulfanilamide Disaster (1981)](https://www.fda.gov/about-fda/histories-product-regulation/sulfanilamide-disaster) — Targeted review · `AS-0549`
+- [NASA ASRS · CALLBACK 435 (April 2016)](https://asrs.arc.nasa.gov/publications/callback/cb_435.html) — Targeted review · `AS-0550`
+- [UK Cabinet Office · National Risk Register 2026](https://assets.publishing.service.gov.uk/media/6a50d66b1228eb26a4cab76c/National_Risk_Register_2026.pdf) — Targeted review · `AS-0551`
+- [California DMV · Statement on Cruise LLC Suspension (2023)](https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/) — Targeted review · `AS-0552`
+
 ## Software delivery and institutional capacity
 
 - [Demirer, Musolff and Yang · Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools](https://doi.org/10.3386/w35275) — Analyzed · [Evidence and limits](reviews/AS-0541.md) · `AS-0541`

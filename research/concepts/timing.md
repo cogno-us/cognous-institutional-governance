@@ -11,6 +11,8 @@ The intervention margin is time to the last reversible moment less time to effec
 | Correction | Intervention | Consequences are repaired |
 | Irreversibility | Event | Harm can no longer be undone |
 
+A missed deadline can have several causes. Test the [intervention threshold gap](intervention-threshold-gap.md) before attributing delay to staffing. Record evidence availability, receipt, qualification, permission and execution separately. A team may react immediately once the rule permits action and still arrive too late.
+
 ## Practical check
 
 Compare the complete detection, decision and action delay with the last reversible moment case by case. Include tail delays and false stops. Move a check earlier only where the benefit survives those costs.

@@ -42,7 +42,6 @@ These works cover the widest overlap with the practical problem of retaining con
 
 These studies cover other fields. Their relevance to AI remains a transfer question. Keep them separate from direct evidence about AI deployments.
 
-- [Healy and Malhotra · Myopic Voters and Natural Disaster Policy](https://www.cambridge.org/core/journals/american-political-science-review/article/abs/myopic-voters-and-natural-disaster-policy/039708A3223EC114365ADF56F1D26423) — Would disclosing verified prevention change control budgets? · `AS-0150`
 - [Duflo et al. · Truth-telling by Third-party Auditors](https://www.nber.org/papers/w19259) — Which parts of an audit reform change access or incentives? · `AS-0152`
 - [AHRQ · Diagnostic safety and closing the loop](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html) — How far does the trace follow a warning beyond acknowledgment? · `AS-0154`
 - [Singh et al. · Timely Follow-up of Abnormal Diagnostic Imaging Test Results](https://pubmed.ncbi.nlm.nih.gov/19786677/) — Does a recorded acknowledgment predict action by the deadline? · `AS-0155`

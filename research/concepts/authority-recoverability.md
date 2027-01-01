@@ -10,6 +10,8 @@ Test cessation after a handover. Introduce a replacement operator who can see ol
 
 Run an exit exercise with a pending appeal against an earlier version. Require a successor to reproduce the old decision and issue a binding replacement without discretionary help from the departing supplier.
 
+After a temporary grant expires, verify that an ordinary decision overrides the emergency default across downstream systems. Check continuing access, old commitments and outstanding appeals. A sunset clause can coexist with [crisis-induced authority drift](substitution.md#crisis-induced-authority-drift).
+
 ## Practical check
 
 In a controlled exercise, withdraw a delegation, inspect queued and derivative commitments, assign a legitimate successor and issue a revised objective. Verify which rule is actually followed and when. Record residual actions, restoration time, service loss and any dependence on the withdrawn agent.

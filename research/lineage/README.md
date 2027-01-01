@@ -14,11 +14,13 @@ Use this index to follow an external work into a case, see how a concept is appl
 
 ## Additions after the 256-concept review
 
-The [Firefly analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once) adds two research-derived entries and two applications. The live register now contains 260 concepts and 138 syntheses. Temporal Capacity Mismatch and Behavioral Independence Deficit have an initial S2 classification pending separate adversarial comparison. The historical review covers 136 syntheses and its 72 operationalizations retain their original mapping.
+The [Firefly analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-independent-agents-act-at-once) adds two research-derived entries and two applications. Temporal Capacity Mismatch and Behavioral Independence Deficit have an initial S2 classification pending separate adversarial comparison. The historical review covers 136 syntheses and its 72 operationalizations retain their original mapping.
+
+The [policy response review](../bibliography/reviews/warnings-and-policy.md) adds an S3 timing diagnostic and an S2 application of focusing events. The live register contains 262 concepts and 140 syntheses. The earlier assessments remain historical snapshots.
 
 ## Synthesis contributions
 
-[Nine practical instruments](../instruments/README.md) combine the 72 S3 entries into 27 tests. Use the [mapping](../instruments/mapping.csv) to trace each test back to its concepts and source IDs.
+[Nine practical instruments](../instruments/README.md) combine the 73 S3 entries into 27 tests. Use the [mapping](../instruments/mapping.csv) to trace each test back to its concepts and source IDs.
 
 [Consolidated counts](assessment.md#contribution-of-the-136-syntheses) · [Classifications and reasons](syntheses.csv) · [Adversarial review](synthesis-review.md)
 

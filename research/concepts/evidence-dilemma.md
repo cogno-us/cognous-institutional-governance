@@ -4,6 +4,8 @@ Institutions sometimes have to decide whether to permit an activity before they 
 
 A school considering automated grading can try the system on completed work without allowing it to change marks. That trial can reveal scoring errors. It cannot establish how students and teachers will adapt once marks count.
 
+For each candidate action, check the [intervention threshold gap](intervention-threshold-gap.md). A short, reviewable restriction can keep options open while stronger evidence accumulates. Include the people harmed by mistaken interruption, the right to challenge the hold and an expiry decision.
+
 ## Practical check
 
 Compare delay, a limited trial and wider use. For each, specify what can be learned, who bears mistakes and what becomes irreversible before review. Set an expiry date and name the person who can renew, narrow or end permission. If observation itself would violate a right, exclude that option.

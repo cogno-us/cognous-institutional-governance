@@ -259,3 +259,5 @@ capability-conversion-efficiency,Capability conversion efficiency,Peripheral,Res
 friction,Functions of friction,Peripheral,Research corpus,,Should delegation continue?,,,25,optimal,,
 governance-conversion-efficiency,Governance conversion efficiency,Peripheral,Research corpus,,Should delegation continue?,,,25,optimal,,
 insurance,Insurance and prevention,Peripheral,Research corpus,,Should delegation continue?,,,25,optimal,,
+intervention-threshold-gap,Intervention threshold gap,Peripheral,Research corpus,,Can correction reach the outcome?,,,13,timing,,
+failure-induced-authorization,Failure-induced authorization,Peripheral,Research corpus,,Can correction reach the outcome?,,,12,loops,,
