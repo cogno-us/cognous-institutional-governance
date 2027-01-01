@@ -15,4 +15,8 @@ Use ranges where timing is uncertain. Check for lawful alternatives and record p
 [Evidence and prior work](../bibliography/reviews/warnings-and-policy.md) · [Intervention compellability](intervention-compellability.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Compare the earliest time an evidence threshold can be met with the last effective intervention.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · What narrower protective action could be authorized sooner?
+
 [Research corpus](../hierarchy/README.md#f13) · Peripheral · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md) · [Test G5.2](../instruments/G5.md)

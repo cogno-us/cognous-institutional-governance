@@ -13,4 +13,8 @@ For each direction, identify a material breach, evidence that would reveal it, a
 [Epistemic independence](independence.md) · [Contested Governability](contested-governability.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Determine whether each party can verify and contest the other’s performance.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · What reciprocal inspection arrangement would suffice?
+
 [Research corpus](../hierarchy/README.md#f01) · Peripheral · Under [Relational governability](relational.md)

@@ -19,4 +19,8 @@ Disclose the objective, restore omitted alternatives and offer an unpressured ex
 [Influence before approval](influence.md) · [Human agency](agency.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Examine how hidden alternatives or misdirected trust can produce apparent consent.
+
+[Normative question](../hierarchy/layers.md#normative) · What conditions would make the authorization legitimate?
+
 [Applied framework](../hierarchy/README.md#f02) · Supporting · Under [Human agency](agency.md) · [Test G1.2](../instruments/G1.md)

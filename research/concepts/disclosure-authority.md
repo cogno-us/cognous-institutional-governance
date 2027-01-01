@@ -17,4 +17,8 @@ This is an application of normative authority. The executing agent can identify 
 [Disclosure fidelity](disclosure-fidelity.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Compositional degradation of disclosure](compositional-degradation-of-disclosure.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Determine who is entitled to decide which departures must be disclosed.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · What notification and waiver process will preserve that authority?
+
 [Applied framework](../hierarchy/README.md#f03) · Supporting · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)

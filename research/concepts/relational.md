@@ -39,6 +39,10 @@ A developer can suspend its own run while a third party affected by the run may 
 Trace one disputed decision from the affected party to the institution able to change it. Compare access, expertise and response times across groups, including those bearing indirect costs.
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Identify who can change which outcome for whom and by when.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Why does the same arrangement give one party more control than another?
+
 [Core framework](../hierarchy/README.md#f01) · Shared principle
 
 Who can direct or contest which decision, for whose benefit and by when? An operator can gain control while a person affected by the same system loses it.

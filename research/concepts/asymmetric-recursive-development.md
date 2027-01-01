@@ -11,6 +11,10 @@ For each loop, identify a change that enabled a later improvement and measure th
 [Recursive governance improvement](recursive-governance-improvement.md) · [Diverging capabilities](divergence.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain how unequal feedback and delays change the relative pace of production and oversight.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How quickly does each improvement enable the next?
+
 [Applied framework](../hierarchy/README.md#f18) · Supporting · Under [Governability Gradient](gradient.md)
 
 <details><summary>Applications and checks (1)</summary>

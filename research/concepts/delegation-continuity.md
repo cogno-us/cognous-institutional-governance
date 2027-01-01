@@ -11,4 +11,8 @@ Interrupt the owner at both points. Verify the successor’s mandate, the origin
 [Fallback authority](mandate.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Transfer unfinished obligations without extending authority or repeating completed work.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which commitments have already taken effect?
+
 [Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md)

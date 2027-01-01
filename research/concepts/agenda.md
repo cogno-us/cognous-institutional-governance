@@ -24,4 +24,8 @@ Compare unconstrained proposals with a preselected menu. Invite an independent g
 [Improving inquiry](inquiry.md) · [Influence before approval](influence.md) · [Constitutive participation](constitutive-participation.md) · [Regulatory Forum Competition](regulatory-forum-competition.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Trace who selects problems, alternatives and the terms of deliberation.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · How does the offered menu shape final choices?
+
 [Applied framework](../hierarchy/README.md#f04) · Supporting · Under [Authority Drift](substitution.md)

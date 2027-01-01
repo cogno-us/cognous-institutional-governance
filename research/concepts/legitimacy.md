@@ -11,4 +11,8 @@ Trace representation, reasons, burdens and routes to remedy. Check whether an af
 [Rights and remedies](rights.md) · [Access and oversight](access.md) · [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Judge whether those bearing burdens have adequate representation and recourse.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Whose objections were heard and acted on?
+
 [Applied framework](../hierarchy/README.md#f05) · Supporting · Under [Rights and remedies](rights.md) · Within [Institutional Self-Correction](loops.md)

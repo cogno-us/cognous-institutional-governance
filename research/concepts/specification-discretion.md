@@ -21,4 +21,8 @@ Ask two implementers to produce materially different outcomes that satisfy the s
 [Authority and custody](authority.md) · [Decision comprehension](decision-comprehension.md) · [Governable abstraction](abstraction.md) · [Exploration–control dilemma](exploration-control-dilemma.md) · [Coordination–governability divergence](coordination-governability-divergence.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Identify consequential choices left open to an implementer.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Which gaps in the mandate produce divergent outcomes?
+
 [Applied framework](../hierarchy/README.md#f03) · Supporting · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md) · [Test G1.1](../instruments/G1.md)

@@ -13,6 +13,10 @@ Simulate refusal. Trace the lawful order, appeal, interim protection, substitute
 [Termination Propagation](termination-propagation.md) · [Bindingness](bindingness.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Establish whether a valid order can take effect despite operator refusal.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Who can execute the order if the operator resists?
+
 [Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md) · [Test G4.2](../instruments/G4.md)
 
 <details><summary>Applications and checks (1)</summary>

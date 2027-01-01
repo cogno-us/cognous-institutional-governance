@@ -15,4 +15,8 @@ Choose a fixed set of consequential decisions. At each release, count how many s
 [Verification bottleneck](verification.md) · [Governability Gradient](gradient.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Assurance expiration](assurance-expiration.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Assess the remaining supply of discriminating, relevant and verifiable tasks.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Why is the supply of useful tests shrinking?
+
 [Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

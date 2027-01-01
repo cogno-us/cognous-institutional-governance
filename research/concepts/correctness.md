@@ -40,6 +40,10 @@ Report internal scores, protected evaluations and actual outcomes separately. Wh
 [Preston, Murray and Ginns, pp. 36–38](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Distinguish correct computation, valid specification and authorized use.
+
+[Normative question](../hierarchy/layers.md#normative) · Who may decide whether the specification serves a legitimate purpose?
+
 [Core framework](../hierarchy/README.md#f07) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G1.1](../instruments/G1.md)
 
 An investigation must distinguish faulty execution, a mistaken specification and a rule adopted without legitimate authority. Each calls for a different correction.

@@ -11,4 +11,8 @@ Ask what the intermediary verified, what users believe was verified and who will
 [Relational governability](relational.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether an intermediary’s credibility transfers to an unverified service.
+
+[Normative question](../hierarchy/layers.md#normative) · What responsibility follows from the endorsement?
+
 [Research corpus](../hierarchy/README.md#f02) · Peripheral · Under [Human agency](agency.md)

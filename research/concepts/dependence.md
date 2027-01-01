@@ -42,6 +42,10 @@ A separate monitor can introduce a second supplier dependency. Demonstrate acces
 [Preston, Murray and Ginns, pp. 43–45](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Distinguish reliance from loss of practical exit, challenge or redress.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · How did the relationship become difficult to contest?
+
 [Core framework](../hierarchy/README.md#f21) · Subordinate concept · Under [Delegation Slope](endogenous-governance-capacity.md) · Also informs [Authority Drift](substitution.md)
 
 Track whether delegation reduces practical alternatives. Reliance becomes subordination when another party can dictate terms that cannot realistically be contested or escaped.

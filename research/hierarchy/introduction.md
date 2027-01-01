@@ -15,6 +15,15 @@ There is another question deserving equal attention.
 
 **As institutions delegate more of their activities to artificial intelligence, what happens to their ability to govern those activities?**
 
+## Four questions to keep separate
+
+1. **Descriptive.** What happened, and who could change the outcome?
+2. **Explanatory.** Why did it happen? What would we expect under different conditions?
+3. **Normative.** What should people be able to expect, and whose judgment should prevail?
+4. **Prescriptive.** Which action should an authorized party take, and how will anyone know it worked?
+
+The [four-layer guide](layers.md) follows one decision through each question. The seven concepts below provide a route into the research. A measured change can have several explanations, and a credible explanation can leave several legitimate choices open.
+
 ## The capacity to govern
 
 Institutions govern through a combination of knowledge, authority, resources and corrective mechanisms.
@@ -42,6 +51,10 @@ The following seven concepts provide an introduction to Alvorada's framework. Ea
 | [05 · Delegation Slope](../concepts/endogenous-governance-capacity.md) | How is delegation changing our future capacity to govern? |
 | [06 · Governability Ceiling](../concepts/governability-ceiling.md) | How much activity can we responsibly authorize? |
 | [07 · Optimal Governance](../concepts/optimal.md) | Which governing arrangements best serve our legitimate objectives while preserving essential protections? |
+
+## What should the institution protect?
+
+The seven questions leave a choice open. A service may meet its workload target while people lose the ability to appeal an error. Before comparing designs, identify whose agency matters, what remedy each person is owed and which protections cannot be exchanged for higher output. The [normative layer](layers.md#normative) develops those questions.
 
 ## How the concepts fit together
 

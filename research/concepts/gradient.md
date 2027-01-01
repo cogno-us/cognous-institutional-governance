@@ -118,6 +118,10 @@ Calculate separate trends for initial screening, escalation, independent judgmen
 Compare growth in commitments with the capacity to plan, verify and repair them. Include new demand induced by cheaper production and work deferred to later periods.
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Compare changes in capacity relative to demand over a consistent interval.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Which change in workload or protection accounts for the trend?
+
 [Public introduction · 2 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f18) · Foundation
 
 **Subordinate concepts** · [Intervention margin](timing.md)

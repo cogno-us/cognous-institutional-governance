@@ -11,4 +11,8 @@ Compare local rules with the system’s treatment of exceptions. Have the respon
 [Adaptive Sovereignty](adaptive-sovereignty.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Trace how an imported system carries external rules into local decisions.
+
+[Normative question](../hierarchy/layers.md#normative) · Which rules require local authorization?
+
 [Research corpus](../hierarchy/README.md#f03) · Peripheral · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)

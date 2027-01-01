@@ -17,4 +17,8 @@ Trace two successive corrections. Give matched teams the same unfamiliar cases w
 [Recursive improvement](recursion.md) · [Institutional Self-Correction](loops.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Epistemic stewardship](epistemic-stewardship.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Rule-Generation Dependence](rule-generation-dependence.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether a correction improves the capacity to make later corrections.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How did performance on unfamiliar problems change?
+
 [Applied framework](../hierarchy/README.md#f15) · Supporting · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)

@@ -9,4 +9,8 @@ Exercise the backup during a simulated common outage and verify service quality 
 [Recovery margin](recovery.md) · [Correlated judgment failure](correlation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Measure independent throughput and quality during a specified disruption.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · What reserve should be provisioned?
+
 [Applied framework](../hierarchy/README.md#f14) · Supporting · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md)

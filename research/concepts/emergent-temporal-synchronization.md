@@ -11,4 +11,8 @@ Record chosen, queued and executed times separately. Compare isolated schedules 
 [Temporal Capacity Mismatch](temporal-capacity-mismatch.md) · [Selective coupling](coupling.md) · [Timing tests](../ALVORADA_GOVERNABILITY_INDEX.md#timing-and-shared-capacity) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test how independent scheduling choices concentrate activity in time.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · What clustering remains after removing fixed batch effects?
+
 [Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

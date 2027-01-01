@@ -1,5 +1,13 @@
 # Research, history and film studies
 
+## Four layers of institutional governance
+
+Start with the [four-layer framework and complete concept guide](hierarchy/layers.md). Record what happened, consider competing explanations, justify the standard and compare practical responses. State the evidence and uncertainty at every step.
+
+[Descriptive](hierarchy/layers.md#descriptive) · [Explanatory](hierarchy/layers.md#explanatory) · [Normative](hierarchy/layers.md#normative) · [Prescriptive](hierarchy/layers.md#prescriptive)
+
+The next editions of [The Governability Paradox](propositions/governability-paradox.md) and [Optimal Governance](propositions/optimal-governance.md) examine the same decisions from different starting points. The [register](hierarchy/concepts.csv) records each concept’s primary use and a question for a second layer.
+
 **Executive summary:** good governance needs more than rules on paper. People
 must be able to understand decisions, question evidence, resist improper power
 and obtain real correction. The studies collected here explain those lessons,

@@ -17,4 +17,8 @@ Identify projects before the restriction. Follow the same deliverables across al
 [Second-order paradox](displacement.md) · [Compositional governability](composition.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Infrastructure-Mediated Authority](infrastructure-mediated-authority.md) · [Control Retention Horizon](control-retention-horizon.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether a restriction moves the same objective to a different channel.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Where did the work continue after the restriction?
+
 [Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)

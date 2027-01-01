@@ -41,6 +41,10 @@ Treat restart as a fresh authorization. Record the suspension trigger, independe
 Repeat an independent challenge under realistic constraints. Compare the current ability to inspect, redirect and replace the work with the ability demonstrated at authorization.
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Separate monitoring, reassessment and the decision to renew a delegation.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · What evidence shows that present and future performance differ?
+
 [Core framework](../hierarchy/README.md#f24) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 
 A verified repair informs the decision to renew. Continuing authority also requires current evidence of legitimacy, competence and the ability to withdraw.

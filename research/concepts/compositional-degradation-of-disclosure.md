@@ -17,4 +17,8 @@ Check whether recipients can identify and correct the consequential exceptions w
 [Disclosure authority](disclosure-authority.md) · [Disclosure fidelity](disclosure-fidelity.md) · [Actionable disclosure coverage](actionable-disclosure-coverage.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether combining tasks causes material exceptions to disappear from reports.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · What was disclosed separately and jointly?
+
 [Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md) · [Test G5.1](../instruments/G5.md)

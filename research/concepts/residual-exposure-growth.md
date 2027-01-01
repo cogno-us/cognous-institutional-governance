@@ -15,4 +15,8 @@ Related evidence for this proposed governance test — [*International AI Safety
 [Governability Gradient and relative containment degradation](gradient.md) · [Incident visibility bias](incident-visibility-bias.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Compare total expected failures with per-action reliability and exposure.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · What drove the increase in volume or risk?
+
 [Research corpus](../hierarchy/README.md#f17) · Peripheral · Under [Governability Ceiling](governability-ceiling.md)

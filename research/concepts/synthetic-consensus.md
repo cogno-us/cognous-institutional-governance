@@ -13,4 +13,8 @@ Source — [Independent International Scientific Panel on AI, *Preliminary Repor
 [Constitutive participation](constitutive-participation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test how coordinated generation can produce apparent independent support.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How many distinct participants actually endorsed the position?
+
 [Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)

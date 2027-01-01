@@ -88,6 +88,31 @@ def links(items, prefix=''):
     return ' · '.join(link(x,prefix) for x in items)
 
 out = {}
+layer_questions = {
+    'Descriptive': 'What is happening?',
+    'Explanatory': 'Why is it happening, and what is likely to happen next?',
+    'Normative': 'What should be happening?',
+    'Prescriptive': 'What should we do, and how will we know it worked?',
+}
+def layer_table(prefix):
+    result = ['| Layer | Question | Core | Supporting | Peripheral | Total |',
+              '|---|---|---:|---:|---:|---:|']
+    for layer, question in layer_questions.items():
+        group = [x for x in rows if x['primary_layer']==layer]
+        values = [sum(x['reading_level']==level for x in group) for level in dict.fromkeys(levels.values())]
+        result.append(f'| [{layer}]({prefix}#{layer.lower()}) | {question} | ' +
+                      ' | '.join(map(str, values+[len(group)]))+' |')
+    return '\n'.join(result)
+
+layer_guide = [(here/'layers-intro.md').read_text(encoding='utf-8').strip(), layer_table('')]
+for layer, question in layer_questions.items():
+    table = ['| Concept | Primary use | Question for another layer |', '|---|---|---|']
+    for x in rows:
+        if x['primary_layer']==layer:
+            table.append(f"| {link(x)} | {x['primary_use']} | **{x['secondary_layer']}** · {x['secondary_question']} |")
+    layer_guide.extend(['## '+layer, '**'+question+'**', '\n'.join(table)])
+out[here/'layers.md'] = '\n\n'.join(layer_guide)+'\n'
+
 for r in rows:
     k, tier = r['concept_key'], r['tier']
     n = int(r['core_id'])
@@ -117,7 +142,13 @@ for r in rows:
     if k in tests:
         t = tests[k]
         parts.append(f"[Test {t}](../instruments/{t.split('.')[0]}.md)")
-    notes = [' · '.join(parts)]
+    primary, secondary = r['primary_layer'], r['secondary_layer']
+    require(primary in layer_questions and secondary in layer_questions and primary!=secondary, k)
+    require(r['primary_use'].strip() and r['secondary_question'].endswith('?') and
+            '|' not in r['primary_use']+r['secondary_question'], k)
+    notes = [f"**[{primary}](../hierarchy/layers.md#{primary.lower()})** · {r['primary_use']}",
+             f"[{secondary} question](../hierarchy/layers.md#{secondary.lower()}) · {r['secondary_question']}",
+             ' · '.join(parts)]
     if r['placement']:
         notes.append(r['placement'])
     if r in public:
@@ -176,7 +207,9 @@ for item in merged:
     entry = f"# {item['title']}\n\nConsolidated under [{by_key[target]['title']}]({target}.md#{anchor}). {item['distinction']}"
     out[path] = entry + ('\n\n'+refs if refs else '')+'\n'
 
-guide = ['# Seven foundations and three shared principles',
+guide = ['# The Alvorada framework',
+         'Start with the [four analytical layers](layers.md). Each concept has a primary use and a question that requires another kind of judgment. Use the tiers below to choose how far to read.',
+         layer_table('layers.md'),
          '[Public introduction](introduction.md) · [Concept index](../concepts/README.md) · [Classification register](concepts.csv) · [Governance instruments](../instruments/README.md)',
          'The seven foundations organize the inquiry. Three principles apply to every foundation. Fifteen subordinate concepts explain specific mechanisms, conditions and choices. Together these form the 25 entries of the core framework.',
          'The [fourth consolidation](fourth-pass.md) distinguishes the seven public questions from the premises behind them. See the [logical role and separation test for each core entry](core-review.csv).',
@@ -203,6 +236,7 @@ for f in principles + public:
             if items:
                 guide.append('**'+levels[tier]+'** · '+links(items,'../concepts/'))
 guide.extend(['## Maintaining the hierarchy',
+              'For each active concept record primary_layer, primary_use, secondary_layer and secondary_question in [concepts.csv](concepts.csv). Edit the opening of the layer guide in layers-intro.md. The build regenerates layers.md, the tier guide and concept navigation.',
               'See the [supporting review](third-pass.md), [50 decisions](supporting.csv) and [earlier review](review.md). Keep applications under their existing keys, with evidence below the application marker. The register supplies their short checks and parent links.',
               'Use an existing concept whenever it can express the same decision or test. The [consolidation register](merged.csv) maps former names to active entries. Each old link retains its narrower distinction and sources. Historical classifications stay with the original key.',
               'The December 2026 review selected peripheral entries without recorded case applications, comparison cases, case links, running analysis links or instrument assignments. Direct uses in the propositions, synthesis and Governability Index were retained. This measures recorded use only.',
@@ -222,7 +256,13 @@ out[index]=f"""# Alvorada concept index
 
 Who can still discover an error, challenge a decision and obtain a remedy in time as institutions delegate more work to AI?
 
-## Four ways to read the framework
+## Four analytical layers
+
+[Browse all concepts by layer](../hierarchy/layers.md). Each entry counts once, by the question it primarily answers. A second question shows what additional reasoning a reader would need.
+
+{layer_table('../hierarchy/layers.md')}
+
+## Reading levels
 
 | Reading level | Concepts | Where to begin |
 |---|---:|---|

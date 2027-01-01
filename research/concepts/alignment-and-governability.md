@@ -35,6 +35,10 @@ An honest proposal can carry a flaw into a successor. Test whether evidence of d
 [Preston, Murray and Ginns, pp. 36–38](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Distinguish fidelity to an objective from the ability to challenge or change it.
+
+[Normative question](../hierarchy/layers.md#normative) · Who should be entitled to revise the objective?
+
 [Core framework](../hierarchy/README.md#f06) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Authority Drift](substitution.md) · [Test G1.3](../instruments/G1.md)
 
 Assess both faithful execution and the ability to revise the objective. A system can follow a rule perfectly after the institution loses the power to change it.

@@ -66,6 +66,10 @@ Automating review can generate enough interruptions to put the safeguards themse
 Compare the errors prevented, work displaced and independence of review before and after changing a safeguard. Include effects on other teams sharing the same resources.
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test how a common driver can raise demand for protection while weakening its support.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Did demand and pressure on safeguards actually rise together?
+
 [Public introduction · 1 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f16) · Foundation
 
 <details><summary>Applications and checks (1)</summary>

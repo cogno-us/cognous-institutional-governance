@@ -58,6 +58,10 @@ Set authorization limits using demonstrated capacity at peak review demand. If i
 [Preston, Murray and Ginns, pp. 42–45](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Locate the sustainable workload boundary under stated obligations.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · What limit or fallback should apply beyond tested loads?
+
 [Public introduction · 6 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f17) · Foundation · [Test G6.2](../instruments/G6.md)
 
 **Subordinate concepts** · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Non-compensable governance conditions](non-compensable-governance-conditions.md)

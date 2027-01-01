@@ -42,6 +42,10 @@ Use the first consequential effect as the prevention deadline. For an action sto
 [Preston, Murray and Ginns, pp. 34–36](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Measure time remaining after allowing for effective intervention.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which step could move before the deadline?
+
 [Core framework](../hierarchy/README.md#f13) · Subordinate concept · Under [Governability Gradient](gradient.md) · Also informs [Institutional Self-Correction](loops.md)
 
 Track how much time remains when intervention takes effect. A shrinking margin warns of trouble even when daily coverage improves. A single margin describes one event.

@@ -2,7 +2,18 @@
 
 Who can still discover an error, challenge a decision and obtain a remedy in time as institutions delegate more work to AI?
 
-## Four ways to read the framework
+## Four analytical layers
+
+[Browse all concepts by layer](../hierarchy/layers.md). Each entry counts once, by the question it primarily answers. A second question shows what additional reasoning a reader would need.
+
+| Layer | Question | Core | Supporting | Peripheral | Total |
+|---|---|---:|---:|---:|---:|
+| [Descriptive](../hierarchy/layers.md#descriptive) | What is happening? | 13 | 16 | 7 | 36 |
+| [Explanatory](../hierarchy/layers.md#explanatory) | Why is it happening, and what is likely to happen next? | 4 | 8 | 24 | 36 |
+| [Normative](../hierarchy/layers.md#normative) | What should be happening? | 3 | 4 | 2 | 9 |
+| [Prescriptive](../hierarchy/layers.md#prescriptive) | What should we do, and how will we know it worked? | 5 | 6 | 3 | 14 |
+
+## Reading levels
 
 | Reading level | Concepts | Where to begin |
 |---|---:|---|

@@ -15,4 +15,8 @@ The [FDA account](https://www.fda.gov/about-fda/histories-product-regulation/sul
 [Precursor Signal Governability](precursor-signal-governability.md) · [Institutional Self-Correction](loops.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether a visible failure shifts authorization without improving evidence for a remedy.
+
+[Normative question](../hierarchy/layers.md#normative) · Does the proposed remedy now have a legitimate mandate?
+
 [Research corpus](../hierarchy/README.md#f12) · Peripheral · Under [Institutional Self-Correction](loops.md)

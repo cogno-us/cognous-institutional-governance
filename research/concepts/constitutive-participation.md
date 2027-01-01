@@ -24,6 +24,10 @@ Trace a proposal from a group bearing the costs. Could it introduce an alternati
 [Agenda-setting power](agenda.md) · [Legitimacy and dissent](legitimacy.md) · [Optimal Governance](optimal.md) · [Synthetic consensus](synthetic-consensus.md) · [Selective institutional self-restraint](selective-institutional-self-restraint.md) · [Effective Normative Participation](effective-normative-participation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Specify whose voice should count when objectives and rules are still open.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which proposals actually entered deliberation?
+
 [Applied framework](../hierarchy/README.md#f02) · Supporting · Under [Human agency](agency.md)
 
 <details><summary>Applications and checks (1)</summary>

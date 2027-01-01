@@ -11,6 +11,10 @@ Compare justified interventions and missed errors under ordinary targets and pro
 [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether pay, status or throughput targets discourage warranted intervention.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Would protected review time change behavior?
+
 [Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md)
 
 <details><summary>Applications and checks (1)</summary>

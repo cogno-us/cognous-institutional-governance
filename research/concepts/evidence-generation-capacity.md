@@ -13,6 +13,10 @@ Select a recent intervention. Reconstruct the comparison, dropouts, subgroup out
 [Governance measurement recursion](governance-measurement-recursion.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Determine whether an intervention leaves enough evidence to evaluate its effects.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · How should comparisons and adverse outcomes be preserved?
+
 [Applied framework](../hierarchy/README.md#f15) · Supporting · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)
 
 <details><summary>Applications and checks (3)</summary>

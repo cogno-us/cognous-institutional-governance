@@ -43,6 +43,10 @@ After restoring the affected state, change the rule or classification that admit
 Specify what would disprove the proposed fix. Test it on new decisions and check whether it preserves the ability to detect its own failures.
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Change a recurring cause or revise the objective that sustains it.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Did the intervention reduce recurrence or move the harm elsewhere?
+
 [Core framework](../hierarchy/README.md#f15) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
 
 Change the rule, objective or process that caused repeated errors. Verify a remedy for the individual separately from any reduction in recurrence.

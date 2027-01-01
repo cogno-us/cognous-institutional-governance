@@ -13,6 +13,10 @@ Run the same cases through a simple workflow and a more autonomous alternative. 
 [Governance by construction](placement.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Compare designs to reduce governance demands before committing to a system.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which design can reviewers reconstruct and interrupt?
+
 [Applied framework](../hierarchy/README.md#f23) · Supporting · Under [Governance by construction](placement.md) · Within [Optimal Governance](optimal.md) · [Test G6.1](../instruments/G6.md)
 
 <details><summary>Applications and checks (1)</summary>

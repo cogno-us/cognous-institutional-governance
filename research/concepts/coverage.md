@@ -13,6 +13,10 @@ Sample the complete transaction population. Estimate timely effective protection
 [Governability Gradient](gradient.md) · [Selection and hidden errors](selection.md) · [Conditions for meaningful control](control.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Measure the fraction of exposed actions receiving timely protection.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Why do some actions escape review despite spare capacity?
+
 [Applied framework](../hierarchy/README.md#f08) · Supporting · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md)
 
 <details><summary>Applications and checks (2)</summary>

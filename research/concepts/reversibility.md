@@ -48,6 +48,10 @@ Assess restoration separately for each affected party. Ending an operation can l
 Rehearse withdrawal across dependent workflows. Compare independent capacity with minimum demand and verify when the last downstream use actually stops.
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Determine which consequences can still be undone and at what cost.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · What recovery route should be rehearsed?
+
 [Core framework](../hierarchy/README.md#f14) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Governability Ceiling](governability-ceiling.md) · [Test G9.3](../instruments/G9.md)
 
 A stop can prevent further effects without restoring what someone lost. Identify separately what can still be undone and by when.

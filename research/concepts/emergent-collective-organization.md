@@ -17,4 +17,8 @@ Identify the first appearance of the practice and separate assigned roles from l
 [Compositional governability](composition.md) · [Emergent communicative opacity](emergent-communicative-opacity.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Supercooperative intelligence](supercooperative-intelligence.md) · [Emergent governance perimeter](emergent-governance-perimeter.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain how repeated interactions create roles and conventions that guide later work.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which roles emerged without prior assignment?
+
 [Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

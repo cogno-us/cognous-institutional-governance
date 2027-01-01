@@ -15,4 +15,8 @@ Economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https:/
 [Organizational scaling laws](organizational-scaling-laws.md) · [Emergent collective organization](emergent-collective-organization.md) · [Horizontal authority substitution](horizontal-authority-substitution.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test when coordination allows output per member to rise as a team grows.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How does per-person output vary with team size?
+
 [Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

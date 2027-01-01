@@ -15,4 +15,8 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Authority recoverability](authority-recoverability.md) · [Termination Propagation](termination-propagation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain how stored commitments carry an undertaking across separate executions.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which records survive replacement of an actor?
+
 [Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

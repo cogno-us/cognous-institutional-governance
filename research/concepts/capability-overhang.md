@@ -13,4 +13,8 @@ Inventory candidates by evidence of readiness. In a bounded evaluation, compare 
 [Recursive improvement](recursion.md) · [Pacing and governability](pacing.md) · [Governability Gradient](gradient.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Identify available improvements that have accumulated outside deployment.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · What causes releases to cluster?
+
 [Research corpus](../hierarchy/README.md#f18) · Peripheral · Under [Governability Gradient](gradient.md)

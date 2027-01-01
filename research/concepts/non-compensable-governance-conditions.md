@@ -41,6 +41,10 @@ Specify which evidence must be collected, considered or reconciled and which con
 [Preston, Murray and Ginns, pp. 29, 36–38](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Specify which protections bind even when a trade would improve aggregate results.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · How should the institution enforce them and handle exceptions?
+
 [Core framework](../hierarchy/README.md#f22) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Optimal Governance](optimal.md)
 
 Identify the obligations every workload must satisfy. The institution sets these requirements before calculating its ceiling. No average score can offset their violation.

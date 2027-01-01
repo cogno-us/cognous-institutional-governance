@@ -13,4 +13,8 @@ Assess judgment before exposure. Compare guided and direct assistance across the
 [Assistance withdrawal test](assistance-withdrawal-test.md) · [Apprenticeship paradox](apprenticeship.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether initial judgment changes the benefit of assistance.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How does performance differ by starting skill?
+
 [Research corpus](../hierarchy/README.md#f07) · Peripheral · Under [Levels of correctness](correctness.md) · Within [Institutional Self-Correction](loops.md)

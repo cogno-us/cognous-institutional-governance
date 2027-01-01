@@ -21,4 +21,8 @@ Compare matched deployments of different ages, controlling for scale. Measure sw
 [Dependence and subordination](dependence.md) · [Recovery margin](recovery.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test why repeated adoption may reduce expansion costs while raising exit costs.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How have switching time and cost changed?
+
 [Applied framework](../hierarchy/README.md#f19) · Supporting · Under [Delegation Slope](endogenous-governance-capacity.md)

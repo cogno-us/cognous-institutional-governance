@@ -11,4 +11,8 @@ Rehearse a disputed finding. Name who hears the objection, who can order proport
 [Authority and custody](authority.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Provide adjudication and interim protection while a finding is disputed.
+
+[Normative question](../hierarchy/layers.md#normative) · Who has standing and what interim burden is justified?
+
 [Applied framework](../hierarchy/README.md#f10) · Supporting · Under [Conditions for meaningful control](control.md) · Within [Optimal Governance](optimal.md)

@@ -21,6 +21,10 @@ For each level record the population, denominator, baseline, observation period 
 [Control displacement](control-displacement.md) · [Pacing and governability](pacing.md) · [Optimal Governance](optimal.md) · [Intervention Incentive Compatibility](intervention-incentive-compatibility.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Compare completed interventions with the protection actually achieved.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Why did a successful step fail to improve the final outcome?
+
 [Applied framework](../hierarchy/README.md#f12) · Supporting · Under [Institutional Self-Correction](loops.md)
 
 <details><summary>Applications and checks (2)</summary>

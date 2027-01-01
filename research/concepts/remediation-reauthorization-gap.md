@@ -17,4 +17,8 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Assurance expiration](assurance-expiration.md) · [Autonomy Expansion Evidence](autonomy-expansion-evidence.md) · [Contested Governability](contested-governability.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Reassess each affected permission before restoring authority after repair.
+
+[Normative question](../hierarchy/layers.md#normative) · Who may accept remaining risk?
+
 [Applied framework](../hierarchy/README.md#f24) · Supporting · Under [Performance and renewal](instruments.md) · Within [Optimal Governance](optimal.md) · [Test G4.3](../instruments/G4.md)

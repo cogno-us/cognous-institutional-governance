@@ -13,4 +13,8 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Recursive reinforcement](recursive-reinforcement.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain why commitments built on a shared premise make revision harder.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · What independent route could reopen the premise?
+
 [Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)

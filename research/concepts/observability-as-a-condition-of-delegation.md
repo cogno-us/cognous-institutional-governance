@@ -46,6 +46,10 @@ Follow material findings from independent observation through classification, fi
 Sample actions independently of the review queue. Match records to effects and trace which discrepancies reached someone able to intervene before commitment.
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Tie permissions to continuing access to critical evidence and specify a fallback.
+
+[Normative question](../hierarchy/layers.md#normative) · Which gaps make continued delegation unacceptable?
+
 [Core framework](../hierarchy/README.md#f08) · Subordinate concept · Under [Governability Ceiling](governability-ceiling.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G2.3](../instruments/G2.md)
 
 Specify which permissions must narrow when critical evidence disappears. The safe workload can fall even if staffing stays constant.

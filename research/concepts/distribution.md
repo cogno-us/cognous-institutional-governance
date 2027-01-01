@@ -15,6 +15,10 @@ Match deployments by release, workload and population. Compare detection, suspen
 [Shared resources](commons.md) · [Governability Gradient](gradient.md) · [Asymmetric governability](asymmetric-governability.md) · [Accuracy–Coverage Trade-off](accuracy-coverage-trade-off.md) · [Cross-Jurisdictional Correction](cross-jurisdictional-correction.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Compare access to detection, suspension and recovery across institutions.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Does unequal funding explain the difference after matching workload?
+
 [Applied framework](../hierarchy/README.md#f01) · Supporting · Under [Relational governability](relational.md) · [Test G6.3](../instruments/G6.md)
 
 <details><summary>Applications and checks (1)</summary>

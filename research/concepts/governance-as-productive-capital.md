@@ -31,6 +31,10 @@ Proposed governance extension to the economic model in [Imas, Koh and Legg, *Org
 [Optimal Governance](optimal.md) · [Governability Ceiling](governability-ceiling.md) · [Corrective friction asymmetry](corrective-friction-asymmetry.md) · [Governance conversion efficiency](governance-conversion-efficiency.md) · [Assistance withdrawal test](assistance-withdrawal-test.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Capability requirement reduction](capability-requirement-reduction.md) · [Governance Economies of Scale](governance-economies-of-scale.md) · [Epistemic Capital Durability](epistemic-capital-durability.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether durable investment in controls expands sustainable productive capacity.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How much useful work passes at equal protection levels?
+
 [Applied framework](../hierarchy/README.md#f25) · Supporting · Under [Optimal Governance](optimal.md)
 
 <details><summary>Applications and checks (3)</summary>

@@ -15,4 +15,8 @@ Hold the underlying evidence fixed. Randomly expose matched reviewers to the ori
 [Correlated judgment failure](correlation.md) · [Endogenous semantic attractor](endogenous-semantic-attractor.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether generated outputs increase the likelihood of similar future inputs.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Does recurrence persist when feedback is interrupted?
+
 [Research corpus](../hierarchy/README.md#f15) · Peripheral · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md)

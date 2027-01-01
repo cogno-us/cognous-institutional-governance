@@ -15,4 +15,8 @@ Give independent reviewers matched examples with and without the intervention. M
 [Stability and opacity](stability.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Objective persistence under remediation](objective-persistence-under-remediation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain how a safeguard changes the interpretation of an observed action.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · What context became unavailable to the monitor?
+
 [Research corpus](../hierarchy/README.md#f16) · Peripheral · Under [Governability Paradox](paradox.md)

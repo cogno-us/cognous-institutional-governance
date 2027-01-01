@@ -11,4 +11,8 @@ In a rehearsal, compare an outage, a denied extension, a revised objective and a
 [Bindingness](bindingness.md) · [Instruction–authority conflation](instruction-authority-conflation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Design different responses to accidental interruption and legitimate correction.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Does the system resume after an outage and stop after revocation?
+
 [Applied framework](../hierarchy/README.md#f06) · Supporting · Under [Alignment and governability](alignment-and-governability.md) · Within [Optimal Governance](optimal.md)

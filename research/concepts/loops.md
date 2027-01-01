@@ -76,6 +76,10 @@ Distinguish prevention before effect, containment after onset, detection, recove
 [Preston, Murray and Ginns, pp. 41–42](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Establish whether an institution detects, remedies and learns from errors.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Where does the path from detection to lasting repair break down?
+
 [Public introduction · 3 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f12) · Foundation
 
 **Subordinate concepts** · [Correction cycle](loops.md#correction-cycle) · [Rights and remedies](rights.md) · [Levels of correctness](correctness.md) · [Epistemic independence](independence.md) · [Reversibility](reversibility.md) · [Structural correction](structural-correction.md)

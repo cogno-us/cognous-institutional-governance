@@ -56,6 +56,10 @@ Delegating evaluation changes how supervisors learn. Follow experienced reviewer
 [Preston, Murray and Ginns, pp. 44, 47](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Estimate how delegation changes later independent ability against a credible alternative.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which abilities remain when assistance is withdrawn?
+
 [Public introduction · 5 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f19) · Foundation
 
 **Subordinate concepts** · [Institutional learning and decay](endogenous-governance-capacity.md#institutional-learning-and-decay) · [Regeneration of competence](regeneration.md) · [Dependence and subordination](dependence.md)

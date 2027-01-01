@@ -15,4 +15,8 @@ In a controlled comparison, vary only the inclusion of a known set of predecesso
 [Recursive improvement](recursion.md) · [Derivative knowledge governability](derivative-knowledge-governability.md) · [Evidence custody](custody.md) · [Reflexivity and forecasting](reflexivity.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Trace transmission of behavior through examples produced by earlier generations.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which patterns persist across generations?
+
 [Research corpus](../hierarchy/README.md#f06) · Peripheral · Under [Alignment and governability](alignment-and-governability.md) · Within [Optimal Governance](optimal.md)

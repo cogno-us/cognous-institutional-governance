@@ -1,4 +1,13 @@
-# Seven foundations and three shared principles
+# The Alvorada framework
+
+Start with the [four analytical layers](layers.md). Each concept has a primary use and a question that requires another kind of judgment. Use the tiers below to choose how far to read.
+
+| Layer | Question | Core | Supporting | Peripheral | Total |
+|---|---|---:|---:|---:|---:|
+| [Descriptive](layers.md#descriptive) | What is happening? | 13 | 16 | 7 | 36 |
+| [Explanatory](layers.md#explanatory) | Why is it happening, and what is likely to happen next? | 4 | 8 | 24 | 36 |
+| [Normative](layers.md#normative) | What should be happening? | 3 | 4 | 2 | 9 |
+| [Prescriptive](layers.md#prescriptive) | What should we do, and how will we know it worked? | 5 | 6 | 3 | 14 |
 
 [Public introduction](introduction.md) · [Concept index](../concepts/README.md) · [Classification register](concepts.csv) · [Governance instruments](../instruments/README.md)
 
@@ -365,6 +374,8 @@ Under [Optimal Governance](../concepts/optimal.md) · Also informs [Institutiona
 **Research corpus** · [Assurance Dependency Propagation](../concepts/assurance-dependency-propagation.md)
 
 ## Maintaining the hierarchy
+
+For each active concept record primary_layer, primary_use, secondary_layer and secondary_question in [concepts.csv](concepts.csv). Edit the opening of the layer guide in layers-intro.md. The build regenerates layers.md, the tier guide and concept navigation.
 
 See the [supporting review](third-pass.md), [50 decisions](supporting.csv) and [earlier review](review.md). Keep applications under their existing keys, with evidence below the application marker. The register supplies their short checks and parent links.
 

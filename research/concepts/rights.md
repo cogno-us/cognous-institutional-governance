@@ -40,6 +40,10 @@ Trace whether affected outsiders can obtain a decision, challenge the record and
 [Preston, Murray and Ginns, pp. 28–29](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Establish what is owed, to whom and by which duty holder.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · How will the person obtain and verify relief?
+
 [Core framework](../hierarchy/README.md#f05) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Optimal Governance](optimal.md)
 
 Trace each right to a duty holder and an enforceable remedy. The underlying right also constrains which arrangements may be chosen.

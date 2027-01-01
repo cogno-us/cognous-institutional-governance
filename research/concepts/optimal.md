@@ -123,6 +123,10 @@ Compare layered monitoring against simpler permission limits, independent verifi
 [Preston, Murray and Ginns, pp. 45–47](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Choose among feasible arrangements under legitimate priorities and protections.
+
+[Normative question](../hierarchy/layers.md#normative) · Whose interests count and which sacrifices are impermissible?
+
 [Public introduction · 7 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f25) · Foundation
 
 **Subordinate concepts** · [Alignment and governability](alignment-and-governability.md) · [Conditions for meaningful control](control.md) · [Governance by construction](placement.md) · [Performance and renewal](instruments.md)

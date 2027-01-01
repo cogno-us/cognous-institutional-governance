@@ -17,6 +17,10 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Evidence custody](custody.md) · [Independent Action Reconciliation](independent-action-reconciliation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Establish whether oversight records are complete, attributable and resistant to alteration.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · How should missing or altered events be detected?
+
 [Applied framework](../hierarchy/README.md#f08) · Supporting · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G2.2](../instruments/G2.md)
 
 <details><summary>Applications and checks (1)</summary>

@@ -13,6 +13,10 @@ Map each distribution route, responsible actor and last tested opportunity to in
 [Withdrawal latency](withdrawal.md) · [Procurement as Authority Allocation](procurement-as-authority-allocation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Locate the last period in which a specified control remains usable.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · When must control be renewed or distribution restricted?
+
 [Applied framework](../hierarchy/README.md#f13) · Supporting · Under [Intervention margin](timing.md) · Within [Governability Gradient](gradient.md) · [Test G4.1](../instruments/G4.md)
 
 <details><summary>Applications and checks (1)</summary>

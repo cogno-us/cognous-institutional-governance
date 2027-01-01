@@ -13,4 +13,8 @@ Define the pattern before reviewing the results. Vary starting topics, compare i
 [Recursive reinforcement](recursive-reinforcement.md) · [Epistemic escape capacity](epistemic-escape-capacity.md) · [Collective epistemic lock-in](collective-epistemic-lock-in.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether generated context sustains recurring meaning across interactions.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which themes recur after changing the initial prompt?
+
 [Research corpus](../hierarchy/README.md#f06) · Peripheral · Under [Alignment and governability](alignment-and-governability.md) · Within [Optimal Governance](optimal.md)

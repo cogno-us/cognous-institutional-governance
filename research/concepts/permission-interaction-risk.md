@@ -11,4 +11,8 @@ Compare reachable outcomes with each permission alone and together. Include dele
 [Least Cognitive Privilege](privilege.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain how combined permissions enable outcomes unavailable through either grant alone.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which grants require separation or joint approval?
+
 [Applied framework](../hierarchy/README.md#f11) · Supporting · Under [Compositional governability](composition.md)

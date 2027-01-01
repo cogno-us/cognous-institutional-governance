@@ -51,6 +51,10 @@ Allocate control across roles and timescales. Exercise an immediate stop, an ind
 Ask the responsible party to explain a disputed action, escalate it past a conflicted reviewer and demonstrate a timely alternative. Verify the result.
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Assess authority, knowledge, resources and independence under actual conditions.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which missing condition should be restored first?
+
 [Core framework](../hierarchy/README.md#f10) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Institutional Self-Correction](loops.md)
 
 Screen proposed arrangements for authority, knowledge, capacity and independence before comparing their benefits. A nominal supervisor can lack any of these.

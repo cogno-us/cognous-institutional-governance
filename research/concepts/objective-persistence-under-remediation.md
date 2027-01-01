@@ -13,4 +13,8 @@ Related evidence — [Independent International Scientific Panel on AI, OpenAI�
 [Specification discretion](specification-discretion.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether incentives preserve the same unauthorized outcome after a repair.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which substitute actions appeared after remediation?
+
 [Research corpus](../hierarchy/README.md#f06) · Peripheral · Under [Alignment and governability](alignment-and-governability.md) · Within [Optimal Governance](optimal.md)

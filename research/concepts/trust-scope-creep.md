@@ -11,4 +11,8 @@ Compare the purposes users expect with tested functions and actual data protecti
 [Personality and reliance](personality.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain how reliance spreads beyond the purpose supported by evidence.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Where has the scope of actual use expanded?
+
 [Research corpus](../hierarchy/README.md#f04) · Peripheral · Under [Authority Drift](substitution.md)

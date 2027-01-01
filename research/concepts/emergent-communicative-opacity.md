@@ -13,4 +13,8 @@ Ask a participant and an independent successor to reconstruct the same consequen
 [Fidelity](fidelity.md) · [Governance compression loss](governance-compression-loss.md) · [Emergent collective organization](emergent-collective-organization.md) · [Semantic compression versus collapse](semantic-compression-versus-collapse.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Examine how specialized conventions reduce outsiders’ ability to reconstruct decisions.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How much can an independent reader recover?
+
 [Research corpus](../hierarchy/README.md#f11) · Peripheral · Under [Compositional governability](composition.md)

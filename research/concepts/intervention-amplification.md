@@ -11,4 +11,8 @@ Fix the milestone and comparison path before intervening. Compare no wait, a sin
 [Pacing and governability](pacing.md) · [Capability overhang](capability-overhang.md) · [Intervention effectiveness gap](intervention-effectiveness-gap.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Test whether a delay or benefit compounds through later rounds of work.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which subsequent milestones shifted?
+
 [Research corpus](../hierarchy/README.md#f15) · Peripheral · Under [Structural correction](structural-correction.md) · Within [Institutional Self-Correction](loops.md) · [Test G9.2](../instruments/G9.md)

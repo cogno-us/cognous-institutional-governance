@@ -48,6 +48,10 @@ Identify who controls permissions, execution and the record of execution. If one
 Trace permissions separately for obtaining information, framing options, deciding and acting. A transfer at one stage need not authorize the next.
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Map who controls accepted facts, rules, execution and records.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · How could control of the record change a decision?
+
 [Core framework](../hierarchy/README.md#f03) · Subordinate concept · Under [Authority Drift](substitution.md) · Also informs [Institutional Self-Correction](loops.md)
 
 Establish the baseline distribution of power over evidence, rules, action and records. Compare it over time to determine whether authority has shifted.

@@ -13,4 +13,8 @@ Replay a sequence with timestamps and no hindsight. Compare separate and combine
 [Governance transmission mechanism](governance-transmission-mechanism.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Set proportionate responses to uncertain precursor signals across teams.
+
+[Normative question](../hierarchy/layers.md#normative) · What evidence justifies a temporary restriction?
+
 [Research corpus](../hierarchy/README.md#f08) · Peripheral · Under [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · Within [Governability Ceiling](governability-ceiling.md) · [Test G5.1](../instruments/G5.md)

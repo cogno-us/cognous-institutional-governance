@@ -23,6 +23,10 @@ Score decision rights separately from fallback throughput. Reclaiming authority 
 [Fallback authority](mandate.md) · [Recovery margin](recovery.md) · [Withdrawal latency](withdrawal.md) · [Observability as a condition of delegation](observability-as-a-condition-of-delegation.md) · [Environmental persistence of agency](environmental-persistence-of-agency.md) · [Procurement-induced governance constraints](procurement-induced-governance-constraints.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Test whether a withdrawn grant can be replaced by an effective independent decision.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · How should queued commitments be redirected?
+
 [Applied framework](../hierarchy/README.md#f14) · Supporting · Under [Reversibility](reversibility.md) · Within [Institutional Self-Correction](loops.md) · [Test G4.3](../instruments/G4.md)
 
 <details><summary>Applications and checks (1)</summary>

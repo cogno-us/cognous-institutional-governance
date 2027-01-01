@@ -44,6 +44,10 @@ Reserve decisions about the purposes and permissible scope of a successor for a 
 [Preston, Murray and Ginns, pp. 29, 57](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Decide which opportunities to choose, refuse and challenge people should retain.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Which options remain usable after delegation?
+
 [Core framework](../hierarchy/README.md#f02) · Shared principle
 
 Which choices should people retain? Faster processing and fewer errors cannot determine whose consent is required or who may choose the objective.

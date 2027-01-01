@@ -4,6 +4,34 @@
 
 [Premises](README.md) · [Hypotheses](hypotheses.md) · [First study](design.md#first-study) · [Synthesis](../ALVORADA_RESEARCH_SYNTHESIS.md#optimal-governance-revision-priorities)
 
+## Next edition under the four layers
+
+[Four-layer register](../hierarchy/layers.md) · [The Governability Paradox revision notes](governability-paradox.md)
+
+The companion volume asks what happened and which mechanisms could explain it. This volume asks which outcomes people are entitled to expect and which institutional arrangements can deliver them. Treat the diagnosis as revisable. A demonstrated failure can justify attention without settling who should receive new powers.
+
+### From a duty to a design
+
+| Editorial step | Question for the chapter | Required output |
+|---|---|---|
+| Establish standing | Who benefits, who bears the risk and who can challenge the proposed objective? | Identify affected groups, dissent, decision authority and any excluded voices. |
+| Defend the minimum | What must each group retain even if aggregate performance would improve by giving it up? | State the source, scope, exceptions, appeal route and competing obligations. Separate an existing rule from the argument for retaining it. |
+| Compare feasible options | Could ordinary practice, narrower delegation, investment, a different design or withdrawal satisfy the same minimum? | Show operating cost, transferred burdens, independent competence and residual risk over a common horizon. Keep missing evidence distinct from demonstrated failure. |
+| Specify implementation | Who can act, with which information, by what deadline and despite whose refusal? | Identify an owner, substitute executor, effective intervention point and independent means of verifying relief. |
+| Decide whether to continue | What result would trigger narrowing, suspension, renewal or reversal? | Give a review date, threshold, decision authority and a plan for obligations already in flight. |
+
+### Worked decision shared with the companion volume
+
+Use the [synthetic payment rehearsal](../instruments/example.md). Explain the exercise’s commitments to prevent new payments after a stop, restore erroneous payments by noon and preserve unrelated legitimate service. Ask who could authorize a different deadline and which recipients would bear the cost. These conditions belong to the exercise. Other settings require their own justification.
+
+Compare blanket suspension, automatic restart after repair and continued manual release while retries are retested. Blanket suspension interrupts valid service. Restart lacks evidence that the stop reaches all commitment paths. The exercise supports manual continuation within the verified scope. The integration owner tests retries and dormant work, an independent reviewer checks the ledger and recipient outcomes, and the director decides whether to restore automation. Examine manual throughput before extending this option to a larger workload.
+
+If the cause remains uncertain, distinguish temporary protection from permanent redesign. Specify when the interim decision expires and what evidence would change it. If two feasible options protect different groups differently, show where the ranking changes and identify who may resolve the disagreement.
+
+### Manuscript check
+
+For every recommendation, trace the observation supporting it, the causal assumption about how it will work, the value judgment justifying its goal and the test of actual performance. Where the evidence supports only a trial, label it as a trial. Report adverse effects on others and on future capacity alongside immediate benefits.
+
 ## Central argument
 
 Delegation can improve current output while changing who can discover, contest and repair future errors. The direction is an empirical question. A useful design preserves indispensable rights and selects among feasible arrangements using current service, future independent capacity and the distribution of both. The strongest challenge would be sustained improvement on all three under pressure and turnover at lower total cost.

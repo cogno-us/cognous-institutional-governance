@@ -11,4 +11,8 @@ Compare a fixed plan with a discretionary exploration budget under the same safe
 [Specification discretion](specification-discretion.md) · [Optimal Governance](optimal.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Judge which risks others may bear while the value of exploration remains unknown.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which stopping points preserve a meaningful choice?
+
 [Research corpus](../hierarchy/README.md#f22) · Peripheral · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)

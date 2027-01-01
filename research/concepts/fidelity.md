@@ -11,6 +11,10 @@ Compare original observations with summaries at each handoff. Record lost uncert
 [Asymmetric evidence propagation](routing.md) · [Evidence custody](custody.md) · [Governance compression loss](governance-compression-loss.md) · [Institutional Self-Correction](loops.md) · [Bindingness](bindingness.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Compare original observations with what survives each handoff.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Which transformation lost meaning or uncertainty?
+
 [Applied framework](../hierarchy/README.md#f12) · Supporting · Under [Institutional Self-Correction](loops.md)
 
 <details><summary>Applications and checks (4)</summary>

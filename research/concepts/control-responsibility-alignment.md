@@ -11,6 +11,10 @@ For a disputed outcome, trace prevention, investigation, restoration and compens
 [Consequence-bearing asymmetry](consequence-bearing-asymmetry.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Determine whether an assigned duty comes with the powers its holder ought to have.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which power should move or which duty should be reassigned?
+
 [Applied framework](../hierarchy/README.md#f03) · Supporting · Under [Authority and custody](authority.md) · Within [Authority Drift](substitution.md)
 
 <details><summary>Applications and checks (1)</summary>

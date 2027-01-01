@@ -13,6 +13,10 @@ Specify the activity, exposed groups and deadline. Demonstrate each indispensabl
 [Non-compensable governance conditions](non-compensable-governance-conditions.md) · [Initial Competence Threshold](initial-competence-threshold.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Specify indispensable functions and require a demonstration before delegation.
+
+[Normative question](../hierarchy/layers.md#normative) · Which missing capability must block approval?
+
 [Applied framework](../hierarchy/README.md#f17) · Supporting · Under [Governability Ceiling](governability-ceiling.md)
 
 <details><summary>Applications and checks (2)</summary>

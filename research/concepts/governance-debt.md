@@ -11,6 +11,10 @@ For each overdue obligation, record who owes the work, affected decisions, age, 
 [Automation debts](debt.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Inventory deferred obligations, their age, owners and clearance costs.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Why did temporary work become a persistent burden?
+
 [Applied framework](../hierarchy/README.md#f18) · Supporting · Under [Governability Gradient](gradient.md)
 
 <details><summary>Applications and checks (2)</summary>

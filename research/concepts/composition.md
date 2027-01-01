@@ -68,6 +68,10 @@ Review cumulative permissions, resource use and dependencies across runs. A seri
 Give each party the same incident. Compare their interpretation of the obligation and test the handoff under simultaneous demand on shared resources.
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Show how individually permitted acts can jointly breach a shared constraint.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which joint check preserves the limit under concurrency?
+
 [Core framework](../hierarchy/README.md#f11) · Shared principle
 
 Which effects must be assessed together? Separate decisions can each meet a local limit while their combined effect breaks a shared constraint across agents, institutions or time.

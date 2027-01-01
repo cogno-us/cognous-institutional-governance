@@ -15,4 +15,8 @@ Source — [*International AI Safety Report 2026*, §3.1](https://internationala
 [Optimal Governance](optimal.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Normative](../hierarchy/layers.md#normative)** · Decide how to weigh uncertain harm against the cost of acting before evidence matures.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which provisional decision can be reviewed or reversed?
+
 [Research corpus](../hierarchy/README.md#f22) · Peripheral · Under [Non-compensable governance conditions](non-compensable-governance-conditions.md) · Within [Governability Ceiling](governability-ceiling.md)

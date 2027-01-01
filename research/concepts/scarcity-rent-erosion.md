@@ -13,4 +13,8 @@ Economic model in [Imas, Koh and Legg, *Organizing Intelligence* (2026)](https:/
 [Cognitive mercantilism](mercantilism.md) · [Distribution of corrective capacity](distribution.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Examine how replicable capability changes the premium earned by scarce expertise.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · How did the premium change relative to alternatives?
+
 [Research corpus](../hierarchy/README.md#f21) · Peripheral · Under [Dependence and subordination](dependence.md) · Within [Delegation Slope](endogenous-governance-capacity.md)

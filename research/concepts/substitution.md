@@ -73,6 +73,10 @@ A classifier can determine which actions ever reach a person with authority to r
 Reconstruct the alternatives before approval and at renewal. Check whether the adviser chose the standard by which its own success was judged.
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Track changes in effective decision power under a stable formal mandate.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · Did altered defaults, better advice or a new burden of proof cause the shift?
+
 [Public introduction · 4 of 7](../hierarchy/introduction.md) · [Core framework](../hierarchy/README.md#f04) · Foundation
 
 **Subordinate concepts** · [Authority Substitution](substitution.md#authority-substitution) · [Authority and custody](authority.md)

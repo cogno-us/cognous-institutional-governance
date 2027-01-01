@@ -8,6 +8,10 @@ An institution can improve today's decisions while weakening its ability to reco
 
 [Concept index](concepts/README.md) · [Running analysis](ALVORADA_RUNNING_ANALYSIS.md) · [Case evidence](ALVORADA_AUTHORITY_CASES.md) · [Evaluation limits](LIMITATIONS_AND_EVALUATION.md) · [Testing status](../testing/README.md)
 
+## Reading the findings through the four layers
+
+The [framework](hierarchy/layers.md) separates a measured change in review coverage from a causal claim about delegation. It also separates an argument for protecting independent judgment from the choice of a training program. Read the four conditions below as proposals to evaluate. The [Paradox notes](propositions/governability-paradox.md) specify competing explanations and the [Optimal Governance notes](propositions/optimal-governance.md) specify decisions and review criteria.
+
 ## Four conditions for responsible delegation
 
 1. **Justified reliance.** An institution should state what evidence supports a recommendation, where uncertainty remains and who may accept the residual risk. The [S43 principles](concepts/s43.md) require truthful communication, protection against exploitation and a meaningful opportunity to question or decline advice.

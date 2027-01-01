@@ -52,6 +52,10 @@ Budget time for independent reproduction, supervised practice and rotation into 
 Have another team reconstruct a consequential judgment from retained evidence. Check who maintains the shared methods and trains the next independent reviewer.
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain how practice, transfer and attrition change the supply of competence.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which training assignments should be preserved?
+
 [Core framework](../hierarchy/README.md#f20) · Subordinate concept · Under [Delegation Slope](endogenous-governance-capacity.md) · Also informs [Institutional Self-Correction](loops.md) · [Test G7.2](../instruments/G7.md)
 
 Test whether the next generation can investigate, repair and teach unfamiliar work independently. Present expertise can outlast the training that produced it.

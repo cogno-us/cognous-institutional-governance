@@ -17,4 +17,8 @@ Before changing incentives, reserve an independent measure such as time from act
 [Epistemic independence](independence.md) · [Governance measurement recursion](governance-measurement-recursion.md) · [Intervention-induced opacity](intervention-induced-opacity.md) · [Incident-reporting reflexivity](reflexivity.md#incident-reporting-reflexivity) · [Oversight evidence integrity](oversight-evidence-integrity.md) · [Trust scope creep](trust-scope-creep.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Explain how a control changes the evidence used to evaluate it.
+
+[Descriptive question](../hierarchy/layers.md#descriptive) · Did the reporting process or the underlying outcome change?
+
 [Research corpus](../hierarchy/README.md#f19) · Peripheral · Under [Delegation Slope](endogenous-governance-capacity.md)

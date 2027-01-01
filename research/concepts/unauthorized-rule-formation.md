@@ -11,4 +11,8 @@ Reconstruct the first instance in which someone treated the practice as compulso
 [Instruction–authority conflation](instruction-authority-conflation.md) · [Collective governance tests](../ALVORADA_GOVERNABILITY_INDEX.md#collective-governance-tests) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Explanatory](../hierarchy/layers.md#explanatory)** · Trace how repeated local practice acquires binding force beyond its mandate.
+
+[Normative question](../hierarchy/layers.md#normative) · Which authority could legitimately adopt the rule?
+
 [Applied framework](../hierarchy/README.md#f04) · Supporting · Under [Authority Drift](substitution.md)

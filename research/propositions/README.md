@@ -6,6 +6,12 @@ A payment team can detect every erroneous denial and still leave people unpaid. 
 
 [Adversarial review of necessity, independence and sufficiency](premise-review.md)
 
+## How the propositions enter the four layers
+
+[Descriptive work](../hierarchy/layers.md#descriptive) uses P01 and P02 to locate effective control and P06 to distinguish present correction from renewal. [Explanatory work](../hierarchy/layers.md#explanatory) tests mechanisms against rivals. P05 shows why local checks may fail jointly, while P06 supplies a conditional bound. Neither determines how often failure occurs. [Normative work](../hierarchy/layers.md#normative) examines the commitments in P03 and P07. [Prescriptive work](../hierarchy/layers.md#prescriptive) applies P08 to alternatives. P04 governs the evidence offered at every step.
+
+See the next-edition notes for [The Governability Paradox](governability-paradox.md) and [Optimal Governance](optimal-governance.md).
+
 ## Eight foundational propositions
 
 The [fourth consolidation](../hierarchy/fourth-pass.md) distinguishes four analytical starting points (P01, P02, P04, P06), two value commitments (P03, P07), a logical limit (P05) and a decision rule (P08). Challenge a definition by finding a distinction it hides, a logical implication by a counterexample under its assumptions, and a normative premise by questioning its legitimacy or consequences. Use empirical comparisons for predictions about behavior.

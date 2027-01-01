@@ -63,6 +63,10 @@ Test independence of failure. Among independently established errors missed by t
 [Preston, Murray and Ginns, pp. 27–28, 43](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Determine whether a second evidentiary route can reveal the suspected error.
+
+[Prescriptive question](../hierarchy/layers.md#prescriptive) · Which independent check would expose it?
+
 [Core framework](../hierarchy/README.md#f09) · Subordinate concept · Under [Institutional Self-Correction](loops.md) · Also informs [Authority Drift](substitution.md) · [Test G3.1](../instruments/G3.md)
 
 Independent challenge depends on access to evidence capable of exposing the suspected error. Several reviewers can share one blind spot.

@@ -35,6 +35,10 @@ Place enforceable limits before irreversible effects. Test the gateway against i
 [Preston, Murray and Ginns, pp. 25–29, 57–60](https://www.safer-ai.org/research/when-ai-checks-ai-a-governance-structure-for-recursive-self-improvement) · [Comparative analysis](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) · [Operational measures](../ALVORADA_GOVERNABILITY_INDEX.md#delegated-oversight)
 
 <!-- reading path -->
+**[Prescriptive](../hierarchy/layers.md#prescriptive)** · Enforce clear conditions before commitment and route disputed judgments for review.
+
+[Normative question](../hierarchy/layers.md#normative) · Who may settle an ambiguous mandate?
+
 [Core framework](../hierarchy/README.md#f23) · Subordinate concept · Under [Optimal Governance](optimal.md) · Also informs [Governability Ceiling](governability-ceiling.md) · [Test G6.1](../instruments/G6.md)
 
 Where a rule is unambiguous, enforce it before commitment. Compare this design with review after the event, including effects on people seeking exceptions.

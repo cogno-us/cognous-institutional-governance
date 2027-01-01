@@ -15,4 +15,8 @@ Randomize cues that make otherwise equivalent tasks look more or less like tests
 [Evaluation frontier exhaustion](evaluation-frontier-exhaustion.md) · [Evidentiary endogeneity](evidentiary-endogeneity.md) · [Normative transfer limits](normative-transfer-limits.md) · [Evaluation–deployment gap](evaluation-deployment-gap.md) · [Corrective attention allocation](corrective-attention-allocation.md) · [Concept index](README.md)
 
 <!-- reading path -->
+**[Descriptive](../hierarchy/layers.md#descriptive)** · Compare recognition of evaluation conditions with evaluators’ ability to detect behavioral change.
+
+[Explanatory question](../hierarchy/layers.md#explanatory) · What cues explain the observed difference?
+
 [Research corpus](../hierarchy/README.md#f09) · Peripheral · Under [Epistemic independence](independence.md) · Within [Institutional Self-Correction](loops.md)
