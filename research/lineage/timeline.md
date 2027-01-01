@@ -6,6 +6,7 @@ Each row describes a selected revision. A source ID marks a link in added lines.
 
 | Change | Sources | Cases | Analytical change |
 |---|---|---|---|
+| [G-4bfa725c8b68](https://github.com/cogno-us/cognous-institutional-governance/commit/4bfa725c8b68d0130646bd089f8e7a1efece7204) | AS-0026 AS-0035 AS-0223 AS-0355 AS-0539 AS-0540 | C06 C13 C17 C18 C19 C20 C21 C22 C28 C29 C30 C31 C32 C33 | [When governance becomes a delegated activity](../ALVORADA_RUNNING_ANALYSIS.md#when-governance-becomes-a-delegated-activity) — Separated prevention, containment and late audit in five hypothetical scenarios. Added tests for shared misses, evidence retention, authority to resume and material contradictions. Ratings and original attributions retained. |
 | [G-c51019123376](https://github.com/cogno-us/cognous-institutional-governance/commit/c510191233766ed62b80f76c6f60b9bbb3fc5796) | — | — | Automatic diff. See commit for scope. |
 | [G-31b85f7e8cbc](https://github.com/cogno-us/cognous-institutional-governance/commit/31b85f7e8cbcab1985e01e46ad853c5c80dfcbf7) | — | — | Sections edited — How the framework fits together |
 | [G-4a4a1edf9d79](https://github.com/cogno-us/cognous-institutional-governance/commit/4a4a1edf9d7943a5afd8861a10fd23945e458734) | — | C23 | Sections edited — How the framework fits together, How does deployment change the ability to govern?, When a prediction becomes a de facto decision, What would change the analysis |
