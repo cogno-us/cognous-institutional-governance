@@ -11,7 +11,7 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 | [Applied framework](../hierarchy/README.md#f01) | 34 | Use the supporting concepts under each core entry to investigate a mechanism or design a check. |
 | [Research corpus](../hierarchy/concepts.csv) | 36 | Filter by Peripheral for specialist applications and research questions, also grouped under each core entry. |
 
-The [register](../hierarchy/concepts.csv) contains 95 active concepts. Browse the [supporting review](../hierarchy/third-pass.md), [earlier applications](../hierarchy/review.md) or [former names](../hierarchy/merged.csv). These historical keys count separately from active concepts only in the lineage records. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
+The [register](../hierarchy/concepts.csv) contains 95 active concepts. Browse the [core review](../hierarchy/fourth-pass.md), [supporting review](../hierarchy/third-pass.md), [earlier applications](../hierarchy/review.md) or [former names](../hierarchy/merged.csv). These historical keys count separately from active concepts only in the lineage records. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
 
 ## Core framework
 

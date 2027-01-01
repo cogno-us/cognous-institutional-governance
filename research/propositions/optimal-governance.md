@@ -16,8 +16,12 @@ Use the [concept hierarchy](../hierarchy/README.md) to decide where an idea belo
 |---|---|
 | [Public introduction](../hierarchy/introduction.md) · 7 | Open with the widening scope of AI and the institutional capacity to govern it. Use the seven questions in the approved order below. Keep the introduction industry-free. All seven belong to the core. |
 | [Core framework](../hierarchy/README.md#f01) · 25 | Develop the seven foundations in sequence. Use the three principles to define the scope of each inquiry. Introduce subordinate concepts when they change the evidence or the choice. |
-| [Applied framework](../hierarchy/README.md#f06) · 50 | Place supporting distinctions in worked examples, short diagnostics and practitioner notes. Include a test when its result could change the decision. Draw selectively from the [nine instruments](../instruments/README.md), which draw on all tiers. |
-| [Research corpus](../hierarchy/concepts.csv) · 185 | Keep specialized extensions, competing mechanisms and further applications in the companion register. Bring one into the main text when it changes a conclusion or exposes a boundary. Cite evidence where a claim is made regardless of reading level. |
+| [Applied framework](../hierarchy/README.md#f06) · 34 | Place supporting distinctions in worked examples, short diagnostics and practitioner notes. Include a test when its result could change the decision. Draw selectively from the [nine instruments](../instruments/README.md), which draw on all tiers. |
+| [Research corpus](../hierarchy/concepts.csv) · 36 | Keep specialized extensions, competing mechanisms and further applications in the companion register. Bring one into the main text when it changes a conclusion or exposes a boundary. Cite evidence where a claim is made regardless of reading level. |
+
+### What the argument assumes
+
+Use the [fourth consolidation](../hierarchy/fourth-pass.md) to separate the opening question from the premises. Show how the framework would diagnose successful governance even if the pressures proposed by the Paradox were absent. Derive the Gradient and Ceiling only after defining capacity, obligations and workload. Require a separate causal comparison for the Delegation Slope. Explain whose priorities justify a choice among permissible designs.
 
 ### The seven concepts in publication order
 

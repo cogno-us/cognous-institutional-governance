@@ -52,6 +52,11 @@ for item in review:
     if k not in applied:
         require(item['decision']=='Retain' and k in keys and titles[k]==item['title'], k)
 core = {int(r['core_id']):r for r in rows if r['tier'] in list(levels)[:3]}
+audit = read(here/'core-review.csv')
+require(len(audit)==len(core) and {a['concept_key'] for a in audit}=={c['concept_key'] for c in core.values()}, 'Core review coverage')
+for a in audit:
+    require(all(v.strip() for v in a.values()) and a['title']==titles[a['concept_key']], 'Incomplete core review')
+    require(set(a['related_propositions'].split()) <= {f'P{i:02}' for i in range(1,9)}, 'Unknown proposition')
 public = sorted([r for r in rows if r['public_order']], key=lambda r:int(r['public_order']))
 principles = [r for r in rows if r['tier']=='Shared principle']
 subs = [r for r in rows if r['tier']=='Subordinate concept']
@@ -174,6 +179,7 @@ for item in merged:
 guide = ['# Seven foundations and three shared principles',
          '[Public introduction](introduction.md) · [Concept index](../concepts/README.md) · [Classification register](concepts.csv) · [Governance instruments](../instruments/README.md)',
          'The seven foundations organize the inquiry. Three principles apply to every foundation. Fifteen subordinate concepts explain specific mechanisms, conditions and choices. Together these form the 25 entries of the core framework.',
+         'The [fourth consolidation](fourth-pass.md) distinguishes the seven public questions from the premises behind them. See the [logical role and separation test for each core entry](core-review.csv).',
          'Use the practical checks to investigate a decision. Follow the applied links for supporting distinctions and the research links for specialized work. The [eight propositions](../propositions/README.md) separate commitments from empirical claims.',
          links(public,'../concepts/'), '## Shared principles']
 for f in principles + public:
@@ -225,7 +231,7 @@ Who can still discover an error, challenge a decision and obtain a remedy in tim
 | [Applied framework](../hierarchy/README.md#f01) | {counts[1]} | Use the supporting concepts under each core entry to investigate a mechanism or design a check. |
 | [Research corpus](../hierarchy/concepts.csv) | {counts[2]} | Filter by Peripheral for specialist applications and research questions, also grouped under each core entry. |
 
-The [register](../hierarchy/concepts.csv) contains {len(rows)} active concepts. Browse the [supporting review](../hierarchy/third-pass.md), [earlier applications](../hierarchy/review.md) or [former names](../hierarchy/merged.csv). These historical keys count separately from active concepts only in the lineage records. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
+The [register](../hierarchy/concepts.csv) contains {len(rows)} active concepts. Browse the [core review](../hierarchy/fourth-pass.md), [supporting review](../hierarchy/third-pass.md), [earlier applications](../hierarchy/review.md) or [former names](../hierarchy/merged.csv). These historical keys count separately from active concepts only in the lineage records. The seven introductory selections belong to the core. Reading level describes the role of a concept in the argument. [Provenance](../lineage/README.md), evidence and [instrument assignments](../instruments/mapping.csv) are separate.
 
 ## Core framework
 

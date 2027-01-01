@@ -35,7 +35,7 @@ The following seven concepts provide an introduction to Alvorada's framework. Ea
 
 | Concept | Central question |
 | --- | --- |
-| [01 · Governability Paradox](../concepts/paradox.md) | Why do advances that increase the need for governance also increase the pressure to weaken it? |
+| [01 · Governability Paradox](../concepts/paradox.md) | When can the same advance increase the need for governance and the pressure to weaken it? |
 | [02 · Governability Gradient](../concepts/gradient.md) | Is our capacity to govern keeping pace with the activities we must govern? |
 | [03 · Institutional Self-Correction](../concepts/loops.md) | Can we recognize, correct and learn from consequential mistakes? |
 | [04 · Authority Drift](../concepts/substitution.md) | Who actually determines the outcome of a decision? |
@@ -45,7 +45,7 @@ The following seven concepts provide an introduction to Alvorada's framework. Ea
 
 ## How the concepts fit together
 
-The seven concepts describe interconnected aspects of institutional governance.
+These seven questions serve different purposes. Some call for measurement, others for causal evidence or a decision about values. The [core review](fourth-pass.md) explains which conclusions follow from the starting assumptions and which require further evidence.
 
 - **The Governability Paradox** explains the competing pressures that technological progress places on governance.
 - **The Governability Gradient** examines whether institutions are gaining or losing ground.

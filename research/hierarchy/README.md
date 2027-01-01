@@ -4,6 +4,8 @@
 
 The seven foundations organize the inquiry. Three principles apply to every foundation. Fifteen subordinate concepts explain specific mechanisms, conditions and choices. Together these form the 25 entries of the core framework.
 
+The [fourth consolidation](fourth-pass.md) distinguishes the seven public questions from the premises behind them. See the [logical role and separation test for each core entry](core-review.csv).
+
 Use the practical checks to investigate a decision. Follow the applied links for supporting distinctions and the research links for specialized work. The [eight propositions](../propositions/README.md) separate commitments from empirical claims.
 
 [Governability Paradox](../concepts/paradox.md) · [Governability Gradient](../concepts/gradient.md) · [Institutional Self-Correction](../concepts/loops.md) · [Authority Drift](../concepts/substitution.md) · [Delegation Slope](../concepts/endogenous-governance-capacity.md) · [Governability Ceiling](../concepts/governability-ceiling.md) · [Optimal Governance](../concepts/optimal.md)
